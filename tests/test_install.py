@@ -20,7 +20,7 @@ import manifest
 REVISION = '2026-12-04-03-00-00'
 
 # The patch under test and the other locale whose state the report must recognise.
-TEST_LANGUAGE = 'ja'
+TEST_LANGUAGE = 'ko'
 OTHER_LANGUAGE = 'en'
 
 
@@ -437,7 +437,7 @@ class InstallerTests(unittest.TestCase):
 
     def test_lock_blocks_second_writer(self):
         installer = self.installer()
-        lock = self.game / '.JapanesePatchInstaller.lock'
+        lock = self.game / '.KoreanPatchInstaller.lock'
         lock.write_text('another installer')
         before = self.tree()
         with self.assertRaisesRegex(self.module.InstallError, 'lock exists'):

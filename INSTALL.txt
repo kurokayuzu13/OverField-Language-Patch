@@ -1,5 +1,5 @@
-OverField Japanese Patch v0.1.2 - install notes (plain ASCII)
-===============================================================
+OverField Korean Patch v0.1.2 - install notes (plain ASCII)
+============================================================
 
 1. Close OverField completely.
 2. Extract this zip anywhere OUTSIDE the game folder.
@@ -17,8 +17,8 @@ What the check reports:
 
     unmodified-chinese-client  no patch, original client
     english-patch-installed    English patch present, this patch can replace it
-    korean-patch-installed     Korean patch present, this patch can replace it
-    japanese-patch-installed   this Japanese patch already applied
+    japanese-patch-installed   Japanese patch present, this patch can replace it
+    korean-patch-installed     this Korean patch already applied
     unknown-patch              bundle state matches no known patch
     mixed                      only some bundles patched
 
@@ -27,4 +27,4 @@ Restore the original files:
     python install.py --game "C:\path	o\OverField" --restore
 
 Requires Python 3.10 or newer. No third-party packages.
-Full details (Japanese): README.md
+Full details (Korean): README.md

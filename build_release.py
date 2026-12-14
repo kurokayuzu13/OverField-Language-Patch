@@ -28,7 +28,7 @@ def main():
     for path in files:
         if not path.is_file():
             raise FileNotFoundError(path)
-    output = ROOT / 'dist' / f'OverField-Japanese-Patch-{VERSION}.zip'
+    output = ROOT / 'dist' / f'OverField-Korean-Patch-{VERSION}.zip'
     output.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(output, 'x', zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for path in files:
@@ -37,7 +37,7 @@ def main():
         if archive.testzip() is not None or len(archive.namelist()) != len(files):
             raise ValueError('release archive integrity check failed')
     digest = hashlib.sha256(output.read_bytes()).hexdigest()
-    checksum = output.parent / 'SHA256SUMS-ja.txt'
+    checksum = output.parent / 'SHA256SUMS-ko.txt'
     with checksum.open('x', encoding='ascii', newline='\n') as stream:
         stream.write(f'{digest}  {output.name}\n')
     print(json.dumps({'archive': str(output), 'size': output.stat().st_size,
