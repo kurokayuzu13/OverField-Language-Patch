@@ -26,6 +26,13 @@ not been verified inside the running game.
 | Manifest format | YooAsset `2.0.0` |
 | Installer | Python 3.10 or newer; no third-party packages |
 
+### Applying over the English patch
+
+The payload lists the English release's bundle records as `accepted_records`, so this patch can be
+applied directly on top of an install that already carries **OverField-English-Patch v0.1.x**. The
+installer treats that state as a valid starting point and replaces it with the Japanese records.
+Any other modified bundle state is still refused.
+
 Revision equality alone is insufficient: the installer also requires each affected bundle record to
 match the original source or this release's target record. It refuses unrelated bundle versions.
 

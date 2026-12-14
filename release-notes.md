@@ -26,6 +26,11 @@
 - Exact affected source/target bundle records are checked, not just the revision string.
 - Python 3.10+ (or use install.cmd); no external Python dependencies.
 
+### Upgrading from the English patch
+- Each payload entry carries `accepted_records` with the English release's bundle record, so the
+  Japanese patch applies directly over an English-patched install. Unknown bundle states are refused.
+- Two new installer tests cover the accept and refuse paths (35 unit tests total).
+
 ### Status
 File-level validation passed for all 14 bundles. In-game rendering of the Japanese text, menu widths and
 any remaining English strings have not been verified inside the running game. Translation is automated

@@ -193,6 +193,30 @@ class InstallerTests(unittest.TestCase):
             installer.apply()
         self.assertEqual(self.tree(), before)
 
+    def test_accepted_alternate_record_allows_apply_over_other_patch(self):
+        """An install carrying another patch's record is accepted via accepted_records."""
+        installer = self.installer()
+        other = record('target.bundle', b'other patch content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(other)
+        self.write_manifest(installed)
+        payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
+        payload['bundles'][0]['accepted_records'] = [copy.deepcopy(other)]
+        (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
+        result = installer.check()
+        self.assertEqual(result['revision'], REVISION)
+
+    def test_unlisted_alternate_record_still_rejected(self):
+        installer = self.installer()
+        other = record('target.bundle', b'unlisted patch content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(other)
+        self.write_manifest(installed)
+        before = self.tree()
+        with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
+            installer.check()
+        self.assertEqual(self.tree(), before)
+
     def test_missing_bundle_rejected(self):
         installer = self.installer()
         changed = copy.deepcopy(self.document)

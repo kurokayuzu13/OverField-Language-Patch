@@ -182,6 +182,12 @@ class Installer:
             validate_record(source)
             validate_record(target)
             require(source['name'] == target['name'], 'Source/target names differ')
+            accepted = entry.get('accepted_records', [])
+            require(isinstance(accepted, list), 'accepted_records must be an array')
+            for record in accepted:
+                validate_record(record)
+                require(record['name'] == source['name'],
+                        'accepted_records name mismatch: ' + source['name'])
             require(source['name'] not in names, 'Duplicate payload bundle name')
             names.add(source['name'])
             require(isinstance(entry['sha256'], str)
@@ -247,7 +253,8 @@ class Installer:
             require(source['name'] in by_name, 'Missing manifest bundle: ' + source['name'])
             index = by_name[source['name']]
             current = document['bundles'][index]
-            require(current == source or current == target,
+            accepted = entry.get('accepted_records', [])
+            require(current == source or current == target or current in accepted,
                     'Incompatible full source record: ' + source['name'])
             if current != target:
                 pending += 1
