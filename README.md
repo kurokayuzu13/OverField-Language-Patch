@@ -1,89 +1,81 @@
-# OverField Japanese Patch
+# OverField 日本語パッチ
 
-Japanese in-game text for the Chinese Windows client of **OverField**. The patch writes Japanese
-directly into the game's YooAsset data; it does not require XUnity, BepInEx, or a translation overlay.
+中国語版 Windows クライアント **OverField** のゲーム内テキストを日本語にするパッチです。
+XUnity・BepInEx・翻訳オーバーレイは不要で、日本語テキストを YooAsset のデータへ直接書き込みます。
 
-## What is included
+## 収録内容
 
-- The complete patch set: 14 bundles, covering native text tables, selected UI prefabs, and selected scenes.
-- Japanese text translated from the **Chinese source strings** (not from the English patch), with the
-  project glossary applied to item, skill and system terms.
-- Automated translation, validated per string: rich-text tags and literal backslash-n / backslash-t
-  sequences must match the source, and no untranslated or assistant-style output is accepted into the payload.
+- 14 個のバンドル（ネイティブテキストテーブル、一部の UI プレハブ、一部のシーン）。
+- **中国語の原文**から翻訳した日本語テキスト（英語パッチからの再翻訳ではありません）。アイテム名・スキル名・
+  システム用語はプロジェクトの用語集に合わせています。
+- 文字列ごとの検証済み：リッチテキストタグと `
+` / `	` の数を原文と一致させ、未翻訳やアシスタント
+  的な応答はペイロードに一切入れていません。
 
-"Complete patch set" means all 14 bundles in this release, **not verified 100% Japanese coverage of the
-entire game**. Strings the Chinese client already stores as numbers, symbols, identifiers or existing
-Japanese text are carried over unchanged. The patch has passed file-level integrity validation and has
-not been verified inside the running game.
+「14 個すべて」はこのリリースに含まれるバンドルの範囲を指し、**ゲーム全体の日本語化が 100% 検証済み
+という意味ではありません**。中国語クライアントが数値・記号・識別子・既存の日本語として持っている文字列は
+そのまま残しています。ファイル単位の整合性検証は通っていますが、ゲーム内での表示確認は未実施です。
 
-## Compatibility
+## 動作環境
 
-| Requirement | Supported value |
+| 要件 | 対応値 |
 | --- | --- |
-| Platform | Windows PC |
-| Client | Chinese client, program build `2026-10-21-14-05-50` used for this patch |
-| Active YooAsset revision | `2026-12-04-03-00-00` |
-| Manifest format | YooAsset `2.0.0` |
-| Installer | Python 3.10 or newer; no third-party packages |
+| プラットフォーム | Windows PC |
+| クライアント | 中国語版、プログラムビルド `2026-10-21-14-05-50`（本パッチで使用） |
+| アクティブな YooAsset リビジョン | `2026-12-04-03-00-00` |
+| マニフェスト形式 | YooAsset `2.0.0` |
+| インストーラー | Python 3.10 以降。サードパーティ製パッケージ不要 |
 
-### Applying over the English patch
+リビジョン文字列の一致だけでは不十分です。影響する各バンドルのレコードが、元の状態・英語パッチの状態・
+本パッチの状態のいずれかに一致することを要求し、それ以外は拒否します。
 
-The payload lists the English release's bundle records as `accepted_records`, so this patch can be
-applied directly on top of an install that already carries **OverField-English-Patch v0.1.x**. The
-installer treats that state as a valid starting point and replaces it with the Japanese records.
-Any other modified bundle state is still refused.
-
-Revision equality alone is insufficient: the installer also requires each affected bundle record to
-match the original source or this release's target record. It refuses unrelated bundle versions.
-
-## Check what is installed
+## インストール済みの状態を確認する
 
     python install.py --game "C:\path	o\OverField" --check
 
-This is read-only and prints a JSON report plus a one-line verdict:
+読み取り専用で、JSON レポートと 1 行の判定を表示します。
 
-| Verdict | Meaning |
+| 判定 | 意味 |
 | --- | --- |
-| `unmodified-chinese-client` | no patch installed, all bundle records are original |
-| `english-patch-installed` | the English patch is present; this patch can replace it directly |
-| `japanese-patch-installed` | this Japanese patch is already installed |
-| `unknown-patch` | bundle records match neither the original client, the English patch, nor this patch |
-| `mixed` | some bundles patched, some still original |
+| `unmodified-chinese-client` | パッチ未適用（元の中国語クライアント） |
+| `english-patch-installed` | 英語パッチが入っている。本パッチでそのまま置き換え可能 |
+| `japanese-patch-installed` | 本パッチが適用済み |
+| `unknown-patch` | 未知のパッチ。元の状態・英語パッチ・本パッチのいずれにも一致しない |
+| `mixed` | 一部だけパッチ済み |
 
-The report also carries per-bundle counts (`japanese`, `english`, `original`, `unknown`) and the names of
-any unrecognised bundles. `install.cmd` runs the same check before it offers to apply.
+レポートにはバンドル単位の内訳（`japanese` / `english` / `original` / `unknown`）と、認識できなかった
+バンドル名が含まれます。`install.cmd` も適用前に同じチェックを実行します。
 
-## Install
+## インストール
 
-No Python knowledge needed. Download **OverField-Japanese-Patch-v0.1.2.zip** from Releases, extract it
-anywhere outside the game directory, then:
+Python の知識は不要です。Releases から **OverField-Japanese-Patch-v0.1.2.zip** をダウンロードし、
+ゲームフォルダの外に展開してください。
 
-1. Close OverField.
-2. Run `install.cmd` and drag the game folder (the one containing `launcher.exe`) onto it, or type the
-   path when prompted.
-3. Let it run the compatibility check, then confirm when it asks to apply.
+1. OverField を終了する。
+2. `install.cmd` にゲームフォルダ（`launcher.exe` があるフォルダ）をドラッグ、またはパスを入力。
+3. 互換性チェックのあと、適用してよいか聞かれるので承認する。
 
-Command-line equivalent:
+コマンドラインの場合：
 
     python install.py --game "C:\path	o\OverField" --check
     python install.py --game "C:\path	o\OverField" --apply
 
-`--check` is read-only. Only `--apply` and `--restore` write game files.
+`--check` は読み取り専用です。書き込みは `--apply` と `--restore` だけです。
 
-## Files written to the game directory
+## ゲームフォルダに作られるもの
 
-- `.JapanesePatchInstaller.lock` - run state, removed on a clean finish.
-- `JapanesePatchBackups/<timestamp>/` - originals of every replaced bundle record and the active
-  manifest, used by `--restore`.
+- `.JapanesePatchInstaller.lock` - 実行状態。正常終了で削除されます。
+- `JapanesePatchBackups/<timestamp>/` - 置き換えたバンドルレコードと有効なマニフェストの控え。
 
-## Restore
+## 元に戻す
 
     python install.py --game "C:\path	o\OverField" --restore
 
-Restore refuses if the game changed unrelated files after the patch was applied.
+パッチ適用後に無関係なファイルが変更されている場合、復元は拒否されます。
 
-## Notes
+## 注意
 
-- Two longer customer-facing notices are already Japanese in the Chinese client; they are carried over as-is.
-- Line breaks in multiline notices follow the original CRLF convention of each text field.
-- Embedded dialogue assets outside these 14 bundles were not audited in this release.
+- 長い法定表記 2 件は中国語クライアントの時点で日本語のため、そのまま残しています。
+- 複数行テキストの改行は、各テキストフィールドが元々使っていた CRLF のまま保持しています。
+- この 14 バンドル以外の埋め込み会話アセットは本リリースでは監査していません。
+- 翻訳は自動処理で、公式の日本語ローカライズではありません。

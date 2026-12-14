@@ -13,7 +13,7 @@ def main():
     metadata = json.loads((ROOT / 'payload.json').read_text(encoding='utf-8'))
     if metadata['patch_version'] != VERSION:
         raise ValueError('payload patch_version does not match the builder VERSION')
-    files = [ROOT / name for name in ('install.cmd', 'install.py', 'manifest.py', 'payload.json', 'README.md')]
+    files = [ROOT / name for name in ('install.cmd', 'install.py', 'manifest.py', 'payload.json', 'README.md', 'INSTALL.txt')]
     files.extend(sorted((ROOT / 'reports').glob('*.json')))
     for bundle in metadata['bundles']:
         path = ROOT / bundle['file']
