@@ -36,6 +36,23 @@ Any other modified bundle state is still refused.
 Revision equality alone is insufficient: the installer also requires each affected bundle record to
 match the original source or this release's target record. It refuses unrelated bundle versions.
 
+## Check what is installed
+
+    python install.py --game "C:\path	o\OverField" --check
+
+This is read-only and prints a JSON report plus a one-line verdict:
+
+| Verdict | Meaning |
+| --- | --- |
+| `unmodified-chinese-client` | no patch installed, all bundle records are original |
+| `english-patch-installed` | the English patch is present; this patch can replace it directly |
+| `japanese-patch-installed` | this Japanese patch is already installed |
+| `unknown-patch` | bundle records match neither the original client, the English patch, nor this patch |
+| `mixed` | some bundles patched, some still original |
+
+The report also carries per-bundle counts (`japanese`, `english`, `original`, `unknown`) and the names of
+any unrecognised bundles. `install.cmd` runs the same check before it offers to apply.
+
 ## Install
 
 No Python knowledge needed. Download **OverField-Japanese-Patch-v0.1.2.zip** from Releases, extract it

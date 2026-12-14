@@ -267,10 +267,47 @@ class Installer:
         require(manifest.parse(raw) == document, 'Patched manifest roundtrip failed')
         return payload, active, raw, pending, cache_pending
 
+    def current_state(self):
+        """Read-only classification of what is installed right now, per bundle."""
+        payload = self.load_payload()
+        active = self.read_active()
+        current = {r['name']: r for r in active['document']['bundles']}
+        counts = {'japanese': 0, 'english': 0, 'original': 0, 'unknown': 0}
+        unknown = []
+        for entry in payload['bundles']:
+            record = current.get(entry['source_record']['name'])
+            if record is None:
+                counts['unknown'] += 1
+                unknown.append(entry['source_record']['name'])
+            elif record == entry['target_record']:
+                counts['japanese'] += 1
+            elif record in entry.get('accepted_records', []):
+                counts['english'] += 1
+            elif record == entry['source_record']:
+                counts['original'] += 1
+            else:
+                counts['unknown'] += 1
+                unknown.append(entry['source_record']['name'])
+        total = len(payload['bundles'])
+        if counts['unknown']:
+            verdict = 'unknown-patch'
+        elif counts['japanese'] == total:
+            verdict = 'japanese-patch-installed'
+        elif counts['original'] == total:
+            verdict = 'unmodified-chinese-client'
+        elif counts['japanese'] + counts['english'] == total and counts['english']:
+            verdict = 'english-patch-installed'
+        else:
+            verdict = 'mixed'
+        return {'verdict': verdict, 'bundles_total': total, 'counts': counts,
+                'unrecognised_bundles': unknown}
+
     def check(self):
         _, _, _, pending, cache_pending = self.plan()
+        state = self.current_state()
         return {'status': 'already-installed' if pending == cache_pending == 0 else 'ready',
-                'pending': pending, 'cache_pending': cache_pending, 'revision': REVISION}
+                'pending': pending, 'cache_pending': cache_pending, 'revision': REVISION,
+                'installed': state}
 
     @contextmanager
     def write_lock(self):
@@ -452,6 +489,17 @@ def main(argv=None):
         result = installer.restore(args.restore) if args.restore else (
             installer.apply() if args.apply else installer.check())
         print(json.dumps(result, indent=2))
+        installed = result.get('installed')
+        if installed:
+            names = {'unmodified-chinese-client': 'no patch (original Chinese client)',
+                     'english-patch-installed': 'English patch installed',
+                     'japanese-patch-installed': 'Japanese patch installed',
+                     'unknown-patch': 'unknown patch (bundle state not recognised)',
+                     'mixed': 'mixed state (patched and original bundles together)'}
+            print('Installed state: ' + names[installed['verdict']]
+                  + ' (%d of %d bundle records matched)' % (
+                      installed['counts']['japanese'] + installed['counts']['english'],
+                      installed['bundles_total']), file=sys.stderr)
         return 0
     except (InstallError, OSError, ValueError, KeyError, TypeError, struct.error) as error:
         print('ERROR: ' + str(error), file=sys.stderr)

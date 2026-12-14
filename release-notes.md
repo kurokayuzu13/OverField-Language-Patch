@@ -26,6 +26,12 @@
 - Exact affected source/target bundle records are checked, not just the revision string.
 - Python 3.10+ (or use install.cmd); no external Python dependencies.
 
+### Installed-state report
+- `--check` now classifies the current install per bundle: `unmodified-chinese-client`,
+  `english-patch-installed`, `japanese-patch-installed`, `unknown-patch` or `mixed`, with counts and the
+  names of unrecognised bundles. stdout stays valid JSON; the verdict line goes to stderr.
+- Three tests cover the original, English and unknown report paths (38 unit tests total).
+
 ### Upgrading from the English patch
 - Each payload entry carries `accepted_records` with the English release's bundle record, so the
   Japanese patch applies directly over an English-patched install. Unknown bundle states are refused.

@@ -217,6 +217,37 @@ class InstallerTests(unittest.TestCase):
             installer.check()
         self.assertEqual(self.tree(), before)
 
+    def test_check_reports_unknown_patch_state(self):
+        installer = self.installer()
+        alien = record('target.bundle', b'an entirely unknown patch')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(alien)
+        self.write_manifest(installed)
+        with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
+            installer.check()
+
+    def test_check_reports_original_and_japanese_states(self):
+        installer = self.installer()
+        original = installer.check()
+        self.assertEqual(original['installed']['verdict'], 'unmodified-chinese-client')
+        installer.apply()
+        patched = installer.check()
+        self.assertEqual(patched['installed']['verdict'], 'japanese-patch-installed')
+        self.assertEqual(patched['installed']['counts']['japanese'], 1)
+
+    def test_check_reports_english_patch_state(self):
+        installer = self.installer()
+        english = record('target.bundle', b'english patch content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(english)
+        self.write_manifest(installed)
+        payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
+        payload['bundles'][0]['accepted_records'] = [copy.deepcopy(english)]
+        (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
+        state = installer.current_state()
+        self.assertEqual(state['verdict'], 'english-patch-installed')
+        self.assertEqual(state['counts']['english'], 1)
+
     def test_missing_bundle_rejected(self):
         installer = self.installer()
         changed = copy.deepcopy(self.document)
