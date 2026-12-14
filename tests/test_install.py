@@ -1,4 +1,4 @@
-"""Synthetic installer integration tests; never access a real game."""
+"""合成フィクスチャによるインストーラー統合テスト。実際のゲームにはアクセスしない。"""
 import copy
 import contextlib
 import io
@@ -78,7 +78,7 @@ class InstallerTests(unittest.TestCase):
 
     def installer(self):
         path = ROOT / 'install.py'
-        self.assertTrue(path.is_file(), 'portable installer has not been implemented')
+        self.assertTrue(path.is_file(), 'ポータブルインストーラーが実装されていません')
         spec = importlib.util.spec_from_file_location('patch_installer', path)
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
@@ -164,7 +164,7 @@ class InstallerTests(unittest.TestCase):
         installer = self.installer()
         self.hash_path.write_text('0' * 32)
         before = self.tree()
-        with self.assertRaisesRegex(self.module.InstallError, 'hash mismatch'):
+        with self.assertRaisesRegex(self.module.InstallError, 'hash が一致しません'):
             installer.apply()
         self.assertEqual(self.tree(), before)
 
@@ -172,14 +172,14 @@ class InstallerTests(unittest.TestCase):
         installer = self.installer()
         serialize = self.module.manifest.serialize
         with mock.patch.object(self.module.manifest, 'serialize', side_effect=lambda doc: serialize(doc) + b'!'):
-            with self.assertRaisesRegex(self.module.InstallError, 'roundtrip'):
+            with self.assertRaisesRegex(self.module.InstallError, '往復変換'):
                 installer.check()
 
     def test_incompatible_revision_rejected(self):
         installer = self.installer()
         self.version_path.write_text('2027-01-01-00-00-00')
         before = self.tree()
-        with self.assertRaisesRegex(self.module.InstallError, 'revision'):
+        with self.assertRaisesRegex(self.module.InstallError, 'リビジョン'):
             installer.apply()
         self.assertEqual(self.tree(), before)
 
@@ -189,7 +189,7 @@ class InstallerTests(unittest.TestCase):
         changed['bundles'][1]['tags'] = ['another-patch']
         self.write_manifest(changed)
         before = self.tree()
-        with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
+        with self.assertRaisesRegex(self.module.InstallError, '完全なソースレコード'):
             installer.apply()
         self.assertEqual(self.tree(), before)
 
@@ -198,7 +198,7 @@ class InstallerTests(unittest.TestCase):
         changed = copy.deepcopy(self.document)
         changed['bundles'].pop()
         self.write_manifest(changed)
-        with self.assertRaisesRegex(self.module.InstallError, 'Missing manifest bundle'):
+        with self.assertRaisesRegex(self.module.InstallError, 'バンドルが見つかりません'):
             installer.check()
 
     def test_duplicate_bundle_name_rejected(self):
@@ -206,7 +206,7 @@ class InstallerTests(unittest.TestCase):
         changed = copy.deepcopy(self.document)
         changed['bundles'].append(copy.deepcopy(self.source))
         self.write_manifest(changed)
-        with self.assertRaisesRegex(self.module.InstallError, 'Duplicate manifest'):
+        with self.assertRaisesRegex(self.module.InstallError, 'バンドル名が重複'):
             installer.check()
 
     def test_partial_records_and_missing_target_cache_completed(self):
@@ -232,20 +232,20 @@ class InstallerTests(unittest.TestCase):
         installer = self.installer()
         before = self.tree()
         with mock.patch.object(self.module, 'game_running', return_value=True):
-            with self.assertRaisesRegex(self.module.InstallError, 'running'):
+            with self.assertRaisesRegex(self.module.InstallError, '実行中'):
                 installer.apply()
         self.assertEqual(self.tree(), before)
         result = installer.apply()
         before = self.tree()
         with mock.patch.object(self.module, 'game_running', return_value=True):
-            with self.assertRaisesRegex(self.module.InstallError, 'running'):
+            with self.assertRaisesRegex(self.module.InstallError, '実行中'):
                 installer.restore(result['backup'])
         self.assertEqual(self.tree(), before)
 
     def test_process_rechecked_before_manifest_commit(self):
         installer = self.installer()
         with mock.patch.object(self.module, 'game_running', side_effect=[False, True]):
-            with self.assertRaisesRegex(self.module.InstallError, 'running'):
+            with self.assertRaisesRegex(self.module.InstallError, '実行中'):
                 installer.apply()
         self.assertEqual(self.manifest_path.read_bytes(), self.original)
         self.assertEqual(self.hash_path.read_bytes(), self.original_hash)
@@ -257,7 +257,7 @@ class InstallerTests(unittest.TestCase):
         changed['bundles'][0]['tags'] = ['newer-patch']
         self.write_manifest(changed)
         before = self.tree()
-        with self.assertRaisesRegex(self.module.InstallError, 'unrelated changes'):
+        with self.assertRaisesRegex(self.module.InstallError, '無関係な変更'):
             installer.restore(result['backup'])
         self.assertEqual(self.tree(), before)
 
@@ -324,7 +324,7 @@ class InstallerTests(unittest.TestCase):
             changed_raw = self.manifest_path.read_bytes()
 
         with mock.patch.object(installer, 'stage_cache', side_effect=change_after_staging):
-            with self.assertRaisesRegex(self.module.InstallError, 'changed during'):
+            with self.assertRaisesRegex(self.module.InstallError, '三つ組が変更されました'):
                 installer.apply()
         self.assertEqual(self.manifest_path.read_bytes(), changed_raw)
 
@@ -333,7 +333,7 @@ class InstallerTests(unittest.TestCase):
         data, _ = installer.cache_paths(self.target)
         data.parent.mkdir(parents=True)
         data.write_bytes(b'previous bytes must survive')
-        with self.assertRaisesRegex(self.module.InstallError, 'refusing to overwrite'):
+        with self.assertRaisesRegex(self.module.InstallError, '上書きを拒否'):
             installer.apply()
         self.assertEqual(data.read_bytes(), b'previous bytes must survive')
         self.assertEqual(self.manifest_path.read_bytes(), self.original)
@@ -344,7 +344,7 @@ class InstallerTests(unittest.TestCase):
         data.parent.mkdir(parents=True)
         data.write_bytes(self.new)
         info.write_bytes(b'old bad metadata')
-        with self.assertRaisesRegex(self.module.InstallError, 'refusing to overwrite'):
+        with self.assertRaisesRegex(self.module.InstallError, '上書きを拒否'):
             installer.apply()
         self.assertEqual(info.read_bytes(), b'old bad metadata')
         self.assertEqual(self.manifest_path.read_bytes(), self.original)
@@ -354,7 +354,7 @@ class InstallerTests(unittest.TestCase):
         lock = self.game / '.EnglishPatchInstaller.lock'
         lock.write_text('another installer')
         before = self.tree()
-        with self.assertRaisesRegex(self.module.InstallError, 'lock exists'):
+        with self.assertRaisesRegex(self.module.InstallError, 'ロックが存在します'):
             installer.apply()
         self.assertEqual(self.tree(), before)
 
@@ -362,7 +362,7 @@ class InstallerTests(unittest.TestCase):
         installer = self.installer()
         self.payload['bundles'][0]['file'] = '../outside.bundle'
         self.save_payload()
-        with self.assertRaisesRegex(self.module.InstallError, 'path'):
+        with self.assertRaisesRegex(self.module.InstallError, 'バンドルパス'):
             installer.check()
 
     def test_cli_default_read_only_and_help(self):
@@ -388,7 +388,7 @@ class InstallerTests(unittest.TestCase):
             return False
 
         with mock.patch.object(self.module, 'game_running', side_effect=process_query):
-            with self.assertRaisesRegex(self.module.InstallError, 'changed during'):
+            with self.assertRaisesRegex(self.module.InstallError, '三つ組が変更されました'):
                 installer.apply()
         self.assertEqual(self.manifest_path.read_bytes(), changed_raw)
 
@@ -432,14 +432,14 @@ class InstallerTests(unittest.TestCase):
         installer = self.installer()
         self.payload['bundles'].append(copy.deepcopy(self.payload['bundles'][0]))
         self.save_payload()
-        with self.assertRaisesRegex(self.module.InstallError, 'Duplicate payload'):
+        with self.assertRaisesRegex(self.module.InstallError, 'バンドル名が重複'):
             installer.check()
 
     def test_truncated_manifest_rejected(self):
         installer = self.installer()
         self.manifest_path.write_bytes(self.original[:-1])
         self.hash_path.write_text(md5(self.original[:-1]))
-        with self.assertRaisesRegex(ValueError, 'Truncated'):
+        with self.assertRaisesRegex(ValueError, '切り詰め'):
             installer.check()
 
     def test_symlink_cache_escape_rejected(self):
@@ -448,15 +448,15 @@ class InstallerTests(unittest.TestCase):
         outside.mkdir()
         self.cache.parent.mkdir(parents=True, exist_ok=True)
         self.cache.symlink_to(outside, target_is_directory=True)
-        with self.assertRaisesRegex(self.module.InstallError, 'escapes'):
+        with self.assertRaisesRegex(self.module.InstallError, 'ルートの外'):
             installer.apply()
         self.assertEqual(list(outside.iterdir()), [])
         self.assertEqual(self.manifest_path.read_bytes(), self.original)
 
     def test_cli_default_real_subprocess_is_read_only(self):
         import subprocess
-        # The package argument is intentionally internal; copy the two shipped
-        # Python modules into our miniature package to exercise the real CLI.
+        # package 引数は意図的に内部用。実際の CLI を動かすため、同梱の 2 つの
+        # Python モジュールをミニチュアのパッケージにコピーする。
         import shutil
         shutil.copyfile(ROOT / 'install.py', self.package / 'install.py')
         shutil.copyfile(ROOT / 'manifest.py', self.package / 'manifest.py')
@@ -468,7 +468,7 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(json.loads(result.stdout)['status'], 'ready')
         self.assertEqual(self.tree(), before)
     def test_windows_tasklist_fallback_closed_and_running(self):
-        # Load a fresh module to exercise the unmocked process checker.
+        # モックしていないプロセスチェッカーを動かすため、新しいモジュールを読み込む。
         spec = importlib.util.spec_from_file_location('process_installer', ROOT / 'install.py')
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
@@ -490,7 +490,7 @@ class InstallerTests(unittest.TestCase):
         with mock.patch.object(module.os, 'name', 'nt'), mock.patch.object(module.sys, 'platform', 'win32'), \
                 mock.patch.object(module.shutil, 'which', side_effect=[None, 'tasklist.exe']), \
                 mock.patch.object(module.subprocess, 'run', return_value=output):
-            with self.assertRaisesRegex(module.InstallError, 'process list'):
+            with self.assertRaisesRegex(module.InstallError, 'プロセス一覧'):
                 module.game_running()
 
 

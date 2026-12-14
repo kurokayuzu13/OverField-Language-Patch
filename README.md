@@ -1,74 +1,73 @@
-# OverField English Patch
+# OverField 英語パッチ
 
-Native English localization for the Chinese Windows client of **OverField**. The patch writes English directly into the game's YooAsset data; it does not require XUnity, BepInEx, or a translation overlay.
+中国語 Windows 版 **OverField** 向けのネイティブ英語ローカライズパッチです。パッチは英語テキストをゲームの YooAsset データに直接書き込むため、XUnity・BepInEx・翻訳オーバーレイは不要です。
 
-## What is included
+## 含まれるもの
 
-- The complete **currently installed patch set**: 14 localized bundles, including native text tables, selected UI prefabs, and selected scenes.
-- Official English donor text where a matching Chinese source was verified, with machine-translated or curated fallback text for content without a matching donor.
-- Source-attributed character and NPC name corrections, including **Fei**, **Shiika**, **Evelyn**, **Zoe**, and **Sherry**.
-- Main-menu labels with bounded widths and explicit two-line labels. The gift-menu label reads `Special\nCermonial` (an actual line break, spelling retained as requested).
-- A standard-library Python installer with compatibility checks, manifest merging, backups, and guarded restoration.
+- 現在インストール済みのパッチ一式の完全版：14 個のローカライズ済みバンドル（ネイティブテキストテーブル、一部の UI プレハブ、一部のシーンを含む）。
+- 一致する中国語ソースが検証できた箇所は公式の英語ドナーテキスト、ドナーがないコンテンツには機械翻訳または調整済みの代替テキスト。
+- 出典に基づくキャラクター名・NPC 名の修正（**Fei**、**Shiika**、**Evelyn**、**Zoe**、**Sherry** など）。
+- 幅に上限を設けたメインメニューのラベルと、明示的な 2 行ラベル。ギフトメニューのラベルは `Special\nCermonial`（実際の改行。綴りはご指定どおり）。
 
-“Complete patch set” means all 14 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts. Embedded dialogue assets, all places/items, and every runtime screen have not been exhaustively audited. The latest menu change has passed file-level validation but has not been visually verified in game.
+「パッチ一式の完全版」とはこのリリースの 14 個のバンドルすべてを指し、**ゲーム全体の英語カバー率が 100% 検証済みという意味ではありません**。文脈によっては異なるドナー表記が残っている名前もあります。埋め込みの会話アセット、すべての場所・アイテム、すべての実行時画面を網羅的に監査したわけではありません。最新のメニュー変更はファイル単位の検証は通っていますが、ゲーム内で目視確認はしていません。
 
-## Compatibility
+## 互換性
 
-| Requirement | Supported value |
+| 要件 | 対応値 |
 | --- | --- |
-| Platform | Windows PC |
-| Client | Chinese client, program build `2026-10-21-14-05-50` used for this patch |
-| Active YooAsset revision | `2026-12-04-03-00-00` |
-| Manifest format | YooAsset `2.0.0` |
-| Installer | Python 3.10 or newer; no third-party packages |
+| プラットフォーム | Windows PC |
+| クライアント | 中国語クライアント、プログラムビルド `2026-10-21-14-05-50`（本パッチで使用） |
+| アクティブな YooAsset リビジョン | `2026-12-04-03-00-00` |
+| マニフェスト形式 | YooAsset `2.0.0` |
+| インストーラー | Python 3.10 以降。サードパーティ製パッケージ不要 |
 
-Revision equality alone is insufficient: the installer also requires each affected bundle record to match the original source or this release's target record. It refuses unrelated bundle versions. No Android or other client revision is supported by this release.
+リビジョンが一致するだけでは不十分です。インストーラーは、対象の各バンドルレコードが元のソースまたはこのリリースのターゲットレコードと一致することも要求し、無関係なバンドルのバージョンは拒否します。このリリースでは Android などの他のクライアントリビジョンは対応していません。
 
-## Install
+## インストール
 
-No Python knowledge needed. Download **OverField-English-Patch-v0.1.1.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), extract it anywhere (outside the game directory is safest), then:
+Python の知識は不要です。**OverField-English-Patch-v0.1.1.zip** を [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases) からダウンロードし、任意の場所（ゲームフォルダの外が最も安全）に展開してから次を実行します。
 
-**Easiest — install.cmd:**
+**最も簡単な方法 — install.cmd:**
 
-1. Close OverField completely. If this is a fresh install, start and update the unmodified client once, then close it so the active downloaded manifest exists.
-2. Run `install.cmd` in the extracted folder. It prompts for the game path.
-3. Either type the full path to your OverField folder (the one containing `launcher.exe`) and press Enter, or drag that folder onto the `install.cmd` file itself and drop it.
-4. It runs the compatibility check first; press `Y` to apply only when the check passes.
+1. OverField を完全に終了します。初回インストールの場合は、未改変のクライアントを一度起動して更新し、ダウンロード済みのアクティブなマニフェストができた状態で閉じてください。
+2. 展開したフォルダで `install.cmd` を実行します。ゲームのパスを尋ねられます。
+3. OverField フォルダ（`launcher.exe` が入っているフォルダ）のフルパスを入力して Enter を押すか、そのフォルダを `install.cmd` の上にドラッグ＆ドロップします。
+4. 最初に互換性チェックが走ります。合格したときだけ `Y` を押して適用してください。
 
-The game folder can be anywhere — Steam (`D:\SteamLibrary\steamapps\common\OverField`), a standalone install, or any custom location. The installer never assumes a Steam path.
+ゲームフォルダはどこでもかまいません（Steam の `D:\SteamLibrary\steamapps\common\OverField`、単体インストール、任意のカスタム場所）。インストーラーは Steam のパスを決め打ちしません。
 
-**Manual — terminal (same installer, no .cmd):**
+**手動 — ターミナル（同じインストーラーを .cmd なしで）:**
 
-1. Close OverField completely.
-2. Open a terminal in the extracted patch directory and check your installation, pointing `--game` at YOUR install root (the folder containing `launcher.exe`):
+1. OverField を完全に終了します。
+2. 展開したパッチフォルダでターミナルを開き、`--game` に自分のインストール先のルート（`launcher.exe` が入っているフォルダ）を指定して確認します。
 
    ```powershell
    py -3 install.py --game "C:\Games\OverField" --check
    ```
 
-   If `py` is not available, use `python` instead. The installer requires Python 3.10 or newer; no third-party packages.
-3. Apply only after the compatibility check succeeds:
+   `py` が使えない場合は `python` を使ってください。インストーラーは Python 3.10 以降が必要で、サードパーティ製パッケージは不要です。
+3. 互換性チェックが通ってから初めて適用します。
 
    ```powershell
    py -3 install.py --game "C:\Games\OverField" --apply
    ```
 
-4. Start OverField and inspect the dialogue names and main menu.
+4. OverField を起動し、会話の名前表示とメインメニューを確認します。
 
-Do not copy a manifest from another installation or rename bundles manually. The installer merges only the 14 affected records into your own manifest, keeps unrelated records unchanged, and leaves superseded bundles on disk. Backups are stored under the game's `EnglishPatchBackups` directory. The installer does not close or launch the game.
+別のインストールからマニフェストをコピーしたり、バンドルを手動でリネームしたりしないでください。インストーラーは影響する 14 個のレコードだけを自分のマニフェストにマージし、無関係なレコードは変えず、古いバンドルはディスクに残します。バックアップはゲームの `EnglishPatchBackups` フォルダに保存されます。インストーラーはゲームを終了させたり起動したりしません。
 
-## Restore
+## 復元
 
-Close OverField and pass the backup directory printed by the installer:
+OverField を閉じ、インストーラーが表示したバックアップフォルダを指定します。
 
 ```powershell
 py -3 install.py --game "C:\Games\OverField" --restore "C:\Games\OverField\EnglishPatchBackups\BACKUP_DIRECTORY"
 ```
 
-Restoration refuses to overwrite a manifest that has changed since that installation. Game updates or manifest refreshes may select original Chinese bundles again; do not force this release onto a different revision.
+復元は、そのインストール以降に変更されたマニフェストを上書きすることを拒否します。ゲームの更新やマニフェストの再取得で元の中国語バンドルが再び選ばれることがあります。このリリースを別のリビジョンに無理に当てないでください。
 
-## Verification and limits
+## 検証と限界
 
-The release payload was exported from the active installed manifest and each of its 14 bundles was checked for MD5, SHA-256, size, file CRC, and decompressed Unity CRC. Portable verification results are included under `reports/`. The local active cache also passed the 109-bundle consistency check.
+リリースのペイロードはアクティブなインストール済みマニフェストから書き出し、14 個のバンドルそれぞれについて MD5・SHA-256・サイズ・ファイル CRC・解凍後の Unity CRC を確認しました。可搬な検証結果は `reports/` に含まれています。ローカルのアクティブなキャッシュも 109 バンドルの整合性チェックに合格しました。
 
-File consistency does not establish runtime coverage or visual fit. This is a **prerelease**, not a declaration that every translation or screen is finished.
+ファイルの整合性は、実行時のカバー率や見た目の収まりを保証するものではありません。これは**プレリリース**であり、すべての翻訳や画面が完成したという宣言ではありません。

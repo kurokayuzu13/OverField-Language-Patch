@@ -1,22 +1,22 @@
-## v0.1.1 — one-click installer + universal path
+## v0.1.1 — ワンクリックインストーラー + パス非依存
 
-### Added
-- **`install.cmd`**: double-click Windows launcher for the installer. Drag your OverField folder onto it (or type the path when prompted); it runs the compatibility check first and asks before applying. No Python knowledge needed — it finds `py -3` or `python` automatically.
-- Universal game path: the installer never assumes a Steam location. Any install root containing `launcher.exe` works.
+### 追加
+- **`install.cmd`**: インストーラーの Windows 用ダブルクリックランチャー。OverField フォルダをドラッグ（またはプロンプトにパスを入力）すると、まず互換性チェックを実行し、適用前に確認を求めます。Python の知識は不要で、`py -3` か `python` を自動で見つけます。
+- パス非依存：インストーラーは Steam の場所を仮定しません。`launcher.exe` を含むインストール先ならどこでも動きます。
 
-### Included (unchanged from v0.1.0 payload)
-- 14 localized bundles, 219,169,945 uncompressed payload bytes: English native tables, UI prefab and scene text patches.
-- Character/NPC corrections, including Fei, Shiika, Evelyn, Zoe, and Sherry.
-- Main-menu layout changes and the two-line `Special` / `Cermonial` label.
-- Compatibility-checked installer, backups, and guarded restoration (33 unit tests).
+### 含まれるもの（v0.1.0 のペイロードから変更なし）
+- 14 個のローカライズ済みバンドル、非圧縮 219,169,945 バイト：英語のネイティブテーブル、UI プレハブとシーンのテキストパッチ。
+- キャラクター/NPC 名の修正（Fei、Shiika、Evelyn、Zoe、Sherry など）。
+- メインメニューのレイアウト変更と 2 行ラベル `Special` / `Cermonial`。
+- 互換性チェック付きインストーラー、バックアップ、保護された復元（ユニットテスト 33 件）。
 
-### Compatibility
-- Chinese Windows client used for this patch: program build `2026-10-21-14-05-50`.
-- Active YooAsset revision `2026-12-04-03-00-00`.
-- Exact affected source/target bundle records are checked, not just the revision string.
-- Python 3.10+ (or use install.cmd); no external Python dependencies.
+### 互換性
+- 本パッチで使用した中国語 Windows クライアント：プログラムビルド `2026-10-21-14-05-50`。
+- アクティブな YooAsset リビジョン `2026-12-04-03-00-00`。
+- リビジョン文字列だけでなく、影響するソース/ターゲットのバンドルレコードを正確にチェックします。
+- Python 3.10 以降（または install.cmd）。外部の Python 依存パッケージは不要。
 
-### Status
-All 14 exported bundle integrity checks passed. The installed active cache passed 109 bundle checks with no failures. Menu rendering after the v0.1.0 name/menu patches remains unverified in game. Full-game translation coverage and complete canonical name consistency are not claimed; some attested donor name variants remain.
+### 状態
+書き出した 14 バンドルの整合性チェックはすべて合格。インストール済みのアクティブキャッシュは 109 バンドルのチェックを失敗なしで通過。v0.1.0 の名前/メニューパッチ後のメニュー描画はゲーム内で未確認です。ゲーム全体の翻訳カバー率や正規名の完全な一貫性は主張しません。出典のあるドナー名の異形が一部残っています。
 
-Download the release ZIP, not GitHub's source ZIP. Extract anywhere outside the game, close the game, run `install.cmd` (or `install.py --game PATH --check`, then `--apply`). See README for details.
+ダウンロードするのはリリース ZIP で、GitHub のソース ZIP ではありません。ゲームの外に展開し、ゲームを閉じ、`install.cmd`（または `install.py --game PATH --check` の後に `--apply`）を実行してください。詳細は README を参照。

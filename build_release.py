@@ -1,4 +1,4 @@
-"""Package the verified release payload; binary bundles stay outside Git."""
+"""検証済みリリースのペイロードをパッケージ化する。バイナリバンドルは Git の外に置く。"""
 import hashlib
 import json
 from pathlib import Path
@@ -12,7 +12,7 @@ VERSION = 'v0.1.1'
 def main():
     metadata = json.loads((ROOT / 'payload.json').read_text(encoding='utf-8'))
     if metadata['patch_version'] != VERSION:
-        raise ValueError('Package version does not match builder')
+        raise ValueError('パッケージのバージョンがビルダーと一致しません')
     files = [ROOT / name for name in ('install.cmd', 'install.py', 'manifest.py', 'payload.json', 'README.md')]
     files.extend(sorted((ROOT / 'reports').glob('*.json')))
     for bundle in metadata['bundles']:
@@ -23,7 +23,7 @@ def main():
                 or hashlib.sha256(data).hexdigest() != bundle['sha256']
                 or len(data) != target['size']
                 or zlib.crc32(data).to_bytes(4, 'little').hex() != target['crc']):
-            raise ValueError(f'Bundle integrity failure: {path.name}')
+            raise ValueError(f'バンドルの整合性エラー: {path.name}')
         files.append(path)
     for path in files:
         if not path.is_file():
@@ -35,7 +35,7 @@ def main():
             archive.write(path, path.relative_to(ROOT).as_posix())
     with zipfile.ZipFile(output) as archive:
         if archive.testzip() is not None or len(archive.namelist()) != len(files):
-            raise ValueError('Release archive integrity failed')
+            raise ValueError('リリースアーカイブの整合性チェックに失敗しました')
     digest = hashlib.sha256(output.read_bytes()).hexdigest()
     checksum = output.parent / 'SHA256SUMS.txt'
     with checksum.open('x', encoding='ascii', newline='\n') as stream:
