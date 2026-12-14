@@ -1,0 +1,62 @@
+# OverField English Patch
+
+Native English localization for the Chinese Windows client of **OverField**. The patch writes English directly into the game's YooAsset data; it does not require XUnity, BepInEx, or a translation overlay.
+
+## What is included
+
+- The complete **currently installed patch set**: 14 localized bundles, including native text tables, selected UI prefabs, and selected scenes.
+- Official English donor text where a matching Chinese source was verified, with machine-translated or curated fallback text for content without a matching donor.
+- Source-attributed character and NPC name corrections, including **Fei**, **Shiika**, **Evelyn**, **Zoe**, and **Sherry**.
+- Main-menu labels with bounded widths and explicit two-line labels. The gift-menu label reads `Special\nCermonial` (an actual line break, spelling retained as requested).
+- A standard-library Python installer with compatibility checks, manifest merging, backups, and guarded restoration.
+
+“Complete patch set” means all 14 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts. Embedded dialogue assets, all places/items, and every runtime screen have not been exhaustively audited. The latest menu change has passed file-level validation but has not been visually verified in game.
+
+## Compatibility
+
+| Requirement | Supported value |
+| --- | --- |
+| Platform | Windows PC |
+| Client | Chinese client, program build `2026-10-21-14-05-50` used for this patch |
+| Active YooAsset revision | `2026-12-04-03-00-00` |
+| Manifest format | YooAsset `2.0.0` |
+| Installer | Python 3.10 or newer; no third-party packages |
+
+Revision equality alone is insufficient: the installer also requires each affected bundle record to match the original source or this release's target record. It refuses unrelated bundle versions. No Android or other client revision is supported by this release.
+
+## Install
+
+Download **OverField-English-Patch-v0.1.0.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), then extract it outside the game directory. The source-only GitHub ZIP does **not** contain the binary payload.
+
+1. Close OverField completely. If this is a fresh install, start and update the unmodified client once, then close it so the active downloaded manifest exists.
+2. Open a terminal in the extracted patch directory and check your installation:
+
+   ```powershell
+   py -3 install.py --game "D:\SteamLibrary\steamapps\common\OverField" --check
+   ```
+
+3. Apply only after the compatibility check succeeds:
+
+   ```powershell
+   py -3 install.py --game "D:\SteamLibrary\steamapps\common\OverField" --apply
+   ```
+
+4. Start OverField and inspect the dialogue names and main menu.
+
+Do not copy a manifest from another installation or rename bundles manually. The installer merges only the 14 affected records into your own manifest, keeps unrelated records unchanged, and leaves superseded bundles on disk. Backups are stored under the game's `EnglishPatchBackups` directory. The installer does not close or launch the game.
+
+## Restore
+
+Close OverField and pass the backup directory printed by the installer:
+
+```powershell
+py -3 install.py --game "D:\SteamLibrary\steamapps\common\OverField" --restore "D:\SteamLibrary\steamapps\common\OverField\EnglishPatchBackups\BACKUP_DIRECTORY"
+```
+
+Restoration refuses to overwrite a manifest that has changed since that installation. Game updates or manifest refreshes may select original Chinese bundles again; do not force this release onto a different revision.
+
+## Verification and limits
+
+The release payload was exported from the active installed manifest and each of its 14 bundles was checked for MD5, SHA-256, size, file CRC, and decompressed Unity CRC. Portable verification results are included under `reports/`. The local active cache also passed the 109-bundle consistency check.
+
+File consistency does not establish runtime coverage or visual fit. This is a **prerelease**, not a declaration that every translation or screen is finished.

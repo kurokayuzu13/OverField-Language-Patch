@@ -1,0 +1,6 @@
+bundles/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+EnglishPatchBackups/
