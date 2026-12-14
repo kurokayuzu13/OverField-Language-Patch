@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "revision": "2026-12-04-03-00-00",
-  "patch_version": "v0.1.1",
+  "patch_version": "v0.1.2",
   "bundles": [
     {
       "source_record": {
@@ -26,10 +26,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_activity_processed.bundle",
-        "unity_crc": 2665744553,
-        "hash": "a74f30a79c4b1d1ba78911c8ebb349d9",
-        "crc": "03d5bc71",
-        "size": 3631654,
+        "unity_crc": 538503772,
+        "hash": "bdfd7f47810ab9b2aaa5a3f1e709f74c",
+        "crc": "0652bc60",
+        "size": 3631666,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -44,8 +44,8 @@
           5551
         ]
       },
-      "sha256": "385e0caff4caeb8431a2c172120aa17f573b9ff9d9439f7cab0df1cb4a0e2644",
-      "file": "bundles/a74f30a79c4b1d1ba78911c8ebb349d9.bundle"
+      "sha256": "863bdd648fb74af38168703e07d3053a9ab190aca6530fced5657458bc8886a6",
+      "file": "bundles/bdfd7f47810ab9b2aaa5a3f1e709f74c.bundle"
     },
     {
       "source_record": {
@@ -67,10 +67,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_activitygift_processed.bundle",
-        "unity_crc": 128120944,
-        "hash": "9dee52e84634c9fd397ca8c1edb8124d",
-        "crc": "09a97779",
-        "size": 8900865,
+        "unity_crc": 3459529895,
+        "hash": "f1f2f2b049b715e31979e45fe03dad4e",
+        "crc": "4f82dbc5",
+        "size": 8905186,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -82,8 +82,8 @@
           5551
         ]
       },
-      "sha256": "66b0411ef3da08237bb0dafd1af9f39f1f04c32c096546ba4c5994af89ec6f8a",
-      "file": "bundles/9dee52e84634c9fd397ca8c1edb8124d.bundle"
+      "sha256": "06c39a23815e4d283f891b10c7670a47b9515d15b6b8f044ee8aa784879fda77",
+      "file": "bundles/f1f2f2b049b715e31979e45fe03dad4e.bundle"
     },
     {
       "source_record": {
@@ -151,10 +151,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_activitylist_processed.bundle",
-        "unity_crc": 3452407769,
-        "hash": "2e9c428839e08e1b22034a5abf4532b8",
-        "crc": "f3095892",
-        "size": 40191538,
+        "unity_crc": 4048989953,
+        "hash": "d3992113524ca6e12bf08cc25044c80a",
+        "crc": "17cc3f30",
+        "size": 40193064,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -212,8 +212,8 @@
           5551
         ]
       },
-      "sha256": "63a84a3d833febb0d8f40714a66318d0db524005152f58cd43a214c13837599e",
-      "file": "bundles/2e9c428839e08e1b22034a5abf4532b8.bundle"
+      "sha256": "9fd22aa9e4bdae6cc83561282f937a19a68d516710e1677e508396ceb7260647",
+      "file": "bundles/d3992113524ca6e12bf08cc25044c80a.bundle"
     },
     {
       "source_record": {
@@ -237,10 +237,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_carouselnotice_processed.bundle",
-        "unity_crc": 3893199709,
-        "hash": "d001d8156e7f59262b301d5aff9aaac9",
-        "crc": "85598476",
-        "size": 3634476,
+        "unity_crc": 1159342462,
+        "hash": "1a85f6533ba24662e0b7f6c486f9798c",
+        "crc": "fe5d2553",
+        "size": 3634512,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -254,8 +254,8 @@
           5551
         ]
       },
-      "sha256": "d2698b52d198df64b6ef2fa935e0712ed75877b01b35067a191b8cde6a468b61",
-      "file": "bundles/d001d8156e7f59262b301d5aff9aaac9.bundle"
+      "sha256": "71d1b56395e2afdac0c83e91f4ca11b5832d961086ed11f32d96a2ead89fd015",
+      "file": "bundles/1a85f6533ba24662e0b7f6c486f9798c.bundle"
     },
     {
       "source_record": {
@@ -279,10 +279,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_life_processed.bundle",
-        "unity_crc": 3556688092,
-        "hash": "fa3dcb4681f7ab4b21f36ab786b3c7eb",
-        "crc": "f5b455b4",
-        "size": 7995398,
+        "unity_crc": 4273093489,
+        "hash": "4088c03b0295e3e3c52807b6a15906c9",
+        "crc": "36bcd7ef",
+        "size": 7995465,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -296,8 +296,8 @@
           5551
         ]
       },
-      "sha256": "c3decfa2836ca6ad0de157f612a02e998b18ae43e23ecb99875b4a5fc38575ab",
-      "file": "bundles/fa3dcb4681f7ab4b21f36ab786b3c7eb.bundle"
+      "sha256": "fc48b0de1a4db9856705b009dc34f5a1bf981d75941c155d15b800f6587c53b1",
+      "file": "bundles/4088c03b0295e3e3c52807b6a15906c9.bundle"
     },
     {
       "source_record": {
@@ -323,10 +323,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_lifeinfo_processed.bundle",
-        "unity_crc": 1532976089,
-        "hash": "3011d8a3266abe9f387affade49961fb",
-        "crc": "55abb377",
-        "size": 4706369,
+        "unity_crc": 3498179985,
+        "hash": "d8e1f82dbbc57f7d921c76bf2cb4a040",
+        "crc": "87106501",
+        "size": 4706743,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -342,8 +342,8 @@
           5551
         ]
       },
-      "sha256": "076e746b058e637c9a55269f2eb9f05f7775866681a36c0171e7b3f0502e4d37",
-      "file": "bundles/3011d8a3266abe9f387affade49961fb.bundle"
+      "sha256": "ebaf3fd5fa5e91615b31f1f40e310feff92baa8a9e95ad8ab279d6144c0422e3",
+      "file": "bundles/d8e1f82dbbc57f7d921c76bf2cb4a040.bundle"
     },
     {
       "source_record": {
@@ -420,10 +420,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_main_processed.bundle",
-        "unity_crc": 1899739180,
-        "hash": "1320fe4d41595b3e733c0e797dfad255",
-        "crc": "846ee4cd",
-        "size": 3836656,
+        "unity_crc": 1677197755,
+        "hash": "681ca2c9eb0460b3b1180fd9ca5ee741",
+        "crc": "45a7e849",
+        "size": 3837851,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -490,8 +490,8 @@
           5551
         ]
       },
-      "sha256": "ac9a93c3a2c873f167cc74073e5579107bed80047010163d536722bc3f5d574f",
-      "file": "bundles/1320fe4d41595b3e733c0e797dfad255.bundle"
+      "sha256": "9635cb6f2fccbd6c0a256e69a629b4502d1f81a14b460fbbe27d54a46c5d10e5",
+      "file": "bundles/681ca2c9eb0460b3b1180fd9ca5ee741.bundle"
     },
     {
       "source_record": {
@@ -521,10 +521,10 @@
       },
       "target_record": {
         "name": "assets_resbundle_ui_ui_root_setting_processed.bundle",
-        "unity_crc": 4127202869,
-        "hash": "7b538a72c28264cbf6d3dee8062abc30",
-        "crc": "c451782e",
-        "size": 3826054,
+        "unity_crc": 4144719974,
+        "hash": "93d9ccc989fd963fa653895c713716bc",
+        "crc": "8cc4e0d6",
+        "size": 3827618,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -544,8 +544,8 @@
           5551
         ]
       },
-      "sha256": "0068f0c045d998ed19c2d5c7c1bd5770a675e74a092bad1047c9bb73de447e43",
-      "file": "bundles/7b538a72c28264cbf6d3dee8062abc30.bundle"
+      "sha256": "35ffdbcdfded69f640420763edb6f149eb1caff86be62da18ee85e6e27897a4d",
+      "file": "bundles/93d9ccc989fd963fa653895c713716bc.bundle"
     },
     {
       "source_record": {
@@ -1368,10 +1368,10 @@
       },
       "target_record": {
         "name": "assets_scenes_scenegameplay_chapter1_1_4.bundle",
-        "unity_crc": 361635328,
-        "hash": "da9106e587e6ee3d705ade5d255df78e",
-        "crc": "224a4a4b",
-        "size": 2914269,
+        "unity_crc": 1668210872,
+        "hash": "68dd243a7d8d76a4a3f0f0a8f22d6a7d",
+        "crc": "7d96ebf6",
+        "size": 2914409,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -2156,8 +2156,8 @@
           5551
         ]
       },
-      "sha256": "b9fe3a53a385b81ec66d48d2c02710d362cbef6e99a1ed0bb951943a33d785eb",
-      "file": "bundles/da9106e587e6ee3d705ade5d255df78e.bundle"
+      "sha256": "f9502895011797e8ae46c5562444d8140bc59ce47b8a55ee0d0c7332e81434bb",
+      "file": "bundles/68dd243a7d8d76a4a3f0f0a8f22d6a7d.bundle"
     },
     {
       "source_record": {
@@ -3002,10 +3002,10 @@
       },
       "target_record": {
         "name": "assets_scenes_scenegameplay_chapter1_test1_16.bundle",
-        "unity_crc": 1761013908,
-        "hash": "d438f682a87df87ea651ce0fe1610dba",
-        "crc": "b8bb4fe4",
-        "size": 6217367,
+        "unity_crc": 3325751389,
+        "hash": "10cbe86f25faabfb9d143c42fae10a91",
+        "crc": "9515a69a",
+        "size": 6217552,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -3840,8 +3840,8 @@
           5551
         ]
       },
-      "sha256": "2d925c9b4ada43fd5268db8f7e3f134e41429aa9bc7a72f0c444209d5dd1727f",
-      "file": "bundles/d438f682a87df87ea651ce0fe1610dba.bundle"
+      "sha256": "0551cecfb2a643b2a1c8b0cda99f47a0ab188c188d045940b9a89acae865c56d",
+      "file": "bundles/10cbe86f25faabfb9d143c42fae10a91.bundle"
     },
     {
       "source_record": {
@@ -4784,10 +4784,10 @@
       },
       "target_record": {
         "name": "assets_scenes_scenegameplay_chapter3_3_1.bundle",
-        "unity_crc": 403546709,
-        "hash": "91b0770ba2c0cb733cf6d21d08f3bab2",
-        "crc": "d206784e",
-        "size": 519053,
+        "unity_crc": 3232565885,
+        "hash": "9165ea8b36cfaa34608408a773a3ba7a",
+        "crc": "55279cbc",
+        "size": 519225,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -5720,8 +5720,8 @@
           5551
         ]
       },
-      "sha256": "92296d3d6e2e1ff16f78c0e2bed5dca91e2a8944e3e99a38f2105be61bf707bb",
-      "file": "bundles/91b0770ba2c0cb733cf6d21d08f3bab2.bundle"
+      "sha256": "340ee40220c4be55f85b3a0b9971be2dbac804d6a0779067f64c80e99dcbeadf",
+      "file": "bundles/9165ea8b36cfaa34608408a773a3ba7a.bundle"
     },
     {
       "source_record": {
@@ -6379,10 +6379,10 @@
       },
       "target_record": {
         "name": "assets_scenes_scenegameplay_chapter3_3_4.bundle",
-        "unity_crc": 3572250900,
-        "hash": "64af9b3991efdec5ddab5a427844e09c",
-        "crc": "8222e3cb",
-        "size": 2059170,
+        "unity_crc": 3775768646,
+        "hash": "b501f7b933a46deb61d8e8164ed33913",
+        "crc": "f69269c6",
+        "size": 2059235,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -7030,8 +7030,8 @@
           5551
         ]
       },
-      "sha256": "fec2d3b40bbba488657e0b4e6bbd58563d4f70266d0c7b8caf5975da2230ff7e",
-      "file": "bundles/64af9b3991efdec5ddab5a427844e09c.bundle"
+      "sha256": "8a86e285260e25a50471c0945f61d472973717c29654f45be8efc7d85cefe5cc",
+      "file": "bundles/b501f7b933a46deb61d8e8164ed33913.bundle"
     },
     {
       "source_record": {
@@ -7883,9 +7883,9 @@
       "target_record": {
         "name": "assets_scenes_sceneguide_scene.bundle",
         "unity_crc": 67548800,
-        "hash": "75ae602324595dbe73d20f9fb6373300",
-        "crc": "66848d5f",
-        "size": 127363236,
+        "hash": "919a18aa3873999770cafb3ed80e9b02",
+        "crc": "a8c249ac",
+        "size": 127363539,
         "encrypted": 0,
         "tags": [],
         "deps": [
@@ -8726,8 +8726,8 @@
           5551
         ]
       },
-      "sha256": "5dfafb7260bd50d01de725d58a834bf8ce2ddf44f0af83954fbba4ae4b754aaa",
-      "file": "bundles/75ae602324595dbe73d20f9fb6373300.bundle"
+      "sha256": "4f5cc6f57864f7bae51a077ca7da6e38b673729a40f3f9ae359935b539bd27b4",
+      "file": "bundles/919a18aa3873999770cafb3ed80e9b02.bundle"
     }
   ]
 }

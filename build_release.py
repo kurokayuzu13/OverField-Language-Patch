@@ -1,4 +1,4 @@
-"""Package the verified release payload; binary bundles stay outside Git."""
+"""Package the verified release payload. Binary bundles stay outside Git."""
 import hashlib
 import json
 from pathlib import Path
@@ -6,13 +6,13 @@ import zipfile
 import zlib
 
 ROOT = Path(__file__).resolve().parent
-VERSION = 'v0.1.1'
+VERSION = 'v0.1.2'
 
 
 def main():
     metadata = json.loads((ROOT / 'payload.json').read_text(encoding='utf-8'))
     if metadata['patch_version'] != VERSION:
-        raise ValueError('Package version does not match builder')
+        raise ValueError('payload patch_version does not match the builder VERSION')
     files = [ROOT / name for name in ('install.cmd', 'install.py', 'manifest.py', 'payload.json', 'README.md')]
     files.extend(sorted((ROOT / 'reports').glob('*.json')))
     for bundle in metadata['bundles']:
@@ -23,21 +23,21 @@ def main():
                 or hashlib.sha256(data).hexdigest() != bundle['sha256']
                 or len(data) != target['size']
                 or zlib.crc32(data).to_bytes(4, 'little').hex() != target['crc']):
-            raise ValueError(f'Bundle integrity failure: {path.name}')
+            raise ValueError(f'bundle integrity error: {path.name}')
         files.append(path)
     for path in files:
         if not path.is_file():
             raise FileNotFoundError(path)
-    output = ROOT / 'dist' / f'OverField-English-Patch-{VERSION}.zip'
+    output = ROOT / 'dist' / f'OverField-Japanese-Patch-{VERSION}.zip'
     output.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(output, 'x', zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for path in files:
             archive.write(path, path.relative_to(ROOT).as_posix())
     with zipfile.ZipFile(output) as archive:
         if archive.testzip() is not None or len(archive.namelist()) != len(files):
-            raise ValueError('Release archive integrity failed')
+            raise ValueError('release archive integrity check failed')
     digest = hashlib.sha256(output.read_bytes()).hexdigest()
-    checksum = output.parent / 'SHA256SUMS.txt'
+    checksum = output.parent / 'SHA256SUMS-ja.txt'
     with checksum.open('x', encoding='ascii', newline='\n') as stream:
         stream.write(f'{digest}  {output.name}\n')
     print(json.dumps({'archive': str(output), 'size': output.stat().st_size,
