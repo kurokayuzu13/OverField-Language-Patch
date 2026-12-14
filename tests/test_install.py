@@ -19,6 +19,10 @@ import manifest
 
 REVISION = '2026-12-04-03-00-00'
 
+# The patch under test and the other locale whose state the report must recognise.
+TEST_LANGUAGE = 'ja'
+OTHER_LANGUAGE = 'en'
+
 
 def md5(data):
     return hashlib.md5(data).hexdigest()
@@ -59,7 +63,8 @@ class InstallerTests(unittest.TestCase):
         self.write_manifest(self.document)
         self.original = self.manifest_path.read_bytes()
         self.original_hash = self.hash_path.read_bytes()
-        self.payload = {'revision': REVISION, 'bundles': [{
+        self.language = TEST_LANGUAGE
+        self.payload = {'revision': REVISION, 'language': TEST_LANGUAGE, 'bundles': [{
             'source_record': self.source, 'target_record': self.target,
             'sha256': hashlib.sha256(self.new).hexdigest(),
             'file': 'bundles/' + self.target['hash'] + '.bundle'}]}
@@ -205,6 +210,7 @@ class InstallerTests(unittest.TestCase):
         (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
         result = installer.check()
         self.assertEqual(result['revision'], REVISION)
+        self.assertEqual(result['installed']['verdict'], 'unknown-patch')
 
     def test_unlisted_alternate_record_still_rejected(self):
         installer = self.installer()
@@ -226,14 +232,15 @@ class InstallerTests(unittest.TestCase):
         with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
             installer.check()
 
-    def test_check_reports_original_and_japanese_states(self):
+    def test_check_reports_original_and_own_states(self):
         installer = self.installer()
         original = installer.check()
         self.assertEqual(original['installed']['verdict'], 'unmodified-chinese-client')
         installer.apply()
         patched = installer.check()
-        self.assertEqual(patched['installed']['verdict'], 'japanese-patch-installed')
-        self.assertEqual(patched['installed']['counts']['japanese'], 1)
+        self.assertEqual(patched['installed']['verdict'],
+                         self.module.LANGUAGES[TEST_LANGUAGE] + '-patch-installed')
+        self.assertEqual(patched['installed']['counts'][TEST_LANGUAGE], 1)
 
     def test_check_reports_english_patch_state(self):
         installer = self.installer()
@@ -242,11 +249,35 @@ class InstallerTests(unittest.TestCase):
         installed['bundles'][1] = copy.deepcopy(english)
         self.write_manifest(installed)
         payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
-        payload['bundles'][0]['accepted_records'] = [copy.deepcopy(english)]
+        payload['bundles'][0]['known_records'] = {OTHER_LANGUAGE: copy.deepcopy(english)}
         (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
         state = installer.current_state()
-        self.assertEqual(state['verdict'], 'english-patch-installed')
-        self.assertEqual(state['counts']['english'], 1)
+        self.assertEqual(state['verdict'],
+                         self.module.LANGUAGES[OTHER_LANGUAGE] + '-patch-installed')
+        self.assertEqual(state['counts'][OTHER_LANGUAGE], 1)
+
+    def test_check_reports_korean_patch_state(self):
+        installer = self.installer()
+        korean = record('target.bundle', b'korean patch content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(korean)
+        self.write_manifest(installed)
+        payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
+        payload['bundles'][0]['known_records'] = {'ko': copy.deepcopy(korean),
+                                                  'en': copy.deepcopy(self.source)}
+        (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
+        state = installer.current_state()
+        self.assertEqual(state['verdict'], 'korean-patch-installed')
+        self.assertEqual(state['counts']['ko'], 1)
+
+    def test_known_records_must_match_bundle_name(self):
+        installer = self.installer()
+        payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
+        alien = record('other.bundle', b'alien')
+        payload['bundles'][0]['known_records'] = {'ko': alien}
+        (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
+        with self.assertRaisesRegex(self.module.InstallError, 'known_records name mismatch'):
+            installer.check()
 
     def test_missing_bundle_rejected(self):
         installer = self.installer()

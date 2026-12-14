@@ -39,6 +39,7 @@ XUnity・BepInEx・翻訳オーバーレイは不要で、日本語テキスト�
 | --- | --- |
 | `unmodified-chinese-client` | パッチ未適用（元の中国語クライアント） |
 | `english-patch-installed` | 英語パッチが入っている。本パッチでそのまま置き換え可能 |
+| `korean-patch-installed` | 韓国語パッチが入っている。本パッチでそのまま置き換え可能 |
 | `japanese-patch-installed` | 本パッチが適用済み |
 | `unknown-patch` | 未知のパッチ。元の状態・英語パッチ・本パッチのいずれにも一致しない |
 | `mixed` | 一部だけパッチ済み |
@@ -59,6 +60,8 @@ Python の知識は不要です。Releases から **OverField-Japanese-Patch-v0.
 
     python install.py --game "C:\path	o\OverField" --check
     python install.py --game "C:\path	o\OverField" --apply
+
+Python が必要です。Microsoft Store または信頼できる配布元からインストールしてください。インストーラーは `py -3` または `python` を探し、無い場合は実行しません。
 
 `--check` は読み取り専用です。書き込みは `--apply` と `--restore` だけです。
 
