@@ -26,19 +26,31 @@ Revision equality alone is insufficient: the installer also requires each affect
 
 ## Install
 
-Download **OverField-English-Patch-v0.1.0.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), then extract it outside the game directory. The source-only GitHub ZIP does **not** contain the binary payload.
+No Python knowledge needed. Download **OverField-English-Patch-v0.1.1.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), extract it anywhere (outside the game directory is safest), then:
+
+**Easiest — install.cmd:**
 
 1. Close OverField completely. If this is a fresh install, start and update the unmodified client once, then close it so the active downloaded manifest exists.
-2. Open a terminal in the extracted patch directory and check your installation:
+2. Run `install.cmd` in the extracted folder. It prompts for the game path.
+3. Either type the full path to your OverField folder (the one containing `launcher.exe`) and press Enter, or drag that folder onto the `install.cmd` file itself and drop it.
+4. It runs the compatibility check first; press `Y` to apply only when the check passes.
+
+The game folder can be anywhere — Steam (`D:\SteamLibrary\steamapps\common\OverField`), a standalone install, or any custom location. The installer never assumes a Steam path.
+
+**Manual — terminal (same installer, no .cmd):**
+
+1. Close OverField completely.
+2. Open a terminal in the extracted patch directory and check your installation, pointing `--game` at YOUR install root (the folder containing `launcher.exe`):
 
    ```powershell
-   py -3 install.py --game "D:\SteamLibrary\steamapps\common\OverField" --check
+   py -3 install.py --game "C:\Games\OverField" --check
    ```
 
+   If `py` is not available, use `python` instead. The installer requires Python 3.10 or newer; no third-party packages.
 3. Apply only after the compatibility check succeeds:
 
    ```powershell
-   py -3 install.py --game "D:\SteamLibrary\steamapps\common\OverField" --apply
+   py -3 install.py --game "C:\Games\OverField" --apply
    ```
 
 4. Start OverField and inspect the dialogue names and main menu.
@@ -50,7 +62,7 @@ Do not copy a manifest from another installation or rename bundles manually. The
 Close OverField and pass the backup directory printed by the installer:
 
 ```powershell
-py -3 install.py --game "D:\SteamLibrary\steamapps\common\OverField" --restore "D:\SteamLibrary\steamapps\common\OverField\EnglishPatchBackups\BACKUP_DIRECTORY"
+py -3 install.py --game "C:\Games\OverField" --restore "C:\Games\OverField\EnglishPatchBackups\BACKUP_DIRECTORY"
 ```
 
 Restoration refuses to overwrite a manifest that has changed since that installation. Game updates or manifest refreshes may select original Chinese bundles again; do not force this release onto a different revision.

@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "revision": "2026-12-04-03-00-00",
-  "patch_version": "v0.1.0",
+  "patch_version": "v0.1.1",
   "bundles": [
     {
       "source_record": {
