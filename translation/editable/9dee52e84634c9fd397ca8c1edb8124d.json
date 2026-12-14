@@ -1,0 +1,558 @@
+{
+ "bundle": "9dee52e84634c9fd397ca8c1edb8124d.bundle",
+ "rows": [
+  {
+   "path_id": -9127218881549604911,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-9127218881549604911:m_text:0"
+  },
+  {
+   "path_id": -8928703401705253070,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Get the Newcomer 3-Day Pack for only 6 yuan",
+   "key": "-8928703401705253070:m_text:1"
+  },
+  {
+   "path_id": -8865175301613425299,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-8865175301613425299:m_text:2"
+  },
+  {
+   "path_id": -8303647485313840558,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "￥6",
+   "key": "-8303647485313840558:m_text:3"
+  },
+  {
+   "path_id": -8281484535577663887,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-8281484535577663887:m_text:4"
+  },
+  {
+   "path_id": -8172242018891569080,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Claim",
+   "key": "-8172242018891569080:m_text:5"
+  },
+  {
+   "path_id": -8055925501866860231,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Get the Newcomer 3-Day Pack for only 6 yuan",
+   "key": "-8055925501866860231:m_text:6"
+  },
+  {
+   "path_id": -7930947204257047119,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-7930947204257047119:m_text:7"
+  },
+  {
+   "path_id": -7851942713961712661,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-7851942713961712661:m_text:8"
+  },
+  {
+   "path_id": -7806606480869854226,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-7806606480869854226:m_text:9"
+  },
+  {
+   "path_id": -7767695815912823242,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-7767695815912823242:m_text:10"
+  },
+  {
+   "path_id": -7612357241114644661,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-7612357241114644661:m_text:11"
+  },
+  {
+   "path_id": -7337381717778518973,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Activate",
+   "key": "-7337381717778518973:m_text:12"
+  },
+  {
+   "path_id": -7213909568561572159,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-7213909568561572159:m_text:13"
+  },
+  {
+   "path_id": -7019176260657561721,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-7019176260657561721:m_text:14"
+  },
+  {
+   "path_id": -6200188590245752177,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Claim",
+   "key": "-6200188590245752177:m_text:15"
+  },
+  {
+   "path_id": -5825049678926022934,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "￥12",
+   "key": "-5825049678926022934:m_text:16"
+  },
+  {
+   "path_id": -5584019143350221579,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 1",
+   "key": "-5584019143350221579:m_text:17"
+  },
+  {
+   "path_id": -5552600517668443354,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Newcomer Support!",
+   "key": "-5552600517668443354:m_text:18"
+  },
+  {
+   "path_id": -5500403214782851982,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Buy",
+   "key": "-5500403214782851982:m_text:19"
+  },
+  {
+   "path_id": -5351779960061474907,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Claim",
+   "key": "-5351779960061474907:m_text:20"
+  },
+  {
+   "path_id": -5272193019764395920,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-5272193019764395920:m_text:21"
+  },
+  {
+   "path_id": -5009870252615228665,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Specified Commercial Transaction Act Disclosure",
+   "key": "-5009870252615228665:m_text:22"
+  },
+  {
+   "path_id": -4954837018786914964,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-4954837018786914964:m_text:23"
+  },
+  {
+   "path_id": -4768894119335372702,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Newcomer Support!",
+   "key": "-4768894119335372702:m_text:24"
+  },
+  {
+   "path_id": -4699806628023776646,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-4699806628023776646:m_text:25"
+  },
+  {
+   "path_id": -4599666820785395937,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-4599666820785395937:m_text:26"
+  },
+  {
+   "path_id": -4509734696510700913,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-4509734696510700913:m_text:27"
+  },
+  {
+   "path_id": -4476809076207383455,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "￥9.9",
+   "key": "-4476809076207383455:m_text:28"
+  },
+  {
+   "path_id": -4476305076673199273,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Get the Newcomer 3-Day Pack for only 6 yuan",
+   "key": "-4476305076673199273:m_text:29"
+  },
+  {
+   "path_id": -4381821146069233488,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "「支払時期・支払方法、提供時期、申込みの撤回、解除に関する事項はこちら」",
+   "key": "-4381821146069233488:m_text:30"
+  },
+  {
+   "path_id": -4227224660551305519,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Activate",
+   "key": "-4227224660551305519:m_text:31"
+  },
+  {
+   "path_id": -4205013267212679716,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-4205013267212679716:m_text:32"
+  },
+  {
+   "path_id": -4184369620308743418,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Newcomer Support!",
+   "key": "-4184369620308743418:m_text:33"
+  },
+  {
+   "path_id": -4068245370149103364,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Activate",
+   "key": "-4068245370149103364:m_text:34"
+  },
+  {
+   "path_id": -3853407183928734029,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Activate",
+   "key": "-3853407183928734029:m_text:35"
+  },
+  {
+   "path_id": -3844484401908487739,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Get the Newcomer 3-Day Pack for only 6 yuan",
+   "key": "-3844484401908487739:m_text:36"
+  },
+  {
+   "path_id": -3222277367537188023,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-3222277367537188023:m_text:37"
+  },
+  {
+   "path_id": -3033360778370137967,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-3033360778370137967:m_text:38"
+  },
+  {
+   "path_id": -2586308727420551750,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Claim",
+   "key": "-2586308727420551750:m_text:39"
+  },
+  {
+   "path_id": -2401249686491311755,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-2401249686491311755:m_text:40"
+  },
+  {
+   "path_id": -2111354134575227471,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Claim",
+   "key": "-2111354134575227471:m_text:41"
+  },
+  {
+   "path_id": -1914431796692554835,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 1",
+   "key": "-1914431796692554835:m_text:42"
+  },
+  {
+   "path_id": -1543037250396726827,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Specified Commercial Transaction Act Disclosure",
+   "key": "-1543037250396726827:m_text:43"
+  },
+  {
+   "path_id": -1523203595773486128,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Buy",
+   "key": "-1523203595773486128:m_text:44"
+  },
+  {
+   "path_id": -769636280634343615,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-769636280634343615:m_text:45"
+  },
+  {
+   "path_id": -540668236949445323,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-540668236949445323:m_text:46"
+  },
+  {
+   "path_id": -456265346544442966,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "￥12",
+   "key": "-456265346544442966:m_text:47"
+  },
+  {
+   "path_id": -75311383917018619,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "￥12",
+   "key": "-75311383917018619:m_text:48"
+  },
+  {
+   "path_id": 196898201239777603,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Buy",
+   "key": "196898201239777603:m_text:49"
+  },
+  {
+   "path_id": 448081874953980445,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Buy",
+   "key": "448081874953980445:m_text:50"
+  },
+  {
+   "path_id": 474942967749731269,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "474942967749731269:m_text:51"
+  },
+  {
+   "path_id": 600971320057809448,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Activate",
+   "key": "600971320057809448:m_text:52"
+  },
+  {
+   "path_id": 792498772626000685,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "792498772626000685:m_text:53"
+  },
+  {
+   "path_id": 1418595197686417502,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "前払式支払手段の名称\r\n晶石\n\r\n発行会社\r\n網易娯楽株式会社\r\n\r\n支払可能金額等\r\n16歳未満　　　　　　１ヶ月／ 5,000円まで\r\n16歳以上18歳未満　 １ヶ月／20,000円まで\r\n18歳以上　　　　　　制限なし\r\n\r\n有効期間または期限\r\n有効期限はありません。\r\n\r\nお問い合わせは下記のアドレスまでお願い致します\r\ne-mail : overfield@global.netease.com\r\n\r\nご利用上の注意\r\n・ゲーム内通貨の表示価格は、税込価格となっております。\r\n・ゲーム内通貨購入手続完了後のお客様のご都合によるご購入のキャンセルはお受けできません。\r\n・当社は、発行保証金を供託しております。\r\n・発行保証金は、法令上、基準日における前払式支払手段の未使用残高の半額以上の保全が求められており、必ずしも未使用残高の全額保全が図られているわけではありません。\r\n・お客様は、前払式支払手段を保有されている場合、前払式支払手段に係る債権に関し、発行保証金について他の債権者に先立ち弁済を受ける権利を有します。\r\n・お客様のアカウントに登録されたパスワードを利用して行われた行為については、それがお客様の意思に反して権限を有しない者の指図によって行われたものであったとしても、当社の故意または重大な過失によるものでない限り、当該パスワードを登録したお客様自身の行為とみなし、当社は、これによりお客様に生じたあらゆる損害について一切責任を負わないものとします。ただし、当社の故意または重大な過失によってお客様に損害が生じた場合には、当該損害発生の直前6か月間に当社がお客様から受領した利用料の合計額を上限として賠償いたします。\r\n・お客様はその登録情報の冒用または盗用を発見した場合、直ちに当社カスタマーサービス（上記のメールアドレス宛て）に連絡するものとします。\r\n・その他ご利用上の注意事項については、利用規約をご確認ください。\r\n\r\n使用場所\r\nNetEase Interactive Entertainment Pte. Ltdの提供するゲーム「開放空間：Over Field」内でご利用いただけます。\r\n\r\n未使用残高の確認方法\r\nゲーム内に表示されているゲーム内通貨のアイコンをタップすると、その保有数が表示されます。\r\n\r\n利用規約\r\nその他ゲーム内通貨の利用に関しては、利用規約をご覧ください。",
+   "key": "1418595197686417502:m_text:54"
+  },
+  {
+   "path_id": 1875379633613388075,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Get the Newcomer 3-Day Pack for only 6 yuan",
+   "key": "1875379633613388075:m_text:55"
+  },
+  {
+   "path_id": 1920965990679079074,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "1920965990679079074:m_text:56"
+  },
+  {
+   "path_id": 3019649654704146959,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 1",
+   "key": "3019649654704146959:m_text:57"
+  },
+  {
+   "path_id": 3078327292859889107,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "3078327292859889107:m_text:58"
+  },
+  {
+   "path_id": 3228058925901169477,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 1",
+   "key": "3228058925901169477:m_text:59"
+  },
+  {
+   "path_id": 3480660266602695919,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Payment Services Act Disclosure",
+   "key": "3480660266602695919:m_text:60"
+  },
+  {
+   "path_id": 3509890260318865073,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "3509890260318865073:m_text:61"
+  },
+  {
+   "path_id": 3999154080496390554,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Buy",
+   "key": "3999154080496390554:m_text:62"
+  },
+  {
+   "path_id": 4670421372573897801,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Claim",
+   "key": "4670421372573897801:m_text:63"
+  },
+  {
+   "path_id": 5513609320057163227,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 1",
+   "key": "5513609320057163227:m_text:64"
+  },
+  {
+   "path_id": 5586416527693504331,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "5586416527693504331:m_text:65"
+  },
+  {
+   "path_id": 6205847493221053661,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Newcomer Support!",
+   "key": "6205847493221053661:m_text:66"
+  },
+  {
+   "path_id": 6421972959699263635,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 1",
+   "key": "6421972959699263635:m_text:67"
+  },
+  {
+   "path_id": 6592180717184979686,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "￥9.9",
+   "key": "6592180717184979686:m_text:68"
+  },
+  {
+   "path_id": 6905766644770869937,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "■提供会社・所在地\r\n網易娯楽株式会社\r\n東京都新宿区西新宿六丁目８番１号\r\n\r\n■代表者\r\n代表取締役　王　怡\r\n\r\n■お問い合わせ先 \r\noverfield@global.netease.com\r\n連絡先電話番号については、上記のメールアドレス宛てにご請求いただければ遅滞なく開示いたします。\r\n\r\n■販売価格\r\n対象となるデジタルコンテンツごとに最終確認画面において表示される価格（表示価格は税込価格となっております。）\r\n\r\n■販売価格以外の費用\r\nインターネット接続料金、通信料金等はお客様の負担となります。これらの料金は、お客様がご利用のインターネットプロバイダーまたは携帯電話会社にお問い合わせください。\r\n\r\n■代金のお支払時期 \r\n1.前払式支払手段について\r\n(1)プラットフォームを通して購入する場合\r\n決済代行会社の決済画面において「決済する」等のボタンを押した時\r\n(2)当社サイトにおいて直接購入する場合\r\n最終確認画面において「購入する」等のボタンを押した時\r\n2.前払式支払手段以外のコンテンツについて\r\n前払式支払手段を消費して「購入する」等のボタンを押した時\r\n\r\n■代金のお支払方法\r\n1.前払式支払手段について\r\n(1)プラットフォームを通して購入する場合\r\n決済代行会社が指定するお支払方法\r\n(2)当社サイトにおいて直接購入する場合\r\n以下のいずれかのお支払方法をご利用いただけます。\r\n・クレジットカード\r\n・当社が発行する前払式支払手段\r\n・その他、決済代行会社が提供するお支払方法\r\n2.前払式支払手段以外のコンテンツについて\r\n前払式支払手段を消費する方法\r\n\r\n■デジタルコンテンツの提供時期\r\n1.前払式支払手段について\r\n最終確認画面に特別な定めがある場合を除き、「決済する」又は「購入する」ボタンを押した後、直ちに提供いたします。\r\n2.前払式支払手段以外のコンテンツについて\r\n前払式支払手段を消費して「購入する」等のボタンを押した後、直ちに提供いたします。\r\n\r\n■申込期間 \r\n申込期間の制限がある場合、最終確認画面において表示されます。\r\n\r\n■デジタルコンテンツのご購入のキャンセル\r\n購入手続完了後のお客様のご都合によるご購入のキャンセルはお受けできません。\r\n\r\n■特別の販売・提供条件\r\n特別な販売条件・提供条件がある場合は、各デジタルコンテンツの購入ページにおいて表示します。\r\n\r\n■ソフトウェアの動作環境\r\niOS版必須環境：iOS 8.0以降\r\nGoogle Play版必須環境：Android 4.0以降",
+   "key": "6905766644770869937:m_text:69"
+  },
+  {
+   "path_id": 7039786122086969129,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Buy",
+   "key": "7039786122086969129:m_text:70"
+  },
+  {
+   "path_id": 7043557518793380265,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Payment Services Act Disclosure",
+   "key": "7043557518793380265:m_text:71"
+  },
+  {
+   "path_id": 7616197735775584595,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Newcomer Support!",
+   "key": "7616197735775584595:m_text:72"
+  },
+  {
+   "path_id": 7984789536803233721,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "7984789536803233721:m_text:73"
+  },
+  {
+   "path_id": 8022606239396029824,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Get the Newcomer 3-Day Pack for only 6 yuan",
+   "key": "8022606239396029824:m_text:74"
+  },
+  {
+   "path_id": 8091882671615898586,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "8091882671615898586:m_text:75"
+  },
+  {
+   "path_id": 8268333222795306504,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "To Activate",
+   "key": "8268333222795306504:m_text:76"
+  },
+  {
+   "path_id": 9004498280932576755,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "9004498280932576755:m_text:77"
+  },
+  {
+   "path_id": 9026884605652334869,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Newcomer Support!",
+   "key": "9026884605652334869:m_text:78"
+  }
+ ]
+}

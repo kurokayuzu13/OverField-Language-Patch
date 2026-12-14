@@ -1,0 +1,1034 @@
+{
+ "bundle": "3011d8a3266abe9f387affade49961fb.bundle",
+ "rows": [
+  {
+   "path_id": -9193470571291319131,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？？章节名字异常",
+   "key": "-9193470571291319131:m_text:0"
+  },
+  {
+   "path_id": -9136813881886296194,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "成就达成条件",
+   "key": "-9136813881886296194:m_text:1"
+  },
+  {
+   "path_id": -9068812202858867547,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5 天 4 时 26分",
+   "key": "-9068812202858867547:m_text:2"
+  },
+  {
+   "path_id": -9022870905663018193,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "-9022870905663018193:m_text:3"
+  },
+  {
+   "path_id": -9019116383451108796,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-9019116383451108796:m_text:4"
+  },
+  {
+   "path_id": -8901283330189781324,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "技能",
+   "key": "-8901283330189781324:m_text:5"
+  },
+  {
+   "path_id": -8899020296852064033,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "//章节内容.",
+   "key": "-8899020296852064033:m_text:6"
+  },
+  {
+   "path_id": -8888936607390307258,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-8888936607390307258:m_text:7"
+  },
+  {
+   "path_id": -8730575111646432216,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "-8730575111646432216:m_text:8"
+  },
+  {
+   "path_id": -8671040413410783749,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "100",
+   "key": "-8671040413410783749:m_text:9"
+  },
+  {
+   "path_id": -8659611889179261635,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "完成率100%",
+   "key": "-8659611889179261635:m_text:10"
+  },
+  {
+   "path_id": -8637027640646972720,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-8637027640646972720:m_text:11"
+  },
+  {
+   "path_id": -8371395380846075192,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "-8371395380846075192:m_text:12"
+  },
+  {
+   "path_id": -8227597506958719515,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "总计烹饪料理10次（1/10）",
+   "key": "-8227597506958719515:m_text:13"
+  },
+  {
+   "path_id": -8035879718832212245,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-8035879718832212245:m_text:14"
+  },
+  {
+   "path_id": -7991783657474397787,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-7991783657474397787:m_text:15"
+  },
+  {
+   "path_id": -7870126326924901450,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-7870126326924901450:m_text:16"
+  },
+  {
+   "path_id": -7784828610261062728,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "LV 2",
+   "key": "-7784828610261062728:m_text:17"
+  },
+  {
+   "path_id": -7465786075319524335,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "需要料理等级5",
+   "key": "-7465786075319524335:m_text:18"
+  },
+  {
+   "path_id": -7277398456297421570,
+   "field": "m_text",
+   "localization_id": "",
+   "text": " LV.2",
+   "key": "-7277398456297421570:m_text:19"
+  },
+  {
+   "path_id": -7167078312128159243,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "累计挖掘50次碎片",
+   "key": "-7167078312128159243:m_text:20"
+  },
+  {
+   "path_id": -7050026472559824072,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "ITEM NAME",
+   "key": "-7050026472559824072:m_text:21"
+  },
+  {
+   "path_id": -6879463606667076187,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "MAX",
+   "key": "-6879463606667076187:m_text:22"
+  },
+  {
+   "path_id": -6496375856110178765,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1/26\n",
+   "key": "-6496375856110178765:m_text:23"
+  },
+  {
+   "path_id": -6280639501167932837,
+   "field": "m_text",
+   "localization_id": "",
+   "text": " 大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯",
+   "key": "-6280639501167932837:m_text:24"
+  },
+  {
+   "path_id": -6222860107963450271,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "LV.1",
+   "key": "-6222860107963450271:m_text:25"
+  },
+  {
+   "path_id": -6063590251297769549,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "-6063590251297769549:m_text:26"
+  },
+  {
+   "path_id": -6018526875652154309,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "制作次数：999",
+   "key": "-6018526875652154309:m_text:27"
+  },
+  {
+   "path_id": -6002813171018014295,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-6002813171018014295:m_text:28"
+  },
+  {
+   "path_id": -5865577311144918249,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "升级中",
+   "key": "-5865577311144918249:m_text:29"
+  },
+  {
+   "path_id": -5529533160773129242,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-5529533160773129242:m_text:30"
+  },
+  {
+   "path_id": -4822390817604908054,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-4822390817604908054:m_text:31"
+  },
+  {
+   "path_id": -4745046356191247699,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "熟练度 + 40",
+   "key": "-4745046356191247699:m_text:32"
+  },
+  {
+   "path_id": -4451853759436192293,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "可升级",
+   "key": "-4451853759436192293:m_text:33"
+  },
+  {
+   "path_id": -4436483872119382934,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-4436483872119382934:m_text:34"
+  },
+  {
+   "path_id": -3950646307309304764,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "领取奖励",
+   "key": "-3950646307309304764:m_text:35"
+  },
+  {
+   "path_id": -3861745740255156527,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-3861745740255156527:m_text:36"
+  },
+  {
+   "path_id": -3667115857614427573,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "味道浓郁的拉面，配有蔬菜",
+   "key": "-3667115857614427573:m_text:37"
+  },
+  {
+   "path_id": -3447646633858246295,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "料理品质提升 + 10%",
+   "key": "-3447646633858246295:m_text:38"
+  },
+  {
+   "path_id": -3443912841584674145,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 XXXXXX",
+   "key": "-3443912841584674145:m_text:39"
+  },
+  {
+   "path_id": -3380292942612760670,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-3380292942612760670:m_text:40"
+  },
+  {
+   "path_id": -3142557005912568777,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Level",
+   "key": "-3142557005912568777:m_text:41"
+  },
+  {
+   "path_id": -3106725349567974645,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "效果",
+   "key": "-3106725349567974645:m_text:42"
+  },
+  {
+   "path_id": -3019135595165809982,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Here you can view the item list of the available items and claim the corresponding\nachievement rewards",
+   "key": "-3019135595165809982:m_text:43"
+  },
+  {
+   "path_id": -2916516493509981049,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-2916516493509981049:m_text:44"
+  },
+  {
+   "path_id": -2911517412435284776,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "加速",
+   "key": "-2911517412435284776:m_text:45"
+  },
+  {
+   "path_id": -2765820920307978711,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-2765820920307978711:m_text:46"
+  },
+  {
+   "path_id": -2705986406484842570,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-2705986406484842570:m_text:47"
+  },
+  {
+   "path_id": -2563516326347918574,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "标题",
+   "key": "-2563516326347918574:m_text:48"
+  },
+  {
+   "path_id": -2450589020394712815,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "生鱼寿司",
+   "key": "-2450589020394712815:m_text:49"
+  },
+  {
+   "path_id": -2438026726898805825,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "需要：30分钟",
+   "key": "-2438026726898805825:m_text:50"
+  },
+  {
+   "path_id": -2339612629827499314,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lv 1",
+   "key": "-2339612629827499314:m_text:51"
+  },
+  {
+   "path_id": -2079178471418805630,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "-2079178471418805630:m_text:52"
+  },
+  {
+   "path_id": -1919170336721118605,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "SKILL INFORMATION",
+   "key": "-1919170336721118605:m_text:53"
+  },
+  {
+   "path_id": -1779527141211204536,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "-1779527141211204536:m_text:54"
+  },
+  {
+   "path_id": -1733180222768856507,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "浓汤拉面",
+   "key": "-1733180222768856507:m_text:55"
+  },
+  {
+   "path_id": -1234755850992144904,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "-1234755850992144904:m_text:56"
+  },
+  {
+   "path_id": -1171415155774412533,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "图鉴",
+   "key": "-1171415155774412533:m_text:57"
+  },
+  {
+   "path_id": -1149107011352883769,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "详情",
+   "key": "-1149107011352883769:m_text:58"
+  },
+  {
+   "path_id": -1048336047767306583,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2/26\n",
+   "key": "-1048336047767306583:m_text:59"
+  },
+  {
+   "path_id": -822912455799249378,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2036/9000",
+   "key": "-822912455799249378:m_text:60"
+  },
+  {
+   "path_id": -821411725010652284,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "-821411725010652284:m_text:61"
+  },
+  {
+   "path_id": -524151413659993498,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-524151413659993498:m_text:62"
+  },
+  {
+   "path_id": -474981166859011075,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "-474981166859011075:m_text:63"
+  },
+  {
+   "path_id": -428876663620179408,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "烹饪图鉴",
+   "key": "-428876663620179408:m_text:64"
+  },
+  {
+   "path_id": -352524425743388079,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "制作次数：999",
+   "key": "-352524425743388079:m_text:65"
+  },
+  {
+   "path_id": 11175467410136604,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "11175467410136604:m_text:66"
+  },
+  {
+   "path_id": 175107821065953928,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "175107821065953928:m_text:67"
+  },
+  {
+   "path_id": 270713484596118602,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "已满级",
+   "key": "270713484596118602:m_text:68"
+  },
+  {
+   "path_id": 743585925750338521,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "HERE'S A LOOK AT THE SKILL UPGRADES\nFOR LIFE SKILLS",
+   "key": "743585925750338521:m_text:69"
+  },
+  {
+   "path_id": 914555743872811353,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "器皿",
+   "key": "914555743872811353:m_text:70"
+  },
+  {
+   "path_id": 1049859286597526818,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "上一页",
+   "key": "1049859286597526818:m_text:71"
+  },
+  {
+   "path_id": 1069895526879264262,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "料理精通",
+   "key": "1069895526879264262:m_text:72"
+  },
+  {
+   "path_id": 1193991954837454295,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "图签解锁 3/5",
+   "key": "1193991954837454295:m_text:73"
+  },
+  {
+   "path_id": 1242778662848208135,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "纺织速度 + 10%",
+   "key": "1242778662848208135:m_text:74"
+  },
+  {
+   "path_id": 1607809119607813496,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "1607809119607813496:m_text:75"
+  },
+  {
+   "path_id": 1709632574960065229,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "料理类型：烧烤",
+   "key": "1709632574960065229:m_text:76"
+  },
+  {
+   "path_id": 1716748414900130408,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "减少烹饪时间3%",
+   "key": "1716748414900130408:m_text:77"
+  },
+  {
+   "path_id": 1783937288408922530,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Archaeology",
+   "key": "1783937288408922530:m_text:78"
+  },
+  {
+   "path_id": 1823588464207310401,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "1823588464207310401:m_text:79"
+  },
+  {
+   "path_id": 1924329971651290778,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Upgrade",
+   "key": "1924329971651290778:m_text:80"
+  },
+  {
+   "path_id": 1948831262341387244,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Consume the materials required for upgrading to \r\nimprove skill levels",
+   "key": "1948831262341387244:m_text:81"
+  },
+  {
+   "path_id": 1991270156469219998,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "1991270156469219998:m_text:82"
+  },
+  {
+   "path_id": 2052865821691742576,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "书籍",
+   "key": "2052865821691742576:m_text:83"
+  },
+  {
+   "path_id": 2380528032535759487,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "2380528032535759487:m_text:84"
+  },
+  {
+   "path_id": 2445064067751622068,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "可升级",
+   "key": "2445064067751622068:m_text:85"
+  },
+  {
+   "path_id": 2646910861049716816,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "12",
+   "key": "2646910861049716816:m_text:86"
+  },
+  {
+   "path_id": 2774026152345614193,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "类型：砧板",
+   "key": "2774026152345614193:m_text:87"
+  },
+  {
+   "path_id": 2777970371461390420,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "升级所需材料",
+   "key": "2777970371461390420:m_text:88"
+  },
+  {
+   "path_id": 2857232198689623393,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "2857232198689623393:m_text:89"
+  },
+  {
+   "path_id": 2930454134003135204,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "类型：砧板",
+   "key": "2930454134003135204:m_text:90"
+  },
+  {
+   "path_id": 3095506671302891932,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "3095506671302891932:m_text:91"
+  },
+  {
+   "path_id": 3184399106148403000,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "3184399106148403000:m_text:92"
+  },
+  {
+   "path_id": 3343713514060023553,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "3343713514060023553:m_text:93"
+  },
+  {
+   "path_id": 3414406463533451390,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "藏宝图",
+   "key": "3414406463533451390:m_text:94"
+  },
+  {
+   "path_id": 3494492604726082228,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Achievements",
+   "key": "3494492604726082228:m_text:95"
+  },
+  {
+   "path_id": 3565147358800143565,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "升级所需熟练度",
+   "key": "3565147358800143565:m_text:96"
+  },
+  {
+   "path_id": 3572094845427958573,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Quest",
+   "key": "3572094845427958573:m_text:97"
+  },
+  {
+   "path_id": 3634346825584705710,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "已满级",
+   "key": "3634346825584705710:m_text:98"
+  },
+  {
+   "path_id": 3730225245977912885,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "返\n回\n目\n录",
+   "key": "3730225245977912885:m_text:99"
+  },
+  {
+   "path_id": 3761624057928127246,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "illustrated handbook",
+   "key": "3761624057928127246:m_text:100"
+  },
+  {
+   "path_id": 3806184957114468173,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "任务详情",
+   "key": "3806184957114468173:m_text:101"
+  },
+  {
+   "path_id": 4014841460047062207,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "下一页",
+   "key": "4014841460047062207:m_text:102"
+  },
+  {
+   "path_id": 4062140843009197567,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "奖励",
+   "key": "4062140843009197567:m_text:103"
+  },
+  {
+   "path_id": 4107819039481013066,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "宝具铲",
+   "key": "4107819039481013066:m_text:104"
+  },
+  {
+   "path_id": 4219021361188111246,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "    大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣三丁卢卡斯大舅妈视频吗大卡司没打卡辣",
+   "key": "4219021361188111246:m_text:105"
+  },
+  {
+   "path_id": 4270991863132734963,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "4270991863132734963:m_text:106"
+  },
+  {
+   "path_id": 4351924155136860844,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "浓汤拉面",
+   "key": "4351924155136860844:m_text:107"
+  },
+  {
+   "path_id": 4537232714341813837,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "4537232714341813837:m_text:108"
+  },
+  {
+   "path_id": 4792562395867420305,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "ITEM NAME",
+   "key": "4792562395867420305:m_text:109"
+  },
+  {
+   "path_id": 4823081828681426750,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "物品解锁进度",
+   "key": "4823081828681426750:m_text:110"
+  },
+  {
+   "path_id": 4873310604962284654,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Life Skills",
+   "key": "4873310604962284654:m_text:111"
+  },
+  {
+   "path_id": 5266940978717100604,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "家具",
+   "key": "5266940978717100604:m_text:112"
+  },
+  {
+   "path_id": 5416712495262394287,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "5416712495262394287:m_text:113"
+  },
+  {
+   "path_id": 5420520265116579422,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check the details of the item, as well as the completion of\nachievements and the collection of rewards",
+   "key": "5420520265116579422:m_text:114"
+  },
+  {
+   "path_id": 5560927986268192113,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "5560927986268192113:m_text:115"
+  },
+  {
+   "path_id": 5705970823304683479,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "5705970823304683479:m_text:116"
+  },
+  {
+   "path_id": 5709355981475556571,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "升级中",
+   "key": "5709355981475556571:m_text:117"
+  },
+  {
+   "path_id": 5787126052831564232,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "5787126052831564232:m_text:118"
+  },
+  {
+   "path_id": 5802950400729830626,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "LIFE SKILL",
+   "key": "5802950400729830626:m_text:119"
+  },
+  {
+   "path_id": 6146108679327655371,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "技能最大等级无法超过生活等级",
+   "key": "6146108679327655371:m_text:120"
+  },
+  {
+   "path_id": 6174208995548544922,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "领取奖励",
+   "key": "6174208995548544922:m_text:121"
+  },
+  {
+   "path_id": 6312467096406887766,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "6312467096406887766:m_text:122"
+  },
+  {
+   "path_id": 6570626015990565836,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "技能详情",
+   "key": "6570626015990565836:m_text:123"
+  },
+  {
+   "path_id": 6625596163473688228,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "6625596163473688228:m_text:124"
+  },
+  {
+   "path_id": 6669460076312101928,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "6669460076312101928:m_text:125"
+  },
+  {
+   "path_id": 6843609993717358668,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "烹饪20次",
+   "key": "6843609993717358668:m_text:126"
+  },
+  {
+   "path_id": 7003769871745794068,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "7003769871745794068:m_text:127"
+  },
+  {
+   "path_id": 7043376817138495789,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "7043376817138495789:m_text:128"
+  },
+  {
+   "path_id": 7053081478524072390,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "学习",
+   "key": "7053081478524072390:m_text:129"
+  },
+  {
+   "path_id": 7053916095087738731,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "7053916095087738731:m_text:130"
+  },
+  {
+   "path_id": 7105576960636123642,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "7105576960636123642:m_text:131"
+  },
+  {
+   "path_id": 7105926820864812401,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "角色攻击力提升1%",
+   "key": "7105926820864812401:m_text:132"
+  },
+  {
+   "path_id": 7391195084026841666,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "7391195084026841666:m_text:133"
+  },
+  {
+   "path_id": 7538964868896113318,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Upgrade",
+   "key": "7538964868896113318:m_text:134"
+  },
+  {
+   "path_id": 7566713960093659131,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Upgrade",
+   "key": "7566713960093659131:m_text:135"
+  },
+  {
+   "path_id": 7625629596117973336,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "7625629596117973336:m_text:136"
+  },
+  {
+   "path_id": 7842739398731319983,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "View",
+   "key": "7842739398731319983:m_text:137"
+  },
+  {
+   "path_id": 8119906434566266705,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "制作次数：5次",
+   "key": "8119906434566266705:m_text:138"
+  },
+  {
+   "path_id": 8127102223394658270,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "HERE'S A LOOK AT THE SKILL UPGRADES\nFOR LIFE SKILLS",
+   "key": "8127102223394658270:m_text:139"
+  },
+  {
+   "path_id": 8255853118801174495,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "8255853118801174495:m_text:140"
+  },
+  {
+   "path_id": 8797624371043448356,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "通过继续探索考古 解锁更多章节内容",
+   "key": "8797624371043448356:m_text:141"
+  },
+  {
+   "path_id": 8810623766712732673,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Collected",
+   "key": "8810623766712732673:m_text:142"
+  },
+  {
+   "path_id": 8970928606921856885,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Lorem ipsum dolor sit amet, \r\nconsectetur adipiscing",
+   "key": "8970928606921856885:m_text:143"
+  },
+  {
+   "path_id": 9091381374658238241,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "01 // Anomaly at the Late-Night Board Game Shop",
+   "key": "9091381374658238241:m_text:144"
+  },
+  {
+   "path_id": 9217294952109612337,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "/2000",
+   "key": "9217294952109612337:m_text:145"
+  },
+  {
+   "path_id": 9217984492132308492,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "精密纺织",
+   "key": "9217984492132308492:m_text:146"
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "bundle": "91b0770ba2c0cb733cf6d21d08f3bab2.bundle",
+ "rows": [
+  {
+   "path_id": 1447,
+   "field": "Name",
+   "localization_id": "",
+   "text": "包围盒",
+   "key": "1447:Name:0"
+  },
+  {
+   "path_id": 1448,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Defeat nearby monsters to unlock the treasure chest",
+   "key": "1448:m_text:1"
+  },
+  {
+   "path_id": 1466,
+   "field": "名字",
+   "localization_id": "",
+   "text": "副本币",
+   "key": "1466:名字:2"
+  },
+  {
+   "path_id": 1472,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Defeat nearby monsters to unlock the treasure chest",
+   "key": "1472:m_text:3"
+  },
+  {
+   "path_id": 1475,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1475:Name:4"
+  },
+  {
+   "path_id": 1477,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1477:Name:5"
+  },
+  {
+   "path_id": 1485,
+   "field": "宝箱名字",
+   "localization_id": "",
+   "text": "一般宝箱_07",
+   "key": "1485:宝箱名字:6"
+  },
+  {
+   "path_id": 1491,
+   "field": "宝箱名字",
+   "localization_id": "",
+   "text": "一般宝箱_01",
+   "key": "1491:宝箱名字:7"
+  },
+  {
+   "path_id": 1499,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1499:Name:8"
+  },
+  {
+   "path_id": 1515,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1515:Name:9"
+  },
+  {
+   "path_id": 1519,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1519:Name:10"
+  },
+  {
+   "path_id": 1522,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Seal the Treasure Chest",
+   "key": "1522:m_text:11"
+  },
+  {
+   "path_id": 1529,
+   "field": "宝箱名字",
+   "localization_id": "",
+   "text": "一般宝箱_06",
+   "key": "1529:宝箱名字:12"
+  },
+  {
+   "path_id": 1534,
+   "field": "Name",
+   "localization_id": "",
+   "text": "包围盒",
+   "key": "1534:Name:13"
+  },
+  {
+   "path_id": 1535,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1535:Name:14"
+  },
+  {
+   "path_id": 1540,
+   "field": "Name",
+   "localization_id": "",
+   "text": "包围盒",
+   "key": "1540:Name:15"
+  },
+  {
+   "path_id": 1545,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1545:Name:16"
+  },
+  {
+   "path_id": 1546,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Seal the Treasure Chest",
+   "key": "1546:m_text:17"
+  },
+  {
+   "path_id": 1559,
+   "field": "中间信息文本内容",
+   "localization_id": "",
+   "text": "激活了该世界的出口装置",
+   "key": "1559:中间信息文本内容:18"
+  },
+  {
+   "path_id": 1559,
+   "field": "黑条信息文本内容",
+   "localization_id": "",
+   "text": "激活了该世界的出口装置",
+   "key": "1559:黑条信息文本内容:19"
+  },
+  {
+   "path_id": 1564,
+   "field": "宝箱名字",
+   "localization_id": "",
+   "text": "一般宝箱_06",
+   "key": "1564:宝箱名字:20"
+  },
+  {
+   "path_id": 1565,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1565:Name:21"
+  },
+  {
+   "path_id": 1570,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1570:Name:22"
+  },
+  {
+   "path_id": 1583,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1583:Name:23"
+  },
+  {
+   "path_id": 1590,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1590:Name:24"
+  },
+  {
+   "path_id": 1597,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Leave the Space",
+   "key": "1597:m_text:25"
+  },
+  {
+   "path_id": 1605,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1605:Name:26"
+  },
+  {
+   "path_id": 1613,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Hold the interact key to return to the real world",
+   "key": "1613:m_text:27"
+  },
+  {
+   "path_id": 1617,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1617:Name:28"
+  },
+  {
+   "path_id": 1630,
+   "field": "宝箱名字",
+   "localization_id": "",
+   "text": "一般宝箱_01",
+   "key": "1630:宝箱名字:29"
+  },
+  {
+   "path_id": 1636,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1636:Name:30"
+  },
+  {
+   "path_id": 1664,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1664:Name:31"
+  },
+  {
+   "path_id": 1686,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "1686:Name:32"
+  },
+  {
+   "path_id": 1693,
+   "field": "宝箱名字",
+   "localization_id": "",
+   "text": "一般宝箱_04",
+   "key": "1693:宝箱名字:33"
+  }
+ ]
+}

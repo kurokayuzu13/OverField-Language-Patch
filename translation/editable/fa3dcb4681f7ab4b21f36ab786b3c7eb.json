@@ -1,0 +1,96 @@
+{
+ "bundle": "fa3dcb4681f7ab4b21f36ab786b3c7eb.bundle",
+ "rows": [
+  {
+   "path_id": -9028637443756001335,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "This is the place to look at the skill upgrades and illustrations of the life skills, \nas well as the corresponding rewards that can be received",
+   "key": "-9028637443756001335:m_text:0"
+  },
+  {
+   "path_id": -8585899407326109198,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Gathering Guide",
+   "key": "-8585899407326109198:m_text:1"
+  },
+  {
+   "path_id": -7649629076158446947,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Archaeology",
+   "key": "-7649629076158446947:m_text:2"
+  },
+  {
+   "path_id": -2125655340646389468,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "INFORMATION",
+   "key": "-2125655340646389468:m_text:3"
+  },
+  {
+   "path_id": -1980477038195689441,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "LIFE SKILL",
+   "key": "-1980477038195689441:m_text:4"
+  },
+  {
+   "path_id": -643335948137328233,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Decoration Crafting",
+   "key": "-643335948137328233:m_text:5"
+  },
+  {
+   "path_id": 245215111082113216,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "INFORMATION",
+   "key": "245215111082113216:m_text:6"
+  },
+  {
+   "path_id": 2472729207332254093,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Cooking",
+   "key": "2472729207332254093:m_text:7"
+  },
+  {
+   "path_id": 3032801935272803400,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "LIFE SKILL",
+   "key": "3032801935272803400:m_text:8"
+  },
+  {
+   "path_id": 4491181656662358202,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Fishing",
+   "key": "4491181656662358202:m_text:9"
+  },
+  {
+   "path_id": 5496695744742992209,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Weaving",
+   "key": "5496695744742992209:m_text:10"
+  },
+  {
+   "path_id": 6534108450131552680,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Life Skills",
+   "key": "6534108450131552680:m_text:11"
+  },
+  {
+   "path_id": 7408104462983688004,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Handicraft",
+   "key": "7408104462983688004:m_text:12"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "bundle": "75ae602324595dbe73d20f9fb6373300.bundle",
+ "rows": [
+  {
+   "path_id": 24316,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "收集",
+   "key": "24316:m_text:0"
+  },
+  {
+   "path_id": 24317,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "隐藏道路",
+   "key": "24317:m_text:1"
+  },
+  {
+   "path_id": 24318,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Hold the interact key to return to the real world",
+   "key": "24318:m_text:2"
+  },
+  {
+   "path_id": 24319,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "按住互动键打开宝箱",
+   "key": "24319:m_text:3"
+  },
+  {
+   "path_id": 24320,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "探索过程中会遇到各种灰物\n碰到后请积极打倒吧",
+   "key": "24320:m_text:4"
+  },
+  {
+   "path_id": 24321,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "按住互动键打开宝箱",
+   "key": "24321:m_text:5"
+  },
+  {
+   "path_id": 24322,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "开启宝箱",
+   "key": "24322:m_text:6"
+  },
+  {
+   "path_id": 24323,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "开启宝箱",
+   "key": "24323:m_text:7"
+  },
+  {
+   "path_id": 24324,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "灰物",
+   "key": "24324:m_text:8"
+  },
+  {
+   "path_id": 24325,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "有些道路平时难以被发现\n请多加留意",
+   "key": "24325:m_text:9"
+  },
+  {
+   "path_id": 24326,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "关卡中存在各种可收集的道具",
+   "key": "24326:m_text:10"
+  },
+  {
+   "path_id": 24327,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Leave the Space",
+   "key": "24327:m_text:11"
+  },
+  {
+   "path_id": 24328,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "点击跳跃按键可以跳往更高的地方",
+   "key": "24328:m_text:12"
+  },
+  {
+   "path_id": 24329,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "跳跃",
+   "key": "24329:m_text:13"
+  },
+  {
+   "path_id": 24330,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "激活装置",
+   "key": "24330:m_text:14"
+  },
+  {
+   "path_id": 24331,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "精英级别的怪物会更加难以对付\n击败后会掉落更好的素材",
+   "key": "24331:m_text:15"
+  },
+  {
+   "path_id": 24332,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "精英怪物",
+   "key": "24332:m_text:16"
+  },
+  {
+   "path_id": 24333,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "按住互动键激活区域装置",
+   "key": "24333:m_text:17"
+  },
+  {
+   "path_id": 24334,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "点击跳跃按键可以跳往更高的地方",
+   "key": "24334:m_text:18"
+  },
+  {
+   "path_id": 24335,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "跳跃",
+   "key": "24335:m_text:19"
+  },
+  {
+   "path_id": 24336,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "EKONEKO 巨献",
+   "key": "24336:m_text:20"
+  },
+  {
+   "path_id": 24337,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "开 放 空 间",
+   "key": "24337:m_text:21"
+  },
+  {
+   "path_id": 24444,
+   "field": "自定义触发行为",
+   "localization_id": "",
+   "text": "自动",
+   "key": "24444:自定义触发行为:22"
+  },
+  {
+   "path_id": 24461,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "24461:Name:23"
+  },
+  {
+   "path_id": 24492,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "24492:Name:24"
+  },
+  {
+   "path_id": 24678,
+   "field": "GuideModuleName",
+   "localization_id": "",
+   "text": "引导界面-点击技能按钮",
+   "key": "24678:GuideModuleName:25"
+  },
+  {
+   "path_id": 24765,
+   "field": "Description",
+   "localization_id": "",
+   "text": "模拟空间瓶中小径",
+   "key": "24765:Description:26"
+  },
+  {
+   "path_id": 24765,
+   "field": "MissionGoal",
+   "localization_id": "",
+   "text": "完成入职考核测试",
+   "key": "24765:MissionGoal:27"
+  },
+  {
+   "path_id": 24765,
+   "field": "Title",
+   "localization_id": "",
+   "text": "新人考核",
+   "key": "24765:Title:28"
+  },
+  {
+   "path_id": 25493,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "25493:Name:29"
+  },
+  {
+   "path_id": 26359,
+   "field": "自定义触发行为",
+   "localization_id": "",
+   "text": "自动",
+   "key": "26359:自定义触发行为:30"
+  },
+  {
+   "path_id": 26385,
+   "field": "Name",
+   "localization_id": "",
+   "text": "刷怪节点",
+   "key": "26385:Name:31"
+  },
+  {
+   "path_id": 26589,
+   "field": "GuideModuleName",
+   "localization_id": "",
+   "text": "引导界面-点击操作说明",
+   "key": "26589:GuideModuleName:32"
+  },
+  {
+   "path_id": 26590,
+   "field": "GuideModuleName",
+   "localization_id": "",
+   "text": "引导界面-点击攻击按钮",
+   "key": "26590:GuideModuleName:33"
+  },
+  {
+   "path_id": 26627,
+   "field": "GuideModuleName",
+   "localization_id": "",
+   "text": "引导界面-点击跳跃按钮",
+   "key": "26627:GuideModuleName:34"
+  }
+ ]
+}

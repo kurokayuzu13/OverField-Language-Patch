@@ -1,0 +1,5780 @@
+{
+ "bundle": "2e9c428839e08e1b22034a5abf4532b8.bundle",
+ "rows": [
+  {
+   "path_id": -9199197831382787476,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-9199197831382787476:m_text:0"
+  },
+  {
+   "path_id": -9192834311847594734,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-9192834311847594734:m_text:1"
+  },
+  {
+   "path_id": -9168008917091667033,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "-9168008917091667033:m_text:2"
+  },
+  {
+   "path_id": -9128859246905103902,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-9128859246905103902:m_text:3"
+  },
+  {
+   "path_id": -9104523957075209090,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-9104523957075209090:m_text:4"
+  },
+  {
+   "path_id": -9100356382035241674,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-9100356382035241674:m_text:5"
+  },
+  {
+   "path_id": -9091811197964945997,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day4",
+   "key": "-9091811197964945997:m_text:6"
+  },
+  {
+   "path_id": -9079168274388801560,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-9079168274388801560:m_text:7"
+  },
+  {
+   "path_id": -9077606305109491414,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-9077606305109491414:m_text:8"
+  },
+  {
+   "path_id": -9075267904357132312,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "11",
+   "key": "-9075267904357132312:m_text:9"
+  },
+  {
+   "path_id": -9050252029851179857,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-9050252029851179857:m_text:10"
+  },
+  {
+   "path_id": -9022603383125543440,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Returning Player Bonus! Bind an invite code and complete tasks for massive rewards",
+   "key": "-9022603383125543440:m_text:11"
+  },
+  {
+   "path_id": -9020063323737573104,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-9020063323737573104:m_text:12"
+  },
+  {
+   "path_id": -9007990997498514338,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "-9007990997498514338:m_text:13"
+  },
+  {
+   "path_id": -9002829525748129504,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "你的好友在本活动页面绑定邀请码，可获得奖励。",
+   "key": "-9002829525748129504:m_text:14"
+  },
+  {
+   "path_id": -8995026754798070177,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-8995026754798070177:m_text:15"
+  },
+  {
+   "path_id": -8983996799443909214,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "-8983996799443909214:m_text:16"
+  },
+  {
+   "path_id": -8904099668626676476,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "-8904099668626676476:m_text:17"
+  },
+  {
+   "path_id": -8900529515248366843,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-8900529515248366843:m_text:18"
+  },
+  {
+   "path_id": -8898732544716250836,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-8898732544716250836:m_text:19"
+  },
+  {
+   "path_id": -8867000707175102788,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-8867000707175102788:m_text:20"
+  },
+  {
+   "path_id": -8822158320185009063,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-8822158320185009063:m_text:21"
+  },
+  {
+   "path_id": -8803074378654710827,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-8803074378654710827:m_text:22"
+  },
+  {
+   "path_id": -8802762960210754863,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-8802762960210754863:m_text:23"
+  },
+  {
+   "path_id": -8770961792909353406,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-8770961792909353406:m_text:24"
+  },
+  {
+   "path_id": -8764459758075597348,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-8764459758075597348:m_text:25"
+  },
+  {
+   "path_id": -8746572304486746436,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7",
+   "key": "-8746572304486746436:m_text:26"
+  },
+  {
+   "path_id": -8741789964271709326,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-8741789964271709326:m_text:27"
+  },
+  {
+   "path_id": -8686223500983360005,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-8686223500983360005:m_text:28"
+  },
+  {
+   "path_id": -8668797454355555808,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Not Achieved",
+   "key": "-8668797454355555808:m_text:29"
+  },
+  {
+   "path_id": -8603040933342853749,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-8603040933342853749:m_text:30"
+  },
+  {
+   "path_id": -8597967269869100695,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day5",
+   "key": "-8597967269869100695:m_text:31"
+  },
+  {
+   "path_id": -8586961271751836807,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "8",
+   "key": "-8586961271751836807:m_text:32"
+  },
+  {
+   "path_id": -8569095455781127875,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-8569095455781127875:m_text:33"
+  },
+  {
+   "path_id": -8524468072491398430,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-8524468072491398430:m_text:34"
+  },
+  {
+   "path_id": -8522245587220282159,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-8522245587220282159:m_text:35"
+  },
+  {
+   "path_id": -8494188836910637975,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "29天",
+   "key": "-8494188836910637975:m_text:36"
+  },
+  {
+   "path_id": -8464174227002583632,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-8464174227002583632:m_text:37"
+  },
+  {
+   "path_id": -8440581150231860911,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "奖励：",
+   "key": "-8440581150231860911:m_text:38"
+  },
+  {
+   "path_id": -8411897898138314632,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-8411897898138314632:m_text:39"
+  },
+  {
+   "path_id": -8399027329131663425,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7",
+   "key": "-8399027329131663425:m_text:40"
+  },
+  {
+   "path_id": -8390556987361774034,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-8390556987361774034:m_text:41"
+  },
+  {
+   "path_id": -8386827884332128409,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-8386827884332128409:m_text:42"
+  },
+  {
+   "path_id": -8348262977544286557,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-8348262977544286557:m_text:43"
+  },
+  {
+   "path_id": -8336968859301984310,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-8336968859301984310:m_text:44"
+  },
+  {
+   "path_id": -8331867602252657105,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-8331867602252657105:m_text:45"
+  },
+  {
+   "path_id": -8259708424136723747,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "-8259708424136723747:m_text:46"
+  },
+  {
+   "path_id": -8258462378945086040,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-8258462378945086040:m_text:47"
+  },
+  {
+   "path_id": -8257844036208821873,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-8257844036208821873:m_text:48"
+  },
+  {
+   "path_id": -8225301813784673550,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-8225301813784673550:m_text:49"
+  },
+  {
+   "path_id": -8222848632881584305,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-8222848632881584305:m_text:50"
+  },
+  {
+   "path_id": -8216156331918522815,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-8216156331918522815:m_text:51"
+  },
+  {
+   "path_id": -8203412212310437738,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Returning Player Bonus! Bind an invite code and complete tasks for massive rewards",
+   "key": "-8203412212310437738:m_text:52"
+  },
+  {
+   "path_id": -8172139855458379591,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-8172139855458379591:m_text:53"
+  },
+  {
+   "path_id": -8163318318823856439,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-8163318318823856439:m_text:54"
+  },
+  {
+   "path_id": -8157809121875199327,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-8157809121875199327:m_text:55"
+  },
+  {
+   "path_id": -8100925343034698499,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "-8100925343034698499:m_text:56"
+  },
+  {
+   "path_id": -8099749566106457528,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day7",
+   "key": "-8099749566106457528:m_text:57"
+  },
+  {
+   "path_id": -8081391733929262005,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day3",
+   "key": "-8081391733929262005:m_text:58"
+  },
+  {
+   "path_id": -8022196017250763021,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "-8022196017250763021:m_text:59"
+  },
+  {
+   "path_id": -8020856318109841142,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-8020856318109841142:m_text:60"
+  },
+  {
+   "path_id": -8007705473857831460,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-8007705473857831460:m_text:61"
+  },
+  {
+   "path_id": -8002759855992791519,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day2",
+   "key": "-8002759855992791519:m_text:62"
+  },
+  {
+   "path_id": -7978028665907884100,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？",
+   "key": "-7978028665907884100:m_text:63"
+  },
+  {
+   "path_id": -7973046011628896160,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-7973046011628896160:m_text:64"
+  },
+  {
+   "path_id": -7965688450602655890,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-7965688450602655890:m_text:65"
+  },
+  {
+   "path_id": -7956818312364466819,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-7956818312364466819:m_text:66"
+  },
+  {
+   "path_id": -7956065405103172113,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-7956065405103172113:m_text:67"
+  },
+  {
+   "path_id": -7948131341577413673,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-7948131341577413673:m_text:68"
+  },
+  {
+   "path_id": -7937372704689289599,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-7937372704689289599:m_text:69"
+  },
+  {
+   "path_id": -7926322456656222345,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "全服累计攻击100万次",
+   "key": "-7926322456656222345:m_text:70"
+  },
+  {
+   "path_id": -7813396623585363650,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-7813396623585363650:m_text:71"
+  },
+  {
+   "path_id": -7790849456174077213,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "-7790849456174077213:m_text:72"
+  },
+  {
+   "path_id": -7781334570185534854,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-7781334570185534854:m_text:73"
+  },
+  {
+   "path_id": -7776918201881535881,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day2",
+   "key": "-7776918201881535881:m_text:74"
+  },
+  {
+   "path_id": -7750131600982991306,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-7750131600982991306:m_text:75"
+  },
+  {
+   "path_id": -7740795166692138851,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-7740795166692138851:m_text:76"
+  },
+  {
+   "path_id": -7711507596652224162,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-7711507596652224162:m_text:77"
+  },
+  {
+   "path_id": -7703980250255301827,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-7703980250255301827:m_text:78"
+  },
+  {
+   "path_id": -7700348388863815276,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "​",
+   "key": "-7700348388863815276:m_text:79"
+  },
+  {
+   "path_id": -7693520397468270219,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "-7693520397468270219:m_text:80"
+  },
+  {
+   "path_id": -7650500037330814122,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-7650500037330814122:m_text:81"
+  },
+  {
+   "path_id": -7638401574774401984,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-7638401574774401984:m_text:82"
+  },
+  {
+   "path_id": -7634076862749669524,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-7634076862749669524:m_text:83"
+  },
+  {
+   "path_id": -7629194809729049153,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "       为了感谢队长一直以来的支持，开放空间决定在周年庆期间放出锦鲤抽奖活动！\n【活动期间】 3月26日至4月10日\n每充值满20元即可获得一张「锦鲤召唤卷」，刮一刮即可获得兑奖码用于后续抽奖，每人最多可抱走30张召唤卷。预祝队长们欧皇BUFF叠满！\n【直播抽奖】 4月11日开放空间官方直播间，我们将在所有兑奖码中抽取5位幸运锦鲤，他们将获得锦鲤大奖！愿好运常伴你我左右，队长不见不散！",
+   "key": "-7629194809729049153:m_text:84"
+  },
+  {
+   "path_id": -7616293831603985407,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-7616293831603985407:m_text:85"
+  },
+  {
+   "path_id": -7610208199889683526,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-7610208199889683526:m_text:86"
+  },
+  {
+   "path_id": -7541829080055512857,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-7541829080055512857:m_text:87"
+  },
+  {
+   "path_id": -7539937225268277194,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-7539937225268277194:m_text:88"
+  },
+  {
+   "path_id": -7529179943796881168,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-7529179943796881168:m_text:89"
+  },
+  {
+   "path_id": -7480963951663763619,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-7480963951663763619:m_text:90"
+  },
+  {
+   "path_id": -7446790219546411056,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-7446790219546411056:m_text:91"
+  },
+  {
+   "path_id": -7439185326592703406,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7",
+   "key": "-7439185326592703406:m_text:92"
+  },
+  {
+   "path_id": -7395682772334531124,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-7395682772334531124:m_text:93"
+  },
+  {
+   "path_id": -7347002382722801123,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-7347002382722801123:m_text:94"
+  },
+  {
+   "path_id": -7330790028794248555,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "DAIHIWOHE",
+   "key": "-7330790028794248555:m_text:95"
+  },
+  {
+   "path_id": -7323566778759729002,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-7323566778759729002:m_text:96"
+  },
+  {
+   "path_id": -7267274694469599690,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2025.05.16-2025-06.06",
+   "key": "-7267274694469599690:m_text:97"
+  },
+  {
+   "path_id": -7264105723740350635,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Not Achieved",
+   "key": "-7264105723740350635:m_text:98"
+  },
+  {
+   "path_id": -7256596832303971590,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-7256596832303971590:m_text:99"
+  },
+  {
+   "path_id": -7246395293524816830,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-7246395293524816830:m_text:100"
+  },
+  {
+   "path_id": -7231035178279205457,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-7231035178279205457:m_text:101"
+  },
+  {
+   "path_id": -7155511801071337355,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-7155511801071337355:m_text:102"
+  },
+  {
+   "path_id": -7143748909841103489,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-7143748909841103489:m_text:103"
+  },
+  {
+   "path_id": -7103685550078557578,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "10",
+   "key": "-7103685550078557578:m_text:104"
+  },
+  {
+   "path_id": -7013306302873420015,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-7013306302873420015:m_text:105"
+  },
+  {
+   "path_id": -6988727490654889568,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-6988727490654889568:m_text:106"
+  },
+  {
+   "path_id": -6959979723456073834,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-6959979723456073834:m_text:107"
+  },
+  {
+   "path_id": -6958557885846476660,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "20",
+   "key": "-6958557885846476660:m_text:108"
+  },
+  {
+   "path_id": -6957488384704292483,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-6957488384704292483:m_text:109"
+  },
+  {
+   "path_id": -6954492097907649570,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-6954492097907649570:m_text:110"
+  },
+  {
+   "path_id": -6934010250538138615,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-6934010250538138615:m_text:111"
+  },
+  {
+   "path_id": -6889187726077907688,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "-6889187726077907688:m_text:112"
+  },
+  {
+   "path_id": -6885883100826370439,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "14",
+   "key": "-6885883100826370439:m_text:113"
+  },
+  {
+   "path_id": -6877262555997057658,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-6877262555997057658:m_text:114"
+  },
+  {
+   "path_id": -6868344113238586683,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-6868344113238586683:m_text:115"
+  },
+  {
+   "path_id": -6855465192021122780,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-6855465192021122780:m_text:116"
+  },
+  {
+   "path_id": -6829866962823692234,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day5",
+   "key": "-6829866962823692234:m_text:117"
+  },
+  {
+   "path_id": -6799901265203048739,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-6799901265203048739:m_text:118"
+  },
+  {
+   "path_id": -6795086976555817038,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Complete",
+   "key": "-6795086976555817038:m_text:119"
+  },
+  {
+   "path_id": -6782724128102709451,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "-6782724128102709451:m_text:120"
+  },
+  {
+   "path_id": -6770953820867206562,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-6770953820867206562:m_text:121"
+  },
+  {
+   "path_id": -6766872822632468687,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "13",
+   "key": "-6766872822632468687:m_text:122"
+  },
+  {
+   "path_id": -6720636406904211378,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day4",
+   "key": "-6720636406904211378:m_text:123"
+  },
+  {
+   "path_id": -6712092868041292128,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-6712092868041292128:m_text:124"
+  },
+  {
+   "path_id": -6703665275265465865,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-6703665275265465865:m_text:125"
+  },
+  {
+   "path_id": -6700193856035896095,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-6700193856035896095:m_text:126"
+  },
+  {
+   "path_id": -6666710728643173224,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-6666710728643173224:m_text:127"
+  },
+  {
+   "path_id": -6663563873595553976,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "-6663563873595553976:m_text:128"
+  },
+  {
+   "path_id": -6632892523219857499,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "获得时间",
+   "key": "-6632892523219857499:m_text:129"
+  },
+  {
+   "path_id": -6613419425523266989,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Game Coins",
+   "key": "-6613419425523266989:m_text:130"
+  },
+  {
+   "path_id": -6600101265078195525,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-6600101265078195525:m_text:131"
+  },
+  {
+   "path_id": -6599253504791271943,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-6599253504791271943:m_text:132"
+  },
+  {
+   "path_id": -6523616196664863703,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "X5",
+   "key": "-6523616196664863703:m_text:133"
+  },
+  {
+   "path_id": -6520715053475628672,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Announcement",
+   "key": "-6520715053475628672:m_text:134"
+  },
+  {
+   "path_id": -6518420502464560886,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-6518420502464560886:m_text:135"
+  },
+  {
+   "path_id": -6476459463164374045,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-6476459463164374045:m_text:136"
+  },
+  {
+   "path_id": -6444706192927737642,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-6444706192927737642:m_text:137"
+  },
+  {
+   "path_id": -6426504374428104772,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-6426504374428104772:m_text:138"
+  },
+  {
+   "path_id": -6408764584326431089,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-6408764584326431089:m_text:139"
+  },
+  {
+   "path_id": -6393393003988856972,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day4",
+   "key": "-6393393003988856972:m_text:140"
+  },
+  {
+   "path_id": -6387939840647163728,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "8",
+   "key": "-6387939840647163728:m_text:141"
+  },
+  {
+   "path_id": -6367627656812205570,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "-6367627656812205570:m_text:142"
+  },
+  {
+   "path_id": -6342932958784013149,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-6342932958784013149:m_text:143"
+  },
+  {
+   "path_id": -6314993127801929627,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-6314993127801929627:m_text:144"
+  },
+  {
+   "path_id": -6301027060872360344,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-6301027060872360344:m_text:145"
+  },
+  {
+   "path_id": -6279831791622339038,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "绑定后可获得以上奖励",
+   "key": "-6279831791622339038:m_text:146"
+  },
+  {
+   "path_id": -6262855911328350786,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-6262855911328350786:m_text:147"
+  },
+  {
+   "path_id": -6227988297413442755,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-6227988297413442755:m_text:148"
+  },
+  {
+   "path_id": -6219918749314747018,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Time: ",
+   "key": "-6219918749314747018:m_text:149"
+  },
+  {
+   "path_id": -6213718040742871301,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-6213718040742871301:m_text:150"
+  },
+  {
+   "path_id": -6196484461767742553,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-6196484461767742553:m_text:151"
+  },
+  {
+   "path_id": -6156033215233952126,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-6156033215233952126:m_text:152"
+  },
+  {
+   "path_id": -6111125542553940856,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-6111125542553940856:m_text:153"
+  },
+  {
+   "path_id": -6096759135011135412,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day3",
+   "key": "-6096759135011135412:m_text:154"
+  },
+  {
+   "path_id": -6015627270886356717,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Prize Rates",
+   "key": "-6015627270886356717:m_text:155"
+  },
+  {
+   "path_id": -5979050423685169706,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-5979050423685169706:m_text:156"
+  },
+  {
+   "path_id": -5960352201386345559,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-5960352201386345559:m_text:157"
+  },
+  {
+   "path_id": -5958665831136023844,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-5958665831136023844:m_text:158"
+  },
+  {
+   "path_id": -5918389721915640633,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-5918389721915640633:m_text:159"
+  },
+  {
+   "path_id": -5886414773183578240,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "-5886414773183578240:m_text:160"
+  },
+  {
+   "path_id": -5869356355022154965,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "EVENT LIST",
+   "key": "-5869356355022154965:m_text:161"
+  },
+  {
+   "path_id": -5863259933878624907,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "-5863259933878624907:m_text:162"
+  },
+  {
+   "path_id": -5856619165624094571,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-5856619165624094571:m_text:163"
+  },
+  {
+   "path_id": -5843255571454521062,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day6",
+   "key": "-5843255571454521062:m_text:164"
+  },
+  {
+   "path_id": -5825298097599274541,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-5825298097599274541:m_text:165"
+  },
+  {
+   "path_id": -5817721441372193311,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Time: ",
+   "key": "-5817721441372193311:m_text:166"
+  },
+  {
+   "path_id": -5805907827865717506,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Complete",
+   "key": "-5805907827865717506:m_text:167"
+  },
+  {
+   "path_id": -5730630214025272535,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-5730630214025272535:m_text:168"
+  },
+  {
+   "path_id": -5703341443046924755,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-5703341443046924755:m_text:169"
+  },
+  {
+   "path_id": -5658135645881614834,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？",
+   "key": "-5658135645881614834:m_text:170"
+  },
+  {
+   "path_id": -5642162377013932967,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-5642162377013932967:m_text:171"
+  },
+  {
+   "path_id": -5638734549451726299,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-5638734549451726299:m_text:172"
+  },
+  {
+   "path_id": -5592316702912697243,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day7",
+   "key": "-5592316702912697243:m_text:173"
+  },
+  {
+   "path_id": -5561283277430594699,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "4",
+   "key": "-5561283277430594699:m_text:174"
+  },
+  {
+   "path_id": -5553914457171967801,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-5553914457171967801:m_text:175"
+  },
+  {
+   "path_id": -5524254303554055681,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day3",
+   "key": "-5524254303554055681:m_text:176"
+  },
+  {
+   "path_id": -5511462412822971326,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-5511462412822971326:m_text:177"
+  },
+  {
+   "path_id": -5507263037958339680,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-5507263037958339680:m_text:178"
+  },
+  {
+   "path_id": -5501464862858016369,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-5501464862858016369:m_text:179"
+  },
+  {
+   "path_id": -5486454068995784166,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-5486454068995784166:m_text:180"
+  },
+  {
+   "path_id": -5466957433840916655,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bound",
+   "key": "-5466957433840916655:m_text:181"
+  },
+  {
+   "path_id": -5442829688681511663,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-5442829688681511663:m_text:182"
+  },
+  {
+   "path_id": -5428924008178139397,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "-5428924008178139397:m_text:183"
+  },
+  {
+   "path_id": -5387761738386134743,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-5387761738386134743:m_text:184"
+  },
+  {
+   "path_id": -5369141234195993876,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 3",
+   "key": "-5369141234195993876:m_text:185"
+  },
+  {
+   "path_id": -5364619752118048960,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-5364619752118048960:m_text:186"
+  },
+  {
+   "path_id": -5292020340744387916,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-5292020340744387916:m_text:187"
+  },
+  {
+   "path_id": -5290779443094735237,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-5290779443094735237:m_text:188"
+  },
+  {
+   "path_id": -5229184746605498457,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-5229184746605498457:m_text:189"
+  },
+  {
+   "path_id": -5200698306431269307,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Not Achieved",
+   "key": "-5200698306431269307:m_text:190"
+  },
+  {
+   "path_id": -5198291679630092558,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-5198291679630092558:m_text:191"
+  },
+  {
+   "path_id": -5165715442722757915,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-5165715442722757915:m_text:192"
+  },
+  {
+   "path_id": -5161072495664414612,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-5161072495664414612:m_text:193"
+  },
+  {
+   "path_id": -5129104558817440822,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-5129104558817440822:m_text:194"
+  },
+  {
+   "path_id": -5094132952107630394,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Activity",
+   "key": "-5094132952107630394:m_text:195"
+  },
+  {
+   "path_id": -5079418342143649612,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-5079418342143649612:m_text:196"
+  },
+  {
+   "path_id": -5075867705364705855,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-5075867705364705855:m_text:197"
+  },
+  {
+   "path_id": -5059576786831597424,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day3",
+   "key": "-5059576786831597424:m_text:198"
+  },
+  {
+   "path_id": -5015710579635677183,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-5015710579635677183:m_text:199"
+  },
+  {
+   "path_id": -4932184541493133002,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-4932184541493133002:m_text:200"
+  },
+  {
+   "path_id": -4913668631904333462,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-4913668631904333462:m_text:201"
+  },
+  {
+   "path_id": -4901032866639179225,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-4901032866639179225:m_text:202"
+  },
+  {
+   "path_id": -4900509687343190347,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-4900509687343190347:m_text:203"
+  },
+  {
+   "path_id": -4883933448819679891,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day6",
+   "key": "-4883933448819679891:m_text:204"
+  },
+  {
+   "path_id": -4876790568813319194,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-4876790568813319194:m_text:205"
+  },
+  {
+   "path_id": -4871655458226727497,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-4871655458226727497:m_text:206"
+  },
+  {
+   "path_id": -4838408465554225469,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-4838408465554225469:m_text:207"
+  },
+  {
+   "path_id": -4769418858847251598,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-4769418858847251598:m_text:208"
+  },
+  {
+   "path_id": -4711962824114509981,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "-4711962824114509981:m_text:209"
+  },
+  {
+   "path_id": -4706807527980870412,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-4706807527980870412:m_text:210"
+  },
+  {
+   "path_id": -4687696611230150695,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-4687696611230150695:m_text:211"
+  },
+  {
+   "path_id": -4652107208593248457,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-4652107208593248457:m_text:212"
+  },
+  {
+   "path_id": -4640045538599037753,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-4640045538599037753:m_text:213"
+  },
+  {
+   "path_id": -4619282024919649691,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-4619282024919649691:m_text:214"
+  },
+  {
+   "path_id": -4617722798051858951,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-4617722798051858951:m_text:215"
+  },
+  {
+   "path_id": -4598629346082361204,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-4598629346082361204:m_text:216"
+  },
+  {
+   "path_id": -4590190654832639970,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-4590190654832639970:m_text:217"
+  },
+  {
+   "path_id": -4589274456854823106,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "9",
+   "key": "-4589274456854823106:m_text:218"
+  },
+  {
+   "path_id": -4584919380725932376,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day3",
+   "key": "-4584919380725932376:m_text:219"
+  },
+  {
+   "path_id": -4577329006481310224,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-4577329006481310224:m_text:220"
+  },
+  {
+   "path_id": -4505740788422416869,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "-4505740788422416869:m_text:221"
+  },
+  {
+   "path_id": -4505512999492261710,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "3月26日",
+   "key": "-4505512999492261710:m_text:222"
+  },
+  {
+   "path_id": -4501406978157579825,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-4501406978157579825:m_text:223"
+  },
+  {
+   "path_id": -4448161191714673721,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "-4448161191714673721:m_text:224"
+  },
+  {
+   "path_id": -4443342952252521237,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-4443342952252521237:m_text:225"
+  },
+  {
+   "path_id": -4441245760099325580,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-4441245760099325580:m_text:226"
+  },
+  {
+   "path_id": -4434100476509137931,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-4434100476509137931:m_text:227"
+  },
+  {
+   "path_id": -4424539029312125894,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-4424539029312125894:m_text:228"
+  },
+  {
+   "path_id": -4397254385915028655,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-4397254385915028655:m_text:229"
+  },
+  {
+   "path_id": -4364532985479923711,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-4364532985479923711:m_text:230"
+  },
+  {
+   "path_id": -4312931635087635885,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-4312931635087635885:m_text:231"
+  },
+  {
+   "path_id": -4243877059016229701,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "10",
+   "key": "-4243877059016229701:m_text:232"
+  },
+  {
+   "path_id": -4151180959396988329,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-4151180959396988329:m_text:233"
+  },
+  {
+   "path_id": -4144371273883148961,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-4144371273883148961:m_text:234"
+  },
+  {
+   "path_id": -4104665422156557267,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-4104665422156557267:m_text:235"
+  },
+  {
+   "path_id": -4103797406527801172,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-4103797406527801172:m_text:236"
+  },
+  {
+   "path_id": -4100766778581459550,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-4100766778581459550:m_text:237"
+  },
+  {
+   "path_id": -4091530670916431821,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-4091530670916431821:m_text:238"
+  },
+  {
+   "path_id": -4072349000413996416,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-4072349000413996416:m_text:239"
+  },
+  {
+   "path_id": -4067242975822828643,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-4067242975822828643:m_text:240"
+  },
+  {
+   "path_id": -4043953992132426640,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-4043953992132426640:m_text:241"
+  },
+  {
+   "path_id": -4032332515151333176,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-4032332515151333176:m_text:242"
+  },
+  {
+   "path_id": -4013824607475031424,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "-4013824607475031424:m_text:243"
+  },
+  {
+   "path_id": -4004832437413348305,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-4004832437413348305:m_text:244"
+  },
+  {
+   "path_id": -3980444908709740072,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-3980444908709740072:m_text:245"
+  },
+  {
+   "path_id": -3893381893376869879,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "-3893381893376869879:m_text:246"
+  },
+  {
+   "path_id": -3869204294331400430,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-3869204294331400430:m_text:247"
+  },
+  {
+   "path_id": -3862638629108662702,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Draw History",
+   "key": "-3862638629108662702:m_text:248"
+  },
+  {
+   "path_id": -3843084870963795629,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-3843084870963795629:m_text:249"
+  },
+  {
+   "path_id": -3842479717065377066,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-3842479717065377066:m_text:250"
+  },
+  {
+   "path_id": -3795213465661475503,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-3795213465661475503:m_text:251"
+  },
+  {
+   "path_id": -3771542063967515836,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-3771542063967515836:m_text:252"
+  },
+  {
+   "path_id": -3739398646358034986,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-3739398646358034986:m_text:253"
+  },
+  {
+   "path_id": -3720120084509355119,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "-3720120084509355119:m_text:254"
+  },
+  {
+   "path_id": -3712766243690261967,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-3712766243690261967:m_text:255"
+  },
+  {
+   "path_id": -3693884400154190502,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-3693884400154190502:m_text:256"
+  },
+  {
+   "path_id": -3685920199289565015,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Type",
+   "key": "-3685920199289565015:m_text:257"
+  },
+  {
+   "path_id": -3676978310408633525,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-3676978310408633525:m_text:258"
+  },
+  {
+   "path_id": -3661096010819554434,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-3661096010819554434:m_text:259"
+  },
+  {
+   "path_id": -3653277062819522015,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Name",
+   "key": "-3653277062819522015:m_text:260"
+  },
+  {
+   "path_id": -3648823006705514570,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-3648823006705514570:m_text:261"
+  },
+  {
+   "path_id": -3643046556689824587,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "999999",
+   "key": "-3643046556689824587:m_text:262"
+  },
+  {
+   "path_id": -3606672352632434784,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "3",
+   "key": "-3606672352632434784:m_text:263"
+  },
+  {
+   "path_id": -3580713181309854957,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "12",
+   "key": "-3580713181309854957:m_text:264"
+  },
+  {
+   "path_id": -3565193681947352296,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-3565193681947352296:m_text:265"
+  },
+  {
+   "path_id": -3538540041352692718,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-3538540041352692718:m_text:266"
+  },
+  {
+   "path_id": -3533340786686859390,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-3533340786686859390:m_text:267"
+  },
+  {
+   "path_id": -3461496364047598177,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-3461496364047598177:m_text:268"
+  },
+  {
+   "path_id": -3447579870402855289,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "已邀请：3",
+   "key": "-3447579870402855289:m_text:269"
+  },
+  {
+   "path_id": -3416185098208315175,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-3416185098208315175:m_text:270"
+  },
+  {
+   "path_id": -3340714442244073103,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "100",
+   "key": "-3340714442244073103:m_text:271"
+  },
+  {
+   "path_id": -3335679456241737803,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "100",
+   "key": "-3335679456241737803:m_text:272"
+  },
+  {
+   "path_id": -3322533675619543150,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-3322533675619543150:m_text:273"
+  },
+  {
+   "path_id": -3305666318167914299,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-3305666318167914299:m_text:274"
+  },
+  {
+   "path_id": -3295264568903447977,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7",
+   "key": "-3295264568903447977:m_text:275"
+  },
+  {
+   "path_id": -3251673182264238202,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-3251673182264238202:m_text:276"
+  },
+  {
+   "path_id": -3247591097647857128,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "-3247591097647857128:m_text:277"
+  },
+  {
+   "path_id": -3239668248855112623,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "中奖号码将于4月11日开放空间直播号现场抽取",
+   "key": "-3239668248855112623:m_text:278"
+  },
+  {
+   "path_id": -3177655878323224458,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "刮一刮",
+   "key": "-3177655878323224458:m_text:279"
+  },
+  {
+   "path_id": -3161704342933831054,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-3161704342933831054:m_text:280"
+  },
+  {
+   "path_id": -3151689744479732370,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-3151689744479732370:m_text:281"
+  },
+  {
+   "path_id": -3137211062074201797,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Copy",
+   "key": "-3137211062074201797:m_text:282"
+  },
+  {
+   "path_id": -3134751747872753771,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Game Coins",
+   "key": "-3134751747872753771:m_text:283"
+  },
+  {
+   "path_id": -3114360460413763774,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "8",
+   "key": "-3114360460413763774:m_text:284"
+  },
+  {
+   "path_id": -3098006300360020744,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "-3098006300360020744:m_text:285"
+  },
+  {
+   "path_id": -3091616313835965510,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bind",
+   "key": "-3091616313835965510:m_text:286"
+  },
+  {
+   "path_id": -3066181645850453727,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-3066181645850453727:m_text:287"
+  },
+  {
+   "path_id": -3056094072870516632,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-3056094072870516632:m_text:288"
+  },
+  {
+   "path_id": -3021388120013888953,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5",
+   "key": "-3021388120013888953:m_text:289"
+  },
+  {
+   "path_id": -3019885388809302234,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-3019885388809302234:m_text:290"
+  },
+  {
+   "path_id": -3016477760583766642,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "获得奖励",
+   "key": "-3016477760583766642:m_text:291"
+  },
+  {
+   "path_id": -3004760112507650907,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-3004760112507650907:m_text:292"
+  },
+  {
+   "path_id": -2999961617746550510,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-2999961617746550510:m_text:293"
+  },
+  {
+   "path_id": -2985787655217971174,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "活动剩余时间：",
+   "key": "-2985787655217971174:m_text:294"
+  },
+  {
+   "path_id": -2919891297613554472,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-2919891297613554472:m_text:295"
+  },
+  {
+   "path_id": -2894445037793977192,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "-2894445037793977192:m_text:296"
+  },
+  {
+   "path_id": -2848205870088212481,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-2848205870088212481:m_text:297"
+  },
+  {
+   "path_id": -2840307051487453717,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2840307051487453717:m_text:298"
+  },
+  {
+   "path_id": -2792049400023967242,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-2792049400023967242:m_text:299"
+  },
+  {
+   "path_id": -2788391109903603293,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2788391109903603293:m_text:300"
+  },
+  {
+   "path_id": -2786962150207425443,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-2786962150207425443:m_text:301"
+  },
+  {
+   "path_id": -2774848170220390010,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2774848170220390010:m_text:302"
+  },
+  {
+   "path_id": -2761928423045945475,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2761928423045945475:m_text:303"
+  },
+  {
+   "path_id": -2757541052230864152,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day7",
+   "key": "-2757541052230864152:m_text:304"
+  },
+  {
+   "path_id": -2748601443362859326,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-2748601443362859326:m_text:305"
+  },
+  {
+   "path_id": -2747466923974394326,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-2747466923974394326:m_text:306"
+  },
+  {
+   "path_id": -2704181081536122626,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2704181081536122626:m_text:307"
+  },
+  {
+   "path_id": -2688623487181942368,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "阶Ⅳ",
+   "key": "-2688623487181942368:m_text:308"
+  },
+  {
+   "path_id": -2630848295946861757,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "-2630848295946861757:m_text:309"
+  },
+  {
+   "path_id": -2618410737107103123,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-2618410737107103123:m_text:310"
+  },
+  {
+   "path_id": -2614780693131319016,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day5",
+   "key": "-2614780693131319016:m_text:311"
+  },
+  {
+   "path_id": -2592132142061727149,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Accumulated so far: ",
+   "key": "-2592132142061727149:m_text:312"
+  },
+  {
+   "path_id": -2587464255993104920,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-2587464255993104920:m_text:313"
+  },
+  {
+   "path_id": -2543790259487166223,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-2543790259487166223:m_text:314"
+  },
+  {
+   "path_id": -2534726504403773827,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-2534726504403773827:m_text:315"
+  },
+  {
+   "path_id": -2477454052376982375,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-2477454052376982375:m_text:316"
+  },
+  {
+   "path_id": -2461129287528847779,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2461129287528847779:m_text:317"
+  },
+  {
+   "path_id": -2348045068231609113,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2348045068231609113:m_text:318"
+  },
+  {
+   "path_id": -2336846974429141474,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-2336846974429141474:m_text:319"
+  },
+  {
+   "path_id": -2308756886340712837,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-2308756886340712837:m_text:320"
+  },
+  {
+   "path_id": -2307296110370319045,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-2307296110370319045:m_text:321"
+  },
+  {
+   "path_id": -2281700317354709269,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-2281700317354709269:m_text:322"
+  },
+  {
+   "path_id": -2241875916035194901,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-2241875916035194901:m_text:323"
+  },
+  {
+   "path_id": -2232960080017940701,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-2232960080017940701:m_text:324"
+  },
+  {
+   "path_id": -2182906740916591423,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "GET ITEM",
+   "key": "-2182906740916591423:m_text:325"
+  },
+  {
+   "path_id": -2168503754477274203,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Draw History",
+   "key": "-2168503754477274203:m_text:326"
+  },
+  {
+   "path_id": -2161400467982411739,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-2161400467982411739:m_text:327"
+  },
+  {
+   "path_id": -2128831334003018583,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "11",
+   "key": "-2128831334003018583:m_text:328"
+  },
+  {
+   "path_id": -2118513653022181120,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-2118513653022181120:m_text:329"
+  },
+  {
+   "path_id": -2104549812718292223,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-2104549812718292223:m_text:330"
+  },
+  {
+   "path_id": -2088219790541994801,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-2088219790541994801:m_text:331"
+  },
+  {
+   "path_id": -2040486251694132027,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-2040486251694132027:m_text:332"
+  },
+  {
+   "path_id": -2030045343108805920,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Time: ",
+   "key": "-2030045343108805920:m_text:333"
+  },
+  {
+   "path_id": -1993410597676016818,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-1993410597676016818:m_text:334"
+  },
+  {
+   "path_id": -1971766924348963884,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1971766924348963884:m_text:335"
+  },
+  {
+   "path_id": -1958030340921694293,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1958030340921694293:m_text:336"
+  },
+  {
+   "path_id": -1945320319572981098,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-1945320319572981098:m_text:337"
+  },
+  {
+   "path_id": -1940854685515811333,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？？？次",
+   "key": "-1940854685515811333:m_text:338"
+  },
+  {
+   "path_id": -1912441839623561215,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-1912441839623561215:m_text:339"
+  },
+  {
+   "path_id": -1891725317188783909,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-1891725317188783909:m_text:340"
+  },
+  {
+   "path_id": -1891111868677794742,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-1891111868677794742:m_text:341"
+  },
+  {
+   "path_id": -1871950979826674195,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1871950979826674195:m_text:342"
+  },
+  {
+   "path_id": -1870010555029895195,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1870010555029895195:m_text:343"
+  },
+  {
+   "path_id": -1864110203946767461,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1864110203946767461:m_text:344"
+  },
+  {
+   "path_id": -1857738308651859416,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-1857738308651859416:m_text:345"
+  },
+  {
+   "path_id": -1839998427547843104,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1839998427547843104:m_text:346"
+  },
+  {
+   "path_id": -1836964708667065818,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-1836964708667065818:m_text:347"
+  },
+  {
+   "path_id": -1754681000913727318,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1754681000913727318:m_text:348"
+  },
+  {
+   "path_id": -1739865138315282581,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Game Coins",
+   "key": "-1739865138315282581:m_text:349"
+  },
+  {
+   "path_id": -1704226643514081032,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day4",
+   "key": "-1704226643514081032:m_text:350"
+  },
+  {
+   "path_id": -1699436760888078919,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2025.08.15-2025-09.14",
+   "key": "-1699436760888078919:m_text:351"
+  },
+  {
+   "path_id": -1686416893211563166,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day10",
+   "key": "-1686416893211563166:m_text:352"
+  },
+  {
+   "path_id": -1655839179428222490,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1655839179428222490:m_text:353"
+  },
+  {
+   "path_id": -1605094768139696381,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-1605094768139696381:m_text:354"
+  },
+  {
+   "path_id": -1600447306928019499,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-1600447306928019499:m_text:355"
+  },
+  {
+   "path_id": -1583537277262450864,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "记录",
+   "key": "-1583537277262450864:m_text:356"
+  },
+  {
+   "path_id": -1552427773818478493,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-1552427773818478493:m_text:357"
+  },
+  {
+   "path_id": -1551712229604622581,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-1551712229604622581:m_text:358"
+  },
+  {
+   "path_id": -1484172161545530103,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-1484172161545530103:m_text:359"
+  },
+  {
+   "path_id": -1465957614038077970,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "800万次",
+   "key": "-1465957614038077970:m_text:360"
+  },
+  {
+   "path_id": -1454562552239770879,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-1454562552239770879:m_text:361"
+  },
+  {
+   "path_id": -1443159880984072117,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-1443159880984072117:m_text:362"
+  },
+  {
+   "path_id": -1423995558850609975,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-1423995558850609975:m_text:363"
+  },
+  {
+   "path_id": -1329651732592339422,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Name",
+   "key": "-1329651732592339422:m_text:364"
+  },
+  {
+   "path_id": -1314242171084383200,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-1314242171084383200:m_text:365"
+  },
+  {
+   "path_id": -1301388924722520339,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1301388924722520339:m_text:366"
+  },
+  {
+   "path_id": -1295535386090848201,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-1295535386090848201:m_text:367"
+  },
+  {
+   "path_id": -1269865531378274495,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "-1269865531378274495:m_text:368"
+  },
+  {
+   "path_id": -1254234813199257421,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "-1254234813199257421:m_text:369"
+  },
+  {
+   "path_id": -1248891447355759288,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1",
+   "key": "-1248891447355759288:m_text:370"
+  },
+  {
+   "path_id": -1225107793346505080,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Wish Stone",
+   "key": "-1225107793346505080:m_text:371"
+  },
+  {
+   "path_id": -1215626402394329708,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "-1215626402394329708:m_text:372"
+  },
+  {
+   "path_id": -1187631453273743681,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "-1187631453273743681:m_text:373"
+  },
+  {
+   "path_id": -1166634436125408605,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1166634436125408605:m_text:374"
+  },
+  {
+   "path_id": -1137724902093000861,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-1137724902093000861:m_text:375"
+  },
+  {
+   "path_id": -1134148977414554712,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1134148977414554712:m_text:376"
+  },
+  {
+   "path_id": -1133100315481832940,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-1133100315481832940:m_text:377"
+  },
+  {
+   "path_id": -1110710460232843120,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "-1110710460232843120:m_text:378"
+  },
+  {
+   "path_id": -1084105831771566670,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-1084105831771566670:m_text:379"
+  },
+  {
+   "path_id": -1076269991325002853,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1076269991325002853:m_text:380"
+  },
+  {
+   "path_id": -1069114186837483724,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1069114186837483724:m_text:381"
+  },
+  {
+   "path_id": -1065386020312536134,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Gacha",
+   "key": "-1065386020312536134:m_text:382"
+  },
+  {
+   "path_id": -1050546964325217810,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1050546964325217810:m_text:383"
+  },
+  {
+   "path_id": -1035783633380727964,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1035783633380727964:m_text:384"
+  },
+  {
+   "path_id": -1033062518487681608,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1033062518487681608:m_text:385"
+  },
+  {
+   "path_id": -1009463999083867505,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-1009463999083867505:m_text:386"
+  },
+  {
+   "path_id": -1006352107905018108,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "4",
+   "key": "-1006352107905018108:m_text:387"
+  },
+  {
+   "path_id": -949157228982909797,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-949157228982909797:m_text:388"
+  },
+  {
+   "path_id": -943929785653361142,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "去揍他",
+   "key": "-943929785653361142:m_text:389"
+  },
+  {
+   "path_id": -922322886848669049,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-922322886848669049:m_text:390"
+  },
+  {
+   "path_id": -719970456582678263,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "-719970456582678263:m_text:391"
+  },
+  {
+   "path_id": -716665288993193988,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-716665288993193988:m_text:392"
+  },
+  {
+   "path_id": -645611566484061068,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-645611566484061068:m_text:393"
+  },
+  {
+   "path_id": -631751856039075879,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-631751856039075879:m_text:394"
+  },
+  {
+   "path_id": -626747364242114923,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bind",
+   "key": "-626747364242114923:m_text:395"
+  },
+  {
+   "path_id": -623814011418160457,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "-623814011418160457:m_text:396"
+  },
+  {
+   "path_id": -620273679604022086,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-620273679604022086:m_text:397"
+  },
+  {
+   "path_id": -574918985275937564,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "​",
+   "key": "-574918985275937564:m_text:398"
+  },
+  {
+   "path_id": -572586144318877560,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "-572586144318877560:m_text:399"
+  },
+  {
+   "path_id": -561647541228218469,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-561647541228218469:m_text:400"
+  },
+  {
+   "path_id": -523169504775107952,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "-523169504775107952:m_text:401"
+  },
+  {
+   "path_id": -520950462848302989,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "-520950462848302989:m_text:402"
+  },
+  {
+   "path_id": -485130780203348807,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-485130780203348807:m_text:403"
+  },
+  {
+   "path_id": -466305625329989192,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Accumulated so far: ",
+   "key": "-466305625329989192:m_text:404"
+  },
+  {
+   "path_id": -444462966847701367,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "-444462966847701367:m_text:405"
+  },
+  {
+   "path_id": -427563716083039952,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-427563716083039952:m_text:406"
+  },
+  {
+   "path_id": -392051587027403540,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "14",
+   "key": "-392051587027403540:m_text:407"
+  },
+  {
+   "path_id": -383178779731227104,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "-383178779731227104:m_text:408"
+  },
+  {
+   "path_id": -351952034313828890,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-351952034313828890:m_text:409"
+  },
+  {
+   "path_id": -339379071614062901,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-339379071614062901:m_text:410"
+  },
+  {
+   "path_id": -329325772779805187,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-329325772779805187:m_text:411"
+  },
+  {
+   "path_id": -298720512689327387,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "-298720512689327387:m_text:412"
+  },
+  {
+   "path_id": -220038630808467466,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "-220038630808467466:m_text:413"
+  },
+  {
+   "path_id": -208685135514521194,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1",
+   "key": "-208685135514521194:m_text:414"
+  },
+  {
+   "path_id": -196086241819847651,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "-196086241819847651:m_text:415"
+  },
+  {
+   "path_id": -177089443793705713,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "-177089443793705713:m_text:416"
+  },
+  {
+   "path_id": -124352010711559522,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Gacha",
+   "key": "-124352010711559522:m_text:417"
+  },
+  {
+   "path_id": -84279319133471211,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "-84279319133471211:m_text:418"
+  },
+  {
+   "path_id": -44558786680931629,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1990",
+   "key": "-44558786680931629:m_text:419"
+  },
+  {
+   "path_id": -39586287273828308,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "全服累计攻击800万次",
+   "key": "-39586287273828308:m_text:420"
+  },
+  {
+   "path_id": -30141820623303971,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "500万次",
+   "key": "-30141820623303971:m_text:421"
+  },
+  {
+   "path_id": -23499929766945432,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "-23499929766945432:m_text:422"
+  },
+  {
+   "path_id": 79463178660337,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bind",
+   "key": "79463178660337:m_text:423"
+  },
+  {
+   "path_id": 31647312098731071,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "12",
+   "key": "31647312098731071:m_text:424"
+  },
+  {
+   "path_id": 32033990096522245,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day5",
+   "key": "32033990096522245:m_text:425"
+  },
+  {
+   "path_id": 35589632867855909,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "【限时活动招募】\r",
+   "key": "35589632867855909:m_text:426"
+  },
+  {
+   "path_id": 50158444462738553,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "50158444462738553:m_text:427"
+  },
+  {
+   "path_id": 68427856712733846,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "68427856712733846:m_text:428"
+  },
+  {
+   "path_id": 82388997252913011,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "82388997252913011:m_text:429"
+  },
+  {
+   "path_id": 97690305500599989,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "97690305500599989:m_text:430"
+  },
+  {
+   "path_id": 132431474679367816,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "132431474679367816:m_text:431"
+  },
+  {
+   "path_id": 167719773585854337,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "10",
+   "key": "167719773585854337:m_text:432"
+  },
+  {
+   "path_id": 178121125216053177,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "99",
+   "key": "178121125216053177:m_text:433"
+  },
+  {
+   "path_id": 212708883487234244,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "212708883487234244:m_text:434"
+  },
+  {
+   "path_id": 217580807929385151,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "217580807929385151:m_text:435"
+  },
+  {
+   "path_id": 220818832868715647,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "220818832868715647:m_text:436"
+  },
+  {
+   "path_id": 239806586327427322,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "239806586327427322:m_text:437"
+  },
+  {
+   "path_id": 256476020564353512,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "绑定邀请码",
+   "key": "256476020564353512:m_text:438"
+  },
+  {
+   "path_id": 294863941169623011,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "294863941169623011:m_text:439"
+  },
+  {
+   "path_id": 362508359509893604,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "主题款全部抽到时所有奖励都将赠送(2/3)",
+   "key": "362508359509893604:m_text:440"
+  },
+  {
+   "path_id": 375201257400605163,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "375201257400605163:m_text:441"
+  },
+  {
+   "path_id": 389672454879101880,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "389672454879101880:m_text:442"
+  },
+  {
+   "path_id": 394719375774171455,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "394719375774171455:m_text:443"
+  },
+  {
+   "path_id": 448948836486882753,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "448948836486882753:m_text:444"
+  },
+  {
+   "path_id": 495849690816602945,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "495849690816602945:m_text:445"
+  },
+  {
+   "path_id": 508978987847881339,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "508978987847881339:m_text:446"
+  },
+  {
+   "path_id": 623896489884377326,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "623896489884377326:m_text:447"
+  },
+  {
+   "path_id": 636249714278756470,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "636249714278756470:m_text:448"
+  },
+  {
+   "path_id": 653859590739228250,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1",
+   "key": "653859590739228250:m_text:449"
+  },
+  {
+   "path_id": 657828366266641063,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "657828366266641063:m_text:450"
+  },
+  {
+   "path_id": 671582030809068191,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "671582030809068191:m_text:451"
+  },
+  {
+   "path_id": 676817918042766696,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "sadfsdffss",
+   "key": "676817918042766696:m_text:452"
+  },
+  {
+   "path_id": 690728526780347576,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "9",
+   "key": "690728526780347576:m_text:453"
+  },
+  {
+   "path_id": 695836587992181048,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Type",
+   "key": "695836587992181048:m_text:454"
+  },
+  {
+   "path_id": 760781792927408277,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "760781792927408277:m_text:455"
+  },
+  {
+   "path_id": 780392972002043501,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "可在本页查询最近招募历史记录。查询可能会有延迟，若无数据请稍后再来。以下时间基于显示时间。",
+   "key": "780392972002043501:m_text:456"
+  },
+  {
+   "path_id": 800655392135317403,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "800655392135317403:m_text:457"
+  },
+  {
+   "path_id": 803057078987549926,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "803057078987549926:m_text:458"
+  },
+  {
+   "path_id": 858824931105704063,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "858824931105704063:m_text:459"
+  },
+  {
+   "path_id": 889083894036366084,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "13",
+   "key": "889083894036366084:m_text:460"
+  },
+  {
+   "path_id": 926579768022296137,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "926579768022296137:m_text:461"
+  },
+  {
+   "path_id": 1010393030359989965,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "1010393030359989965:m_text:462"
+  },
+  {
+   "path_id": 1036621285799550944,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "1036621285799550944:m_text:463"
+  },
+  {
+   "path_id": 1055994999447442833,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "1055994999447442833:m_text:464"
+  },
+  {
+   "path_id": 1073178177367126571,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "1073178177367126571:m_text:465"
+  },
+  {
+   "path_id": 1079586516584077885,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1079586516584077885:m_text:466"
+  },
+  {
+   "path_id": 1087001752959903326,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "1087001752959903326:m_text:467"
+  },
+  {
+   "path_id": 1123641776427148430,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "1123641776427148430:m_text:468"
+  },
+  {
+   "path_id": 1199264221483409722,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1199264221483409722:m_text:469"
+  },
+  {
+   "path_id": 1210390030191949237,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1210390030191949237:m_text:470"
+  },
+  {
+   "path_id": 1240516653299729464,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "阶段Ⅲ",
+   "key": "1240516653299729464:m_text:471"
+  },
+  {
+   "path_id": 1261371078696942215,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "1261371078696942215:m_text:472"
+  },
+  {
+   "path_id": 1290008228153389947,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "第1天",
+   "key": "1290008228153389947:m_text:473"
+  },
+  {
+   "path_id": 1316285448116998847,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "1316285448116998847:m_text:474"
+  },
+  {
+   "path_id": 1328662266614720717,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "1328662266614720717:m_text:475"
+  },
+  {
+   "path_id": 1329710587761759537,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "1329710587761759537:m_text:476"
+  },
+  {
+   "path_id": 1348795139798897766,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day 3",
+   "key": "1348795139798897766:m_text:477"
+  },
+  {
+   "path_id": 1352565013085576746,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "1352565013085576746:m_text:478"
+  },
+  {
+   "path_id": 1363529071759995500,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "1363529071759995500:m_text:479"
+  },
+  {
+   "path_id": 1373043956915032665,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？",
+   "key": "1373043956915032665:m_text:480"
+  },
+  {
+   "path_id": 1382988969371516419,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "1382988969371516419:m_text:481"
+  },
+  {
+   "path_id": 1383172465493157633,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day2",
+   "key": "1383172465493157633:m_text:482"
+  },
+  {
+   "path_id": 1391250804462783618,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day6",
+   "key": "1391250804462783618:m_text:483"
+  },
+  {
+   "path_id": 1396873888420830001,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1396873888420830001:m_text:484"
+  },
+  {
+   "path_id": 1429779461389807285,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "已邀请：",
+   "key": "1429779461389807285:m_text:485"
+  },
+  {
+   "path_id": 1459831718210520527,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1459831718210520527:m_text:486"
+  },
+  {
+   "path_id": 1464727567711563003,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "1464727567711563003:m_text:487"
+  },
+  {
+   "path_id": 1482708717693432727,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "1482708717693432727:m_text:488"
+  },
+  {
+   "path_id": 1527491505826150283,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "活动时间：2026.3.26-2026.4.10",
+   "key": "1527491505826150283:m_text:489"
+  },
+  {
+   "path_id": 1566603762964035549,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "1566603762964035549:m_text:490"
+  },
+  {
+   "path_id": 1628148453917541485,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "1628148453917541485:m_text:491"
+  },
+  {
+   "path_id": 1630234197796214882,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "1630234197796214882:m_text:492"
+  },
+  {
+   "path_id": 1646237092859912254,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "1646237092859912254:m_text:493"
+  },
+  {
+   "path_id": 1655570403001468539,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "1655570403001468539:m_text:494"
+  },
+  {
+   "path_id": 1664582249216573606,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "1664582249216573606:m_text:495"
+  },
+  {
+   "path_id": 1688601205338481925,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "1688601205338481925:m_text:496"
+  },
+  {
+   "path_id": 1744588483140360716,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "9",
+   "key": "1744588483140360716:m_text:497"
+  },
+  {
+   "path_id": 1747463320670083890,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "请输入邀请码",
+   "key": "1747463320670083890:m_text:498"
+  },
+  {
+   "path_id": 1777876611782951294,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1777876611782951294:m_text:499"
+  },
+  {
+   "path_id": 1778330199646846542,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "99",
+   "key": "1778330199646846542:m_text:500"
+  },
+  {
+   "path_id": 1797659903457425509,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "100万次",
+   "key": "1797659903457425509:m_text:501"
+  },
+  {
+   "path_id": 1839836655843149654,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "1839836655843149654:m_text:502"
+  },
+  {
+   "path_id": 1869347305071985174,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "1869347305071985174:m_text:503"
+  },
+  {
+   "path_id": 1870097882582984793,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1870097882582984793:m_text:504"
+  },
+  {
+   "path_id": 1877754380508970610,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "X6",
+   "key": "1877754380508970610:m_text:505"
+  },
+  {
+   "path_id": 1891164779919776317,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "我的邀请码",
+   "key": "1891164779919776317:m_text:506"
+  },
+  {
+   "path_id": 1913003376351805470,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00000000",
+   "key": "1913003376351805470:m_text:507"
+  },
+  {
+   "path_id": 1913718771227678503,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1",
+   "key": "1913718771227678503:m_text:508"
+  },
+  {
+   "path_id": 1916161262408591547,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "1916161262408591547:m_text:509"
+  },
+  {
+   "path_id": 1936226311336935241,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "1936226311336935241:m_text:510"
+  },
+  {
+   "path_id": 1947544606393147695,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "副本",
+   "key": "1947544606393147695:m_text:511"
+  },
+  {
+   "path_id": 1954921519286525214,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "1954921519286525214:m_text:512"
+  },
+  {
+   "path_id": 1955896481038692517,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "1955896481038692517:m_text:513"
+  },
+  {
+   "path_id": 1999332378313144632,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Not Achieved",
+   "key": "1999332378313144632:m_text:514"
+  },
+  {
+   "path_id": 2049129046104713040,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "2049129046104713040:m_text:515"
+  },
+  {
+   "path_id": 2071534860953453002,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "14",
+   "key": "2071534860953453002:m_text:516"
+  },
+  {
+   "path_id": 2095859104579294893,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day7",
+   "key": "2095859104579294893:m_text:517"
+  },
+  {
+   "path_id": 2098434555937453608,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "4",
+   "key": "2098434555937453608:m_text:518"
+  },
+  {
+   "path_id": 2118218526045513072,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "2118218526045513072:m_text:519"
+  },
+  {
+   "path_id": 2175676521331343096,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "2175676521331343096:m_text:520"
+  },
+  {
+   "path_id": 2198277877516783940,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "2198277877516783940:m_text:521"
+  },
+  {
+   "path_id": 2203473470036365497,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "2203473470036365497:m_text:522"
+  },
+  {
+   "path_id": 2207705894134551580,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "阶段1",
+   "key": "2207705894134551580:m_text:523"
+  },
+  {
+   "path_id": 2211916976429572654,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "(0/1)",
+   "key": "2211916976429572654:m_text:524"
+  },
+  {
+   "path_id": 2237595090224478406,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day9",
+   "key": "2237595090224478406:m_text:525"
+  },
+  {
+   "path_id": 2242184715514297499,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "2242184715514297499:m_text:526"
+  },
+  {
+   "path_id": 2274905354805290607,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "2274905354805290607:m_text:527"
+  },
+  {
+   "path_id": 2280297024074806275,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "999999",
+   "key": "2280297024074806275:m_text:528"
+  },
+  {
+   "path_id": 2288926436816414175,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1",
+   "key": "2288926436816414175:m_text:529"
+  },
+  {
+   "path_id": 2409601485406566239,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "2409601485406566239:m_text:530"
+  },
+  {
+   "path_id": 2413663237437816660,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "2413663237437816660:m_text:531"
+  },
+  {
+   "path_id": 2422447839101103644,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "2422447839101103644:m_text:532"
+  },
+  {
+   "path_id": 2426364887495873139,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "2426364887495873139:m_text:533"
+  },
+  {
+   "path_id": 2430312325177077764,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "2430312325177077764:m_text:534"
+  },
+  {
+   "path_id": 2446532989536117589,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "2446532989536117589:m_text:535"
+  },
+  {
+   "path_id": 2465922428630407960,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "2465922428630407960:m_text:536"
+  },
+  {
+   "path_id": 2482659581254230489,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "2482659581254230489:m_text:537"
+  },
+  {
+   "path_id": 2488692266383156578,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "2488692266383156578:m_text:538"
+  },
+  {
+   "path_id": 2527377431613623902,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day2",
+   "key": "2527377431613623902:m_text:539"
+  },
+  {
+   "path_id": 2528326650217655385,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "2528326650217655385:m_text:540"
+  },
+  {
+   "path_id": 2617739550953877181,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "2617739550953877181:m_text:541"
+  },
+  {
+   "path_id": 2635606289731062254,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "2635606289731062254:m_text:542"
+  },
+  {
+   "path_id": 2659534940146254845,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "2659534940146254845:m_text:543"
+  },
+  {
+   "path_id": 2666580295472523290,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "2666580295472523290:m_text:544"
+  },
+  {
+   "path_id": 2674226225409753817,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "2674226225409753817:m_text:545"
+  },
+  {
+   "path_id": 2787791019476997508,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "2787791019476997508:m_text:546"
+  },
+  {
+   "path_id": 2797575207854635221,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "2797575207854635221:m_text:547"
+  },
+  {
+   "path_id": 2845872957810212907,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "2845872957810212907:m_text:548"
+  },
+  {
+   "path_id": 2862650430982568471,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "3",
+   "key": "2862650430982568471:m_text:549"
+  },
+  {
+   "path_id": 2884007985921152925,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "2884007985921152925:m_text:550"
+  },
+  {
+   "path_id": 2888949253463262002,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "2888949253463262002:m_text:551"
+  },
+  {
+   "path_id": 2894683284080978107,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "2894683284080978107:m_text:552"
+  },
+  {
+   "path_id": 2914705647087141603,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "2914705647087141603:m_text:553"
+  },
+  {
+   "path_id": 2920046405996716321,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "2920046405996716321:m_text:554"
+  },
+  {
+   "path_id": 2930938881687321017,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "2930938881687321017:m_text:555"
+  },
+  {
+   "path_id": 2937217306103650003,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "2937217306103650003:m_text:556"
+  },
+  {
+   "path_id": 2953998854764842991,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day6",
+   "key": "2953998854764842991:m_text:557"
+  },
+  {
+   "path_id": 2972450859359314510,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "2972450859359314510:m_text:558"
+  },
+  {
+   "path_id": 2976820449251281035,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "2976820449251281035:m_text:559"
+  },
+  {
+   "path_id": 2978696158439031528,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00000000",
+   "key": "2978696158439031528:m_text:560"
+  },
+  {
+   "path_id": 2995568271299901047,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "2995568271299901047:m_text:561"
+  },
+  {
+   "path_id": 3009273536124136751,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "我的兑奖码",
+   "key": "3009273536124136751:m_text:562"
+  },
+  {
+   "path_id": 3011427479400305771,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "3011427479400305771:m_text:563"
+  },
+  {
+   "path_id": 3076227272391487580,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Time: ",
+   "key": "3076227272391487580:m_text:564"
+  },
+  {
+   "path_id": 3082998366975024543,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "3082998366975024543:m_text:565"
+  },
+  {
+   "path_id": 3111819568672220534,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day5",
+   "key": "3111819568672220534:m_text:566"
+  },
+  {
+   "path_id": 3150965111077618212,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "3150965111077618212:m_text:567"
+  },
+  {
+   "path_id": 3189975995796696657,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "3189975995796696657:m_text:568"
+  },
+  {
+   "path_id": 3231666085571210990,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "3231666085571210990:m_text:569"
+  },
+  {
+   "path_id": 3259616673204946964,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "3259616673204946964:m_text:570"
+  },
+  {
+   "path_id": 3304392404552386808,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "3304392404552386808:m_text:571"
+  },
+  {
+   "path_id": 3308110352800849206,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "3308110352800849206:m_text:572"
+  },
+  {
+   "path_id": 3351611732885013239,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "3351611732885013239:m_text:573"
+  },
+  {
+   "path_id": 3353304728082416097,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "GET ITEM",
+   "key": "3353304728082416097:m_text:574"
+  },
+  {
+   "path_id": 3375894969429983563,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2025.08.15-2025-09.14",
+   "key": "3375894969429983563:m_text:575"
+  },
+  {
+   "path_id": 3379149067205814073,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "3379149067205814073:m_text:576"
+  },
+  {
+   "path_id": 3379541450144616681,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "3379541450144616681:m_text:577"
+  },
+  {
+   "path_id": 3418140192649178286,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "活动一览",
+   "key": "3418140192649178286:m_text:578"
+  },
+  {
+   "path_id": 3432589570430481107,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "3432589570430481107:m_text:579"
+  },
+  {
+   "path_id": 3464081515557100423,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "3464081515557100423:m_text:580"
+  },
+  {
+   "path_id": 3492173216639281256,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "3492173216639281256:m_text:581"
+  },
+  {
+   "path_id": 3527926473080135018,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "3527926473080135018:m_text:582"
+  },
+  {
+   "path_id": 3557129771308289637,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bound",
+   "key": "3557129771308289637:m_text:583"
+  },
+  {
+   "path_id": 3558291915887995325,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "3558291915887995325:m_text:584"
+  },
+  {
+   "path_id": 3562100704691713839,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bound",
+   "key": "3562100704691713839:m_text:585"
+  },
+  {
+   "path_id": 3611951526795788879,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？",
+   "key": "3611951526795788879:m_text:586"
+  },
+  {
+   "path_id": 3699982225558015095,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "3699982225558015095:m_text:587"
+  },
+  {
+   "path_id": 3701408158395413394,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "3701408158395413394:m_text:588"
+  },
+  {
+   "path_id": 3743142700967408294,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "3743142700967408294:m_text:589"
+  },
+  {
+   "path_id": 3795922544103684980,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bind",
+   "key": "3795922544103684980:m_text:590"
+  },
+  {
+   "path_id": 3800576040230141493,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "累计充值：",
+   "key": "3800576040230141493:m_text:591"
+  },
+  {
+   "path_id": 3811762549024882471,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "3811762549024882471:m_text:592"
+  },
+  {
+   "path_id": 3960088301844975514,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "3960088301844975514:m_text:593"
+  },
+  {
+   "path_id": 3960606509688265278,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "3960606509688265278:m_text:594"
+  },
+  {
+   "path_id": 3987028271782680823,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Prize Rates",
+   "key": "3987028271782680823:m_text:595"
+  },
+  {
+   "path_id": 4016440947912556073,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "4016440947912556073:m_text:596"
+  },
+  {
+   "path_id": 4050832611098250403,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "4050832611098250403:m_text:597"
+  },
+  {
+   "path_id": 4071339008744358314,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？",
+   "key": "4071339008744358314:m_text:598"
+  },
+  {
+   "path_id": 4150736390064649603,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "4150736390064649603:m_text:599"
+  },
+  {
+   "path_id": 4160098103664372120,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "4160098103664372120:m_text:600"
+  },
+  {
+   "path_id": 4178436530240684814,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "4178436530240684814:m_text:601"
+  },
+  {
+   "path_id": 4197072863615825387,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "4197072863615825387:m_text:602"
+  },
+  {
+   "path_id": 4238788785595006582,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "10",
+   "key": "4238788785595006582:m_text:603"
+  },
+  {
+   "path_id": 4283567191708982512,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "4283567191708982512:m_text:604"
+  },
+  {
+   "path_id": 4319051558599032073,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "4319051558599032073:m_text:605"
+  },
+  {
+   "path_id": 4321756762520014799,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "4321756762520014799:m_text:606"
+  },
+  {
+   "path_id": 4382697124618940564,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "4382697124618940564:m_text:607"
+  },
+  {
+   "path_id": 4400336169127941300,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Copy",
+   "key": "4400336169127941300:m_text:608"
+  },
+  {
+   "path_id": 4439856812026911263,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "4439856812026911263:m_text:609"
+  },
+  {
+   "path_id": 4461127152125837690,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "4461127152125837690:m_text:610"
+  },
+  {
+   "path_id": 4485964259296997918,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "4485964259296997918:m_text:611"
+  },
+  {
+   "path_id": 4495492153544870490,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "4495492153544870490:m_text:612"
+  },
+  {
+   "path_id": 4537263535445239074,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "4537263535445239074:m_text:613"
+  },
+  {
+   "path_id": 4572565679576470399,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "4572565679576470399:m_text:614"
+  },
+  {
+   "path_id": 4573094399623513634,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "4573094399623513634:m_text:615"
+  },
+  {
+   "path_id": 4575569656067348772,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day4",
+   "key": "4575569656067348772:m_text:616"
+  },
+  {
+   "path_id": 4585281713097315923,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "4585281713097315923:m_text:617"
+  },
+  {
+   "path_id": 4587517047580368311,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "4587517047580368311:m_text:618"
+  },
+  {
+   "path_id": 4602653321865795089,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "4602653321865795089:m_text:619"
+  },
+  {
+   "path_id": 4642491194408683807,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "4642491194408683807:m_text:620"
+  },
+  {
+   "path_id": 4659399818458034054,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "4659399818458034054:m_text:621"
+  },
+  {
+   "path_id": 4676272179459974216,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "输入邀请码",
+   "key": "4676272179459974216:m_text:622"
+  },
+  {
+   "path_id": 4712854918751775247,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "4712854918751775247:m_text:623"
+  },
+  {
+   "path_id": 4861778656477819437,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "10",
+   "key": "4861778656477819437:m_text:624"
+  },
+  {
+   "path_id": 4866493092707654226,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "4866493092707654226:m_text:625"
+  },
+  {
+   "path_id": 4872061674927054714,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "4872061674927054714:m_text:626"
+  },
+  {
+   "path_id": 4913292372142689760,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "4913292372142689760:m_text:627"
+  },
+  {
+   "path_id": 4915881580054075066,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day4",
+   "key": "4915881580054075066:m_text:628"
+  },
+  {
+   "path_id": 4936396869416650180,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Time: ",
+   "key": "4936396869416650180:m_text:629"
+  },
+  {
+   "path_id": 4949103666570649527,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "4949103666570649527:m_text:630"
+  },
+  {
+   "path_id": 5082085687831343219,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "5082085687831343219:m_text:631"
+  },
+  {
+   "path_id": 5088342108163122104,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "第2天",
+   "key": "5088342108163122104:m_text:632"
+  },
+  {
+   "path_id": 5089450271816964004,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "5089450271816964004:m_text:633"
+  },
+  {
+   "path_id": 5123783931804772926,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "5123783931804772926:m_text:634"
+  },
+  {
+   "path_id": 5158636213417881150,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "5158636213417881150:m_text:635"
+  },
+  {
+   "path_id": 5169778316216938903,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "14日签到",
+   "key": "5169778316216938903:m_text:636"
+  },
+  {
+   "path_id": 5208104840144027206,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "5208104840144027206:m_text:637"
+  },
+  {
+   "path_id": 5223048598714592163,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1/10",
+   "key": "5223048598714592163:m_text:638"
+  },
+  {
+   "path_id": 5228373584695901837,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day3",
+   "key": "5228373584695901837:m_text:639"
+  },
+  {
+   "path_id": 5258358256612012228,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "5258358256612012228:m_text:640"
+  },
+  {
+   "path_id": 5277308291389399145,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "5277308291389399145:m_text:641"
+  },
+  {
+   "path_id": 5293998021770391363,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "5293998021770391363:m_text:642"
+  },
+  {
+   "path_id": 5304758242927795292,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "5304758242927795292:m_text:643"
+  },
+  {
+   "path_id": 5316933413730155320,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "5316933413730155320:m_text:644"
+  },
+  {
+   "path_id": 5323061741687747127,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "5323061741687747127:m_text:645"
+  },
+  {
+   "path_id": 5328250997015383139,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "5328250997015383139:m_text:646"
+  },
+  {
+   "path_id": 5407896358044859522,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "5407896358044859522:m_text:647"
+  },
+  {
+   "path_id": 5423212481586184516,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "5423212481586184516:m_text:648"
+  },
+  {
+   "path_id": 5432598792495653019,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "5432598792495653019:m_text:649"
+  },
+  {
+   "path_id": 5502840288661256736,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1",
+   "key": "5502840288661256736:m_text:650"
+  },
+  {
+   "path_id": 5509950890672092950,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day2",
+   "key": "5509950890672092950:m_text:651"
+  },
+  {
+   "path_id": 5522718635588763890,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7",
+   "key": "5522718635588763890:m_text:652"
+  },
+  {
+   "path_id": 5577961287140254397,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "5577961287140254397:m_text:653"
+  },
+  {
+   "path_id": 5587024010565521324,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "5587024010565521324:m_text:654"
+  },
+  {
+   "path_id": 5664724023627924037,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day6",
+   "key": "5664724023627924037:m_text:655"
+  },
+  {
+   "path_id": 5687583839731650491,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "5687583839731650491:m_text:656"
+  },
+  {
+   "path_id": 5689647035976676583,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "5689647035976676583:m_text:657"
+  },
+  {
+   "path_id": 5708609154732528173,
+   "field": "m_text",
+   "localization_id": "",
+   "text": " <b>活动概述：</b> \r\n 火锅季节来啦！本次活动的主题是<b><color=#FF6347>火锅</color></b>！大家需要收集食材制作<b>火锅食材包</b>，倒入罗塔花园的大火锅中，获取<b><color=#FF6347>迷你小火锅</color></b>，在活动商店兑换各种超值奖励。 \r\n\r\n <b>活动内容：</b> \r\n\n <b>1. 材料收集：</b> \r\n 你需要收集以下三种火锅食材： \r\n   <b><color=#FF6347>火锅底料</color></b> \r\n   <b><color=#FF6347>蔬菜拼盘</color></b> \r\n   <b><color=#FF6347>鲜切肉片</color></b> \r\n \r 材料的获取途径有三种： \r   \n   <b>场景副本与遭遇战宝箱</b> \r\n   <b>完成日常任务</b> \r\n   <b>参与活动副本</b> \r\n\n 每种途径都会掉落一定的材料，不过每种途径的掉落比例会有所不同，大家可以根据自己的需求来选择获取方式。 \r\n\r\n <b>2. 迷你小火锅获取：</b> \r\n将收集到的三种材料合成为<b>火锅食材包</b>，然后来到<b><color=#FF6347>罗塔花园</color></b>的火锅舞台中央，将材料倒入两侧的大汤锅中，就能获得<b><color=#FF6347>迷你小火锅</color></b>！它将作为你兑换活动奖励的道具！ \r\n\r\n <b>3. 活动副本「蒸香笼屉」：</b> \r\n 在活动期间的每日任务中，你每天都可以领取3张<b>活动副本挑战券</b>。副本机制如下： \r\n \r     挑战副本中的强力BOSS<b><color=#FF6347>【巨型红袍狮头】</color></b>！ \r\n     击败它后，开启宝箱获取丰厚奖励！ \r\n     BOSS拥有强大的减伤效果，并且会进行远程冲锋攻击！ \r\n     副本中随机分布有<b><color=#FF6347>陷阱机关</color></b>，不仅对你有伤害，BOSS也会受到影响！ \r\n \r\n <b>战斗技巧：</b>当BOSS冲锋时，触发机关能让BOSS答复掉血并进入<b><color=#FF6347>Break状态</color></b>，期间BOSS会短暂失去减伤效果，这时候千万不要错过攻击机会！ \r\n\r\n <b>注意</b>：每次击败BOSS并开启宝箱后，副本挑战券将会被消耗。 \r\n\r\n <b>4. 活动商店：</b> \r\n 活动期间，<b><color=#FF6347>火锅舞台旁的寅</color></b>会为你提供商品兑换和副本入口。 \r\n\r\n <b>5. 注意事项：</b> \r\n \r\n     活动结束后，所有剩余的副本挑战券和材料会自动转换成金币。 \r\n     <b><color=#FF6347>迷你小火锅</color></b>在兑换金币时的价格会高于原材料，所以建议大家多多合成，赚取更多金币！ \r\n \r\n\r 希望大家在这次火锅盛宴中玩得开心，收获满满，别忘了多多参与副本和材料收集活动！ \r\n\r\n <b>祝你们好运，火锅吃起来！</b> ",
+   "key": "5708609154732528173:m_text:658"
+  },
+  {
+   "path_id": 5745882967879767187,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "5745882967879767187:m_text:659"
+  },
+  {
+   "path_id": 5781111380265998245,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day8",
+   "key": "5781111380265998245:m_text:660"
+  },
+  {
+   "path_id": 5824251135056358095,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "5824251135056358095:m_text:661"
+  },
+  {
+   "path_id": 5847822003651502262,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "5847822003651502262:m_text:662"
+  },
+  {
+   "path_id": 5871237693079357414,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "第2天",
+   "key": "5871237693079357414:m_text:663"
+  },
+  {
+   "path_id": 5877376998367523072,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "DAIHIWOHE",
+   "key": "5877376998367523072:m_text:664"
+  },
+  {
+   "path_id": 5923429954032973813,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "活动指南",
+   "key": "5923429954032973813:m_text:665"
+  },
+  {
+   "path_id": 5929094777097069617,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "5929094777097069617:m_text:666"
+  },
+  {
+   "path_id": 5931952208997976802,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "5931952208997976802:m_text:667"
+  },
+  {
+   "path_id": 5942081043508614220,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "5942081043508614220:m_text:668"
+  },
+  {
+   "path_id": 5947152417164500679,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "5947152417164500679:m_text:669"
+  },
+  {
+   "path_id": 5960723924744582635,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "5960723924744582635:m_text:670"
+  },
+  {
+   "path_id": 6042323066304515718,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Announcement",
+   "key": "6042323066304515718:m_text:671"
+  },
+  {
+   "path_id": 6086499661316387471,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "6086499661316387471:m_text:672"
+  },
+  {
+   "path_id": 6115106022865331402,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Go to Challenge",
+   "key": "6115106022865331402:m_text:673"
+  },
+  {
+   "path_id": 6139399633545345502,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "6139399633545345502:m_text:674"
+  },
+  {
+   "path_id": 6147352322330763568,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "活动倒计时5天19时",
+   "key": "6147352322330763568:m_text:675"
+  },
+  {
+   "path_id": 6150188110267362869,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "6150188110267362869:m_text:676"
+  },
+  {
+   "path_id": 6199928093928368928,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "6199928093928368928:m_text:677"
+  },
+  {
+   "path_id": 6203346397948212498,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "6203346397948212498:m_text:678"
+  },
+  {
+   "path_id": 6241209583774389505,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "全服累计攻击500万次",
+   "key": "6241209583774389505:m_text:679"
+  },
+  {
+   "path_id": 6249957678942770374,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "00d 00h",
+   "key": "6249957678942770374:m_text:680"
+  },
+  {
+   "path_id": 6250684954732161950,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "6250684954732161950:m_text:681"
+  },
+  {
+   "path_id": 6252836277492784320,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Wish Stone",
+   "key": "6252836277492784320:m_text:682"
+  },
+  {
+   "path_id": 6254513186855408396,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1",
+   "key": "6254513186855408396:m_text:683"
+  },
+  {
+   "path_id": 6255863517521226253,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "6255863517521226253:m_text:684"
+  },
+  {
+   "path_id": 6292182364201901689,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "6292182364201901689:m_text:685"
+  },
+  {
+   "path_id": 6347182186502478197,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "6347182186502478197:m_text:686"
+  },
+  {
+   "path_id": 6355921303439719748,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "6355921303439719748:m_text:687"
+  },
+  {
+   "path_id": 6376435043590334027,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day2",
+   "key": "6376435043590334027:m_text:688"
+  },
+  {
+   "path_id": 6393728110838052800,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5",
+   "key": "6393728110838052800:m_text:689"
+  },
+  {
+   "path_id": 6433932978375265391,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5d 16h",
+   "key": "6433932978375265391:m_text:690"
+  },
+  {
+   "path_id": 6446631732025102518,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Time: ",
+   "key": "6446631732025102518:m_text:691"
+  },
+  {
+   "path_id": 6451038682467185514,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "6451038682467185514:m_text:692"
+  },
+  {
+   "path_id": 6468142786466208845,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "6468142786466208845:m_text:693"
+  },
+  {
+   "path_id": 6506550700189744010,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "6506550700189744010:m_text:694"
+  },
+  {
+   "path_id": 6527211200229072148,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "6527211200229072148:m_text:695"
+  },
+  {
+   "path_id": 6556644786503215349,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "6556644786503215349:m_text:696"
+  },
+  {
+   "path_id": 6564293456746390325,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "圣诞树",
+   "key": "6564293456746390325:m_text:697"
+  },
+  {
+   "path_id": 6564480248125278353,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "6564480248125278353:m_text:698"
+  },
+  {
+   "path_id": 6568248382305376260,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event ends 2025.08.10 23:59:59",
+   "key": "6568248382305376260:m_text:699"
+  },
+  {
+   "path_id": 6610348309633033626,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "阶段Ⅱ",
+   "key": "6610348309633033626:m_text:700"
+  },
+  {
+   "path_id": 6633969562160121066,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "6633969562160121066:m_text:701"
+  },
+  {
+   "path_id": 6642959910219214413,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day8",
+   "key": "6642959910219214413:m_text:702"
+  },
+  {
+   "path_id": 6643445302798302892,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "6643445302798302892:m_text:703"
+  },
+  {
+   "path_id": 6665146955563930481,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "6665146955563930481:m_text:704"
+  },
+  {
+   "path_id": 6669215213647775961,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "6669215213647775961:m_text:705"
+  },
+  {
+   "path_id": 6716953661005857367,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "6716953661005857367:m_text:706"
+  },
+  {
+   "path_id": 6736317996448911431,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "6736317996448911431:m_text:707"
+  },
+  {
+   "path_id": 6746061613754593484,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "6746061613754593484:m_text:708"
+  },
+  {
+   "path_id": 6755182858349223072,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2026.01.01-2026.01.03",
+   "key": "6755182858349223072:m_text:709"
+  },
+  {
+   "path_id": 6763611191721679396,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "6763611191721679396:m_text:710"
+  },
+  {
+   "path_id": 6768303326976350866,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "6768303326976350866:m_text:711"
+  },
+  {
+   "path_id": 6777713036591624338,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？",
+   "key": "6777713036591624338:m_text:712"
+  },
+  {
+   "path_id": 6798131639745250193,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "5",
+   "key": "6798131639745250193:m_text:713"
+  },
+  {
+   "path_id": 6826084528579215423,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "6826084528579215423:m_text:714"
+  },
+  {
+   "path_id": 6829561563270083148,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "6829561563270083148:m_text:715"
+  },
+  {
+   "path_id": 6832521838995137373,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "全服累计攻击？？？次",
+   "key": "6832521838995137373:m_text:716"
+  },
+  {
+   "path_id": 6858912387361520848,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "6858912387361520848:m_text:717"
+  },
+  {
+   "path_id": 6920710123979116820,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "6920710123979116820:m_text:718"
+  },
+  {
+   "path_id": 6937175632200381249,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "6937175632200381249:m_text:719"
+  },
+  {
+   "path_id": 7010638320607043455,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "登录即送",
+   "key": "7010638320607043455:m_text:720"
+  },
+  {
+   "path_id": 7043615685890278374,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "7043615685890278374:m_text:721"
+  },
+  {
+   "path_id": 7052703938036462192,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "7052703938036462192:m_text:722"
+  },
+  {
+   "path_id": 7061137603495365003,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7061137603495365003:m_text:723"
+  },
+  {
+   "path_id": 7077280721509120805,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7077280721509120805:m_text:724"
+  },
+  {
+   "path_id": 7083076870929616310,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Not Achieved",
+   "key": "7083076870929616310:m_text:725"
+  },
+  {
+   "path_id": 7090951971249166409,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "7090951971249166409:m_text:726"
+  },
+  {
+   "path_id": 7098766802833521208,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "7098766802833521208:m_text:727"
+  },
+  {
+   "path_id": 7106931748440646293,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event Reward",
+   "key": "7106931748440646293:m_text:728"
+  },
+  {
+   "path_id": 7172822792689899689,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "7172822792689899689:m_text:729"
+  },
+  {
+   "path_id": 7185866493174505630,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "绑定后即可获得",
+   "key": "7185866493174505630:m_text:730"
+  },
+  {
+   "path_id": 7191730376388839041,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "7191730376388839041:m_text:731"
+  },
+  {
+   "path_id": 7209819232036736713,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "？",
+   "key": "7209819232036736713:m_text:732"
+  },
+  {
+   "path_id": 7211509753644686036,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day7",
+   "key": "7211509753644686036:m_text:733"
+  },
+  {
+   "path_id": 7230150609365856004,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "7230150609365856004:m_text:734"
+  },
+  {
+   "path_id": 7253549209591618969,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Prize Rates",
+   "key": "7253549209591618969:m_text:735"
+  },
+  {
+   "path_id": 7259804808648265649,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7259804808648265649:m_text:736"
+  },
+  {
+   "path_id": 7290498734716208367,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7290498734716208367:m_text:737"
+  },
+  {
+   "path_id": 7292339449903213684,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7292339449903213684:m_text:738"
+  },
+  {
+   "path_id": 7336994681407394972,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "7336994681407394972:m_text:739"
+  },
+  {
+   "path_id": 7384516263589444543,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "7384516263589444543:m_text:740"
+  },
+  {
+   "path_id": 7419125322096416670,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7419125322096416670:m_text:741"
+  },
+  {
+   "path_id": 7493270280647374290,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "12",
+   "key": "7493270280647374290:m_text:742"
+  },
+  {
+   "path_id": 7501235000886238387,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Login Check-in",
+   "key": "7501235000886238387:m_text:743"
+  },
+  {
+   "path_id": 7506476963640481688,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "7506476963640481688:m_text:744"
+  },
+  {
+   "path_id": 7507998310890315113,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day1",
+   "key": "7507998310890315113:m_text:745"
+  },
+  {
+   "path_id": 7530862556176864541,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "7530862556176864541:m_text:746"
+  },
+  {
+   "path_id": 7583405206076783658,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "活动时间：2026.3.26-2026.4.10",
+   "key": "7583405206076783658:m_text:747"
+  },
+  {
+   "path_id": 7585153241694626488,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "7585153241694626488:m_text:748"
+  },
+  {
+   "path_id": 7599097749309240880,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "第1天",
+   "key": "7599097749309240880:m_text:749"
+  },
+  {
+   "path_id": 7626450073112895752,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "7626450073112895752:m_text:750"
+  },
+  {
+   "path_id": 7650886747384943454,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "7650886747384943454:m_text:751"
+  },
+  {
+   "path_id": 7651284717036519582,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "7651284717036519582:m_text:752"
+  },
+  {
+   "path_id": 7651892013888421428,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "7651892013888421428:m_text:753"
+  },
+  {
+   "path_id": 7699511719764505996,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7699511719764505996:m_text:754"
+  },
+  {
+   "path_id": 7725979819619251423,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Wish Stone",
+   "key": "7725979819619251423:m_text:755"
+  },
+  {
+   "path_id": 7735473870951781943,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "7735473870951781943:m_text:756"
+  },
+  {
+   "path_id": 7740757906420414144,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "7740757906420414144:m_text:757"
+  },
+  {
+   "path_id": 7859611321908100889,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "7859611321908100889:m_text:758"
+  },
+  {
+   "path_id": 7879433540108897167,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bind",
+   "key": "7879433540108897167:m_text:759"
+  },
+  {
+   "path_id": 7952769440453332445,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7952769440453332445:m_text:760"
+  },
+  {
+   "path_id": 7964263763809251728,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "主题款全部抽到时所有奖励都将赠送(2/3)",
+   "key": "7964263763809251728:m_text:761"
+  },
+  {
+   "path_id": 7971054651264084737,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "7971054651264084737:m_text:762"
+  },
+  {
+   "path_id": 7985528083052632195,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7985528083052632195:m_text:763"
+  },
+  {
+   "path_id": 7985728967435223237,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "7985728967435223237:m_text:764"
+  },
+  {
+   "path_id": 7994274350000497078,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "7994274350000497078:m_text:765"
+  },
+  {
+   "path_id": 8005655565020259987,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "8005655565020259987:m_text:766"
+  },
+  {
+   "path_id": 8006881675184541015,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "8006881675184541015:m_text:767"
+  },
+  {
+   "path_id": 8008185203559963272,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "8008185203559963272:m_text:768"
+  },
+  {
+   "path_id": 8018312671782694732,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "8018312671782694732:m_text:769"
+  },
+  {
+   "path_id": 8020343973888851155,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "60元",
+   "key": "8020343973888851155:m_text:770"
+  },
+  {
+   "path_id": 8051647029579787363,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "14/20",
+   "key": "8051647029579787363:m_text:771"
+  },
+  {
+   "path_id": 8055793916787687809,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "8055793916787687809:m_text:772"
+  },
+  {
+   "path_id": 8073542349061434593,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Shop Exchange",
+   "key": "8073542349061434593:m_text:773"
+  },
+  {
+   "path_id": 8125133479393567867,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "8125133479393567867:m_text:774"
+  },
+  {
+   "path_id": 8127292219794183825,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "3",
+   "key": "8127292219794183825:m_text:775"
+  },
+  {
+   "path_id": 8142160823868939322,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event ends 2025.08.10 23:59:59",
+   "key": "8142160823868939322:m_text:776"
+  },
+  {
+   "path_id": 8157182994437521739,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "8157182994437521739:m_text:777"
+  },
+  {
+   "path_id": 8178523312121170558,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "8178523312121170558:m_text:778"
+  },
+  {
+   "path_id": 8225994635552899274,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "8225994635552899274:m_text:779"
+  },
+  {
+   "path_id": 8289955934722431968,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "8289955934722431968:m_text:780"
+  },
+  {
+   "path_id": 8309003335597926660,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7",
+   "key": "8309003335597926660:m_text:781"
+  },
+  {
+   "path_id": 8318565858053962467,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "前往",
+   "key": "8318565858053962467:m_text:782"
+  },
+  {
+   "path_id": 8320152157581908651,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "8320152157581908651:m_text:783"
+  },
+  {
+   "path_id": 8357151962714770118,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2025.09.26-2025.10.31",
+   "key": "8357151962714770118:m_text:784"
+  },
+  {
+   "path_id": 8371832506205320533,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "X5",
+   "key": "8371832506205320533:m_text:785"
+  },
+  {
+   "path_id": 8375495508115141953,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimed",
+   "key": "8375495508115141953:m_text:786"
+  },
+  {
+   "path_id": 8390236917895179976,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "8390236917895179976:m_text:787"
+  },
+  {
+   "path_id": 8414450451557544053,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "8414450451557544053:m_text:788"
+  },
+  {
+   "path_id": 8430790568445278890,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Check in daily within 7 days to earn rich rewards",
+   "key": "8430790568445278890:m_text:789"
+  },
+  {
+   "path_id": 8431154770081171033,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "8431154770081171033:m_text:790"
+  },
+  {
+   "path_id": 8439176090630844728,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "11",
+   "key": "8439176090630844728:m_text:791"
+  },
+  {
+   "path_id": 8489920037895913879,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "8489920037895913879:m_text:792"
+  },
+  {
+   "path_id": 8572430926466883496,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "8572430926466883496:m_text:793"
+  },
+  {
+   "path_id": 8575109210726010750,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "8575109210726010750:m_text:794"
+  },
+  {
+   "path_id": 8646075617082426028,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "(0/1)",
+   "key": "8646075617082426028:m_text:795"
+  },
+  {
+   "path_id": 8678939531120641545,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "8678939531120641545:m_text:796"
+  },
+  {
+   "path_id": 8681819845069590496,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "8681819845069590496:m_text:797"
+  },
+  {
+   "path_id": 8757689874396939385,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Daily Task",
+   "key": "8757689874396939385:m_text:798"
+  },
+  {
+   "path_id": 8761396966729420027,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "8761396966729420027:m_text:799"
+  },
+  {
+   "path_id": 8772488872675133640,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "8772488872675133640:m_text:800"
+  },
+  {
+   "path_id": 8784341346760214087,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "60元",
+   "key": "8784341346760214087:m_text:801"
+  },
+  {
+   "path_id": 8790224355214805463,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claim",
+   "key": "8790224355214805463:m_text:802"
+  },
+  {
+   "path_id": 8798459538180799031,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "8798459538180799031:m_text:803"
+  },
+  {
+   "path_id": 8799283174974727447,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Not Achieved",
+   "key": "8799283174974727447:m_text:804"
+  },
+  {
+   "path_id": 8812151412482749370,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Event ends 2025.08.10 23:59:59",
+   "key": "8812151412482749370:m_text:805"
+  },
+  {
+   "path_id": 8859528016028909684,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day6",
+   "key": "8859528016028909684:m_text:806"
+  },
+  {
+   "path_id": 8870975858210851505,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "8870975858210851505:m_text:807"
+  },
+  {
+   "path_id": 8895896544655290013,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Incomplete",
+   "key": "8895896544655290013:m_text:808"
+  },
+  {
+   "path_id": 8896049228094228969,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "8896049228094228969:m_text:809"
+  },
+  {
+   "path_id": 8916389803326200519,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day7",
+   "key": "8916389803326200519:m_text:810"
+  },
+  {
+   "path_id": 8919643974628495796,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow",
+   "key": "8919643974628495796:m_text:811"
+  },
+  {
+   "path_id": 8966010744615661077,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "8966010744615661077:m_text:812"
+  },
+  {
+   "path_id": 8992603621794593837,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Time left: ",
+   "key": "8992603621794593837:m_text:813"
+  },
+  {
+   "path_id": 8995771217738767278,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "6",
+   "key": "8995771217738767278:m_text:814"
+  },
+  {
+   "path_id": 9037397022867214166,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Bow Butterfly",
+   "key": "9037397022867214166:m_text:815"
+  },
+  {
+   "path_id": 9046359940776049995,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "1200",
+   "key": "9046359940776049995:m_text:816"
+  },
+  {
+   "path_id": 9080695200135081556,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Claimable",
+   "key": "9080695200135081556:m_text:817"
+  },
+  {
+   "path_id": 9084377334710233001,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2025.04.29-2025.06.07",
+   "key": "9084377334710233001:m_text:818"
+  },
+  {
+   "path_id": 9094792243739532319,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "9094792243739532319:m_text:819"
+  },
+  {
+   "path_id": 9102939985127851103,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Activity",
+   "key": "9102939985127851103:m_text:820"
+  },
+  {
+   "path_id": 9131429127194337966,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "Day5",
+   "key": "9131429127194337966:m_text:821"
+  },
+  {
+   "path_id": 9156075365443071513,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "13",
+   "key": "9156075365443071513:m_text:822"
+  },
+  {
+   "path_id": 9160771930540726826,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "2",
+   "key": "9160771930540726826:m_text:823"
+  },
+  {
+   "path_id": 9162837438569008449,
+   "field": "m_text",
+   "localization_id": "",
+   "text": "7-Day Check-in Gift Card",
+   "key": "9162837438569008449:m_text:824"
+  }
+ ]
+}
