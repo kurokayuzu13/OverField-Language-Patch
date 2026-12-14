@@ -46,8 +46,8 @@
       },
       "sha256": "385e0caff4caeb8431a2c172120aa17f573b9ff9d9439f7cab0df1cb4a0e2644",
       "file": "bundles/a74f30a79c4b1d1ba78911c8ebb349d9.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_activity_processed.bundle",
           "unity_crc": 538503772,
           "hash": "bdfd7f47810ab9b2aaa5a3f1e709f74c",
@@ -67,7 +67,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -106,8 +106,8 @@
       },
       "sha256": "66b0411ef3da08237bb0dafd1af9f39f1f04c32c096546ba4c5994af89ec6f8a",
       "file": "bundles/9dee52e84634c9fd397ca8c1edb8124d.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_activitygift_processed.bundle",
           "unity_crc": 3459529895,
           "hash": "f1f2f2b049b715e31979e45fe03dad4e",
@@ -124,7 +124,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -255,8 +255,8 @@
       },
       "sha256": "63a84a3d833febb0d8f40714a66318d0db524005152f58cd43a214c13837599e",
       "file": "bundles/2e9c428839e08e1b22034a5abf4532b8.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_activitylist_processed.bundle",
           "unity_crc": 4048989953,
           "hash": "d3992113524ca6e12bf08cc25044c80a",
@@ -319,7 +319,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -362,8 +362,8 @@
       },
       "sha256": "d2698b52d198df64b6ef2fa935e0712ed75877b01b35067a191b8cde6a468b61",
       "file": "bundles/d001d8156e7f59262b301d5aff9aaac9.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_carouselnotice_processed.bundle",
           "unity_crc": 1159342462,
           "hash": "1a85f6533ba24662e0b7f6c486f9798c",
@@ -382,7 +382,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -425,8 +425,8 @@
       },
       "sha256": "c3decfa2836ca6ad0de157f612a02e998b18ae43e23ecb99875b4a5fc38575ab",
       "file": "bundles/fa3dcb4681f7ab4b21f36ab786b3c7eb.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_life_processed.bundle",
           "unity_crc": 4273093489,
           "hash": "4088c03b0295e3e3c52807b6a15906c9",
@@ -445,7 +445,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -492,8 +492,8 @@
       },
       "sha256": "076e746b058e637c9a55269f2eb9f05f7775866681a36c0171e7b3f0502e4d37",
       "file": "bundles/3011d8a3266abe9f387affade49961fb.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_lifeinfo_processed.bundle",
           "unity_crc": 3498179985,
           "hash": "d8e1f82dbbc57f7d921c76bf2cb4a040",
@@ -514,7 +514,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -663,8 +663,8 @@
       },
       "sha256": "ac9a93c3a2c873f167cc74073e5579107bed80047010163d536722bc3f5d574f",
       "file": "bundles/1320fe4d41595b3e733c0e797dfad255.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_main_processed.bundle",
           "unity_crc": 1677197755,
           "hash": "681ca2c9eb0460b3b1180fd9ca5ee741",
@@ -736,7 +736,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -791,8 +791,8 @@
       },
       "sha256": "0068f0c045d998ed19c2d5c7c1bd5770a675e74a092bad1047c9bb73de447e43",
       "file": "bundles/7b538a72c28264cbf6d3dee8062abc30.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_resbundle_ui_ui_root_setting_processed.bundle",
           "unity_crc": 4144719974,
           "hash": "93d9ccc989fd963fa653895c713716bc",
@@ -817,7 +817,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -845,7 +845,21 @@
         "deps": []
       },
       "sha256": "b0c1be8452633780d58db94a9af64819f801df83df69b19ec649b02e3becb66e",
-      "file": "bundles/0fd9910f28ef666e022d42ab90867ceb.bundle"
+      "file": "bundles/0fd9910f28ef666e022d42ab90867ceb.bundle",
+      "known_records": {
+        "ja": {
+          "name": "assets_development_excel_scripts_pbstaticconfigure_resbundle_pbstaticconfigure.bundle",
+          "unity_crc": 720159343,
+          "hash": "0fd9910f28ef666e022d42ab90867ceb",
+          "crc": "01d35ebb",
+          "size": 3373840,
+          "encrypted": 0,
+          "tags": [
+            "main"
+          ],
+          "deps": []
+        }
+      }
     },
     {
       "source_record": {
@@ -2430,8 +2444,8 @@
       },
       "sha256": "b9fe3a53a385b81ec66d48d2c02710d362cbef6e99a1ed0bb951943a33d785eb",
       "file": "bundles/da9106e587e6ee3d705ade5d255df78e.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_scenes_scenegameplay_chapter1_1_4.bundle",
           "unity_crc": 1668210872,
           "hash": "68dd243a7d8d76a4a3f0f0a8f22d6a7d",
@@ -3221,7 +3235,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -4906,8 +4920,8 @@
       },
       "sha256": "2d925c9b4ada43fd5268db8f7e3f134e41429aa9bc7a72f0c444209d5dd1727f",
       "file": "bundles/d438f682a87df87ea651ce0fe1610dba.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_scenes_scenegameplay_chapter1_test1_16.bundle",
           "unity_crc": 3325751389,
           "hash": "10cbe86f25faabfb9d143c42fae10a91",
@@ -5747,7 +5761,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -7628,8 +7642,8 @@
       },
       "sha256": "92296d3d6e2e1ff16f78c0e2bed5dca91e2a8944e3e99a38f2105be61bf707bb",
       "file": "bundles/91b0770ba2c0cb733cf6d21d08f3bab2.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_scenes_scenegameplay_chapter3_3_1.bundle",
           "unity_crc": 3232565885,
           "hash": "9165ea8b36cfaa34608408a773a3ba7a",
@@ -8567,7 +8581,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -9878,8 +9892,8 @@
       },
       "sha256": "fec2d3b40bbba488657e0b4e6bbd58563d4f70266d0c7b8caf5975da2230ff7e",
       "file": "bundles/64af9b3991efdec5ddab5a427844e09c.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_scenes_scenegameplay_chapter3_3_4.bundle",
           "unity_crc": 3775768646,
           "hash": "b501f7b933a46deb61d8e8164ed33913",
@@ -10532,7 +10546,7 @@
             5551
           ]
         }
-      ]
+      }
     },
     {
       "source_record": {
@@ -12229,8 +12243,8 @@
       },
       "sha256": "5dfafb7260bd50d01de725d58a834bf8ce2ddf44f0af83954fbba4ae4b754aaa",
       "file": "bundles/75ae602324595dbe73d20f9fb6373300.bundle",
-      "accepted_records": [
-        {
+      "known_records": {
+        "ja": {
           "name": "assets_scenes_sceneguide_scene.bundle",
           "unity_crc": 67548800,
           "hash": "919a18aa3873999770cafb3ed80e9b02",
@@ -13076,7 +13090,8 @@
             5551
           ]
         }
-      ]
+      }
     }
-  ]
+  ],
+  "language": "en"
 }

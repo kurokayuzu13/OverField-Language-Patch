@@ -27,6 +27,7 @@ import manifest
 REVISION = '2026-12-04-03-00-00'
 PACKAGE = Path('launcher_Data/yoo/DefaultPackage')
 RECORD_KEYS = {'name', 'unity_crc', 'hash', 'crc', 'size', 'encrypted', 'tags', 'deps'}
+LANGUAGES = {'en': 'english', 'ja': 'japanese', 'ko': 'korean', 'zh': 'chinese'}
 
 
 class InstallError(ValueError):
@@ -188,6 +189,14 @@ class Installer:
                 validate_record(record)
                 require(record['name'] == source['name'],
                         'accepted_records name mismatch: ' + source['name'])
+            known = entry.get('known_records', {})
+            require(isinstance(known, dict), 'known_records must be an object')
+            for language, record in known.items():
+                require(language in LANGUAGES, 'Unknown language in known_records: ' + language)
+                validate_record(record)
+                require(record['name'] == source['name'],
+                        'known_records name mismatch: ' + source['name'])
+                require(record not in accepted, 'Record listed twice for ' + source['name'])
             require(source['name'] not in names, 'Duplicate payload bundle name')
             names.add(source['name'])
             require(isinstance(entry['sha256'], str)
@@ -253,7 +262,8 @@ class Installer:
             require(source['name'] in by_name, 'Missing manifest bundle: ' + source['name'])
             index = by_name[source['name']]
             current = document['bundles'][index]
-            accepted = entry.get('accepted_records', [])
+            accepted = list(entry.get('accepted_records', []))
+            accepted.extend(entry.get('known_records', {}).values())
             require(current == source or current == target or current in accepted,
                     'Incompatible full source record: ' + source['name'])
             if current != target:
@@ -267,39 +277,60 @@ class Installer:
         require(manifest.parse(raw) == document, 'Patched manifest roundtrip failed')
         return payload, active, raw, pending, cache_pending
 
+    def payload_language(self):
+        payload = read_json(self.package / 'payload.json')
+        language = payload.get('language', 'en')
+        require(language in LANGUAGES, 'Unsupported payload language: ' + str(language))
+        return language
+
     def current_state(self):
         """Read-only classification of what is installed right now, per bundle."""
         payload = self.load_payload()
         active = self.read_active()
+        self_language = payload.get('language', 'en')
+        require(self_language in LANGUAGES, 'Unsupported payload language: ' + str(self_language))
         current = {r['name']: r for r in active['document']['bundles']}
-        counts = {'japanese': 0, 'english': 0, 'original': 0, 'unknown': 0}
+        counts = {'original': 0, 'unknown': 0}
+        for code in LANGUAGES:
+            counts[code] = 0
         unknown = []
+        matched = []
         for entry in payload['bundles']:
-            record = current.get(entry['source_record']['name'])
+            name = entry['source_record']['name']
+            record = current.get(name)
+            known = entry.get('known_records', {})
             if record is None:
                 counts['unknown'] += 1
-                unknown.append(entry['source_record']['name'])
-            elif record == entry['target_record']:
-                counts['japanese'] += 1
-            elif record in entry.get('accepted_records', []):
-                counts['english'] += 1
-            elif record == entry['source_record']:
-                counts['original'] += 1
-            else:
+                unknown.append(name)
+                continue
+            labels = set()
+            if record == entry['target_record']:
+                labels.add(self_language)
+            if record == entry['source_record']:
+                labels.add('original')
+            for code, value in known.items():
+                if record == value:
+                    labels.add(code)
+            if not labels:
                 counts['unknown'] += 1
-                unknown.append(entry['source_record']['name'])
+                unknown.append(name)
+                continue
+            matched.append(labels)
+            for label in labels:
+                counts[label] += 1
         total = len(payload['bundles'])
-        if counts['unknown']:
+        if counts['unknown'] or len(matched) != total:
             verdict = 'unknown-patch'
-        elif counts['japanese'] == total:
-            verdict = 'japanese-patch-installed'
-        elif counts['original'] == total:
+        elif all(self_language in labels for labels in matched):
+            verdict = LANGUAGES[self_language] + '-patch-installed'
+        elif all('original' in labels for labels in matched):
             verdict = 'unmodified-chinese-client'
-        elif counts['japanese'] + counts['english'] == total and counts['english']:
-            verdict = 'english-patch-installed'
         else:
-            verdict = 'mixed'
-        return {'verdict': verdict, 'bundles_total': total, 'counts': counts,
+            other = [code for code in LANGUAGES
+                     if code != self_language and all(code in labels for labels in matched)]
+            verdict = (LANGUAGES[other[0]] + '-patch-installed') if other else 'mixed'
+        return {'verdict': verdict, 'payload_language': LANGUAGES[self_language],
+                'bundles_total': total, 'counts': counts,
                 'unrecognised_bundles': unknown}
 
     def check(self):
@@ -494,11 +525,13 @@ def main(argv=None):
             names = {'unmodified-chinese-client': 'no patch (original Chinese client)',
                      'english-patch-installed': 'English patch installed',
                      'japanese-patch-installed': 'Japanese patch installed',
+                     'korean-patch-installed': 'Korean patch installed',
+                     'chinese-patch-installed': 'Chinese patch installed',
                      'unknown-patch': 'unknown patch (bundle state not recognised)',
                      'mixed': 'mixed state (patched and original bundles together)'}
             print('Installed state: ' + names[installed['verdict']]
                   + ' (%d of %d bundle records matched)' % (
-                      installed['counts']['japanese'] + installed['counts']['english'],
+                      sum(installed['counts'][code] for code in LANGUAGES),
                       installed['bundles_total']), file=sys.stderr)
         return 0
     except (InstallError, OSError, ValueError, KeyError, TypeError, struct.error) as error:

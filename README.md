@@ -35,8 +35,12 @@ Read-only; prints a JSON report plus a one-line verdict:
 | `unmodified-chinese-client` | no patch installed, all bundle records are original |
 | `english-patch-installed` | this English patch is present |
 | `japanese-patch-installed` | the Japanese patch is present; this patch can replace it directly |
+| `korean-patch-installed` | the Korean patch is present; this patch can replace it directly |
 | `unknown-patch` | bundle records match no known patch |
 | `mixed` | some bundles patched, some still original |
+
+Python is required. Install it from the Microsoft Store or another trusted source; the installer
+looks for `py -3` or `python` and refuses to run without it.
 
 ## Install
 

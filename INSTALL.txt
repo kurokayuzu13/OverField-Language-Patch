@@ -18,6 +18,7 @@ What the check reports:
     unmodified-chinese-client  no patch, original client
     english-patch-installed    this English patch already applied
     japanese-patch-installed   Japanese patch present, this patch can replace it
+    korean-patch-installed     Korean patch present, this patch can replace it
     unknown-patch              bundle state matches no known patch
     mixed                      only some bundles patched
 
