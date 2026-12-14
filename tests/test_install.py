@@ -278,7 +278,7 @@ class InstallerTests(unittest.TestCase):
 
         def fail_hash_once(path, data):
             nonlocal failed
-            if path == self.hash_path and not failed:
+            if Path(path).resolve() == self.hash_path.resolve() and not failed:
                 failed = True
                 raise OSError('synthetic disk failure')
             return real_atomic(path, data)
@@ -409,7 +409,7 @@ class InstallerTests(unittest.TestCase):
 
         def fail_hash_once(path, data):
             nonlocal failed
-            if path == self.hash_path and not failed:
+            if Path(path).resolve() == self.hash_path.resolve() and not failed:
                 failed = True
                 raise OSError('synthetic restore failure')
             return real_atomic(path, data)
