@@ -1,0 +1,29 @@
+OverField English Patch v0.1.2 - install notes (plain ASCII)
+=============================================================
+
+1. Close OverField completely.
+2. Extract this zip anywhere OUTSIDE the game folder.
+3. Run install.cmd and drag the game folder onto it (the folder that
+   contains launcher.exe), or type the full path when asked.
+4. It first runs a read-only compatibility check. If the check passes it
+   asks whether to apply; answer Y.
+
+Command line equivalent:
+
+    python install.py --game "C:\path	o\OverField" --check
+    python install.py --game "C:\path	o\OverField" --apply
+
+What the check reports:
+
+    unmodified-chinese-client  no patch, original client
+    english-patch-installed    this English patch already applied
+    japanese-patch-installed   Japanese patch present, this patch can replace it
+    unknown-patch              bundle state matches no known patch
+    mixed                      only some bundles patched
+
+Restore the original files:
+
+    python install.py --game "C:\path	o\OverField" --restore
+
+Requires Python 3.10 or newer. No third-party packages.
+Full details: README.md

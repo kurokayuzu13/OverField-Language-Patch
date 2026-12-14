@@ -1,8 +1,7 @@
 {
-  "patch_version": "v0.1.0",
+  "patch_version": "v0.1.2",
   "revision": "2026-12-04-03-00-00",
-  "installed_manifest_md5": "744edf66ea9a1b67110ea5713015f900",
-  "source_manifest_md5": "bc4d0d92a05405fd4a1e8edf7cc15be7",
+  "target_language": "en",
   "runtime_verified": false,
   "bundle_checks": [
     {
@@ -10,6 +9,8 @@
       "hash": "a74f30a79c4b1d1ba78911c8ebb349d9",
       "size": 3631654,
       "sha256": "385e0caff4caeb8431a2c172120aa17f573b9ff9d9439f7cab0df1cb4a0e2644",
+      "crc": "03d5bc71",
+      "unity_crc": 2665744553,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -18,6 +19,8 @@
       "hash": "9dee52e84634c9fd397ca8c1edb8124d",
       "size": 8900865,
       "sha256": "66b0411ef3da08237bb0dafd1af9f39f1f04c32c096546ba4c5994af89ec6f8a",
+      "crc": "09a97779",
+      "unity_crc": 128120944,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -26,6 +29,8 @@
       "hash": "2e9c428839e08e1b22034a5abf4532b8",
       "size": 40191538,
       "sha256": "63a84a3d833febb0d8f40714a66318d0db524005152f58cd43a214c13837599e",
+      "crc": "f3095892",
+      "unity_crc": 3452407769,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -34,6 +39,8 @@
       "hash": "d001d8156e7f59262b301d5aff9aaac9",
       "size": 3634476,
       "sha256": "d2698b52d198df64b6ef2fa935e0712ed75877b01b35067a191b8cde6a468b61",
+      "crc": "85598476",
+      "unity_crc": 3893199709,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -42,6 +49,8 @@
       "hash": "fa3dcb4681f7ab4b21f36ab786b3c7eb",
       "size": 7995398,
       "sha256": "c3decfa2836ca6ad0de157f612a02e998b18ae43e23ecb99875b4a5fc38575ab",
+      "crc": "f5b455b4",
+      "unity_crc": 3556688092,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -50,6 +59,8 @@
       "hash": "3011d8a3266abe9f387affade49961fb",
       "size": 4706369,
       "sha256": "076e746b058e637c9a55269f2eb9f05f7775866681a36c0171e7b3f0502e4d37",
+      "crc": "55abb377",
+      "unity_crc": 1532976089,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -58,6 +69,8 @@
       "hash": "1320fe4d41595b3e733c0e797dfad255",
       "size": 3836656,
       "sha256": "ac9a93c3a2c873f167cc74073e5579107bed80047010163d536722bc3f5d574f",
+      "crc": "846ee4cd",
+      "unity_crc": 1899739180,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -66,6 +79,8 @@
       "hash": "7b538a72c28264cbf6d3dee8062abc30",
       "size": 3826054,
       "sha256": "0068f0c045d998ed19c2d5c7c1bd5770a675e74a092bad1047c9bb73de447e43",
+      "crc": "c451782e",
+      "unity_crc": 4127202869,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -74,6 +89,8 @@
       "hash": "0fd9910f28ef666e022d42ab90867ceb",
       "size": 3373840,
       "sha256": "b0c1be8452633780d58db94a9af64819f801df83df69b19ec649b02e3becb66e",
+      "crc": "01d35ebb",
+      "unity_crc": 720159343,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -82,6 +99,8 @@
       "hash": "da9106e587e6ee3d705ade5d255df78e",
       "size": 2914269,
       "sha256": "b9fe3a53a385b81ec66d48d2c02710d362cbef6e99a1ed0bb951943a33d785eb",
+      "crc": "224a4a4b",
+      "unity_crc": 361635328,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -90,6 +109,8 @@
       "hash": "d438f682a87df87ea651ce0fe1610dba",
       "size": 6217367,
       "sha256": "2d925c9b4ada43fd5268db8f7e3f134e41429aa9bc7a72f0c444209d5dd1727f",
+      "crc": "b8bb4fe4",
+      "unity_crc": 1761013908,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -98,6 +119,8 @@
       "hash": "91b0770ba2c0cb733cf6d21d08f3bab2",
       "size": 519053,
       "sha256": "92296d3d6e2e1ff16f78c0e2bed5dca91e2a8944e3e99a38f2105be61bf707bb",
+      "crc": "d206784e",
+      "unity_crc": 403546709,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -106,6 +129,8 @@
       "hash": "64af9b3991efdec5ddab5a427844e09c",
       "size": 2059170,
       "sha256": "fec2d3b40bbba488657e0b4e6bbd58563d4f70266d0c7b8caf5975da2230ff7e",
+      "crc": "8222e3cb",
+      "unity_crc": 3572250900,
       "crc_verified": true,
       "unity_crc_verified": true
     },
@@ -114,6 +139,8 @@
       "hash": "75ae602324595dbe73d20f9fb6373300",
       "size": 127363236,
       "sha256": "5dfafb7260bd50d01de725d58a834bf8ce2ddf44f0af83954fbba4ae4b754aaa",
+      "crc": "66848d5f",
+      "unity_crc": 67548800,
       "crc_verified": true,
       "unity_crc_verified": true
     }

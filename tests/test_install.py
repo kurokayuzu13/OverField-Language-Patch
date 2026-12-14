@@ -34,10 +34,7 @@ class InstallerTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
-        # Resolve once: Windows hands out 8.3 short temp paths (ADMINI~1) and the
-        # installer derives every path from a resolved game root, so an
-        # unresolved fixture root can never compare equal to installer paths.
-        self.root = Path(self.tmp.name).resolve()
+        self.root = Path(self.tmp.name)
         self.game, self.package = self.root / 'game', self.root / 'patch'
         self.package.mkdir()
         self.manifest_dir = self.game / 'launcher_Data/yoo/DefaultPackage/ManifestFiles'
@@ -48,7 +45,7 @@ class InstallerTests(unittest.TestCase):
         self.manifest_path = self.manifest_dir / f'PackageManifest_DefaultPackage_{REVISION}.bytes'
         self.hash_path = self.manifest_path.with_suffix('.hash')
         self.old = b'original content'
-        self.new = b'English patched content'
+        self.new = b'Japanese patched content'
         self.other_data = b'unrelated modification stays'
         self.source = record('target.bundle', self.old)
         self.target = record('target.bundle', self.new)
@@ -195,6 +192,61 @@ class InstallerTests(unittest.TestCase):
         with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
             installer.apply()
         self.assertEqual(self.tree(), before)
+
+    def test_accepted_alternate_record_allows_apply_over_other_patch(self):
+        """An install carrying another patch's record is accepted via accepted_records."""
+        installer = self.installer()
+        other = record('target.bundle', b'other patch content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(other)
+        self.write_manifest(installed)
+        payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
+        payload['bundles'][0]['accepted_records'] = [copy.deepcopy(other)]
+        (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
+        result = installer.check()
+        self.assertEqual(result['revision'], REVISION)
+
+    def test_unlisted_alternate_record_still_rejected(self):
+        installer = self.installer()
+        other = record('target.bundle', b'unlisted patch content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(other)
+        self.write_manifest(installed)
+        before = self.tree()
+        with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
+            installer.check()
+        self.assertEqual(self.tree(), before)
+
+    def test_check_reports_unknown_patch_state(self):
+        installer = self.installer()
+        alien = record('target.bundle', b'an entirely unknown patch')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(alien)
+        self.write_manifest(installed)
+        with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
+            installer.check()
+
+    def test_check_reports_original_and_japanese_states(self):
+        installer = self.installer()
+        original = installer.check()
+        self.assertEqual(original['installed']['verdict'], 'unmodified-chinese-client')
+        installer.apply()
+        patched = installer.check()
+        self.assertEqual(patched['installed']['verdict'], 'japanese-patch-installed')
+        self.assertEqual(patched['installed']['counts']['japanese'], 1)
+
+    def test_check_reports_english_patch_state(self):
+        installer = self.installer()
+        english = record('target.bundle', b'english patch content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(english)
+        self.write_manifest(installed)
+        payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
+        payload['bundles'][0]['accepted_records'] = [copy.deepcopy(english)]
+        (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
+        state = installer.current_state()
+        self.assertEqual(state['verdict'], 'english-patch-installed')
+        self.assertEqual(state['counts']['english'], 1)
 
     def test_missing_bundle_rejected(self):
         installer = self.installer()

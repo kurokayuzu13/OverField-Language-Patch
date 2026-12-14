@@ -24,9 +24,23 @@ Native English localization for the Chinese Windows client of **OverField**. The
 
 Revision equality alone is insufficient: the installer also requires each affected bundle record to match the original source or this release's target record. It refuses unrelated bundle versions. No Android or other client revision is supported by this release.
 
+## Check what is installed
+
+    python install.py --game "C:\path	o\OverField" --check
+
+Read-only; prints a JSON report plus a one-line verdict:
+
+| Verdict | Meaning |
+| --- | --- |
+| `unmodified-chinese-client` | no patch installed, all bundle records are original |
+| `english-patch-installed` | this English patch is present |
+| `japanese-patch-installed` | the Japanese patch is present; this patch can replace it directly |
+| `unknown-patch` | bundle records match no known patch |
+| `mixed` | some bundles patched, some still original |
+
 ## Install
 
-No Python knowledge needed. Download **OverField-English-Patch-v0.1.1.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), extract it anywhere (outside the game directory is safest), then:
+No Python knowledge needed. Download **OverField-English-Patch-v0.1.2.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), extract it anywhere (outside the game directory is safest), then:
 
 **Easiest — install.cmd:**
 

@@ -6,14 +6,14 @@ import zipfile
 import zlib
 
 ROOT = Path(__file__).resolve().parent
-VERSION = 'v0.1.1'
+VERSION = 'v0.1.2'
 
 
 def main():
     metadata = json.loads((ROOT / 'payload.json').read_text(encoding='utf-8'))
     if metadata['patch_version'] != VERSION:
         raise ValueError('Package version does not match builder')
-    files = [ROOT / name for name in ('install.cmd', 'install.py', 'manifest.py', 'payload.json', 'README.md')]
+    files = [ROOT / name for name in ('install.cmd', 'install.py', 'manifest.py', 'payload.json', 'README.md', 'INSTALL.txt')]
     files.extend(sorted((ROOT / 'reports').glob('*.json')))
     for bundle in metadata['bundles']:
         path = ROOT / bundle['file']
