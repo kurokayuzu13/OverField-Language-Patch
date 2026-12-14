@@ -1,14 +1,24 @@
-## v0.1.1 — one-click installer + universal path
+## v0.1.2-ja - Japanese patch (translated from the Chinese source)
 
 ### Added
-- **`install.cmd`**: double-click Windows launcher for the installer. Drag your OverField folder onto it (or type the path when prompted); it runs the compatibility check first and asks before applying. No Python knowledge needed — it finds `py -3` or `python` automatically.
-- Universal game path: the installer never assumes a Steam location. Any install root containing `launcher.exe` works.
+- Real Japanese in-game text: 14 bundles rebuilt from the Chinese source strings, 1070 text fields
+  replaced across the text tables, UI prefabs and scenes.
+- Translation pipeline committed with the patch: `translate_jp.py` (CN to JP with glossary) plus the
+  per-string validator that rejects untranslated, assistant-style, tag-damaged or line-break-mismatched output.
+- `install.cmd` launcher labelled for the Japanese patch; run files are `.JapanesePatchInstaller.lock`
+  and `JapanesePatchBackups/`.
 
-### Included (unchanged from v0.1.0 payload)
-- 14 localized bundles, 219,169,945 uncompressed payload bytes: English native tables, UI prefab and scene text patches.
-- Character/NPC corrections, including Fei, Shiika, Evelyn, Zoe, and Sherry.
-- Main-menu layout changes and the two-line `Special` / `Cermonial` label.
-- Compatibility-checked installer, backups, and guarded restoration (33 unit tests).
+### Changed from the English release
+- Every bundle is repacked from the Chinese source, not from the English patch, so Japanese is the
+  authoritative text layer in this payload.
+- Multiline fields keep the original CRLF line endings of each text field.
+- Placeholder and identifier strings, numbers, symbols and the two Japanese legal notices are carried
+  over unchanged.
+
+### Included
+- 14 bundles, verified per file: md5, sha256, crc32 and the YooAsset unity_crc of every target record
+  were recomputed and re-checked after repacking. Zero integrity failures.
+- Compatibility-checked installer with backups and guarded restoration (33 unit tests).
 
 ### Compatibility
 - Chinese Windows client used for this patch: program build `2026-10-21-14-05-50`.
@@ -17,6 +27,6 @@
 - Python 3.10+ (or use install.cmd); no external Python dependencies.
 
 ### Status
-All 14 exported bundle integrity checks passed. The installed active cache passed 109 bundle checks with no failures. Menu rendering after the v0.1.0 name/menu patches remains unverified in game. Full-game translation coverage and complete canonical name consistency are not claimed; some attested donor name variants remain.
-
-Download the release ZIP, not GitHub's source ZIP. Extract anywhere outside the game, close the game, run `install.cmd` (or `install.py --game PATH --check`, then `--apply`). See README for details.
+File-level validation passed for all 14 bundles. In-game rendering of the Japanese text, menu widths and
+any remaining English strings have not been verified inside the running game. Translation is automated
+from the Chinese source and is not an official Japanese localization.

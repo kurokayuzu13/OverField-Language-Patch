@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableExtensions
-title OverField English Patch
+title OverField Japanese Patch
 set "GAME=%~1"
 if defined GAME goto havegame
 echo Drag your OverField game folder (the one containing launcher.exe) onto
@@ -35,7 +35,7 @@ pause
 exit /b 1
 :checkok
 echo.
-choice /c YN /m "Apply the English patch to this installation"
+choice /c YN /m "Apply the Japanese patch to this installation"
 if errorlevel 2 exit /b 0
 %PY% install.py --game "%GAME%" --apply
 echo.

@@ -34,10 +34,7 @@ class InstallerTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
-        # Resolve once: Windows hands out 8.3 short temp paths (ADMINI~1) and the
-        # installer derives every path from a resolved game root, so an
-        # unresolved fixture root can never compare equal to installer paths.
-        self.root = Path(self.tmp.name).resolve()
+        self.root = Path(self.tmp.name)
         self.game, self.package = self.root / 'game', self.root / 'patch'
         self.package.mkdir()
         self.manifest_dir = self.game / 'launcher_Data/yoo/DefaultPackage/ManifestFiles'
@@ -48,7 +45,7 @@ class InstallerTests(unittest.TestCase):
         self.manifest_path = self.manifest_dir / f'PackageManifest_DefaultPackage_{REVISION}.bytes'
         self.hash_path = self.manifest_path.with_suffix('.hash')
         self.old = b'original content'
-        self.new = b'English patched content'
+        self.new = b'Japanese patched content'
         self.other_data = b'unrelated modification stays'
         self.source = record('target.bundle', self.old)
         self.target = record('target.bundle', self.new)
@@ -354,7 +351,7 @@ class InstallerTests(unittest.TestCase):
 
     def test_lock_blocks_second_writer(self):
         installer = self.installer()
-        lock = self.game / '.EnglishPatchInstaller.lock'
+        lock = self.game / '.JapanesePatchInstaller.lock'
         lock.write_text('another installer')
         before = self.tree()
         with self.assertRaisesRegex(self.module.InstallError, 'lock exists'):

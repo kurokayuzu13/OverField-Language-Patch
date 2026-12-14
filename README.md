@@ -1,16 +1,20 @@
-# OverField English Patch
+# OverField Japanese Patch
 
-Native English localization for the Chinese Windows client of **OverField**. The patch writes English directly into the game's YooAsset data; it does not require XUnity, BepInEx, or a translation overlay.
+Japanese in-game text for the Chinese Windows client of **OverField**. The patch writes Japanese
+directly into the game's YooAsset data; it does not require XUnity, BepInEx, or a translation overlay.
 
 ## What is included
 
-- The complete **currently installed patch set**: 14 localized bundles, including native text tables, selected UI prefabs, and selected scenes.
-- Official English donor text where a matching Chinese source was verified, with machine-translated or curated fallback text for content without a matching donor.
-- Source-attributed character and NPC name corrections.
-- Main-menu labels with bounded widths and explicit two-line labels.
-- A standard-library Python installer with compatibility checks, manifest merging, backups, and guarded restoration.
+- The complete patch set: 14 bundles, covering native text tables, selected UI prefabs, and selected scenes.
+- Japanese text translated from the **Chinese source strings** (not from the English patch), with the
+  project glossary applied to item, skill and system terms.
+- Automated translation, validated per string: rich-text tags and literal backslash-n / backslash-t
+  sequences must match the source, and no untranslated or assistant-style output is accepted into the payload.
 
-“Complete patch set” means all 14 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts. Embedded dialogue assets, all places/items, and every runtime screen have not been exhaustively audited. The latest menu change has passed file-level validation but has not been visually verified in game.
+"Complete patch set" means all 14 bundles in this release, **not verified 100% Japanese coverage of the
+entire game**. Strings the Chinese client already stores as numbers, symbols, identifiers or existing
+Japanese text are carried over unchanged. The patch has passed file-level integrity validation and has
+not been verified inside the running game.
 
 ## Compatibility
 
@@ -22,53 +26,40 @@ Native English localization for the Chinese Windows client of **OverField**. The
 | Manifest format | YooAsset `2.0.0` |
 | Installer | Python 3.10 or newer; no third-party packages |
 
-Revision equality alone is insufficient: the installer also requires each affected bundle record to match the original source or this release's target record. It refuses unrelated bundle versions. No Android or other client revision is supported by this release.
+Revision equality alone is insufficient: the installer also requires each affected bundle record to
+match the original source or this release's target record. It refuses unrelated bundle versions.
 
 ## Install
 
-No Python knowledge needed. Download **OverField-English-Patch-v0.1.1.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), extract it anywhere (outside the game directory is safest), then:
+No Python knowledge needed. Download **OverField-Japanese-Patch-v0.1.2.zip** from Releases, extract it
+anywhere outside the game directory, then:
 
-**Easiest — install.cmd:**
+1. Close OverField.
+2. Run `install.cmd` and drag the game folder (the one containing `launcher.exe`) onto it, or type the
+   path when prompted.
+3. Let it run the compatibility check, then confirm when it asks to apply.
 
-1. Close OverField completely. If this is a fresh install, start and update the unmodified client once, then close it so the active downloaded manifest exists.
-2. Run `install.cmd` in the extracted folder. It prompts for the game path.
-3. Either type the full path to your OverField folder (the one containing `launcher.exe`) and press Enter, or drag that folder onto the `install.cmd` file itself and drop it.
-4. It runs the compatibility check first; press `Y` to apply only when the check passes.
+Command-line equivalent:
 
-The game folder can be anywhere — Steam (`D:\SteamLibrary\steamapps\common\OverField`), a standalone install, or any custom location. The installer never assumes a Steam path.
+    python install.py --game "C:\path	o\OverField" --check
+    python install.py --game "C:\path	o\OverField" --apply
 
-**Manual — terminal (same installer, no .cmd):**
+`--check` is read-only. Only `--apply` and `--restore` write game files.
 
-1. Close OverField completely.
-2. Open a terminal in the extracted patch directory and check your installation, pointing `--game` at YOUR install root (the folder containing `launcher.exe`):
+## Files written to the game directory
 
-   ```powershell
-   py -3 install.py --game "C:\Games\OverField" --check
-   ```
-
-   If `py` is not available, use `python` instead. The installer requires Python 3.10 or newer; no third-party packages.
-3. Apply only after the compatibility check succeeds:
-
-   ```powershell
-   py -3 install.py --game "C:\Games\OverField" --apply
-   ```
-
-4. Start OverField and inspect the dialogue names and main menu.
-
-Do not copy a manifest from another installation or rename bundles manually. The installer merges only the 14 affected records into your own manifest, keeps unrelated records unchanged, and leaves superseded bundles on disk. Backups are stored under the game's `EnglishPatchBackups` directory. The installer does not close or launch the game.
+- `.JapanesePatchInstaller.lock` - run state, removed on a clean finish.
+- `JapanesePatchBackups/<timestamp>/` - originals of every replaced bundle record and the active
+  manifest, used by `--restore`.
 
 ## Restore
 
-Close OverField and pass the backup directory printed by the installer:
+    python install.py --game "C:\path	o\OverField" --restore
 
-```powershell
-py -3 install.py --game "C:\Games\OverField" --restore "C:\Games\OverField\EnglishPatchBackups\BACKUP_DIRECTORY"
-```
+Restore refuses if the game changed unrelated files after the patch was applied.
 
-Restoration refuses to overwrite a manifest that has changed since that installation. Game updates or manifest refreshes may select original Chinese bundles again; do not force this release onto a different revision.
+## Notes
 
-## Verification and limits
-
-The release payload was exported from the active installed manifest and each of its 14 bundles was checked for MD5, SHA-256, size, file CRC, and decompressed Unity CRC. Portable verification results are included under `reports/`. The local active cache also passed the 109-bundle consistency check.
-
-File consistency does not establish runtime coverage or visual fit. This is a **prerelease**, not a declaration that every translation or screen is finished.
+- Two longer customer-facing notices are already Japanese in the Chinese client; they are carried over as-is.
+- Line breaks in multiline notices follow the original CRLF convention of each text field.
+- Embedded dialogue assets outside these 14 bundles were not audited in this release.

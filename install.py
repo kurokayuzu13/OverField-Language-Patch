@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Portable, offline OverField English patch installer (Python 3.10+).
+"""Portable, offline OverField Japanese patch installer (Python 3.10+).
 
 Default operation is read-only. Only --apply or --restore writes game files.
 No original caches are removed. Close the game before either write operation.
@@ -267,7 +267,7 @@ class Installer:
 
     @contextmanager
     def write_lock(self):
-        lock = self.contained(self.game / '.EnglishPatchInstaller.lock')
+        lock = self.contained(self.game / '.JapanesePatchInstaller.lock')
         try:
             descriptor = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
         except FileExistsError as error:
@@ -338,7 +338,7 @@ class Installer:
                 'Active manifest triplet changed during installation; retry after closing updater')
 
     def backup(self, active, installed):
-        directory = self.contained(self.game / 'EnglishPatchBackups' /
+        directory = self.contained(self.game / 'JapanesePatchBackups' /
                                   (datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ')
                                    + '-' + uuid.uuid4().hex[:8]))
         directory.mkdir(parents=True, exist_ok=False)
