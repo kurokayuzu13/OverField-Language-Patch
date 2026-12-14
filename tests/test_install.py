@@ -34,7 +34,10 @@ class InstallerTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
-        self.root = Path(self.tmp.name)
+        # Resolve once: Windows hands out 8.3 short temp paths (ADMINI~1) and the
+        # installer derives every path from a resolved game root, so an
+        # unresolved fixture root can never compare equal to installer paths.
+        self.root = Path(self.tmp.name).resolve()
         self.game, self.package = self.root / 'game', self.root / 'patch'
         self.package.mkdir()
         self.manifest_dir = self.game / 'launcher_Data/yoo/DefaultPackage/ManifestFiles'
@@ -278,7 +281,7 @@ class InstallerTests(unittest.TestCase):
 
         def fail_hash_once(path, data):
             nonlocal failed
-            if path == self.hash_path and not failed:
+            if Path(path).resolve() == self.hash_path.resolve() and not failed:
                 failed = True
                 raise OSError('synthetic disk failure')
             return real_atomic(path, data)
@@ -409,7 +412,7 @@ class InstallerTests(unittest.TestCase):
 
         def fail_hash_once(path, data):
             nonlocal failed
-            if path == self.hash_path and not failed:
+            if Path(path).resolve() == self.hash_path.resolve() and not failed:
                 failed = True
                 raise OSError('synthetic restore failure')
             return real_atomic(path, data)
