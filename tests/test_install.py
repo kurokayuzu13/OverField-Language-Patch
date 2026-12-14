@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import manifest
 
-REVISION = '2026-12-04-03-00-00'
+REVISION = '2026-11-25-19-54-41'
 
 # The patch under test and the other locale whose state the report must recognise.
 TEST_LANGUAGE = 'en'

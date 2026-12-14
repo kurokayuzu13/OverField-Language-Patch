@@ -24,7 +24,7 @@ import zlib
 
 import manifest
 
-REVISION = '2026-12-04-03-00-00'
+REVISION = '2026-11-25-19-54-41'
 PACKAGE = Path('launcher_Data/yoo/DefaultPackage')
 RECORD_KEYS = {'name', 'unity_crc', 'hash', 'crc', 'size', 'encrypted', 'tags', 'deps'}
 LANGUAGES = {'en': 'english', 'ja': 'japanese', 'ko': 'korean', 'zh': 'chinese'}

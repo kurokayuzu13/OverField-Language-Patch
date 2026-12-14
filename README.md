@@ -18,7 +18,7 @@ Native English localization for the Chinese Windows client of **OverField**. The
 | --- | --- |
 | Platform | Windows PC |
 | Client | Chinese client, program build `2026-10-21-14-05-50` used for this patch |
-| Active YooAsset revision | `2026-12-04-03-00-00` |
+| Active YooAsset revision | `2026-11-25-19-54-41` |
 | Manifest format | YooAsset `2.0.0` |
 | Installer | Python 3.10 or newer; no third-party packages |
 

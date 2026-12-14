@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "revision": "2026-12-04-03-00-00",
+  "revision": "2026-11-25-19-54-41",
   "patch_version": "v0.1.2",
   "bundles": [
     {
@@ -1072,60 +1072,6 @@
             8555,
             5551
           ]
-        }
-      }
-    },
-    {
-      "source_record": {
-        "name": "assets_development_excel_scripts_pbstaticconfigure_resbundle_pbstaticconfigure.bundle",
-        "unity_crc": 2734796695,
-        "hash": "27b5fac1d60b23c86e08ece0b8266711",
-        "crc": "b5cc4905",
-        "size": 3267513,
-        "encrypted": 0,
-        "tags": [
-          "main"
-        ],
-        "deps": []
-      },
-      "target_record": {
-        "name": "assets_development_excel_scripts_pbstaticconfigure_resbundle_pbstaticconfigure.bundle",
-        "unity_crc": 720159343,
-        "hash": "0fd9910f28ef666e022d42ab90867ceb",
-        "crc": "01d35ebb",
-        "size": 3373840,
-        "encrypted": 0,
-        "tags": [
-          "main"
-        ],
-        "deps": []
-      },
-      "sha256": "b0c1be8452633780d58db94a9af64819f801df83df69b19ec649b02e3becb66e",
-      "file": "bundles/0fd9910f28ef666e022d42ab90867ceb.bundle",
-      "known_records": {
-        "ja": {
-          "name": "assets_development_excel_scripts_pbstaticconfigure_resbundle_pbstaticconfigure.bundle",
-          "unity_crc": 720159343,
-          "hash": "0fd9910f28ef666e022d42ab90867ceb",
-          "crc": "01d35ebb",
-          "size": 3373840,
-          "encrypted": 0,
-          "tags": [
-            "main"
-          ],
-          "deps": []
-        },
-        "ko": {
-          "name": "assets_development_excel_scripts_pbstaticconfigure_resbundle_pbstaticconfigure.bundle",
-          "unity_crc": 720159343,
-          "hash": "0fd9910f28ef666e022d42ab90867ceb",
-          "crc": "01d35ebb",
-          "size": 3373840,
-          "encrypted": 0,
-          "tags": [
-            "main"
-          ],
-          "deps": []
         }
       }
     },
