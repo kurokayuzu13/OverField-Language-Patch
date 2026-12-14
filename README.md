@@ -6,8 +6,8 @@ Native English localization for the Chinese Windows client of **OverField**. The
 
 - The complete **currently installed patch set**: 14 localized bundles, including native text tables, selected UI prefabs, and selected scenes.
 - Official English donor text where a matching Chinese source was verified, with machine-translated or curated fallback text for content without a matching donor.
-- Source-attributed character and NPC name corrections, including **Fei**, **Shiika**, **Evelyn**, **Zoe**, and **Sherry**.
-- Main-menu labels with bounded widths and explicit two-line labels. The gift-menu label reads `Special\nCermonial` (an actual line break, spelling retained as requested).
+- Source-attributed character and NPC name corrections.
+- Main-menu labels with bounded widths and explicit two-line labels.
 - A standard-library Python installer with compatibility checks, manifest merging, backups, and guarded restoration.
 
 “Complete patch set” means all 14 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts. Embedded dialogue assets, all places/items, and every runtime screen have not been exhaustively audited. The latest menu change has passed file-level validation but has not been visually verified in game.
