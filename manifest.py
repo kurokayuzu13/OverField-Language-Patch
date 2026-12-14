@@ -1,4 +1,4 @@
-"""厳密な YooAsset 2.0.0 マニフェストリーダーとロスレスシリアライザー。"""
+"""Strict YooAsset 2.0.0 manifest reader and lossless serializer."""
 import struct
 
 class Reader:
@@ -7,7 +7,7 @@ class Reader:
     def read(self, fmt):
         size = struct.calcsize('<' + fmt)
         if self.position + size > len(self.data):
-            raise ValueError('マニフェストが切り詰められています')
+            raise ValueError('Truncated manifest')
         value = struct.unpack_from('<' + fmt, self.data, self.position)[0]
         self.position += size
         return value
@@ -15,7 +15,7 @@ class Reader:
         length = self.read('H')
         end = self.position + length
         if end > len(self.data):
-            raise ValueError('UTF-8 が切り詰められています')
+            raise ValueError('Truncated UTF-8')
         value = self.data[self.position:end].decode('utf-8')
         self.position = end
         return value
@@ -27,10 +27,10 @@ class Reader:
 def parse(data):
     reader = Reader(data)
     if reader.read('I') != 0x594f4f:
-        raise ValueError('YooAsset マニフェストではありません')
+        raise ValueError('Not a YooAsset manifest')
     result = {'version': reader.text()}
     if result['version'] != '2.0.0':
-        raise ValueError('未対応のマニフェストバージョン')
+        raise ValueError('Unsupported manifest version')
     result['flags'] = [reader.read('B') for _ in range(3)]
     result['style'] = reader.read('i')
     for key in ['pipeline', 'package', 'revision']:
@@ -45,7 +45,7 @@ def parse(data):
             'hash': reader.text(), 'crc': reader.text(), 'size': reader.read('q'),
             'encrypted': reader.read('B'), 'tags': reader.strings(), 'deps': reader.integers()})
     if reader.position != len(data):
-        raise ValueError(f'未解析のバイトが {reader.position}/{len(data)} にあります')
+        raise ValueError(f'Unparsed bytes at {reader.position}/{len(data)}')
     return result
 
 def serialize(manifest):

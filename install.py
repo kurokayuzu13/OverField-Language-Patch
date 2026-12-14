@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""ポータブルでオフラインな OverField 英語パッチインストーラー (Python 3.10+)。
+"""Portable, offline OverField English patch installer (Python 3.10+).
 
-既定の動作は読み取り専用です。--apply または --restore だけがゲームファイルを書き込みます。
-元のキャッシュは削除されません。どちらの書き込み操作の前にもゲームを閉じてください。
+Default operation is read-only. Only --apply or --restore writes game files.
+No original caches are removed. Close the game before either write operation.
 """
 import argparse
 import base64
@@ -30,7 +30,7 @@ RECORD_KEYS = {'name', 'unity_crc', 'hash', 'crc', 'size', 'encrypted', 'tags', 
 
 
 class InstallError(ValueError):
-    """互換性・整合性・安全性チェックに失敗した。"""
+    """A failed compatibility, integrity, or safety check."""
 
 
 def require(condition, message):
@@ -61,26 +61,26 @@ def cache_info(record):
 
 def validate_record(record):
     require(isinstance(record, dict) and set(record) == RECORD_KEYS,
-            'ペイロードには完全なバンドルレコードが必要です')
-    require(isinstance(record['name'], str) and record['name'], '無効なバンドル名')
+            'Payload must contain a full bundle record')
+    require(isinstance(record['name'], str) and record['name'], 'Invalid bundle name')
     for key, length in [('hash', 32), ('crc', 8)]:
         require(isinstance(record[key], str)
                 and re.fullmatch('[0-9a-f]{%d}' % length, record[key]),
-                '無効なバンドル ' + key)
+                'Invalid bundle ' + key)
     for key, maximum in [('size', 0xffffffff), ('unity_crc', 0xffffffff), ('encrypted', 255)]:
         require(type(record[key]) is int and 0 <= record[key] <= maximum,
-                '無効なバンドル ' + key)
+                'Invalid bundle ' + key)
     require(isinstance(record['tags'], list)
-            and all(isinstance(tag, str) for tag in record['tags']), '無効なバンドルタグ')
+            and all(isinstance(tag, str) for tag in record['tags']), 'Invalid bundle tags')
     require(isinstance(record['deps'], list)
             and all(type(dep) is int and 0 <= dep <= 0x7fffffff for dep in record['deps']),
-            '無効なバンドル依存関係')
+            'Invalid bundle dependencies')
 
 
 def json_no_duplicates(pairs):
     result = {}
     for key, value in pairs:
-        require(key not in result, 'JSON キーの重複: ' + key)
+        require(key not in result, 'Duplicate JSON key: ' + key)
         result[key] = value
     return result
 
@@ -90,7 +90,7 @@ def read_json(path):
 
 
 def game_running():
-    """Windows/WSL のプロセス問い合わせを完了できない場合はフェイルクローズする。"""
+    """Fail closed if a Windows/WSL process query cannot be completed."""
     wsl = sys.platform.startswith('linux') and 'microsoft' in Path(
         '/proc/sys/kernel/osrelease').read_text().lower()
     if os.name == 'nt' or wsl:
@@ -128,14 +128,14 @@ def game_running():
                 import csv
                 rows = list(csv.reader(output.splitlines()))
                 require(rows and all(len(row) >= 2 and row[1].isdigit() for row in rows),
-                        'Windows のプロセス一覧を解析できませんでした')
+                        'Could not parse Windows process list')
                 return any(re.fullmatch(r'(launcher|overfield)(-win64-shipping)?\.exe',
                                         row[0], re.IGNORECASE) for row in rows)
             except (OSError, subprocess.SubprocessError):
                 pass
-        raise InstallError('Windows のプロセスを確認できません。ゲームを閉じ、PowerShell/tasklist へのアクセスを修正してください')
+        raise InstallError('Cannot verify Windows processes; close the game and fix PowerShell/tasklist access')
     require(sys.platform.startswith('linux') and Path('/proc').is_dir(),
-            'プロセス確認は Windows・WSL・Linux のみ対応しています')
+            'Process checking is supported on Windows, WSL, and Linux only')
     for entry in Path('/proc').iterdir():
         if entry.name.isdigit():
             try:
@@ -144,7 +144,7 @@ def game_running():
             except FileNotFoundError:
                 continue
             except PermissionError as error:
-                raise InstallError('プロセス ' + entry.name + ' を検査できません') from error
+                raise InstallError('Cannot inspect process ' + entry.name) from error
             if name in ('launcher', 'launcher.exe', 'overfield', 'overfield.exe'):
                 return True
             if any(part.rsplit(b'/', 1)[-1] in (b'launcher.exe', b'overfield.exe')
@@ -157,7 +157,7 @@ class Installer:
     def __init__(self, game, package=None):
         self.game = Path(game).resolve()
         self.package = Path(package or Path(__file__).resolve().parent).resolve()
-        require(self.game.is_dir(), 'ゲームのルートが存在しません: ' + str(self.game))
+        require(self.game.is_dir(), 'Game root does not exist: ' + str(self.game))
         self.manifest_dir = self.game / PACKAGE / 'ManifestFiles'
         self.version_path = self.manifest_dir / 'PackageManifest_DefaultPackage.version'
         self.cache_root = self.game / PACKAGE / 'CacheFiles'
@@ -165,42 +165,42 @@ class Installer:
     def contained(self, path, root=None):
         root = self.game if root is None else root
         require(path.resolve().is_relative_to(root.resolve()),
-                'パスがルートの外に出ています（シンボリックリンクの可能性）: ' + str(path))
+                'Path escapes its root (possibly a symlink): ' + str(path))
         return path
 
     def load_payload(self):
         payload = read_json(self.package / 'payload.json')
         require(isinstance(payload, dict) and payload.get('revision') == REVISION,
-                '未対応のペイロードリビジョン')
+                'Unsupported payload revision')
         entries = payload['bundles'] if 'bundles' in payload else []
-        require(isinstance(entries, list) and entries, 'ペイロードのバンドルは空でない配列である必要があります')
+        require(isinstance(entries, list) and entries, 'Payload bundles must be a nonempty array')
         names, hashes = set(), {}
         for entry in entries:
             require(isinstance(entry, dict) and all(key in entry for key in
-                    ('source_record', 'target_record', 'sha256', 'file')), '無効なペイロードエントリ')
+                    ('source_record', 'target_record', 'sha256', 'file')), 'Invalid payload entry')
             source, target = entry['source_record'], entry['target_record']
             validate_record(source)
             validate_record(target)
-            require(source['name'] == target['name'], 'ソースとターゲットの名前が異なります')
-            require(source['name'] not in names, 'ペイロードのバンドル名が重複しています')
+            require(source['name'] == target['name'], 'Source/target names differ')
+            require(source['name'] not in names, 'Duplicate payload bundle name')
             names.add(source['name'])
             require(isinstance(entry['sha256'], str)
-                    and re.fullmatch('[0-9a-f]{64}', entry['sha256']), '無効なペイロード SHA256')
+                    and re.fullmatch('[0-9a-f]{64}', entry['sha256']), 'Invalid payload SHA256')
             filename = entry['file']
             require(isinstance(filename, str) and '\\' not in filename and ':' not in filename,
-                    '無効なペイロードパス')
+                    'Invalid payload path')
             relative = PurePosixPath(filename)
             require(not relative.is_absolute() and '..' not in relative.parts
                     and len(relative.parts) == 2 and relative.parts[0] == 'bundles'
-                    and relative.name == target['hash'] + '.bundle', '無効なペイロードのバンドルパス')
+                    and relative.name == target['hash'] + '.bundle', 'Invalid payload bundle path')
             path = self.contained(self.package / filename, self.package)
-            require(path.is_file(), 'ペイロードのバンドルが見つかりません: ' + filename)
+            require(path.is_file(), 'Missing payload bundle: ' + filename)
             identity = file_identity(path)
             require(all(identity[key] == target[key] for key in ('hash', 'crc', 'size'))
                     and identity['sha256'] == entry['sha256'],
-                    'ペイロードのハッシュ/サイズ/CRC が一致しません: ' + filename)
+                    'Payload hash/size/CRC mismatch: ' + filename)
             require(target['hash'] not in hashes or hashes[target['hash']] == identity,
-                    'コンテンツアドレス指定のペイロードが競合しています')
+                    'Conflicting content-addressed payloads')
             hashes[target['hash']] = identity
         return payload
 
@@ -208,17 +208,17 @@ class Installer:
         self.contained(self.version_path)
         version_bytes = self.version_path.read_bytes()
         revision = version_bytes.decode('ascii').strip()
-        require(revision == REVISION, '非互換のアクティブリビジョン: ' + revision)
+        require(revision == REVISION, 'Incompatible active revision: ' + revision)
         path = self.contained(self.manifest_dir / f'PackageManifest_DefaultPackage_{revision}.bytes')
         hash_path = self.contained(path.with_suffix('.hash'))
         raw, hash_bytes = path.read_bytes(), hash_path.read_bytes()
-        require(hash_bytes.decode('ascii').strip().lower() == digest(raw), 'マニフェスト .hash が一致しません')
+        require(hash_bytes.decode('ascii').strip().lower() == digest(raw), 'Manifest .hash mismatch')
         document = manifest.parse(raw)
-        require(manifest.serialize(document) == raw, 'マニフェストのロスレス往復変換に失敗しました')
+        require(manifest.serialize(document) == raw, 'Manifest lossless roundtrip failed')
         require(document['revision'] == revision and document['package'] == 'DefaultPackage',
-                'マニフェストのパッケージ/リビジョンが一致しません')
+                'Manifest package/revision mismatch')
         names = [record['name'] for record in document['bundles']]
-        require(len(names) == len(set(names)), 'マニフェスト内でバンドル名が重複しています')
+        require(len(names) == len(set(names)), 'Duplicate manifest bundle names')
         return {'document': document, 'raw': raw, 'hash': hash_bytes,
                 'version': version_bytes, 'path': path, 'hash_path': hash_path}
 
@@ -229,11 +229,11 @@ class Installer:
     def verify_cache(self, entry):
         target = entry['target_record']
         data, info = self.cache_paths(target)
-        require(data.is_file() and info.is_file(), 'インストール済みキャッシュが見つかりません: ' + target['name'])
+        require(data.is_file() and info.is_file(), 'Missing installed cache: ' + target['name'])
         identity = file_identity(data)
         require(all(identity[key] == target[key] for key in ('hash', 'crc', 'size'))
-                and identity['sha256'] == entry['sha256'], 'インストール済みキャッシュの内容が一致しません')
-        require(info.read_bytes() == cache_info(target), 'インストール済みキャッシュの __info が一致しません')
+                and identity['sha256'] == entry['sha256'], 'Installed cache content mismatch')
+        require(info.read_bytes() == cache_info(target), 'Installed cache __info mismatch')
 
     def plan(self):
         payload = self.load_payload()
@@ -244,11 +244,11 @@ class Installer:
         cache_pending = 0
         for entry in payload['bundles']:
             source, target = entry['source_record'], entry['target_record']
-            require(source['name'] in by_name, 'マニフェストのバンドルが見つかりません: ' + source['name'])
+            require(source['name'] in by_name, 'Missing manifest bundle: ' + source['name'])
             index = by_name[source['name']]
             current = document['bundles'][index]
             require(current == source or current == target,
-                    '非互換の完全なソースレコード: ' + source['name'])
+                    'Incompatible full source record: ' + source['name'])
             if current != target:
                 pending += 1
                 document['bundles'][index] = copy.deepcopy(target)
@@ -257,7 +257,7 @@ class Installer:
             except (InstallError, FileNotFoundError):
                 cache_pending += 1
         raw = manifest.serialize(document)
-        require(manifest.parse(raw) == document, 'パッチ後のマニフェスト往復変換に失敗しました')
+        require(manifest.parse(raw) == document, 'Patched manifest roundtrip failed')
         return payload, active, raw, pending, cache_pending
 
     def check(self):
@@ -271,7 +271,7 @@ class Installer:
         try:
             descriptor = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
         except FileExistsError as error:
-            raise InstallError('インストーラーのロックが存在します。実行中のインストーラーがないことを確認してから削除してください: ' + str(lock)) from error
+            raise InstallError('Installer lock exists; ensure no installer is running before removing ' + str(lock)) from error
         try:
             with os.fdopen(descriptor, 'w') as stream:
                 stream.write(str(os.getpid()))
@@ -300,7 +300,7 @@ class Installer:
             identity = file_identity(data_path)
             require(all(identity[key] == target[key] for key in ('hash', 'crc', 'size'))
                     and identity['sha256'] == entry['sha256'],
-                    '既存のターゲットキャッシュが異なります。上書きを拒否します: ' + str(data_path))
+                    'Existing target cache differs; refusing to overwrite ' + str(data_path))
         else:
             source = self.package / entry['file']
             data_path.parent.mkdir(parents=True, exist_ok=True)
@@ -312,8 +312,8 @@ class Installer:
                     os.fsync(destination.fileno())
                 identity = file_identity(Path(temporary))
                 require(all(identity[key] == target[key] for key in ('hash', 'crc', 'size'))
-                        and identity['sha256'] == entry['sha256'], 'コピー中にペイロードが変更されました')
-                require(not data_path.exists(), 'コピー中にターゲットキャッシュが現れました')
+                        and identity['sha256'] == entry['sha256'], 'Payload changed while copying')
+                require(not data_path.exists(), 'Target cache appeared while copying')
                 os.replace(temporary, data_path)
             finally:
                 if os.path.exists(temporary):
@@ -321,7 +321,7 @@ class Installer:
         info = cache_info(target)
         if info_path.exists():
             require(info_path.read_bytes() == info,
-                    '既存のターゲットキャッシュのメタデータが異なります。上書きを拒否します: ' + str(info_path))
+                    'Existing target cache metadata differs; refusing to overwrite ' + str(info_path))
         else:
             self.atomic_bytes(info_path, info)
         self.verify_cache(entry)
@@ -335,7 +335,7 @@ class Installer:
         require(active['path'].read_bytes() == active['raw']
                 and active['hash_path'].read_bytes() == active['hash']
                 and self.version_path.read_bytes() == active['version'],
-                'インストール中にアクティブなマニフェスト三つ組が変更されました。アップデーターを閉じて再試行してください')
+                'Active manifest triplet changed during installation; retry after closing updater')
 
     def backup(self, active, installed):
         directory = self.contained(self.game / 'EnglishPatchBackups' /
@@ -355,7 +355,7 @@ class Installer:
 
     def commit(self, active, raw, hash_bytes, version, verify):
         self.assert_unchanged(active)
-        require(not game_running(), 'ゲームが実行中です。書き込みの前に launcher.exe/OverField を閉じてください')
+        require(not game_running(), 'Game is running; close launcher.exe/OverField before writing')
         self.assert_unchanged(active)
         try:
             self.atomic_bytes(active['path'], raw)
@@ -370,17 +370,17 @@ class Installer:
                 self.atomic_bytes(self.version_path, active['version'])
                 self.assert_unchanged(active)
             except BaseException as rollback_error:
-                raise InstallError('コミットに失敗し、ロールバックにも失敗しました。保存されたマニフェスト三つ組を手動で復元してください: '
+                raise InstallError('Commit failed AND rollback failed; restore the saved manifest triplet manually: '
                                    + str(rollback_error)) from error
             raise
 
     def apply(self):
-        require(not game_running(), 'ゲームが実行中です。適用の前に launcher.exe/OverField を閉じてください')
+        require(not game_running(), 'Game is running; close launcher.exe/OverField before applying')
         with self.write_lock():
             payload, active, installed, pending, cache_pending = self.plan()
             if pending == cache_pending == 0:
                 return {'status': 'already-installed', 'revision': REVISION}
-            # キャッシュやマニフェストの書き込み前にバックアップが作られる。既存のキャッシュは決して削除しない。
+            # Backup exists before any cache or manifest writes. Existing caches are never removed.
             directory = self.backup(active, installed)
             for entry in payload['bundles']:
                 self.stage_cache(entry)
@@ -388,7 +388,7 @@ class Installer:
             def verify():
                 current = self.read_active()
                 require(current['raw'] == installed and current['version'] == active['version'],
-                        'インストール済みマニフェストの検証に失敗しました')
+                        'Installed manifest verification failed')
                 for entry in payload['bundles']:
                     self.verify_cache(entry)
 
@@ -397,18 +397,18 @@ class Installer:
                     'backup': str(directory)}
 
     def restore(self, directory):
-        require(not game_running(), 'ゲームが実行中です。復元の前に launcher.exe/OverField を閉じてください')
+        require(not game_running(), 'Game is running; close launcher.exe/OverField before restoring')
         with self.write_lock():
             directory = Path(directory).resolve()
-            require(directory.is_dir(), 'バックアップディレクトリが存在しません')
+            require(directory.is_dir(), 'Backup directory does not exist')
             state = read_json(directory / 'state.json')
             require(isinstance(state, dict) and state.get('format') == 1 and state.get('revision') == REVISION
                     and Path(state.get('game', '')).resolve() == self.game,
-                    'このバックアップはこのインストール/リビジョンのものではありません')
+                    'Backup is not for this installation/revision')
             active = self.read_active()
             names = {'manifest': active['path'].name, 'hash': active['hash_path'].name,
                      'version': self.version_path.name}
-            require(state.get('files') == names, '予期しないバックアップのファイル名です')
+            require(state.get('files') == names, 'Unexpected backup file names')
             originals = {key: self.contained(directory / name, directory).read_bytes()
                          for key, name in names.items()}
             original_identity = self.identity_triplet(originals['manifest'], originals['hash'], originals['version'])
@@ -418,15 +418,15 @@ class Installer:
                     and document['revision'] == REVISION and document['package'] == 'DefaultPackage'
                     and digest(originals['manifest']) == originals['hash'].decode('ascii').strip().lower()
                     and originals['version'].decode('ascii').strip() == REVISION,
-                    '無効なバックアップのマニフェスト三つ組です')
+                    'Invalid backup manifest triplet')
             current_identity = self.identity_triplet(active['raw'], active['hash'], active['version'])
             require(current_identity == state.get('installed'),
-                    '現在のマニフェストがインストール済み状態と異なります。無関係な変更を元に戻すことを拒否します')
+                    'Current manifest differs from installed state; refusing to revert unrelated changes')
 
             def verify():
                 restored = self.read_active()
                 require(self.identity_triplet(restored['raw'], restored['hash'], restored['version'])
-                        == original_identity, '復元したマニフェストの検証に失敗しました')
+                        == original_identity, 'Restored manifest verification failed')
 
             self.commit(active, originals['manifest'], originals['hash'], originals['version'], verify)
             return {'status': 'restored', 'backup': str(directory), 'caches': 'preserved'}
@@ -434,11 +434,11 @@ class Installer:
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--game', type=Path, required=True, help='OverField のインストールルート')
+    parser.add_argument('--game', type=Path, required=True, help='OverField installation root')
     actions = parser.add_mutually_exclusive_group()
-    actions.add_argument('--check', action='store_true', help='読み取り専用の検証（既定）')
-    actions.add_argument('--apply', action='store_true', help='マニフェストをバックアップしてからインストール')
-    actions.add_argument('--restore', metavar='BACKUP_DIR', type=Path, help='インストーラーのバックアップを復元')
+    actions.add_argument('--check', action='store_true', help='Read-only validation (default)')
+    actions.add_argument('--apply', action='store_true', help='Install after backing up the manifest')
+    actions.add_argument('--restore', metavar='BACKUP_DIR', type=Path, help='Restore an installer backup')
     args = parser.parse_args(argv)
     try:
         installer = Installer(args.game)
