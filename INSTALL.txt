@@ -1,17 +1,21 @@
-OverField English Patch v0.1.2 - install notes (plain ASCII)
+OverField English Patch v0.1.3 - install notes (plain ASCII)
 =============================================================
 
 1. Close OverField completely.
 2. Extract this zip anywhere OUTSIDE the game folder.
 3. Run install.cmd and drag the game folder onto it (the folder that
    contains launcher.exe), or type the full path when asked.
-4. It first runs a read-only compatibility check. If the check passes it
-   asks whether to apply; answer Y.
+4. It asks the server which resource version is expected and matches your
+   client to it: the manifest is reused from disk, restored from a backup,
+   or downloaded. Nothing is deleted.
+5. It then runs a read-only compatibility check. If the check passes it
+   asks whether to apply; answer Y. The original manifest is copied to
+   PatchBackups\unmodified first, then the patch is written.
 
 Command line equivalent:
 
-    python install.py --game "C:\path	o\OverField" --check
-    python install.py --game "C:\path	o\OverField" --apply
+    python install.py --game "C:\path\to\OverField" --check
+    python install.py --game "C:\path\to\OverField" --apply
 
 What the check reports:
 
@@ -22,9 +26,23 @@ What the check reports:
     unknown-patch              bundle state matches no known patch
     mixed                      only some bundles patched
 
-Restore the original files:
+Resource versions
 
-    python install.py --game "C:\path	o\OverField" --restore
+    Accepted active revisions: 2026-11-25-19-54-41 and 2026-12-04-03-00-00.
+    If the server reports a different version, the installer switches the
+    client pointer to the server version when that manifest is available
+    locally, in PatchBackups\unmodified, or from the update host. It never
+    rewrites the game's own caches, and it never downgrades the pointer.
+    Offline: create a file named .ofp-no-server-sync next to install.py to
+    skip the version check entirely.
+
+Backup and restore
+
+    Original manifest triplet plus a state.json report are written to
+    <Game>\PatchBackups\unmodified.
+    Restore from install.cmd (menu 2) or directly:
+
+    python install.py --game "C:\path\to\OverField" --restore "<Game>\PatchBackups\unmodified"
 
 Requires Python 3.10 or newer. No third-party packages.
 Full details: README.md

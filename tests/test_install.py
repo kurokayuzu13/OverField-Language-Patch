@@ -44,6 +44,8 @@ class InstallerTests(unittest.TestCase):
         self.manifest_dir = self.game / 'launcher_Data/yoo/DefaultPackage/ManifestFiles'
         self.manifest_dir.mkdir(parents=True)
         self.cache = self.manifest_dir.parent / 'CacheFiles'
+        # the fixture never talks to the real server, so the auto version sync is off
+        (self.game / '.ofp-no-server-sync').touch()
         self.version_path = self.manifest_dir / 'PackageManifest_DefaultPackage.version'
         self.version_path.write_bytes((REVISION + '\n').encode())
         self.manifest_path = self.manifest_dir / f'PackageManifest_DefaultPackage_{REVISION}.bytes'

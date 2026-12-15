@@ -4,13 +4,13 @@ Native English localization for the Chinese Windows client of **OverField**. The
 
 ## What is included
 
-- The complete **currently installed patch set**: 14 localized bundles, including native text tables, selected UI prefabs, and selected scenes.
+- The complete **currently installed patch set**: 13 localized bundles, including native text tables, selected UI prefabs, and selected scenes.
 - Official English donor text where a matching Chinese source was verified, with machine-translated or curated fallback text for content without a matching donor.
 - Source-attributed character and NPC name corrections.
 - Main-menu labels with bounded widths and explicit two-line labels.
 - A standard-library Python installer with compatibility checks, manifest merging, backups, and guarded restoration.
 
-“Complete patch set” means all 14 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts. Embedded dialogue assets, all places/items, and every runtime screen have not been exhaustively audited. The latest menu change has passed file-level validation but has not been visually verified in game.
+“Complete patch set” means all 13 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts. Embedded dialogue assets, all places/items, and every runtime screen have not been exhaustively audited. The latest menu change has passed file-level validation but has not been visually verified in game.
 
 ## Compatibility
 
@@ -18,7 +18,7 @@ Native English localization for the Chinese Windows client of **OverField**. The
 | --- | --- |
 | Platform | Windows PC |
 | Client | Chinese client, program build `2026-10-21-14-05-50` used for this patch |
-| Active YooAsset revision | `2026-11-25-19-54-41` |
+| Active YooAsset revision | `2026-11-25-19-54-41` or `2026-12-04-03-00-00`, whichever the server reports |
 | Manifest format | YooAsset `2.0.0` |
 | Installer | Python 3.10 or newer; no third-party packages |
 
@@ -42,9 +42,19 @@ Read-only; prints a JSON report plus a one-line verdict:
 Python is required. Install it from the Microsoft Store or another trusted source; the installer
 looks for `py -3` or `python` and refuses to run without it.
 
+## Resource version handling
+
+Before anything is written, the installer asks the server which resource version is expected. If your
+client sits on a different revision it switches the version pointer to the server revision, reusing a
+manifest already on disk, restoring one from `PatchBackups/unmodified`, or downloading it from the
+update host. It never moves the pointer downwards and never deletes caches, so a client already updated
+past this patch keeps working. If the server cannot be reached the pointer is left untouched and the
+patch proceeds against the active revision. Create a file named `.ofp-no-server-sync` next to
+`install.py` to skip the query completely.
+
 ## Install
 
-No Python knowledge needed. Download **OverField-English-Patch-v0.1.2.zip** from [Releases](https://github.com/kurokayuzu13/OverField-English-Patch/releases), extract it anywhere (outside the game directory is safest), then:
+No Python knowledge needed. Download **OverField-English-Patch-v0.1.3.zip** from [Releases](https://github.com/kurokayuzu13/OverField-Language-Patch/releases), extract it anywhere (outside the game directory is safest), then:
 
 **Easiest — install.cmd:**
 
@@ -73,14 +83,14 @@ The game folder can be anywhere — Steam (`D:\SteamLibrary\steamapps\common\Ove
 
 4. Start OverField and inspect the dialogue names and main menu.
 
-Do not copy a manifest from another installation or rename bundles manually. The installer merges only the 14 affected records into your own manifest, keeps unrelated records unchanged, and leaves superseded bundles on disk. Backups are stored under the game's `EnglishPatchBackups` directory. The installer does not close or launch the game.
+Do not copy a manifest from another installation or rename bundles manually. The installer merges only the 14 affected records into your own manifest, keeps unrelated records unchanged, and leaves superseded bundles on disk. Backups are stored under the game's `PatchBackups/unmodified` directory. The installer does not close or launch the game.
 
 ## Restore
 
 Close OverField and pass the backup directory printed by the installer:
 
 ```powershell
-py -3 install.py --game "C:\Games\OverField" --restore "C:\Games\OverField\EnglishPatchBackups\BACKUP_DIRECTORY"
+py -3 install.py --game "C:\Games\OverField" --restore "C:\Games\OverField\PatchBackups/unmodified\BACKUP_DIRECTORY"
 ```
 
 Restoration refuses to overwrite a manifest that has changed since that installation. Game updates or manifest refreshes may select original Chinese bundles again; do not force this release onto a different revision.

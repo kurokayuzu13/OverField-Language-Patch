@@ -25,6 +25,8 @@ import zlib
 import manifest
 
 REVISION = '2026-11-25-19-54-41'
+SUPPORTED_REVISIONS = ('2026-11-25-19-54-41', '2026-12-04-03-00-00')
+SERVER_REVISION = '2026-11-25-19-54-41'
 PACKAGE = Path('launcher_Data/yoo/DefaultPackage')
 RECORD_KEYS = {'name', 'unity_crc', 'hash', 'crc', 'size', 'encrypted', 'tags', 'deps'}
 LANGUAGES = {'en': 'english', 'ja': 'japanese', 'ko': 'korean', 'zh': 'chinese'}
@@ -171,7 +173,7 @@ class Installer:
 
     def load_payload(self):
         payload = read_json(self.package / 'payload.json')
-        require(isinstance(payload, dict) and payload.get('revision') == REVISION,
+        require(isinstance(payload, dict) and payload.get('revision') in SUPPORTED_REVISIONS,
                 'Unsupported payload revision')
         entries = payload['bundles'] if 'bundles' in payload else []
         require(isinstance(entries, list) and entries, 'Payload bundles must be a nonempty array')
@@ -219,11 +221,131 @@ class Installer:
             hashes[target['hash']] = identity
         return payload
 
+    @staticmethod
+    def query_server_revision(timeout=10):
+        """Ask the login server which resource revision it currently expects.
+
+        Mirrors the game's SyncGMConfig request. Returns the patch part of
+        currentVersion (e.g. '2026-11-25-19-54-41') or None when the server
+        cannot be reached. A None result means 'unknown', not 'roll back'.
+        """
+        import urllib.request as _ur
+        url = 'http://server.of.yuuyuu.cc/dispatch/client_hot_update'
+        body = json.dumps({'version': '2026-10-21-14-05-50', 'version2': '0',
+                           'accountType': 9999, 'os': 0}).encode()
+        data = None
+        for request in (_ur.Request(url, data=body,
+                                    headers={'Content-Type': 'application/json',
+                                             'User-Agent': 'Mozilla/5.0',
+                                             'Accept': 'application/json'}),
+                        _ur.Request(url + '?version=2026-10-21-14-05-50&version2=0'
+                                          '&accountType=9999&os=0',
+                                    headers={'User-Agent': 'Mozilla/5.0',
+                                             'Accept': 'application/json'})):
+            try:
+                with _ur.urlopen(request, timeout=timeout) as response:
+                    data = json.load(response)
+                break
+            except Exception:  # noqa: BLE001
+                data = None
+        try:
+            if data is None:
+                raise ValueError('no answer')
+            current = data.get('currentVersion', '')
+            patch = current.split('_', 1)[-1]
+            return patch if re.fullmatch(r'20[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}', patch) else None
+        except Exception:  # noqa: BLE001
+            return None
+
+    HOT_OSS_URL = 'http://server.of.yuuyuu.cc/Resources'
+    PROGRAM_VERSION = '2026-10-21-14-05-50'
+    BACKUP_DIRS = ('PatchBackups', 'EnglishPatchBackups', 'JapanesePatchBackups', 'KoreanPatchBackups')
+
+    def _manifest_triplet_ok(self, directory, revision):
+        data = directory / f'PackageManifest_DefaultPackage_{revision}.bytes'
+        digest_file = data.with_suffix('.hash')
+        if not (data.is_file() and digest_file.is_file()):
+            return None
+        raw = data.read_bytes()
+        if digest_file.read_bytes().decode('ascii').strip().lower() != digest(raw):
+            return None
+        document = manifest.parse(raw)
+        if document['revision'] != revision or document['package'] != 'DefaultPackage':
+            return None
+        return raw
+
+    def ensure_server_revision(self, revision):
+        """Match the local resource pointer to the revision the server expects.
+
+        Order: already correct -> switch to a local triplet -> restore the triplet
+        from a backup -> download it from the hot update host. Returns
+        (revision, version_bytes); never raises for a server problem, so a dead or
+        changed server cannot break the patch.
+        """
+        if (self.game / '.ofp-no-server-sync').is_file():
+            return revision, self.version_path.read_bytes()
+        server_revision = self.query_server_revision()
+        if server_revision is None:
+            print('Server resource version unavailable; keeping %s.' % revision, file=sys.stderr)
+            return revision, self.version_path.read_bytes()
+        if server_revision == revision:
+            return revision, self.version_path.read_bytes()
+
+        raw = self._manifest_triplet_ok(self.manifest_dir, server_revision)
+        source = 'local'
+        if raw is None:
+            import glob as _glob
+            for folder in self.BACKUP_DIRS:
+                root = self.game / folder
+                if not root.is_dir():
+                    continue
+                pattern = str(root / '**' / f'PackageManifest_DefaultPackage_{server_revision}.bytes')
+                for candidate in _glob.glob(pattern, recursive=True):
+                    raw = self._manifest_triplet_ok(Path(candidate).parent, server_revision)
+                    if raw is not None:
+                        source = 'backup:' + str(Path(candidate).parent.name)
+                        break
+                if raw is not None:
+                    break
+        if raw is None:
+            raw = self.download_manifest(server_revision)
+            source = 'download'
+        if raw is None:
+            print('Server wants %s but it is not available locally or from the update host; '
+                  'keeping %s.' % (server_revision, revision), file=sys.stderr)
+            return revision, self.version_path.read_bytes()
+
+        target = self.contained(self.manifest_dir / f'PackageManifest_DefaultPackage_{server_revision}.bytes')
+        self.atomic_bytes(target, raw)
+        self.atomic_bytes(target.with_suffix('.hash'), digest(raw).encode('ascii') + b'\n')
+        self.atomic_bytes(self.version_path, server_revision.encode('ascii'))
+        print('Resource version updated to %s (%s).' % (server_revision, source), file=sys.stderr)
+        return server_revision, server_revision.encode('ascii')
+
+    def download_manifest(self, revision):
+        import urllib.request as _ur
+        base = '%s/%s/PackageManifest_DefaultPackage_%s' % (self.HOT_OSS_URL, self.PROGRAM_VERSION, revision)
+        try:
+            with _ur.urlopen(_ur.Request(base + '.hash', headers={'User-Agent': 'Mozilla/5.0'}),
+                             timeout=30) as response:
+                expected = response.read().decode('ascii').strip().lower()
+            with _ur.urlopen(_ur.Request(base + '.bytes', headers={'User-Agent': 'Mozilla/5.0'}),
+                             timeout=120) as response:
+                raw = response.read()
+        except Exception as error:  # noqa: BLE001
+            print('Manifest download failed for %s: %s' % (revision, error), file=sys.stderr)
+            return None
+        if digest(raw) != expected:
+            print('Downloaded manifest checksum mismatch for %s.' % revision, file=sys.stderr)
+            return None
+        return raw
+
     def read_active(self):
         self.contained(self.version_path)
         version_bytes = self.version_path.read_bytes()
         revision = version_bytes.decode('ascii').strip()
-        require(revision == REVISION, 'Incompatible active revision: ' + revision)
+        require(revision in SUPPORTED_REVISIONS, 'Incompatible active revision: ' + revision)
+        revision, version_bytes = self.ensure_server_revision(revision)
         path = self.contained(self.manifest_dir / f'PackageManifest_DefaultPackage_{revision}.bytes')
         hash_path = self.contained(path.with_suffix('.hash'))
         raw, hash_bytes = path.read_bytes(), hash_path.read_bytes()
@@ -334,10 +456,11 @@ class Installer:
                 'unrecognised_bundles': unknown}
 
     def check(self):
-        _, _, _, pending, cache_pending = self.plan()
+        _, active, _, pending, cache_pending = self.plan()
         state = self.current_state()
         return {'status': 'already-installed' if pending == cache_pending == 0 else 'ready',
-                'pending': pending, 'cache_pending': cache_pending, 'revision': REVISION,
+                'pending': pending, 'cache_pending': cache_pending,
+                'revision': active['document']['revision'],
                 'installed': state}
 
     @contextmanager
@@ -413,16 +536,14 @@ class Installer:
                 'Active manifest triplet changed during installation; retry after closing updater')
 
     def backup(self, active, installed):
-        directory = self.contained(self.game / 'EnglishPatchBackups' /
-                                  (datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ')
-                                   + '-' + uuid.uuid4().hex[:8]))
-        directory.mkdir(parents=True, exist_ok=False)
+        directory = self.contained(self.game / 'PatchBackups' / 'unmodified')
+        directory.mkdir(parents=True, exist_ok=True)
         names = {'manifest': active['path'].name, 'hash': active['hash_path'].name,
                  'version': self.version_path.name}
         for name, data in [('manifest', active['raw']), ('hash', active['hash']),
                            ('version', active['version'])]:
             self.atomic_bytes(directory / names[name], data)
-        state = {'format': 1, 'revision': REVISION, 'game': str(self.game), 'files': names,
+        state = {'format': 1, 'revision': active['document']['revision'], 'game': str(self.game), 'files': names,
                  'original': self.identity_triplet(active['raw'], active['hash'], active['version']),
                  'installed': self.identity_triplet(installed, digest(installed).encode('ascii'), active['version'])}
         self.atomic_bytes(directory / 'state.json', (json.dumps(state, indent=2) + '\n').encode())
@@ -454,7 +575,7 @@ class Installer:
         with self.write_lock():
             payload, active, installed, pending, cache_pending = self.plan()
             if pending == cache_pending == 0:
-                return {'status': 'already-installed', 'revision': REVISION}
+                return {'status': 'already-installed', 'revision': active['document']['revision']}
             # Backup exists before any cache or manifest writes. Existing caches are never removed.
             directory = self.backup(active, installed)
             for entry in payload['bundles']:
@@ -468,7 +589,7 @@ class Installer:
                     self.verify_cache(entry)
 
             self.commit(active, installed, digest(installed).encode('ascii'), active['version'], verify)
-            return {'status': 'installed', 'revision': REVISION, 'changed_records': pending,
+            return {'status': 'installed', 'revision': active['document']['revision'], 'changed_records': pending,
                     'backup': str(directory)}
 
     def restore(self, directory):
@@ -477,7 +598,7 @@ class Installer:
             directory = Path(directory).resolve()
             require(directory.is_dir(), 'Backup directory does not exist')
             state = read_json(directory / 'state.json')
-            require(isinstance(state, dict) and state.get('format') == 1 and state.get('revision') == REVISION
+            require(isinstance(state, dict) and state.get('format') == 1 and state.get('revision') in SUPPORTED_REVISIONS
                     and Path(state.get('game', '')).resolve() == self.game,
                     'Backup is not for this installation/revision')
             active = self.read_active()
@@ -490,9 +611,9 @@ class Installer:
             require(original_identity == state.get('original'), 'Backup checksum mismatch')
             document = manifest.parse(originals['manifest'])
             require(manifest.serialize(document) == originals['manifest']
-                    and document['revision'] == REVISION and document['package'] == 'DefaultPackage'
+                    and document['revision'] in SUPPORTED_REVISIONS and document['package'] == 'DefaultPackage'
                     and digest(originals['manifest']) == originals['hash'].decode('ascii').strip().lower()
-                    and originals['version'].decode('ascii').strip() == REVISION,
+                    and originals['version'].decode('ascii').strip() in SUPPORTED_REVISIONS,
                     'Invalid backup manifest triplet')
             current_identity = self.identity_triplet(active['raw'], active['hash'], active['version'])
             require(current_identity == state.get('installed'),

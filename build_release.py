@@ -6,7 +6,7 @@ import zipfile
 import zlib
 
 ROOT = Path(__file__).resolve().parent
-VERSION = 'v0.1.2'
+VERSION = 'v0.1.3'
 
 
 def main():
