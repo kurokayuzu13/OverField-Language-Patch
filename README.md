@@ -1,6 +1,6 @@
-# OverField English Patch v0.2
+# OverField Korean Patch v0.2
 
-Native English localization for the Chinese Windows client of **OverField**. The patch overwrites English content directly into the game's YooAsset bundle files; it does not require XUnity, BepInEx, or a translation overlay.
+Native Korean localization for the Chinese Windows client of **OverField**. The patch overwrites Korean content directly into the game's YooAsset bundle files; it does not require XUnity, BepInEx, or a translation overlay.
 
 ## What changed in v0.2
 
@@ -11,10 +11,10 @@ Native English localization for the Chinese Windows client of **OverField**. The
 ## What is included
 
 - The complete v0.2 patch set: 14 bundle files (13 localized bundles + `pbstaticconfigure`).
-- Official English donor text where a matching Chinese source was verified, with curated fallback text for content without a matching donor.
+- Official Korean donor text where a matching Chinese source was verified, with curated fallback text for content without a matching donor.
 - A standard-library Python installer with game-root validation, read-only checks by default, and guarded in-place writes.
 
-"Complete patch set" means all 14 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts, and every runtime screen has not been exhaustively audited.
+"Complete patch set" means all 14 bundles in this release, **not verified 100% Korean coverage of the entire game**. Some names still use different attested donor variants in different contexts, and every runtime screen has not been exhaustively audited.
 
 ## Compatibility
 

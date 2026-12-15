@@ -1,4 +1,4 @@
-OverField English Patch v0.2 - install notes (plain ASCII)
+OverField Korean Patch v0.2 - install notes (plain ASCII)
 ===========================================================
 
 1. Close OverField completely.
