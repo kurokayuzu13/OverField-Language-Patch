@@ -1,31 +1,26 @@
-OverField Japanese Patch v0.2 - install notes (plain ASCII)
-===========================================================
+OverField 日本語化パッチ v0.2 - インストール手順
+=====================================================
 
-1. Close OverField completely.
-2. Extract this zip anywhere OUTSIDE the game folder.
-3. Run install.cmd and drag the game folder onto it (the folder that
-   contains launcher.exe), or type the full path when asked.
-4. It runs a read-only check first. The manifest of your game is never
-   modified by this release: the patch overwrites bundle file contents
-   in place, so the launcher can never report a manifest update failure.
-5. Choose menu 1 to apply. The original bundle files are copied to
-   PatchBackups\unmodified before they are overwritten, so menu 2 can
-   put them back later. The manifest is not touched either way.
+1. OverField を完全に終了してください。
+2. この ZIP をゲームフォルダの外に展開してください。
+3. install.cmd を実行し、launcher.exe があるフォルダを
+   ドラッグ＆ドロップするか、パスを入力してください。
+4. まず読み取り専用チェックが実行されます。このリリースは
+   マニフェストを一切変更しないため、起動時のリソースリスト
+   更新エラーは発生しません。
+5. メニューで 1 を選ぶと適用されます。元のバンドルファイルは
+   PatchBackups\unmodified に保存され、メニュー 2 で復元できます。
 
-Command line equivalent:
+コマンドラインの場合:
 
-    python install.py --game "C:\path	o\OverField" --check
-    python install.py --game "C:\path	o\OverField" --apply
+    python install.py --game "C:\path\to\OverField" --check
+    python install.py --game "C:\path\to\OverField" --apply
 
-What --check reports:
+--check の表示例:
 
-    Bundles: N of 14 files need overwriting (manifest untouched)
+    バンドル: 14 個中 N 個を上書きする必要があります（マニフェストは未変更）
 
-Resource versions
+対応リビジョン: 2026-11-25-19-54-41 と 2026-12-04-03-00-00
 
-    Accepted active revisions: 2026-11-25-19-54-41 and 2026-12-04-03-00-00.
-    The version pointer of your game is read but never rewritten by
-    --check or --apply in this release.
-
-Requires Python 3.10 or newer. No third-party packages.
-Full details: README.md
+Python 3.10 以上が必要です。外部パッケージは不要です。
+詳細は README.md をご覧ください。

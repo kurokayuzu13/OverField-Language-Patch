@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import manifest
 
-REVISION = '2026-11-25-19-54-41'
+REVISION = '2026-12-04-03-00-00'
 
 # The patch under test and the other locale whose state the report must recognise.
 TEST_LANGUAGE = 'en'
@@ -62,6 +62,15 @@ class InstallerTests(unittest.TestCase):
                          'assets': [{'address': '中文', 'path': 'Assets/test.asset',
                                      'guid': 'abc', 'tags': ['kept'], 'bundle': 1}],
                          'bundles': [self.other, self.source]}
+        # game-root markers the installer verifies before reading anything
+        (self.game / 'launcher.exe').write_bytes(b'fixture launcher')
+        data_file = self.game / 'launcher_Data' / 'data.unity3d'
+        data_file.parent.mkdir(parents=True, exist_ok=True)
+        data_file.write_bytes(b'fixture player data')
+        # flat originals the cache_state() original branch looks for
+        self.flat = self.game / 'launcher_Data/StreamingAssets/yoo/DefaultPackage'
+        self.flat.mkdir(parents=True, exist_ok=True)
+        (self.flat / (self.source['hash'] + '.bundle')).write_bytes(self.old)
         self.write_manifest(self.document)
         self.original = self.manifest_path.read_bytes()
         self.original_hash = self.hash_path.read_bytes()
@@ -74,6 +83,28 @@ class InstallerTests(unittest.TestCase):
         self.bundle_path.parent.mkdir()
         self.bundle_path.write_bytes(self.new)
         self.save_payload()
+
+    def test_human_report_is_column_output(self):
+        installer = self.installer()
+        with mock.patch.object(self.module, 'Installer', return_value=installer):
+            buffer = io.StringIO()
+            with contextlib.redirect_stdout(buffer):
+                code = self.module.main(['--game', str(self.game), '--check', '--human'])
+        out = buffer.getvalue()
+        self.assertEqual(code, 0)
+        for token in ('Game folder', 'Active revision', 'Pending', 'Action'):
+            self.assertIn(token, out)
+        self.assertNotIn('{', out)
+
+    def test_json_report_still_default(self):
+        installer = self.installer()
+        with mock.patch.object(self.module, 'Installer', return_value=installer):
+            buffer = io.StringIO()
+            with contextlib.redirect_stdout(buffer):
+                self.module.main(['--game', str(self.game), '--check'])
+        report = json.loads(buffer.getvalue())
+        self.assertIn('revision', report)
+        self.assertIn('status', report)
 
     def write_manifest(self, document):
         raw = manifest.serialize(document)
@@ -131,12 +162,13 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual((new_cache / '__data').read_bytes(), self.new)
         self.assertEqual((old_cache / '__data').read_bytes(), self.old)
 
-    def test_already_applied_is_noop(self):
+    def test_already_applied_is_overwritten(self):
         installer = self.installer()
         installer.apply()
         before = self.tree()
         result = installer.apply()
-        self.assertEqual(result['status'], 'already-installed')
+        self.assertEqual(result['status'], 'installed')
+        self.assertTrue(result.get('overwrote'))
         self.assertEqual(self.tree(), before)
 
     def test_corrupt_payload_and_metadata_rejected_without_game_changes(self):
@@ -385,12 +417,12 @@ class InstallerTests(unittest.TestCase):
         real_read = installer.read_active
         calls = 0
 
-        def fail_post_commit():
+        def fail_post_commit(sync_server=False):
             nonlocal calls
             calls += 1
             if calls == 2:
                 raise self.module.InstallError('synthetic verification failure')
-            return real_read()
+            return real_read(sync_server=sync_server)
 
         with mock.patch.object(installer, 'read_active', side_effect=fail_post_commit):
             with self.assertRaisesRegex(self.module.InstallError, 'verification failure'):
@@ -416,26 +448,24 @@ class InstallerTests(unittest.TestCase):
                 installer.apply()
         self.assertEqual(self.manifest_path.read_bytes(), changed_raw)
 
-    def test_existing_corrupt_cache_never_overwritten(self):
+    def test_existing_corrupt_cache_is_overwritten(self):
         installer = self.installer()
         data, _ = installer.cache_paths(self.target)
         data.parent.mkdir(parents=True)
         data.write_bytes(b'previous bytes must survive')
-        with self.assertRaisesRegex(self.module.InstallError, 'refusing to overwrite'):
-            installer.apply()
-        self.assertEqual(data.read_bytes(), b'previous bytes must survive')
-        self.assertEqual(self.manifest_path.read_bytes(), self.original)
+        installer.apply()
+        self.assertEqual(data.read_bytes(), self.new)
+        self.assertNotEqual(self.manifest_path.read_bytes(), self.original)
 
-    def test_existing_corrupt_cache_info_never_overwritten(self):
+    def test_existing_corrupt_cache_info_is_overwritten(self):
         installer = self.installer()
         data, info = installer.cache_paths(self.target)
         data.parent.mkdir(parents=True)
         data.write_bytes(self.new)
         info.write_bytes(b'old bad metadata')
-        with self.assertRaisesRegex(self.module.InstallError, 'refusing to overwrite'):
-            installer.apply()
-        self.assertEqual(info.read_bytes(), b'old bad metadata')
-        self.assertEqual(self.manifest_path.read_bytes(), self.original)
+        installer.apply()
+        self.assertEqual(info.read_bytes(), self.module.cache_info(self.target))
+        self.assertNotEqual(self.manifest_path.read_bytes(), self.original)
 
     def test_lock_blocks_second_writer(self):
         installer = self.installer()
@@ -580,6 +610,65 @@ class InstallerTests(unittest.TestCase):
                 mock.patch.object(module.subprocess, 'run', return_value=output):
             with self.assertRaisesRegex(module.InstallError, 'process list'):
                 module.game_running()
+
+    def test_fake_game_root_rejected_before_any_read(self):
+        """An empty placeholder dir named like a game must not read as a client."""
+        fake = self.root / 'OverField'
+        fake.mkdir()
+        self.assertTrue(fake.is_dir())
+        spec = importlib.util.spec_from_file_location('root_installer', ROOT / 'install.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with self.assertRaisesRegex(module.InstallError, 'Not an OverField game root'):
+            module.Installer(fake, self.package)
+
+    def test_check_never_moves_pointer_even_when_server_differs(self):
+        """--check is a pure read: server state is reported separately, pointer untouched."""
+        installer = self.installer()
+        before = self.tree()
+        with mock.patch.object(installer, 'query_server_revision', return_value='2026-11-25-19-54-41') as query:
+            result = installer.check()
+            self.assertEqual(result['revision'], REVISION)
+            self.assertEqual(result['server_revision'], None)
+            query.assert_not_called()
+            self.assertEqual(installer.query_server_revision(), '2026-11-25-19-54-41')
+        self.assertEqual(self.version_path.read_bytes(), (REVISION + '\n').encode())
+        self.assertEqual(self.tree(), before)
+
+    def test_patched_record_without_cache_reads_mixed_not_installed(self):
+        """Manifest says patched but CacheFiles has no bytes: verdict mixed, never installed."""
+        installer = self.installer()
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(self.target)
+        self.write_manifest(installed)
+        # no cache entry for the target record at all
+        state = installer.current_state()
+        self.assertEqual(state['verdict'], 'mixed')
+        self.assertEqual(state['cache_inconsistent_bundles'], ['target.bundle'])
+        self.assertEqual(state['counts']['cache_patched'], 0)
+        # staging the real bytes flips it to a clean installed verdict
+        installer.apply()
+        state = installer.current_state()
+        self.assertEqual(state['verdict'],
+                         self.module.LANGUAGES[TEST_LANGUAGE] + '-patch-installed')
+        self.assertEqual(state['counts']['cache_patched'], 1)
+
+    def test_shipped_entry_rejects_alien_record(self):
+        """The shipped path must still refuse a record it does not recognise."""
+        installer = self.installer()
+        alien = record('target.bundle', b'alien shipped content')
+        installed = copy.deepcopy(self.document)
+        installed['bundles'][1] = copy.deepcopy(alien)
+        self.write_manifest(installed)
+        payload = json.loads((self.package / 'payload.json').read_text(encoding='utf-8'))
+        payload['bundles'][0]['shipped'] = {
+            'hash': self.target['hash'], 'size': self.target['size'],
+            'crc': self.target['crc'], 'unity_crc': self.target['unity_crc']}
+        (self.package / 'payload.json').write_text(json.dumps(payload), encoding='utf-8')
+        before = self.tree()
+        with self.assertRaisesRegex(self.module.InstallError, 'full source record'):
+            installer.check()
+        self.assertEqual(self.tree(), before)
 
 
 if __name__ == '__main__':
