@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableExtensions
-title OverField Japanese Patch v0.2
+title OverField English Patch v0.4.1
 set "ROOT=%~dp0"
 set "GAME=%~1"
 
@@ -45,7 +45,7 @@ if not %errorlevel%==0 goto checkfail
 
 echo.
 echo Choose an action:
-echo   [1] Install (overwrite) the Japanese patch
+echo   [1] Install (overwrite) the English patch
 echo       Backs up the original bundle files first ^(skipped when the patch
 echo       is already installed, so the original backup stays untouched^).
 echo   [2] Restore the original bundle files from that backup
@@ -72,11 +72,11 @@ exit /b 0
 
 :doinstall
 echo.
-echo Installing (overwriting) the Japanese patch ...
+echo Installing (overwriting) the English patch ...
 %PY% install.py --game "%GAME%" --apply --human
 echo.
 if %errorlevel%==0 (
-    echo PATCHING SUCCESS : OverField-Ja-Patch-v0.2
+    echo PATCHING SUCCESS : OverField-En-Patch-v0.4.1
     echo.
     echo APPLIED. Start OverField to verify.
 ) else (
