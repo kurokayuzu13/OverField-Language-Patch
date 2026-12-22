@@ -1,0 +1,43 @@
+{
+ "tab": "Player_Level",
+ "language": "Japanese",
+ "count": 6,
+ "rows": [
+  {
+   "key": "S|39|1|0",
+   "bundle": "table 39",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|39|1|1",
+   "bundle": "table 39",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|39|1010|0",
+   "bundle": "table 39",
+   "cn": "怪物强度提升↑",
+   "text": "灰物Lv上昇"
+  },
+  {
+   "key": "S|39|1010|1",
+   "bundle": "table 39",
+   "cn": "可以获得2阶段武器及模块↑",
+   "text": "2段階ブキとモジュール↑を獲得可能"
+  },
+  {
+   "key": "S|39|1020|0",
+   "bundle": "table 39",
+   "cn": "怪物强度提升↑",
+   "text": "灰物Lv上昇"
+  },
+  {
+   "key": "S|39|1020|1",
+   "bundle": "table 39",
+   "cn": "可以获得3阶段武器及模块↑",
+   "text": "3段階ブキとモジュール↑を獲得可能"
+  }
+ ]
+}

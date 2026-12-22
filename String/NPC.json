@@ -1,0 +1,277 @@
+{
+ "tab": "NPC",
+ "language": "Japanese",
+ "count": 45,
+ "rows": [
+  {
+   "key": "S|8|1152|0",
+   "bundle": "table 8",
+   "cn": "52",
+   "text": "52"
+  },
+  {
+   "key": "S|8|1152|1",
+   "bundle": "table 8",
+   "cn": "No.1152",
+   "text": "No.1152"
+  },
+  {
+   "key": "S|8|10001|0",
+   "bundle": "table 8",
+   "cn": "绫",
+   "text": "アヤ"
+  },
+  {
+   "key": "S|8|10001|1",
+   "bundle": "table 8",
+   "cn": "咖啡厅女仆",
+   "text": "カフェのメイドさん"
+  },
+  {
+   "key": "S|8|10001|2",
+   "bundle": "table 8",
+   "cn": "咖啡店的<color=blue>小绫</color>似乎有新的委托需要帮忙",
+   "text": "カフェテリアの<color=blue>アヤ</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10001|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>小绫</color>的委托已完成，快去咖啡店领取酬劳吧。",
+   "text": "<color=blue>アヤ</color>の依頼が完了しました。カフェテリアに行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10002|0",
+   "bundle": "table 8",
+   "cn": "梓",
+   "text": "アズサ"
+  },
+  {
+   "key": "S|8|10002|1",
+   "bundle": "table 8",
+   "cn": "咖啡厅女仆",
+   "text": "カフェのメイドさん"
+  },
+  {
+   "key": "S|8|10002|2",
+   "bundle": "table 8",
+   "cn": "咖啡店的<color=blue>小梓</color>似乎有新的委托需要帮忙",
+   "text": "カフェテリアの<color=blue>アズサ</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10002|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>小梓</color>的委托已完成，快去咖啡店领取酬劳吧。",
+   "text": "<color=blue>アズサ</color>の依頼が完了しました。カフェテリアに行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10003|0",
+   "bundle": "table 8",
+   "cn": "雪莉",
+   "text": "シェリー"
+  },
+  {
+   "key": "S|8|10003|1",
+   "bundle": "table 8",
+   "cn": "杂货店姐姐",
+   "text": "雑貨屋のお姉さん"
+  },
+  {
+   "key": "S|8|10003|2",
+   "bundle": "table 8",
+   "cn": "杂货店的<color=blue>雪莉</color>似乎有新的委托需要帮忙",
+   "text": "雑貨屋の<color=blue>シェリー</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10003|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>雪莉</color>的委托已完成，快去杂货店领取酬劳吧。",
+   "text": "<color=blue>シェリー</color>の依頼が完了しました。雑貨屋に行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10004|0",
+   "bundle": "table 8",
+   "cn": "理查德",
+   "text": "リチャード"
+  },
+  {
+   "key": "S|8|10004|1",
+   "bundle": "table 8",
+   "cn": "服装店老板",
+   "text": "アパレル店のオーナー"
+  },
+  {
+   "key": "S|8|10004|2",
+   "bundle": "table 8",
+   "cn": "服装店老板<color=blue>理查德</color>似乎有新的委托需要帮忙",
+   "text": "アパレル店の<color=blue>リチャード</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10004|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>理查德</color>的委托已完成，快去服装店领取酬劳吧。",
+   "text": "<color=blue>リチャード</color>の依頼が完了しました。アパレル店に行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10005|0",
+   "bundle": "table 8",
+   "cn": "芳汀",
+   "text": "ファンティーヌ"
+  },
+  {
+   "key": "S|8|10005|1",
+   "bundle": "table 8",
+   "cn": "公司前台",
+   "text": "ラボの受付カウンター"
+  },
+  {
+   "key": "S|8|10005|2",
+   "bundle": "table 8",
+   "cn": "公司前台的<color=blue>芳汀</color>似乎有新的委托需要帮忙",
+   "text": "ラボ受付カウンターの<color=blue>ファンティーヌ</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10005|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>芳汀</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>ファンティーヌ</color>の依頼が完了しました。ラボに行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10006|0",
+   "bundle": "table 8",
+   "cn": "荧荧",
+   "text": "イェンイェン"
+  },
+  {
+   "key": "S|8|10006|1",
+   "bundle": "table 8",
+   "cn": "引导内勤",
+   "text": "ガイド内勤事務"
+  },
+  {
+   "key": "S|8|10006|2",
+   "bundle": "table 8",
+   "cn": "<color=blue>荧荧</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>イェンイェン</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10006|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>荧荧</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>イェンイェン</color>の依頼が完了しました。ラボに行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10007|0",
+   "bundle": "table 8",
+   "cn": "夕月",
+   "text": "夕月"
+  },
+  {
+   "key": "S|8|10007|1",
+   "bundle": "table 8",
+   "cn": "饰品店店长",
+   "text": "アクセサリーショップのオーナー"
+  },
+  {
+   "key": "S|8|10007|2",
+   "bundle": "table 8",
+   "cn": "饰品店的<color=blue>夕月</color>似乎有新的委托需要帮忙",
+   "text": "アクセサリーショップ<color=blue>夕月</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10007|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>夕月</color>的委托已完成，快去饰品店领取酬劳吧。",
+   "text": "<color=blue>夕月</color>の依頼が完了しました。アクセサリーショップに行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10008|0",
+   "bundle": "table 8",
+   "cn": "常苔石",
+   "text": "チャン・タイシー"
+  },
+  {
+   "key": "S|8|10008|1",
+   "bundle": "table 8",
+   "cn": "小吃店大爷",
+   "text": "海の家の爺さん"
+  },
+  {
+   "key": "S|8|10008|2",
+   "bundle": "table 8",
+   "cn": "小吃店的<color=blue>常苔石</color>似乎有新的委托需要帮忙",
+   "text": "海の家の<color=blue>チャン・タイシー</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10008|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>常苔石</color>的委托已完成，快去小吃店领取酬劳吧。",
+   "text": "<color=blue>チャン・タイシー</color>の依頼が完了しました。海の家に行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|10009|0",
+   "bundle": "table 8",
+   "cn": "周漆园",
+   "text": "シュウ・シエン"
+  },
+  {
+   "key": "S|8|10009|1",
+   "bundle": "table 8",
+   "cn": "探索部部长",
+   "text": "探索部部長"
+  },
+  {
+   "key": "S|8|10009|2",
+   "bundle": "table 8",
+   "cn": "<color=blue>探索部部长</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>探索部部長</color>から新しい依頼があります。"
+  },
+  {
+   "key": "S|8|10009|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>探索部部长</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>探索部部長</color>の依頼が完了しました。ラボに行って報酬を受け取りましょう！"
+  },
+  {
+   "key": "S|8|1021101|0",
+   "bundle": "table 8",
+   "cn": "富有万圣节气息的风车路牌，指引着前往某处破败庭院的方向。",
+   "text": "ハロウィンめいた風車の道標が、どこか荒れ果てた庭への道を示している。"
+  },
+  {
+   "key": "S|8|1021201|0",
+   "bundle": "table 8",
+   "cn": "装满了不知名液体的大锅，里面正在咕嘟咕嘟地冒着泡泡。",
+   "text": "正体不明の液体で満たされた大鍋の中では、ぶくぶくと泡が立っている。"
+  },
+  {
+   "key": "S|8|1027101|0",
+   "bundle": "table 8",
+   "cn": "雪人手中的风车哗啦啦转着，不见一点要融化的迹象。",
+   "text": "雪だるまが手にした風車がさらさらと回り、少しも溶ける気配はない。"
+  },
+  {
+   "key": "S|8|120141101|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|120141201|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|320141101|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|320141201|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  }
+ ]
+}

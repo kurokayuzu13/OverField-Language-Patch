@@ -1,0 +1,19 @@
+{
+ "tab": "README",
+ "language": "Japanese",
+ "count": 2,
+ "rows": [
+  {
+   "key": "NOTE",
+   "bundle": "=",
+   "cn": "DON’T CHANGE ANY CODE, KEY, OR BUDDLE CODE CUZ THAT’S FOR COMPARE EVERY OUR WORK",
+   "text": "DON’T CHANGE ANY CODE, KEY, OR BUDDLE CODE CUZ THAT’S FOR COMPARE EVERY OUR WORK"
+  },
+  {
+   "key": "\\n ",
+   "bundle": "=",
+   "cn": "FOR NEWLINE",
+   "text": "FOR NEWLINE"
+  }
+ ]
+}

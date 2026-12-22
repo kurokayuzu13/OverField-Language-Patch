@@ -1,0 +1,181 @@
+{
+ "tab": "Music",
+ "language": "Japanese",
+ "count": 29,
+ "rows": [
+  {
+   "key": "S|68|1|0",
+   "bundle": "table 68",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|68|2|0",
+   "bundle": "table 68",
+   "cn": "2",
+   "text": "2"
+  },
+  {
+   "key": "S|68|3|0",
+   "bundle": "table 68",
+   "cn": "3",
+   "text": "3"
+  },
+  {
+   "key": "S|68|4|0",
+   "bundle": "table 68",
+   "cn": "4",
+   "text": "4"
+  },
+  {
+   "key": "S|68|5|0",
+   "bundle": "table 68",
+   "cn": "5",
+   "text": "5"
+  },
+  {
+   "key": "S|68|6|0",
+   "bundle": "table 68",
+   "cn": "6",
+   "text": "6"
+  },
+  {
+   "key": "S|68|7|0",
+   "bundle": "table 68",
+   "cn": "7",
+   "text": "7"
+  },
+  {
+   "key": "S|68|11|0",
+   "bundle": "table 68",
+   "cn": "踩镲闭",
+   "text": "ハイハット・クローズ"
+  },
+  {
+   "key": "S|68|12|0",
+   "bundle": "table 68",
+   "cn": "中音吊镲",
+   "text": "左クラッシュシンバル"
+  },
+  {
+   "key": "S|68|13|0",
+   "bundle": "table 68",
+   "cn": "一嗵鼓",
+   "text": "ハイタム"
+  },
+  {
+   "key": "S|68|14|0",
+   "bundle": "table 68",
+   "cn": "二嗵鼓",
+   "text": "ロータム"
+  },
+  {
+   "key": "S|68|15|0",
+   "bundle": "table 68",
+   "cn": "叮叮镲",
+   "text": "ライドシンバル"
+  },
+  {
+   "key": "S|68|16|0",
+   "bundle": "table 68",
+   "cn": "踩镲开",
+   "text": "ハイハット・オープン"
+  },
+  {
+   "key": "S|68|17|0",
+   "bundle": "table 68",
+   "cn": "军鼓",
+   "text": "スネア"
+  },
+  {
+   "key": "S|68|18|0",
+   "bundle": "table 68",
+   "cn": "底鼓",
+   "text": "キック"
+  },
+  {
+   "key": "S|68|19|0",
+   "bundle": "table 68",
+   "cn": "落地嗵鼓",
+   "text": "フロアタム"
+  },
+  {
+   "key": "S|68|20|0",
+   "bundle": "table 68",
+   "cn": "高音吊镲",
+   "text": "右クラッシュシンバル"
+  },
+  {
+   "key": "S|68|21|0",
+   "bundle": "table 68",
+   "cn": "C",
+   "text": "C"
+  },
+  {
+   "key": "S|68|22|0",
+   "bundle": "table 68",
+   "cn": "Dm",
+   "text": "Dm"
+  },
+  {
+   "key": "S|68|23|0",
+   "bundle": "table 68",
+   "cn": "Em",
+   "text": "Em"
+  },
+  {
+   "key": "S|68|24|0",
+   "bundle": "table 68",
+   "cn": "F",
+   "text": "F"
+  },
+  {
+   "key": "S|68|25|0",
+   "bundle": "table 68",
+   "cn": "G",
+   "text": "G"
+  },
+  {
+   "key": "S|68|26|0",
+   "bundle": "table 68",
+   "cn": "Am",
+   "text": "午前"
+  },
+  {
+   "key": "S|68|27|0",
+   "bundle": "table 68",
+   "cn": "G7",
+   "text": "G7"
+  },
+  {
+   "key": "S|68|31|0",
+   "bundle": "table 68",
+   "cn": "宫",
+   "text": "宮"
+  },
+  {
+   "key": "S|68|32|0",
+   "bundle": "table 68",
+   "cn": "商",
+   "text": "商"
+  },
+  {
+   "key": "S|68|33|0",
+   "bundle": "table 68",
+   "cn": "角",
+   "text": "角"
+  },
+  {
+   "key": "S|68|34|0",
+   "bundle": "table 68",
+   "cn": "徵",
+   "text": "徴"
+  },
+  {
+   "key": "S|68|35|0",
+   "bundle": "table 68",
+   "cn": "羽",
+   "text": "羽"
+  }
+ ]
+}
