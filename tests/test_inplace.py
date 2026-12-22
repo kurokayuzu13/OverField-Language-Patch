@@ -117,6 +117,25 @@ class InplaceTests(unittest.TestCase):
             installer.restore(backup)
         self.assertEqual(self.flat.read_bytes(), self.new)
 
+    def test_restore_failure_rolls_back_to_installed_state(self):
+        installer = self.installer()
+        result = installer.apply_inplace()
+        installed = self.flat.read_bytes()
+        real = installer.atomic_bytes
+        calls = {'n': 0}
+
+        def flaky(path, data):
+            # gagal sekali saat menulis hasil restore; penulisan rollback sesudahnya normal
+            calls['n'] += 1
+            if calls['n'] == 1:
+                raise OSError('synthetic restore failure')
+            return real(path, data)
+
+        with mock.patch.object(installer, 'atomic_bytes', side_effect=flaky):
+            with self.assertRaises(OSError):
+                installer.restore(result['backup'])
+        self.assertEqual(self.flat.read_bytes(), installed)
+
     def test_apply_blocked_when_running(self):
         installer = self.installer()
         with mock.patch.object(self.module, 'game_running', return_value=True):

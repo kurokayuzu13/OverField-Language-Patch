@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableExtensions
-title OverField English Patch v0.2
+title OverField English Patch v0.4.1
 set "ROOT=%~dp0"
 set "GAME=%~1"
 
@@ -76,7 +76,7 @@ echo Installing (overwriting) the English patch ...
 %PY% install.py --game "%GAME%" --apply --human
 echo.
 if %errorlevel%==0 (
-    echo PATCHING SUCCESS : OverField-En-Patch-v0.2
+    echo PATCHING SUCCESS : OverField-En-Patch-v0.4.1
     echo.
     echo APPLIED. Start OverField to verify.
 ) else (
