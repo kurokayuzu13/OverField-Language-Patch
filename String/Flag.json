@@ -1,0 +1,9193 @@
+{
+ "tab": "Flag",
+ "language": "English",
+ "count": 1531,
+ "rows": [
+  {
+   "key": "S|4|10001|0",
+   "bundle": "table 4",
+   "cn": "扇子",
+   "text": "Fan"
+  },
+  {
+   "key": "S|4|10001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10002|0",
+   "bundle": "table 4",
+   "cn": "水车",
+   "text": "Waterwheel"
+  },
+  {
+   "key": "S|4|10002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10003|0",
+   "bundle": "table 4",
+   "cn": "秘密基地",
+   "text": "Secret Base"
+  },
+  {
+   "key": "S|4|10003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10004|0",
+   "bundle": "table 4",
+   "cn": "鸟居",
+   "text": "Torii"
+  },
+  {
+   "key": "S|4|10004|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|11001|0",
+   "bundle": "table 4",
+   "cn": "探索队的工作",
+   "text": "Duties of the Exploration Team"
+  },
+  {
+   "key": "S|4|11001|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11002|0",
+   "bundle": "table 4",
+   "cn": "越多越好[01]",
+   "text": "The More The Merrier [01]"
+  },
+  {
+   "key": "S|4|11002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11003|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[01]",
+   "text": "Eliminate Ashen Creature [01]"
+  },
+  {
+   "key": "S|4|11003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11004|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[02]",
+   "text": "Eliminate Ashen Creature [02]"
+  },
+  {
+   "key": "S|4|11004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11005|0",
+   "bundle": "table 4",
+   "cn": "水车上的风景",
+   "text": "The View From Atop the Waterwheel"
+  },
+  {
+   "key": "S|4|11005|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11006|0",
+   "bundle": "table 4",
+   "cn": "信号干扰源[01]",
+   "text": "Signal Interference Source [01]"
+  },
+  {
+   "key": "S|4|11006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11007|0",
+   "bundle": "table 4",
+   "cn": "信号干扰源[02]",
+   "text": "Signal Interference Source [02]"
+  },
+  {
+   "key": "S|4|11007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11008|0",
+   "bundle": "table 4",
+   "cn": "信号干扰源[03]",
+   "text": "Signal Interference Source [03]"
+  },
+  {
+   "key": "S|4|11008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11008|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11009|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[03]",
+   "text": "Eliminate Ashen Creature [03]"
+  },
+  {
+   "key": "S|4|11009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11009|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11010|0",
+   "bundle": "table 4",
+   "cn": "咲的日常探索[02]",
+   "text": "Saki's Daily Exploration [02]"
+  },
+  {
+   "key": "S|4|11010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11010|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11011|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[04]",
+   "text": "Eliminate Ashen Creature [04]"
+  },
+  {
+   "key": "S|4|11011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11011|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11012|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[05]",
+   "text": "Eliminate Ashen Creature [05]"
+  },
+  {
+   "key": "S|4|11012|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11012|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11013|0",
+   "bundle": "table 4",
+   "cn": "技术支援[01]",
+   "text": "Technical Support [01]"
+  },
+  {
+   "key": "S|4|11013|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11013|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11014|0",
+   "bundle": "table 4",
+   "cn": "技术支援[02]",
+   "text": "Technical Support [02]"
+  },
+  {
+   "key": "S|4|11014|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11014|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11015|0",
+   "bundle": "table 4",
+   "cn": "技术支援[03]",
+   "text": "Technical Support [03]"
+  },
+  {
+   "key": "S|4|11015|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11015|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11016|0",
+   "bundle": "table 4",
+   "cn": "送月仪式",
+   "text": "Lunar Farewell Rite"
+  },
+  {
+   "key": "S|4|11016|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11016|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11017|0",
+   "bundle": "table 4",
+   "cn": "咲的日常探索[03]",
+   "text": "Saki's Daily Exploration [03]"
+  },
+  {
+   "key": "S|4|11017|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11017|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11018|0",
+   "bundle": "table 4",
+   "cn": "咲的日常探索[04]",
+   "text": "Saki's Daily Exploration [04]"
+  },
+  {
+   "key": "S|4|11018|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|11018|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11019|0",
+   "bundle": "table 4",
+   "cn": "探索员前辈",
+   "text": "Veteran Adventurer"
+  },
+  {
+   "key": "S|4|11019|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11019|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11020|0",
+   "bundle": "table 4",
+   "cn": "夜晚降临",
+   "text": "Nightfall"
+  },
+  {
+   "key": "S|4|11020|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11020|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11021|0",
+   "bundle": "table 4",
+   "cn": "危险也是工作",
+   "text": "Danger Is Part of the Job Too"
+  },
+  {
+   "key": "S|4|11021|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11021|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11022|0",
+   "bundle": "table 4",
+   "cn": "探索员前辈[01]",
+   "text": "Veteran Adventurer [01]"
+  },
+  {
+   "key": "S|4|11022|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11022|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11023|0",
+   "bundle": "table 4",
+   "cn": "探索员前辈[02]",
+   "text": "Veteran Adventurer [02]"
+  },
+  {
+   "key": "S|4|11023|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11023|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11024|0",
+   "bundle": "table 4",
+   "cn": "木片之谜",
+   "text": "Mystery of the Wooden Pieces"
+  },
+  {
+   "key": "S|4|11024|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11024|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11025|0",
+   "bundle": "table 4",
+   "cn": "被发现的秘密",
+   "text": "Uncovered Secrets"
+  },
+  {
+   "key": "S|4|11025|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11025|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11026|0",
+   "bundle": "table 4",
+   "cn": "不是意外的意外",
+   "text": "Unsurprising Surprise"
+  },
+  {
+   "key": "S|4|11026|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11026|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11027|0",
+   "bundle": "table 4",
+   "cn": "一人遮目",
+   "text": "Blindfolded One"
+  },
+  {
+   "key": "S|4|11027|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11027|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11028|0",
+   "bundle": "table 4",
+   "cn": "排除灰物",
+   "text": "Eliminate Ashen Creature"
+  },
+  {
+   "key": "S|4|11028|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11028|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11029|0",
+   "bundle": "table 4",
+   "cn": "咲的想法",
+   "text": "Saki's Idea"
+  },
+  {
+   "key": "S|4|11029|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11029|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11030|0",
+   "bundle": "table 4",
+   "cn": "研究部的委托",
+   "text": "Research Department's Commission"
+  },
+  {
+   "key": "S|4|11030|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11030|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11031|0",
+   "bundle": "table 4",
+   "cn": "芳汀的帮助",
+   "text": "Fantine's Help"
+  },
+  {
+   "key": "S|4|11031|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11031|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11032|0",
+   "bundle": "table 4",
+   "cn": "意外的帮助",
+   "text": "Unexpected Help"
+  },
+  {
+   "key": "S|4|11032|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11032|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11033|0",
+   "bundle": "table 4",
+   "cn": "小小的散步",
+   "text": "A Short Stroll"
+  },
+  {
+   "key": "S|4|11033|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11033|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11034|0",
+   "bundle": "table 4",
+   "cn": "天车异常",
+   "text": "Skycart Anomaly"
+  },
+  {
+   "key": "S|4|11034|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11034|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11035|0",
+   "bundle": "table 4",
+   "cn": "天车异常",
+   "text": "Skycart Anomaly"
+  },
+  {
+   "key": "S|4|11035|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11035|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11036|0",
+   "bundle": "table 4",
+   "cn": "水晶的来源",
+   "text": "Source of the Crystals"
+  },
+  {
+   "key": "S|4|11036|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11036|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11037|0",
+   "bundle": "table 4",
+   "cn": "水晶的来源",
+   "text": "Source of the Crystals"
+  },
+  {
+   "key": "S|4|11037|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11037|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11038|0",
+   "bundle": "table 4",
+   "cn": "消失的天车",
+   "text": "The Missing Skycarts"
+  },
+  {
+   "key": "S|4|11038|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11038|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11039|0",
+   "bundle": "table 4",
+   "cn": "消失的天车",
+   "text": "The Missing Skycarts"
+  },
+  {
+   "key": "S|4|11039|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11039|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11040|0",
+   "bundle": "table 4",
+   "cn": "新的朋友",
+   "text": "New Friend"
+  },
+  {
+   "key": "S|4|11040|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|11040|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|11041|0",
+   "bundle": "table 4",
+   "cn": "菲的首次探索",
+   "text": "Fei's First Exploration"
+  },
+  {
+   "key": "S|4|11041|1",
+   "bundle": "table 4",
+   "cn": "外传",
+   "text": "Gaiden"
+  },
+  {
+   "key": "S|4|11041|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|12001|0",
+   "bundle": "table 4",
+   "cn": "武器试炼-双手剑",
+   "text": "Weapon Trial – Two-Handed Sword"
+  },
+  {
+   "key": "S|4|13001|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[02]",
+   "text": "Skycart Guardian [02]"
+  },
+  {
+   "key": "S|4|13001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|13001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|13002|0",
+   "bundle": "table 4",
+   "cn": "咲的日常探索[01]",
+   "text": "Saki's Daily Exploration [01]"
+  },
+  {
+   "key": "S|4|13002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|13002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|13003|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[03]",
+   "text": "Skycart Guardian [03]"
+  },
+  {
+   "key": "S|4|13003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|13003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|13004|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[04]",
+   "text": "Skycart Guardian [04]"
+  },
+  {
+   "key": "S|4|13004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|13004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|13005|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[01]",
+   "text": "Skycart Guardian [01]"
+  },
+  {
+   "key": "S|4|13005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|13005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|13006|0",
+   "bundle": "table 4",
+   "cn": "樱花白天- 信号干扰源3",
+   "text": "Sakura (Daytime) - Signal Interference Source 3"
+  },
+  {
+   "key": "S|4|13006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|13006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|13007|0",
+   "bundle": "table 4",
+   "cn": "新手任务",
+   "text": "Beginner Quest"
+  },
+  {
+   "key": "S|4|13007|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|13007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|15001|0",
+   "bundle": "table 4",
+   "cn": "树下浮廊",
+   "text": "Floating Walkway Under the Tree"
+  },
+  {
+   "key": "S|4|15001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15002|0",
+   "bundle": "table 4",
+   "cn": "湖心小岛",
+   "text": "Lakeheart Isle"
+  },
+  {
+   "key": "S|4|15002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15003|0",
+   "bundle": "table 4",
+   "cn": "樱花廊道",
+   "text": "Sakura Corridor"
+  },
+  {
+   "key": "S|4|15003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15004|0",
+   "bundle": "table 4",
+   "cn": "通幽曲桥",
+   "text": "Bridge to Hidden Depths"
+  },
+  {
+   "key": "S|4|15004|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15004|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15005|0",
+   "bundle": "table 4",
+   "cn": "悬铃树下",
+   "text": "Under the Hanging Bells"
+  },
+  {
+   "key": "S|4|15005|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15005|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15006|0",
+   "bundle": "table 4",
+   "cn": "绿荫双桥",
+   "text": "Bridges Under Verdant Shade"
+  },
+  {
+   "key": "S|4|15006|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15006|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15007|0",
+   "bundle": "table 4",
+   "cn": "祭典之路",
+   "text": "Festival Pathway"
+  },
+  {
+   "key": "S|4|15007|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15007|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15008|0",
+   "bundle": "table 4",
+   "cn": "水上楼阁",
+   "text": "Overwater Pavilion"
+  },
+  {
+   "key": "S|4|15008|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15008|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15009|0",
+   "bundle": "table 4",
+   "cn": "[剧情]送月仪式",
+   "text": "[Main Story] Lunar Farewell Rite"
+  },
+  {
+   "key": "S|4|15009|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15009|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15010|0",
+   "bundle": "table 4",
+   "cn": "青松庭院",
+   "text": "Pine Courtyard"
+  },
+  {
+   "key": "S|4|15010|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15010|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15011|0",
+   "bundle": "table 4",
+   "cn": "风荷庭院",
+   "text": "Lotus Courtyard"
+  },
+  {
+   "key": "S|4|15011|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15011|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15012|0",
+   "bundle": "table 4",
+   "cn": "树影长廊",
+   "text": "Shaded Corridor"
+  },
+  {
+   "key": "S|4|15012|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15012|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15013|0",
+   "bundle": "table 4",
+   "cn": "天光荷影",
+   "text": "Lotus in Sunlight"
+  },
+  {
+   "key": "S|4|15013|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15013|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15014|0",
+   "bundle": "table 4",
+   "cn": "清波石台",
+   "text": "Terrace of Gentle Ripples"
+  },
+  {
+   "key": "S|4|15014|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15014|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15015|0",
+   "bundle": "table 4",
+   "cn": "竹桥双树",
+   "text": "Bamboo Bridge & Twin Trees"
+  },
+  {
+   "key": "S|4|15015|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15015|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|15101|0",
+   "bundle": "table 4",
+   "cn": "记录演练",
+   "text": "Drills for New Records"
+  },
+  {
+   "key": "S|4|15101|1",
+   "bundle": "table 4",
+   "cn": "数列空间",
+   "text": "Sequence Field"
+  },
+  {
+   "key": "S|4|15101|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15102|0",
+   "bundle": "table 4",
+   "cn": "星币回收",
+   "text": "Starcoin Retrieval"
+  },
+  {
+   "key": "S|4|15102|1",
+   "bundle": "table 4",
+   "cn": "数列空间",
+   "text": "Sequence Field"
+  },
+  {
+   "key": "S|4|15102|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15103|0",
+   "bundle": "table 4",
+   "cn": "斩击特训",
+   "text": "Slash Training"
+  },
+  {
+   "key": "S|4|15103|1",
+   "bundle": "table 4",
+   "cn": "训练空间",
+   "text": "Training Field"
+  },
+  {
+   "key": "S|4|15103|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15104|0",
+   "bundle": "table 4",
+   "cn": "打击特训",
+   "text": "Melee Strike Training"
+  },
+  {
+   "key": "S|4|15104|1",
+   "bundle": "table 4",
+   "cn": "训练空间",
+   "text": "Training Field"
+  },
+  {
+   "key": "S|4|15104|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15105|0",
+   "bundle": "table 4",
+   "cn": "射击特训",
+   "text": "Shooting Training"
+  },
+  {
+   "key": "S|4|15105|1",
+   "bundle": "table 4",
+   "cn": "训练空间",
+   "text": "Training Field"
+  },
+  {
+   "key": "S|4|15105|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15106|0",
+   "bundle": "table 4",
+   "cn": "力场特训",
+   "text": "Forcefield Training"
+  },
+  {
+   "key": "S|4|15106|1",
+   "bundle": "table 4",
+   "cn": "训练空间",
+   "text": "Training Field"
+  },
+  {
+   "key": "S|4|15106|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15107|0",
+   "bundle": "table 4",
+   "cn": "宠物食材仓库",
+   "text": "Pet Food Warehouse"
+  },
+  {
+   "key": "S|4|15107|1",
+   "bundle": "table 4",
+   "cn": "数列空间",
+   "text": "Sequence Field"
+  },
+  {
+   "key": "S|4|15107|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15201|0",
+   "bundle": "table 4",
+   "cn": "永恒深渊",
+   "text": "Eternal Abyss"
+  },
+  {
+   "key": "S|4|15201|1",
+   "bundle": "table 4",
+   "cn": "深渊副本",
+   "text": "Abyss Dungeon"
+  },
+  {
+   "key": "S|4|15201|2",
+   "bundle": "table 4",
+   "cn": "完成指定目标",
+   "text": "Complete the designated goal."
+  },
+  {
+   "key": "S|4|15202|0",
+   "bundle": "table 4",
+   "cn": "S1深渊",
+   "text": "S1 Abyss"
+  },
+  {
+   "key": "S|4|15202|1",
+   "bundle": "table 4",
+   "cn": "深渊副本",
+   "text": "Abyss Dungeon"
+  },
+  {
+   "key": "S|4|15202|2",
+   "bundle": "table 4",
+   "cn": "完成指定目标",
+   "text": "Complete the designated goal."
+  },
+  {
+   "key": "S|4|15203|0",
+   "bundle": "table 4",
+   "cn": "S2深渊",
+   "text": "S2 Abyss"
+  },
+  {
+   "key": "S|4|15203|1",
+   "bundle": "table 4",
+   "cn": "深渊副本",
+   "text": "Abyss Dungeon"
+  },
+  {
+   "key": "S|4|15203|2",
+   "bundle": "table 4",
+   "cn": "完成指定目标",
+   "text": "Complete the designated goal."
+  },
+  {
+   "key": "S|4|15301|0",
+   "bundle": "table 4",
+   "cn": "常态模拟",
+   "text": "Standard Condition Simulation"
+  },
+  {
+   "key": "S|4|15301|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|15301|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|15401|0",
+   "bundle": "table 4",
+   "cn": "超限挑战I",
+   "text": "Overlimit Challenge I"
+  },
+  {
+   "key": "S|4|15401|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15401|2",
+   "bundle": "table 4",
+   "cn": "战胜来自界限的灰物",
+   "text": "Defeat the Ashen Creatures from the beyond."
+  },
+  {
+   "key": "S|4|15402|0",
+   "bundle": "table 4",
+   "cn": "超限挑战II",
+   "text": "Overlimit Challenge II"
+  },
+  {
+   "key": "S|4|15402|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15402|2",
+   "bundle": "table 4",
+   "cn": "战胜来自界限的灰物",
+   "text": "Defeat the Ashen Creatures from the beyond."
+  },
+  {
+   "key": "S|4|15403|0",
+   "bundle": "table 4",
+   "cn": "超限挑战III",
+   "text": "Overlimit Challenge III"
+  },
+  {
+   "key": "S|4|15403|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15403|2",
+   "bundle": "table 4",
+   "cn": "战胜来自界限的灰物",
+   "text": "Defeat the Ashen Creatures from the beyond."
+  },
+  {
+   "key": "S|4|15404|0",
+   "bundle": "table 4",
+   "cn": "超限挑战IV",
+   "text": "Overlimit Challenge IV"
+  },
+  {
+   "key": "S|4|15404|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15404|2",
+   "bundle": "table 4",
+   "cn": "战胜来自界限的灰物",
+   "text": "Defeat the Ashen Creatures from the beyond."
+  },
+  {
+   "key": "S|4|15405|0",
+   "bundle": "table 4",
+   "cn": "超限挑战V",
+   "text": "Overlimit Challenge V"
+  },
+  {
+   "key": "S|4|15405|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|15405|2",
+   "bundle": "table 4",
+   "cn": "战胜来自界限的灰物",
+   "text": "Defeat the Ashen Creatures from the beyond."
+  },
+  {
+   "key": "S|4|16001|0",
+   "bundle": "table 4",
+   "cn": "传闻中的采集地[01]",
+   "text": "The Rumored Collection Site [01]"
+  },
+  {
+   "key": "S|4|16001|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|16001|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16002|0",
+   "bundle": "table 4",
+   "cn": "传闻中的采集地[02]",
+   "text": "The Rumored Collection Site [02]"
+  },
+  {
+   "key": "S|4|16002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16002|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16003|0",
+   "bundle": "table 4",
+   "cn": "采集指定材料[01]",
+   "text": "Collect the Specified Materials [01]"
+  },
+  {
+   "key": "S|4|16003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16003|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16004|0",
+   "bundle": "table 4",
+   "cn": "采集指定材料[02]",
+   "text": "Collect the Specified Materials [02]"
+  },
+  {
+   "key": "S|4|16004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16004|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16005|0",
+   "bundle": "table 4",
+   "cn": "采集指定材料[03]",
+   "text": "Collect the Specified Materials [03]"
+  },
+  {
+   "key": "S|4|16005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16005|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16006|0",
+   "bundle": "table 4",
+   "cn": "采集指定材料[04]",
+   "text": "Collect the Specified Materials [04]"
+  },
+  {
+   "key": "S|4|16006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16006|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16007|0",
+   "bundle": "table 4",
+   "cn": "采集研究样本[01]",
+   "text": "Collect Research Samples [01]"
+  },
+  {
+   "key": "S|4|16007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16007|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16008|0",
+   "bundle": "table 4",
+   "cn": "采集研究样本[02]",
+   "text": "Collect Research Samples [02]"
+  },
+  {
+   "key": "S|4|16008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16008|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16009|0",
+   "bundle": "table 4",
+   "cn": "采集研究样本[03]",
+   "text": "Collect Research Samples [03]"
+  },
+  {
+   "key": "S|4|16009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16009|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16010|0",
+   "bundle": "table 4",
+   "cn": "采集研究样本[04]",
+   "text": "Collect Research Samples [04]"
+  },
+  {
+   "key": "S|4|16010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16010|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16011|0",
+   "bundle": "table 4",
+   "cn": "研究部的委托",
+   "text": "Research Department's Commission"
+  },
+  {
+   "key": "S|4|16011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16011|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16012|0",
+   "bundle": "table 4",
+   "cn": "第二块木片",
+   "text": "The 2nd Wooden Piece"
+  },
+  {
+   "key": "S|4|16012|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|16012|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|16013|0",
+   "bundle": "table 4",
+   "cn": "芳汀的帮助",
+   "text": "Fantine's Help"
+  },
+  {
+   "key": "S|4|16013|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|16013|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|17001|0",
+   "bundle": "table 4",
+   "cn": "新的朋友",
+   "text": "New Friend"
+  },
+  {
+   "key": "S|4|17001|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|17001|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|17002|0",
+   "bundle": "table 4",
+   "cn": "天车异常",
+   "text": "Skycart Anomaly"
+  },
+  {
+   "key": "S|4|17002|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|17002|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|17003|0",
+   "bundle": "table 4",
+   "cn": "散落的水晶",
+   "text": "Scattered Crystals"
+  },
+  {
+   "key": "S|4|17003|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|17003|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|17004|0",
+   "bundle": "table 4",
+   "cn": "消失的天车",
+   "text": "The Missing Skycarts"
+  },
+  {
+   "key": "S|4|17004|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|17004|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|20001|0",
+   "bundle": "table 4",
+   "cn": "转盘",
+   "text": "The Wheel"
+  },
+  {
+   "key": "S|4|20001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|20002|0",
+   "bundle": "table 4",
+   "cn": "齿轮",
+   "text": "Gearwheel"
+  },
+  {
+   "key": "S|4|20002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|20003|0",
+   "bundle": "table 4",
+   "cn": "书堆",
+   "text": "Book Pile"
+  },
+  {
+   "key": "S|4|20003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|20004|0",
+   "bundle": "table 4",
+   "cn": "参道",
+   "text": "Pilgrim's Path"
+  },
+  {
+   "key": "S|4|20004|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|20005|0",
+   "bundle": "table 4",
+   "cn": "钟楼",
+   "text": "Clock Tower"
+  },
+  {
+   "key": "S|4|20005|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|20006|0",
+   "bundle": "table 4",
+   "cn": "书架",
+   "text": "Bookshelf"
+  },
+  {
+   "key": "S|4|20006|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|20007|0",
+   "bundle": "table 4",
+   "cn": "地球仪",
+   "text": "Globe"
+  },
+  {
+   "key": "S|4|20007|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|20008|0",
+   "bundle": "table 4",
+   "cn": "旋转楼梯",
+   "text": "Spiral Staircase"
+  },
+  {
+   "key": "S|4|20008|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|21001|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[05]",
+   "text": "Eliminate Ashen Creature [05]"
+  },
+  {
+   "key": "S|4|21001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21002|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[06]",
+   "text": "Eliminate Ashen Creature [06]"
+  },
+  {
+   "key": "S|4|21002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21003|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[07]",
+   "text": "Eliminate Ashen Creature [07]"
+  },
+  {
+   "key": "S|4|21003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21004|0",
+   "bundle": "table 4",
+   "cn": "排除灰物[08]",
+   "text": "Eliminate Ashen Creature [08]"
+  },
+  {
+   "key": "S|4|21004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21005|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[01]",
+   "text": "Ashen Creature Researcher [01]"
+  },
+  {
+   "key": "S|4|21005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21006|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[02]",
+   "text": "Ashen Creature Researcher [02]"
+  },
+  {
+   "key": "S|4|21006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21007|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[03]",
+   "text": "Ashen Creature Researcher [03]"
+  },
+  {
+   "key": "S|4|21007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21008|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[04]",
+   "text": "Ashen Creature Researcher [04]"
+  },
+  {
+   "key": "S|4|21008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21008|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21009|0",
+   "bundle": "table 4",
+   "cn": "研究员的需求[01]",
+   "text": "Researcher's Request [01]"
+  },
+  {
+   "key": "S|4|21009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21009|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21010|0",
+   "bundle": "table 4",
+   "cn": "研究员的需求[02]",
+   "text": "Researcher's Request [02]"
+  },
+  {
+   "key": "S|4|21010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21010|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21011|0",
+   "bundle": "table 4",
+   "cn": "研究员的需求[03]",
+   "text": "Researcher's Request [03]"
+  },
+  {
+   "key": "S|4|21011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21011|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21012|0",
+   "bundle": "table 4",
+   "cn": "研究员的需求[04]",
+   "text": "Researcher's Request [04]"
+  },
+  {
+   "key": "S|4|21012|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21012|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21013|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[02]",
+   "text": "Ashen Creature Researcher [02]"
+  },
+  {
+   "key": "S|4|21013|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21013|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21014|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[03]",
+   "text": "Ashen Creature Researcher [03]"
+  },
+  {
+   "key": "S|4|21014|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21014|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21015|0",
+   "bundle": "table 4",
+   "cn": "常规战15",
+   "text": "Standard Battle 15"
+  },
+  {
+   "key": "S|4|21015|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21015|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21016|0",
+   "bundle": "table 4",
+   "cn": "常规战16",
+   "text": "Standard Battle 16"
+  },
+  {
+   "key": "S|4|21016|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21016|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21017|0",
+   "bundle": "table 4",
+   "cn": "常规战17",
+   "text": "Standard Battle 17"
+  },
+  {
+   "key": "S|4|21017|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21017|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21018|0",
+   "bundle": "table 4",
+   "cn": "常规战18",
+   "text": "Standard Battle 18"
+  },
+  {
+   "key": "S|4|21018|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21018|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21019|0",
+   "bundle": "table 4",
+   "cn": "常规战19",
+   "text": "Standard Battle 19"
+  },
+  {
+   "key": "S|4|21019|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21019|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21020|0",
+   "bundle": "table 4",
+   "cn": "常规战20",
+   "text": "Standard Battle 20"
+  },
+  {
+   "key": "S|4|21020|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21020|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21021|0",
+   "bundle": "table 4",
+   "cn": "常规战21",
+   "text": "Standard Battle 21"
+  },
+  {
+   "key": "S|4|21021|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21021|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21022|0",
+   "bundle": "table 4",
+   "cn": "常规战22",
+   "text": "Standard Battle 22"
+  },
+  {
+   "key": "S|4|21022|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21022|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21023|0",
+   "bundle": "table 4",
+   "cn": "常规战23",
+   "text": "Standard Battle 23"
+  },
+  {
+   "key": "S|4|21023|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21023|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21024|0",
+   "bundle": "table 4",
+   "cn": "常规战24",
+   "text": "Standard Battle 24"
+  },
+  {
+   "key": "S|4|21024|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21024|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21025|0",
+   "bundle": "table 4",
+   "cn": "常规战25",
+   "text": "Standard Battle 25"
+  },
+  {
+   "key": "S|4|21025|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21025|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21026|0",
+   "bundle": "table 4",
+   "cn": "常规战26",
+   "text": "Standard Battle 26"
+  },
+  {
+   "key": "S|4|21026|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21026|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21027|0",
+   "bundle": "table 4",
+   "cn": "常规战27",
+   "text": "Standard Battle 27"
+  },
+  {
+   "key": "S|4|21027|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|21027|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21028|0",
+   "bundle": "table 4",
+   "cn": "珂的委托",
+   "text": "Coco's Commission"
+  },
+  {
+   "key": "S|4|21028|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21028|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21029|0",
+   "bundle": "table 4",
+   "cn": "探索转盘",
+   "text": "Explore the Wheel"
+  },
+  {
+   "key": "S|4|21029|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21029|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21030|0",
+   "bundle": "table 4",
+   "cn": "幽灵与八音盒[01]",
+   "text": "Ghosts and Music Box [01]"
+  },
+  {
+   "key": "S|4|21030|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21030|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21031|0",
+   "bundle": "table 4",
+   "cn": "音乐与灰物[01]",
+   "text": "Music and Ashen Creatures [01]"
+  },
+  {
+   "key": "S|4|21031|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21031|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21032|0",
+   "bundle": "table 4",
+   "cn": "音乐与灰物[02]",
+   "text": "Music and Ashen Creatures [02]"
+  },
+  {
+   "key": "S|4|21032|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21032|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21033|0",
+   "bundle": "table 4",
+   "cn": "罗塔夫人的喜好",
+   "text": "Madame Rota's Preferences"
+  },
+  {
+   "key": "S|4|21033|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21033|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21034|0",
+   "bundle": "table 4",
+   "cn": "给亲爱的海伦",
+   "text": "To Dear Helen"
+  },
+  {
+   "key": "S|4|21034|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21034|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21035|0",
+   "bundle": "table 4",
+   "cn": "幽灵与八音盒[03]",
+   "text": "Ghosts and Music Box [03]"
+  },
+  {
+   "key": "S|4|21035|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21035|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21036|0",
+   "bundle": "table 4",
+   "cn": "封闭的空间[01]",
+   "text": "Enclosed Field [01]"
+  },
+  {
+   "key": "S|4|21036|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21036|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21037|0",
+   "bundle": "table 4",
+   "cn": "封闭的空间[02]",
+   "text": "Enclosed Field [02]"
+  },
+  {
+   "key": "S|4|21037|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21037|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21038|0",
+   "bundle": "table 4",
+   "cn": "新人调查员[01]",
+   "text": "Tyro Investigator [01]"
+  },
+  {
+   "key": "S|4|21038|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21038|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21039|0",
+   "bundle": "table 4",
+   "cn": "新人调查员[02]",
+   "text": "Tyro Investigator [02]"
+  },
+  {
+   "key": "S|4|21039|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21039|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21040|0",
+   "bundle": "table 4",
+   "cn": "新人调查员[03]",
+   "text": "Tyro Investigator [03]"
+  },
+  {
+   "key": "S|4|21040|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21040|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21041|0",
+   "bundle": "table 4",
+   "cn": "黑手套的魔术",
+   "text": "Black Gloves Conjuring"
+  },
+  {
+   "key": "S|4|21041|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21041|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21042|0",
+   "bundle": "table 4",
+   "cn": "研究员的委托[01]",
+   "text": "Researcher's Commission [01]"
+  },
+  {
+   "key": "S|4|21042|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21042|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21043|0",
+   "bundle": "table 4",
+   "cn": "研究员的委托[02]",
+   "text": "Researcher's Commission [02]"
+  },
+  {
+   "key": "S|4|21043|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21043|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21044|0",
+   "bundle": "table 4",
+   "cn": "又是朵拉[01]",
+   "text": "Dora Again [01]"
+  },
+  {
+   "key": "S|4|21044|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21044|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21045|0",
+   "bundle": "table 4",
+   "cn": "又是朵拉[02]",
+   "text": "Dora Again [02]"
+  },
+  {
+   "key": "S|4|21045|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21045|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21046|0",
+   "bundle": "table 4",
+   "cn": "麦塔的工作",
+   "text": "Meta's Work"
+  },
+  {
+   "key": "S|4|21046|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21046|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21047|0",
+   "bundle": "table 4",
+   "cn": "隐秘的过去",
+   "text": "Secret Past"
+  },
+  {
+   "key": "S|4|21047|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21047|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21048|0",
+   "bundle": "table 4",
+   "cn": "诗的困惑",
+   "text": "Shiika's Confusion"
+  },
+  {
+   "key": "S|4|21048|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21048|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21049|0",
+   "bundle": "table 4",
+   "cn": "“异化器”",
+   "text": "Mutator"
+  },
+  {
+   "key": "S|4|21049|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21049|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21050|0",
+   "bundle": "table 4",
+   "cn": "她来了[01]",
+   "text": "She's Come [01]"
+  },
+  {
+   "key": "S|4|21050|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21050|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21051|0",
+   "bundle": "table 4",
+   "cn": "她来了[02]",
+   "text": "She's Come [02]"
+  },
+  {
+   "key": "S|4|21051|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21051|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21052|0",
+   "bundle": "table 4",
+   "cn": "她来了[03]",
+   "text": "She's Come [03]"
+  },
+  {
+   "key": "S|4|21052|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21052|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21053|0",
+   "bundle": "table 4",
+   "cn": "她来了[05]",
+   "text": "She's Come [05]"
+  },
+  {
+   "key": "S|4|21053|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21053|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21054|0",
+   "bundle": "table 4",
+   "cn": "她来了[06]",
+   "text": "She's Come [06]"
+  },
+  {
+   "key": "S|4|21054|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21054|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|21055|0",
+   "bundle": "table 4",
+   "cn": "她的意图[01]",
+   "text": "Her Intentions [01]"
+  },
+  {
+   "key": "S|4|21055|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|21055|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|23001|0",
+   "bundle": "table 4",
+   "cn": "转移事故[01]",
+   "text": "Fast-travel Accident [01]"
+  },
+  {
+   "key": "S|4|23001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|23001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|23002|0",
+   "bundle": "table 4",
+   "cn": "转移事故[02]",
+   "text": "Fast-travel Accident [02]"
+  },
+  {
+   "key": "S|4|23002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|23002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|23003|0",
+   "bundle": "table 4",
+   "cn": "转移事故[03]",
+   "text": "Fast-travel Accident [03]"
+  },
+  {
+   "key": "S|4|23003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|23003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|23004|0",
+   "bundle": "table 4",
+   "cn": "转移事故[04]",
+   "text": "Fast-travel Accident [04]"
+  },
+  {
+   "key": "S|4|23004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|23004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|23005|0",
+   "bundle": "table 4",
+   "cn": "时钟场景-推进战5",
+   "text": "Clocktower Scene - Assault Battle 5"
+  },
+  {
+   "key": "S|4|23005|1",
+   "bundle": "table 4",
+   "cn": "推进战",
+   "text": "Assault Battle"
+  },
+  {
+   "key": "S|4|23005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|25001|0",
+   "bundle": "table 4",
+   "cn": "光影花坛",
+   "text": "Flowerbed of Light and Shadows"
+  },
+  {
+   "key": "S|4|25001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25002|0",
+   "bundle": "table 4",
+   "cn": "齿轮悬台",
+   "text": "Cogwheel Highstage"
+  },
+  {
+   "key": "S|4|25002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25003|0",
+   "bundle": "table 4",
+   "cn": "回环索道",
+   "text": "Loop Cableway"
+  },
+  {
+   "key": "S|4|25003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25004|0",
+   "bundle": "table 4",
+   "cn": "时空交错",
+   "text": "Interwoven Spacetime"
+  },
+  {
+   "key": "S|4|25004|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25004|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25005|0",
+   "bundle": "table 4",
+   "cn": "螺旋阶梯",
+   "text": "Spiral Stairway"
+  },
+  {
+   "key": "S|4|25005|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25005|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25006|0",
+   "bundle": "table 4",
+   "cn": "螺旋枢纽",
+   "text": "Spiral Nexus"
+  },
+  {
+   "key": "S|4|25006|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25006|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25007|0",
+   "bundle": "table 4",
+   "cn": "轮盘小径",
+   "text": "Roulette Path"
+  },
+  {
+   "key": "S|4|25007|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25007|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25008|0",
+   "bundle": "table 4",
+   "cn": "时空枢纽",
+   "text": "Spacetime Nexus"
+  },
+  {
+   "key": "S|4|25008|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25008|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25009|0",
+   "bundle": "table 4",
+   "cn": "浮空齿门",
+   "text": "Floating Cog Gate"
+  },
+  {
+   "key": "S|4|25009|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25009|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25010|0",
+   "bundle": "table 4",
+   "cn": "齿轮环道",
+   "text": "Cogwheel Loop"
+  },
+  {
+   "key": "S|4|25010|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25010|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25011|0",
+   "bundle": "table 4",
+   "cn": "齿轮世界",
+   "text": "World of Cogworks"
+  },
+  {
+   "key": "S|4|25011|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25011|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25012|0",
+   "bundle": "table 4",
+   "cn": "[剧情]幽灵与八音盒（二）",
+   "text": "[Main Story] Ghosts and Music Box (II)"
+  },
+  {
+   "key": "S|4|25012|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25012|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25013|0",
+   "bundle": "table 4",
+   "cn": "樱花钟庭",
+   "text": "Sakura Bell Courtyard"
+  },
+  {
+   "key": "S|4|25013|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25013|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25014|0",
+   "bundle": "table 4",
+   "cn": "[剧情]研究员的委托",
+   "text": "[Main Story] Researcher's Commission"
+  },
+  {
+   "key": "S|4|25014|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25014|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25015|0",
+   "bundle": "table 4",
+   "cn": "浮空环桥",
+   "text": "Floating Ring Bridge"
+  },
+  {
+   "key": "S|4|25015|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25015|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25016|0",
+   "bundle": "table 4",
+   "cn": "时序环路",
+   "text": "Temporal Loop"
+  },
+  {
+   "key": "S|4|25016|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25016|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25017|0",
+   "bundle": "table 4",
+   "cn": "[剧情]神秘装置",
+   "text": "[Main Story] Mysterious Device"
+  },
+  {
+   "key": "S|4|25017|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25017|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25018|0",
+   "bundle": "table 4",
+   "cn": "[剧情]她来了（三）",
+   "text": "[Main Story] She's Come (III)"
+  },
+  {
+   "key": "S|4|25018|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25018|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25019|0",
+   "bundle": "table 4",
+   "cn": "[剧情]隐秘的过去",
+   "text": "[Main Story] Secret Past"
+  },
+  {
+   "key": "S|4|25019|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25019|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25020|0",
+   "bundle": "table 4",
+   "cn": "[剧情]找回发条",
+   "text": "[Main Story] Recover the Clockwork"
+  },
+  {
+   "key": "S|4|25020|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|25020|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|25101|0",
+   "bundle": "table 4",
+   "cn": "高温模拟",
+   "text": "Heat Simulation"
+  },
+  {
+   "key": "S|4|25101|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|25101|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|25102|0",
+   "bundle": "table 4",
+   "cn": "湿度模拟",
+   "text": "Humidity Simulation"
+  },
+  {
+   "key": "S|4|25102|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|25102|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|25103|0",
+   "bundle": "table 4",
+   "cn": "气压模拟",
+   "text": "Air Pressure Simulation"
+  },
+  {
+   "key": "S|4|25103|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|25103|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|25104|0",
+   "bundle": "table 4",
+   "cn": "光谱模拟",
+   "text": "Light Spectrum Simulation"
+  },
+  {
+   "key": "S|4|25104|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|25104|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|25105|0",
+   "bundle": "table 4",
+   "cn": "暗箱模拟",
+   "text": "Darkroom Simulation"
+  },
+  {
+   "key": "S|4|25105|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|25105|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|25201|0",
+   "bundle": "table 4",
+   "cn": "半月试炼",
+   "text": "Half Moon Trial"
+  },
+  {
+   "key": "S|4|25201|1",
+   "bundle": "table 4",
+   "cn": "幻月空间",
+   "text": "Phantom Moon Field"
+  },
+  {
+   "key": "S|4|25201|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|25202|0",
+   "bundle": "table 4",
+   "cn": "满月试炼",
+   "text": "Full Moon Trial"
+  },
+  {
+   "key": "S|4|25202|1",
+   "bundle": "table 4",
+   "cn": "幻月空间",
+   "text": "Phantom Moon Field"
+  },
+  {
+   "key": "S|4|25202|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|26001|0",
+   "bundle": "table 4",
+   "cn": "越多越好[01]",
+   "text": "The More The Merrier [01]"
+  },
+  {
+   "key": "S|4|26001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|26001|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|26002|0",
+   "bundle": "table 4",
+   "cn": "越多越好[02]",
+   "text": "The More The Merrier [02]"
+  },
+  {
+   "key": "S|4|26002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|26002|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|26003|0",
+   "bundle": "table 4",
+   "cn": "越多越好[03]",
+   "text": "The More The Merrier [03]"
+  },
+  {
+   "key": "S|4|26003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|26003|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|26004|0",
+   "bundle": "table 4",
+   "cn": "越多越好[04]",
+   "text": "The More The Merrier [04]"
+  },
+  {
+   "key": "S|4|26004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|26004|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|26005|0",
+   "bundle": "table 4",
+   "cn": "采集战5",
+   "text": "GatherRush 5"
+  },
+  {
+   "key": "S|4|26005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|26005|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|26006|0",
+   "bundle": "table 4",
+   "cn": "采集战6",
+   "text": "GatherRush 6"
+  },
+  {
+   "key": "S|4|26006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|26006|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|26007|0",
+   "bundle": "table 4",
+   "cn": "采集战7",
+   "text": "GatherRush 7"
+  },
+  {
+   "key": "S|4|26007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|26007|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|27001|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试01",
+   "text": "Clocktower Lower Level - Defense Battle Test 01"
+  },
+  {
+   "key": "S|4|27001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27001|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27002|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试02",
+   "text": "Clocktower Lower Level - Defense Battle Test 02"
+  },
+  {
+   "key": "S|4|27002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27002|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27003|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试03",
+   "text": "Clocktower Lower Level - Defense Battle Test 03"
+  },
+  {
+   "key": "S|4|27003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27003|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27004|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试04",
+   "text": "Clocktower Lower Level - Defense Battle Test 04"
+  },
+  {
+   "key": "S|4|27004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27004|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27005|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试05",
+   "text": "Clocktower Lower Level - Defense Battle Test 05"
+  },
+  {
+   "key": "S|4|27005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27005|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27006|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试06",
+   "text": "Clocktower Lower Level - Defense Battle Test 06"
+  },
+  {
+   "key": "S|4|27006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27006|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27007|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试07",
+   "text": "Clocktower Lower Level - Defense Battle Test 07"
+  },
+  {
+   "key": "S|4|27007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27007|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27008|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试08",
+   "text": "Clocktower Lower Level - Defense Battle Test 08"
+  },
+  {
+   "key": "S|4|27008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27008|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27009|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试09",
+   "text": "Clocktower Lower Level - Defense Battle Test 09"
+  },
+  {
+   "key": "S|4|27009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27009|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27010|0",
+   "bundle": "table 4",
+   "cn": "时钟下层-防御战测试10",
+   "text": "Clocktower Lower Level - Defense Battle Test 10"
+  },
+  {
+   "key": "S|4|27010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|27010|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27011|0",
+   "bundle": "table 4",
+   "cn": "传闻中的瞅瞅团",
+   "text": "The Rumored Peeker Group"
+  },
+  {
+   "key": "S|4|27011|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|27011|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27012|0",
+   "bundle": "table 4",
+   "cn": "她来了[04]",
+   "text": "She's Come [04]"
+  },
+  {
+   "key": "S|4|27012|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|27012|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27013|0",
+   "bundle": "table 4",
+   "cn": "她来了[07]",
+   "text": "She's Come [07]"
+  },
+  {
+   "key": "S|4|27013|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|27013|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|27014|0",
+   "bundle": "table 4",
+   "cn": "她的意图[02]",
+   "text": "Her Intentions [02]"
+  },
+  {
+   "key": "S|4|27014|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|27014|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|30001|0",
+   "bundle": "table 4",
+   "cn": "荷塘",
+   "text": "Lotus Pond"
+  },
+  {
+   "key": "S|4|30001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|30002|0",
+   "bundle": "table 4",
+   "cn": "伞群",
+   "text": "Umbrella Grounds"
+  },
+  {
+   "key": "S|4|30002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|30003|0",
+   "bundle": "table 4",
+   "cn": "水箱",
+   "text": "Water Tank"
+  },
+  {
+   "key": "S|4|30003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|30004|0",
+   "bundle": "table 4",
+   "cn": "大树",
+   "text": "Grand Tree"
+  },
+  {
+   "key": "S|4|30004|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|31001|0",
+   "bundle": "table 4",
+   "cn": "灰生物图鉴[01]",
+   "text": "Ashen Creatures Catalog [01]"
+  },
+  {
+   "key": "S|4|31001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31002|0",
+   "bundle": "table 4",
+   "cn": "灰生物图鉴[02]",
+   "text": "Ashen Creatures Catalog [02]"
+  },
+  {
+   "key": "S|4|31002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31003|0",
+   "bundle": "table 4",
+   "cn": "灰生物图鉴[03]",
+   "text": "Ashen Creatures Catalog [03]"
+  },
+  {
+   "key": "S|4|31003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31004|0",
+   "bundle": "table 4",
+   "cn": "灰生物图鉴[04]",
+   "text": "Ashen Creatures Catalog [04]"
+  },
+  {
+   "key": "S|4|31004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31005|0",
+   "bundle": "table 4",
+   "cn": "研究需要[01]",
+   "text": "Research Needs [01]"
+  },
+  {
+   "key": "S|4|31005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31006|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[01]",
+   "text": "Protect the Area Terminal [01]"
+  },
+  {
+   "key": "S|4|31006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31007|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[02]",
+   "text": "Protect the Area Terminal [02]"
+  },
+  {
+   "key": "S|4|31007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31008|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[03]",
+   "text": "Protect the Area Terminal [03]"
+  },
+  {
+   "key": "S|4|31008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31008|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31009|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[01]",
+   "text": "Skycart Guardian [01]"
+  },
+  {
+   "key": "S|4|31009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31009|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31010|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[02]",
+   "text": "Skycart Guardian [02]"
+  },
+  {
+   "key": "S|4|31010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31010|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31011|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[03]",
+   "text": "Skycart Guardian [03]"
+  },
+  {
+   "key": "S|4|31011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31011|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31012|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[01]",
+   "text": "Ashen Creature Researcher [01]"
+  },
+  {
+   "key": "S|4|31012|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31012|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31013|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[02]",
+   "text": "Ashen Creature Researcher [02]"
+  },
+  {
+   "key": "S|4|31013|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31013|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31014|0",
+   "bundle": "table 4",
+   "cn": "灰物研究员[03]",
+   "text": "Ashen Creature Researcher [03]"
+  },
+  {
+   "key": "S|4|31014|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31014|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31015|0",
+   "bundle": "table 4",
+   "cn": "常规战15",
+   "text": "Standard Battle 15"
+  },
+  {
+   "key": "S|4|31015|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31015|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31016|0",
+   "bundle": "table 4",
+   "cn": "常规战16",
+   "text": "Standard Battle 16"
+  },
+  {
+   "key": "S|4|31016|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|31016|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31017|0",
+   "bundle": "table 4",
+   "cn": "灵会的委托[01]",
+   "text": "Astral Coterie's Commission [01]"
+  },
+  {
+   "key": "S|4|31017|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31017|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31018|0",
+   "bundle": "table 4",
+   "cn": "灵会的委托[02]",
+   "text": "Astral Coterie's Commission [02]"
+  },
+  {
+   "key": "S|4|31018|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31018|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31019|0",
+   "bundle": "table 4",
+   "cn": "下原风土记",
+   "text": "Mores of Shimohara"
+  },
+  {
+   "key": "S|4|31019|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31019|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31020|0",
+   "bundle": "table 4",
+   "cn": "今昔的交汇",
+   "text": "Crossing of Past and Present"
+  },
+  {
+   "key": "S|4|31020|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31020|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31021|0",
+   "bundle": "table 4",
+   "cn": "暂别",
+   "text": "Till Next Time"
+  },
+  {
+   "key": "S|4|31021|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31021|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31022|0",
+   "bundle": "table 4",
+   "cn": "灵感与希望[01]",
+   "text": "Inspiration and Hope [01]"
+  },
+  {
+   "key": "S|4|31022|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31022|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31023|0",
+   "bundle": "table 4",
+   "cn": "在黑夜中寻找",
+   "text": "Search in the Night"
+  },
+  {
+   "key": "S|4|31023|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31023|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31024|0",
+   "bundle": "table 4",
+   "cn": "用力解决问题",
+   "text": "Straining to Solve the Problem"
+  },
+  {
+   "key": "S|4|31024|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31024|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31025|0",
+   "bundle": "table 4",
+   "cn": "满肚疑团",
+   "text": "Bewildered"
+  },
+  {
+   "key": "S|4|31025|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31025|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31026|0",
+   "bundle": "table 4",
+   "cn": "满肚疑团",
+   "text": "Bewildered"
+  },
+  {
+   "key": "S|4|31026|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31026|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31027|0",
+   "bundle": "table 4",
+   "cn": "打消疑虑",
+   "text": "Dissolve Misgivings"
+  },
+  {
+   "key": "S|4|31027|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31027|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31028|0",
+   "bundle": "table 4",
+   "cn": "漫天的水晶",
+   "text": "A Shower of Crystals"
+  },
+  {
+   "key": "S|4|31028|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31028|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31029|0",
+   "bundle": "table 4",
+   "cn": "漫天的水晶",
+   "text": "A Shower of Crystals"
+  },
+  {
+   "key": "S|4|31029|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|31029|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|31030|0",
+   "bundle": "table 4",
+   "cn": "与光同行",
+   "text": "With the Light"
+  },
+  {
+   "key": "S|4|31030|1",
+   "bundle": "table 4",
+   "cn": "外传",
+   "text": "Side Story"
+  },
+  {
+   "key": "S|4|31030|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat All Enemies"
+  },
+  {
+   "key": "S|4|33001|0",
+   "bundle": "table 4",
+   "cn": "研究需要[02]",
+   "text": "Research Needs [02]"
+  },
+  {
+   "key": "S|4|33001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33002|0",
+   "bundle": "table 4",
+   "cn": "研究需要[03]",
+   "text": "Research Needs [03]"
+  },
+  {
+   "key": "S|4|33002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33003|0",
+   "bundle": "table 4",
+   "cn": "研究需要[04]",
+   "text": "Research Needs [04]"
+  },
+  {
+   "key": "S|4|33003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33004|0",
+   "bundle": "table 4",
+   "cn": "推进战4",
+   "text": "Assault Battle 4"
+  },
+  {
+   "key": "S|4|33004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33005|0",
+   "bundle": "table 4",
+   "cn": "推进战5",
+   "text": "Assault Battle 5"
+  },
+  {
+   "key": "S|4|33005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33006|0",
+   "bundle": "table 4",
+   "cn": "神秘的哭声",
+   "text": "Mysterious Sobs"
+  },
+  {
+   "key": "S|4|33006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33007|0",
+   "bundle": "table 4",
+   "cn": "推进战7",
+   "text": "Assault Battle 7"
+  },
+  {
+   "key": "S|4|33007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33008|0",
+   "bundle": "table 4",
+   "cn": "推进战8",
+   "text": "Assault Battle 8"
+  },
+  {
+   "key": "S|4|33008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33008|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|33009|0",
+   "bundle": "table 4",
+   "cn": "推进战9",
+   "text": "Assault Battle 9"
+  },
+  {
+   "key": "S|4|33009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|33009|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|35001|0",
+   "bundle": "table 4",
+   "cn": "[剧情]再会与初次对话",
+   "text": "[Main Story] Reunion and First Conversation"
+  },
+  {
+   "key": "S|4|35001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35002|0",
+   "bundle": "table 4",
+   "cn": "环行中庭",
+   "text": "Circular Atrium"
+  },
+  {
+   "key": "S|4|35002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35003|0",
+   "bundle": "table 4",
+   "cn": "摘月楼台",
+   "text": "Moonreach Pavilion"
+  },
+  {
+   "key": "S|4|35003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35004|0",
+   "bundle": "table 4",
+   "cn": "镜波湖畔",
+   "text": "Lakeshore of Reflections"
+  },
+  {
+   "key": "S|4|35004|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35004|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35005|0",
+   "bundle": "table 4",
+   "cn": "[剧情]再一次对话",
+   "text": "[Main Story] Another Conversation"
+  },
+  {
+   "key": "S|4|35005|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35005|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35006|0",
+   "bundle": "table 4",
+   "cn": "静夜萍箱",
+   "text": "Driftbox in Silent Night"
+  },
+  {
+   "key": "S|4|35006|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35006|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35007|0",
+   "bundle": "table 4",
+   "cn": "微光夜苑",
+   "text": "Garden Beneath the Stars"
+  },
+  {
+   "key": "S|4|35007|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35007|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35008|0",
+   "bundle": "table 4",
+   "cn": "荷影石庭",
+   "text": "Pavilion Above Lotus Pond"
+  },
+  {
+   "key": "S|4|35008|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35008|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35009|0",
+   "bundle": "table 4",
+   "cn": "[剧情]雾山旧忆",
+   "text": "[Main Story] Tales of Misty Hill"
+  },
+  {
+   "key": "S|4|35009|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35009|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35010|0",
+   "bundle": "table 4",
+   "cn": "月下悬廊",
+   "text": "Moonlit Hanging Walk"
+  },
+  {
+   "key": "S|4|35010|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35010|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35011|0",
+   "bundle": "table 4",
+   "cn": "[剧情]等待与希望",
+   "text": "[Main Story] Waiting and Hope"
+  },
+  {
+   "key": "S|4|35011|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35011|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35012|0",
+   "bundle": "table 4",
+   "cn": "折扇成桥",
+   "text": "Bridge of Fans"
+  },
+  {
+   "key": "S|4|35012|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35012|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35013|0",
+   "bundle": "table 4",
+   "cn": "烟霞庭院",
+   "text": "Misty Courtyard"
+  },
+  {
+   "key": "S|4|35013|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35013|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35014|0",
+   "bundle": "table 4",
+   "cn": "古旧竹台",
+   "text": "Ancient Bamboo Platform"
+  },
+  {
+   "key": "S|4|35014|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35014|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35015|0",
+   "bundle": "table 4",
+   "cn": "[剧情]用力解决问题",
+   "text": "[Main Story] Straining to Solve the Problem"
+  },
+  {
+   "key": "S|4|35015|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|35015|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|35301|0",
+   "bundle": "table 4",
+   "cn": "震动模拟",
+   "text": "Vibration Simulation"
+  },
+  {
+   "key": "S|4|35301|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|35301|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|35302|0",
+   "bundle": "table 4",
+   "cn": "冲击模拟",
+   "text": "Impact Simulation"
+  },
+  {
+   "key": "S|4|35302|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|35302|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|35303|0",
+   "bundle": "table 4",
+   "cn": "重力模拟",
+   "text": "Gravity Simulation"
+  },
+  {
+   "key": "S|4|35303|1",
+   "bundle": "table 4",
+   "cn": "模型空间",
+   "text": "Model Field"
+  },
+  {
+   "key": "S|4|35303|2",
+   "bundle": "table 4",
+   "cn": "击败所有怪物",
+   "text": "Defeat all monsters."
+  },
+  {
+   "key": "S|4|36001|0",
+   "bundle": "table 4",
+   "cn": "采集实验样本[01]",
+   "text": "Collect Experimental Samples [01]"
+  },
+  {
+   "key": "S|4|36001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36001|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36002|0",
+   "bundle": "table 4",
+   "cn": "采集实验样本[02]",
+   "text": "Collect Experimental Samples [02]"
+  },
+  {
+   "key": "S|4|36002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36002|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36003|0",
+   "bundle": "table 4",
+   "cn": "采集实验样本[03]",
+   "text": "Collect Experimental Samples [03]"
+  },
+  {
+   "key": "S|4|36003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36003|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36004|0",
+   "bundle": "table 4",
+   "cn": "采集实验样本[04]",
+   "text": "Collect Experimental Samples [04]"
+  },
+  {
+   "key": "S|4|36004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36004|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36005|0",
+   "bundle": "table 4",
+   "cn": "传闻中的采集地[01]",
+   "text": "The Rumored Collection Site [01]"
+  },
+  {
+   "key": "S|4|36005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36005|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36006|0",
+   "bundle": "table 4",
+   "cn": "传闻中的采集地[02]",
+   "text": "The Rumored Collection Site [02]"
+  },
+  {
+   "key": "S|4|36006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36006|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36007|0",
+   "bundle": "table 4",
+   "cn": "传闻中的采集地[03]",
+   "text": "The Rumored Collection Site [03]"
+  },
+  {
+   "key": "S|4|36007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36007|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36008|0",
+   "bundle": "table 4",
+   "cn": "传闻中的采集地[04]",
+   "text": "The Rumored Collection Site [04]"
+  },
+  {
+   "key": "S|4|36008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36008|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36009|0",
+   "bundle": "table 4",
+   "cn": "采集实验样本[03]",
+   "text": "Collect Experimental Samples [03]"
+  },
+  {
+   "key": "S|4|36009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|36009|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36010|0",
+   "bundle": "table 4",
+   "cn": "旅行博主",
+   "text": "Travel Vlogger"
+  },
+  {
+   "key": "S|4|36010|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|36010|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|36011|0",
+   "bundle": "table 4",
+   "cn": "灵感与希望[02]",
+   "text": "Inspiration and Hope [02]"
+  },
+  {
+   "key": "S|4|36011|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|36011|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|37001|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[01]",
+   "text": "Protect the Area Terminal [01]"
+  },
+  {
+   "key": "S|4|37001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|37001|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37002|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[02]",
+   "text": "Protect the Area Terminal [02]"
+  },
+  {
+   "key": "S|4|37002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|37002|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37003|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[03]",
+   "text": "Protect the Area Terminal [03]"
+  },
+  {
+   "key": "S|4|37003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|37003|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37004|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[04]",
+   "text": "Protect the Area Terminal [04]"
+  },
+  {
+   "key": "S|4|37004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|37004|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37005|0",
+   "bundle": "table 4",
+   "cn": "樱花夜晚-防御战测试05",
+   "text": "Sakura (Night) - Defense Battle Test 05"
+  },
+  {
+   "key": "S|4|37005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|37005|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37006|0",
+   "bundle": "table 4",
+   "cn": "神秘的哭声",
+   "text": "Mysterious Sobs"
+  },
+  {
+   "key": "S|4|37006|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|37006|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37007|0",
+   "bundle": "table 4",
+   "cn": "山茶花少女",
+   "text": "Camellia Girl"
+  },
+  {
+   "key": "S|4|37007|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|37007|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37008|0",
+   "bundle": "table 4",
+   "cn": "在黑夜中寻找",
+   "text": "Search in the Night"
+  },
+  {
+   "key": "S|4|37008|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|37008|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37009|0",
+   "bundle": "table 4",
+   "cn": "漫天的水晶",
+   "text": "A Shower of Crystals"
+  },
+  {
+   "key": "S|4|37009|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|37009|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|37010|0",
+   "bundle": "table 4",
+   "cn": "漫天的水晶",
+   "text": "A Shower of Crystals"
+  },
+  {
+   "key": "S|4|37010|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|37010|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|40001|0",
+   "bundle": "table 4",
+   "cn": "庭箱",
+   "text": "Miniature Garden"
+  },
+  {
+   "key": "S|4|40001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|40002|0",
+   "bundle": "table 4",
+   "cn": "灯座",
+   "text": "Lamp Base"
+  },
+  {
+   "key": "S|4|40002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|40003|0",
+   "bundle": "table 4",
+   "cn": "倒路",
+   "text": "Reversed Road"
+  },
+  {
+   "key": "S|4|40003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|40004|0",
+   "bundle": "table 4",
+   "cn": "小屋",
+   "text": "The Cabin"
+  },
+  {
+   "key": "S|4|40004|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|40005|0",
+   "bundle": "table 4",
+   "cn": "蓝色星球",
+   "text": "Blue Planet"
+  },
+  {
+   "key": "S|4|40005|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|40006|0",
+   "bundle": "table 4",
+   "cn": "三重齿轮",
+   "text": "Threefold Gearwheels"
+  },
+  {
+   "key": "S|4|40006|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|40007|0",
+   "bundle": "table 4",
+   "cn": "逆转地球",
+   "text": "Reversed Earth"
+  },
+  {
+   "key": "S|4|40007|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|40008|0",
+   "bundle": "table 4",
+   "cn": "对称钟",
+   "text": "Bell of Symmetry"
+  },
+  {
+   "key": "S|4|40008|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|41001|0",
+   "bundle": "table 4",
+   "cn": "源点压制[01]",
+   "text": "Clocktower Upper Level - Standard Battle 1"
+  },
+  {
+   "key": "S|4|41001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41002|0",
+   "bundle": "table 4",
+   "cn": "源点压制[02]",
+   "text": "Clocktower Upper Level - Standard Battle 2"
+  },
+  {
+   "key": "S|4|41002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41003|0",
+   "bundle": "table 4",
+   "cn": "源点压制[03]",
+   "text": "Clocktower Upper Level - Standard Battle 3"
+  },
+  {
+   "key": "S|4|41003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41004|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战4",
+   "text": "Clocktower Upper Level - Standard Battle 4"
+  },
+  {
+   "key": "S|4|41004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41005|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战5",
+   "text": "Clocktower Upper Level - Standard Battle 5"
+  },
+  {
+   "key": "S|4|41005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41006|0",
+   "bundle": "table 4",
+   "cn": "源点压制[04]",
+   "text": "Clocktower Upper Level - Standard Battle 6"
+  },
+  {
+   "key": "S|4|41006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41007|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战7",
+   "text": "Clocktower Upper Level - Standard Battle 7"
+  },
+  {
+   "key": "S|4|41007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41008|0",
+   "bundle": "table 4",
+   "cn": "异象侦测[01]",
+   "text": "Clocktower Upper Level - Standard Battle 8"
+  },
+  {
+   "key": "S|4|41008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41008|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41009|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战9",
+   "text": "Clocktower Upper Level - Standard Battle 9"
+  },
+  {
+   "key": "S|4|41009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41009|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41010|0",
+   "bundle": "table 4",
+   "cn": "紧急救援[01]",
+   "text": "Clocktower Upper Level - Standard Battle 10"
+  },
+  {
+   "key": "S|4|41010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41010|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41011|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战11",
+   "text": "Clocktower Upper Level - Standard Battle 11"
+  },
+  {
+   "key": "S|4|41011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41011|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41012|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战12",
+   "text": "Clocktower Upper Level - Standard Battle 12"
+  },
+  {
+   "key": "S|4|41012|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41012|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41013|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战13",
+   "text": "Clocktower Upper Level - Standard Battle 13"
+  },
+  {
+   "key": "S|4|41013|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41013|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41014|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战14",
+   "text": "Clocktower Upper Level - Standard Battle 14"
+  },
+  {
+   "key": "S|4|41014|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41014|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41015|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战15",
+   "text": "Clocktower Upper Level - Standard Battle 15"
+  },
+  {
+   "key": "S|4|41015|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41015|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41016|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战16",
+   "text": "Clocktower Upper Level - Standard Battle 16"
+  },
+  {
+   "key": "S|4|41016|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41016|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41017|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战17",
+   "text": "Clocktower Upper Level - Standard Battle 17"
+  },
+  {
+   "key": "S|4|41017|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41017|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41018|0",
+   "bundle": "table 4",
+   "cn": "紧急救援[02]",
+   "text": "Clocktower Upper Level - Standard Battle 18"
+  },
+  {
+   "key": "S|4|41018|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41018|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41019|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战19",
+   "text": "Clocktower Upper Level - Standard Battle 19"
+  },
+  {
+   "key": "S|4|41019|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41019|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41020|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战20",
+   "text": "Clocktower Upper Level - Standard Battle 20"
+  },
+  {
+   "key": "S|4|41020|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41020|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41021|0",
+   "bundle": "table 4",
+   "cn": "紧急救援[03]",
+   "text": "Clocktower Upper Level - Standard Battle 21"
+  },
+  {
+   "key": "S|4|41021|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41021|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41022|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战22",
+   "text": "Clocktower Upper Level - Standard Battle 22"
+  },
+  {
+   "key": "S|4|41022|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41022|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41023|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战23",
+   "text": "Clocktower Upper Level - Standard Battle 23"
+  },
+  {
+   "key": "S|4|41023|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41023|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41024|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战24",
+   "text": "Clocktower Upper Level - Standard Battle 24"
+  },
+  {
+   "key": "S|4|41024|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41024|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41025|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战25",
+   "text": "Clocktower Upper Level - Standard Battle 25"
+  },
+  {
+   "key": "S|4|41025|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41025|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41026|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战26",
+   "text": "Clocktower Upper Level - Standard Battle 26"
+  },
+  {
+   "key": "S|4|41026|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41026|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41027|0",
+   "bundle": "table 4",
+   "cn": "紧急救援[04]",
+   "text": "Clocktower Upper Level - Standard Battle 27"
+  },
+  {
+   "key": "S|4|41027|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41027|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41028|0",
+   "bundle": "table 4",
+   "cn": "异象侦测[02]",
+   "text": "Clocktower Upper Level - Standard Battle 28"
+  },
+  {
+   "key": "S|4|41028|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41028|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41029|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战29",
+   "text": "Clocktower Upper Level - Standard Battle 29"
+  },
+  {
+   "key": "S|4|41029|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41029|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41030|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-常规战30",
+   "text": "Clocktower Upper Level - Standard Battle 30"
+  },
+  {
+   "key": "S|4|41030|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41030|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|41031|0",
+   "bundle": "table 4",
+   "cn": "异象侦测[03]",
+   "text": "Clocktower Upper Level - Standard Battle 31"
+  },
+  {
+   "key": "S|4|41031|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|41031|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|43001|0",
+   "bundle": "table 4",
+   "cn": "异象侦测[04]",
+   "text": "Clocktower Upper Level - Assault Battle 1"
+  },
+  {
+   "key": "S|4|43001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|43001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|43002|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-推进战2",
+   "text": "Clocktower Upper Level - Assault Battle 2"
+  },
+  {
+   "key": "S|4|43002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|43002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|43003|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-推进战3",
+   "text": "Clocktower Upper Level - Assault Battle 3"
+  },
+  {
+   "key": "S|4|43003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|43003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|43004|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-推进战4",
+   "text": "Clocktower Upper Level - Assault Battle 4"
+  },
+  {
+   "key": "S|4|43004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|43004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|45001|0",
+   "bundle": "table 4",
+   "cn": "逆时天幕",
+   "text": "Realm in the Mirror - [01]"
+  },
+  {
+   "key": "S|4|45001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45002|0",
+   "bundle": "table 4",
+   "cn": "时间拱门",
+   "text": "Realm in the Mirror - [02]"
+  },
+  {
+   "key": "S|4|45002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45003|0",
+   "bundle": "table 4",
+   "cn": "辉光阶梯",
+   "text": "Realm in the Mirror - [03]"
+  },
+  {
+   "key": "S|4|45003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45004|0",
+   "bundle": "table 4",
+   "cn": "回忆沙漏",
+   "text": "Realm in the Mirror - [04]"
+  },
+  {
+   "key": "S|4|45004|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45004|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45005|0",
+   "bundle": "table 4",
+   "cn": "寂静钟塔",
+   "text": "Realm in the Mirror - [05]"
+  },
+  {
+   "key": "S|4|45005|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45005|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45006|0",
+   "bundle": "table 4",
+   "cn": "时光书页",
+   "text": "Realm in the Mirror - [06]"
+  },
+  {
+   "key": "S|4|45006|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45006|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45007|0",
+   "bundle": "table 4",
+   "cn": "往昔之路",
+   "text": "Realm in the Mirror - [07]"
+  },
+  {
+   "key": "S|4|45007|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45007|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45008|0",
+   "bundle": "table 4",
+   "cn": "回环阶梯",
+   "text": "Realm in the Mirror - [08]"
+  },
+  {
+   "key": "S|4|45008|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45008|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45009|0",
+   "bundle": "table 4",
+   "cn": "齿轮圣殿",
+   "text": "Realm in the Mirror - [09]"
+  },
+  {
+   "key": "S|4|45009|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45009|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45010|0",
+   "bundle": "table 4",
+   "cn": "古旧机芯",
+   "text": "Realm in the Mirror - [10]"
+  },
+  {
+   "key": "S|4|45010|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45010|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45011|0",
+   "bundle": "table 4",
+   "cn": "轮回遗迹",
+   "text": "Realm in the Mirror - [11]"
+  },
+  {
+   "key": "S|4|45011|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45011|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45012|0",
+   "bundle": "table 4",
+   "cn": "苍穹倒影",
+   "text": "Realm in the Mirror - [12]"
+  },
+  {
+   "key": "S|4|45012|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45012|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45013|0",
+   "bundle": "table 4",
+   "cn": "命运钟盘",
+   "text": "Realm in the Mirror - [13]"
+  },
+  {
+   "key": "S|4|45013|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45013|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45014|0",
+   "bundle": "table 4",
+   "cn": "旧忆洋馆",
+   "text": "Realm in the Mirror - [14]"
+  },
+  {
+   "key": "S|4|45014|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45014|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45015|0",
+   "bundle": "table 4",
+   "cn": "逆时环道",
+   "text": "Realm in the Mirror - [15]"
+  },
+  {
+   "key": "S|4|45015|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45015|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45016|0",
+   "bundle": "table 4",
+   "cn": "时间裂隙",
+   "text": "Realm in the Mirror - [16]"
+  },
+  {
+   "key": "S|4|45016|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45016|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45017|0",
+   "bundle": "table 4",
+   "cn": "暮光连廊",
+   "text": "Realm in the Mirror - [17]"
+  },
+  {
+   "key": "S|4|45017|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45017|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45018|0",
+   "bundle": "table 4",
+   "cn": "遗忘之庭",
+   "text": "Realm in the Mirror - [18]"
+  },
+  {
+   "key": "S|4|45018|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45018|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45019|0",
+   "bundle": "table 4",
+   "cn": "琉璃庭院",
+   "text": "Realm in the Mirror - [19]"
+  },
+  {
+   "key": "S|4|45019|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45019|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|45020|0",
+   "bundle": "table 4",
+   "cn": "岁月回廊",
+   "text": "Realm in the Mirror - [20]"
+  },
+  {
+   "key": "S|4|45020|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|45020|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|46001|0",
+   "bundle": "table 4",
+   "cn": "深层回收[01]",
+   "text": "Clocktower Upper Level - GatherRush 1"
+  },
+  {
+   "key": "S|4|46001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|46001|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|46002|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-采集战2",
+   "text": "Clocktower Upper Level - GatherRush 2"
+  },
+  {
+   "key": "S|4|46002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|46002|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|46003|0",
+   "bundle": "table 4",
+   "cn": "深层回收[02]",
+   "text": "Clocktower Upper Level - GatherRush 3"
+  },
+  {
+   "key": "S|4|46003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|46003|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|46004|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-采集战4",
+   "text": "Clocktower Upper Level - GatherRush 4"
+  },
+  {
+   "key": "S|4|46004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|46004|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|46005|0",
+   "bundle": "table 4",
+   "cn": "深层回收[03]",
+   "text": "Clocktower Upper Level - GatherRush 5"
+  },
+  {
+   "key": "S|4|46005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|46005|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|46006|0",
+   "bundle": "table 4",
+   "cn": "深层回收[04]",
+   "text": "Clocktower Upper Level - GatherRush 6"
+  },
+  {
+   "key": "S|4|46006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|46006|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|47001|0",
+   "bundle": "table 4",
+   "cn": "基站维护[01]",
+   "text": "Clocktower Upper Level - Defense Battle 1"
+  },
+  {
+   "key": "S|4|47001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47001|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47002|0",
+   "bundle": "table 4",
+   "cn": "基站维护[02]",
+   "text": "Clocktower Upper Level - Defense Battle 2"
+  },
+  {
+   "key": "S|4|47002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47002|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47003|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-防御战3",
+   "text": "Clocktower Upper Level - Defense Battle 3"
+  },
+  {
+   "key": "S|4|47003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47003|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47004|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-防御战4",
+   "text": "Clocktower Upper Level - Defense Battle 4"
+  },
+  {
+   "key": "S|4|47004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47004|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47005|0",
+   "bundle": "table 4",
+   "cn": "基站维护[03]",
+   "text": "Clocktower Upper Level - Defense Battle 5"
+  },
+  {
+   "key": "S|4|47005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47005|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47006|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-防御战6",
+   "text": "Clocktower Upper Level - Defense Battle 6"
+  },
+  {
+   "key": "S|4|47006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47006|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47007|0",
+   "bundle": "table 4",
+   "cn": "基站维护[04]",
+   "text": "Clocktower Upper Level - Defense Battle 7"
+  },
+  {
+   "key": "S|4|47007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47007|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47008|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-防御战8",
+   "text": "Clocktower Upper Level - Defense Battle 8"
+  },
+  {
+   "key": "S|4|47008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47008|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47009|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-防御战9",
+   "text": "Clocktower Upper Level - Defense Battle 9"
+  },
+  {
+   "key": "S|4|47009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47009|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47010|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-防御战10",
+   "text": "Clocktower Upper Level - Defense Battle 10"
+  },
+  {
+   "key": "S|4|47010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47010|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|47011|0",
+   "bundle": "table 4",
+   "cn": "时钟上层-防御战11",
+   "text": "Clocktower Upper Level - Defense Battle 11"
+  },
+  {
+   "key": "S|4|47011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|47011|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|50001|0",
+   "bundle": "table 4",
+   "cn": "红丝绒大道",
+   "text": "Red Velvet Road"
+  },
+  {
+   "key": "S|4|50001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|50002|0",
+   "bundle": "table 4",
+   "cn": "云上茶会",
+   "text": "Tea Party in the Clouds"
+  },
+  {
+   "key": "S|4|50002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|50003|0",
+   "bundle": "table 4",
+   "cn": "甜蜜一角",
+   "text": "Sweet Corner"
+  },
+  {
+   "key": "S|4|50003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|50004|0",
+   "bundle": "table 4",
+   "cn": "小蛋糕",
+   "text": "Small Cake"
+  },
+  {
+   "key": "S|4|50004|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|50005|0",
+   "bundle": "table 4",
+   "cn": "棉花云",
+   "text": "Cotton Cloud"
+  },
+  {
+   "key": "S|4|50005|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|50006|0",
+   "bundle": "table 4",
+   "cn": "清凉泉",
+   "text": "Refreshing Spring"
+  },
+  {
+   "key": "S|4|50006|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|51001|0",
+   "bundle": "table 4",
+   "cn": "蛋糕里的灰物[01]",
+   "text": "Cake (Daytime) - Standard Battle 1"
+  },
+  {
+   "key": "S|4|51001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51002|0",
+   "bundle": "table 4",
+   "cn": "蛋糕里的灰物[02]",
+   "text": "Cake (Daytime) - Standard Battle 2"
+  },
+  {
+   "key": "S|4|51002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51003|0",
+   "bundle": "table 4",
+   "cn": "蛋糕里的灰物[03]",
+   "text": "Cake (Daytime) - Standard Battle 3"
+  },
+  {
+   "key": "S|4|51003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51004|0",
+   "bundle": "table 4",
+   "cn": "蛋糕里的灰物[04]",
+   "text": "Cake (Daytime) - Standard Battle 4"
+  },
+  {
+   "key": "S|4|51004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51005|0",
+   "bundle": "table 4",
+   "cn": "奇特的甜点们[01]",
+   "text": "Cake (Daytime) - Standard Battle 5"
+  },
+  {
+   "key": "S|4|51005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51006|0",
+   "bundle": "table 4",
+   "cn": "奇特的甜点们[02]",
+   "text": "Cake (Daytime) - Standard Battle 6"
+  },
+  {
+   "key": "S|4|51006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51007|0",
+   "bundle": "table 4",
+   "cn": "奇特的甜点们[03]",
+   "text": "Cake (Daytime) - Standard Battle 7"
+  },
+  {
+   "key": "S|4|51007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51008|0",
+   "bundle": "table 4",
+   "cn": "奇特的甜点们[04]",
+   "text": "Cake (Daytime) - Standard Battle 8"
+  },
+  {
+   "key": "S|4|51008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51008|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51009|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[05]",
+   "text": "Cake (Daytime) - Standard Battle 9"
+  },
+  {
+   "key": "S|4|51009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51009|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51010|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[06]",
+   "text": "Cake (Daytime) - Standard Battle 10"
+  },
+  {
+   "key": "S|4|51010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51010|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51011|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战11",
+   "text": "Cake (Daytime) - Standard Battle 11"
+  },
+  {
+   "key": "S|4|51011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51011|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51012|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战12",
+   "text": "Cake (Daytime) - Standard Battle 12"
+  },
+  {
+   "key": "S|4|51012|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51012|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51013|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战13",
+   "text": "Cake (Daytime) - Standard Battle 13"
+  },
+  {
+   "key": "S|4|51013|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51013|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51014|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战14",
+   "text": "Cake (Daytime) - Standard Battle 14"
+  },
+  {
+   "key": "S|4|51014|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51014|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51015|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战15",
+   "text": "Cake (Daytime) - Standard Battle 15"
+  },
+  {
+   "key": "S|4|51015|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51015|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51016|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战16",
+   "text": "Cake (Daytime) - Standard Battle 16"
+  },
+  {
+   "key": "S|4|51016|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51016|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51017|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战17",
+   "text": "Cake (Daytime) - Standard Battle 17"
+  },
+  {
+   "key": "S|4|51017|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51017|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51018|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战18",
+   "text": "Cake (Daytime) - Standard Battle 18"
+  },
+  {
+   "key": "S|4|51018|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51018|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51019|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-常规战19",
+   "text": "Cake (Daytime) - Standard Battle 19"
+  },
+  {
+   "key": "S|4|51019|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|51019|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|51020|0",
+   "bundle": "table 4",
+   "cn": "星之王冠",
+   "text": "Star Crown"
+  },
+  {
+   "key": "S|4|51020|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|51020|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat All Enemies"
+  },
+  {
+   "key": "S|4|51021|0",
+   "bundle": "table 4",
+   "cn": "魔女之书",
+   "text": "Witch's Book"
+  },
+  {
+   "key": "S|4|51021|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|51021|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat All Enemies"
+  },
+  {
+   "key": "S|4|53001|0",
+   "bundle": "table 4",
+   "cn": "蛋糕白天-推进战1",
+   "text": "Cake (Daytime) - Assault Battle 1"
+  },
+  {
+   "key": "S|4|53001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|53001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|55001|0",
+   "bundle": "table 4",
+   "cn": "巧可浮岛",
+   "text": "Cacao Floating Islands"
+  },
+  {
+   "key": "S|4|55001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55002|0",
+   "bundle": "table 4",
+   "cn": "蛋糕小方",
+   "text": "Cake Cube"
+  },
+  {
+   "key": "S|4|55002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55003|0",
+   "bundle": "table 4",
+   "cn": "糖衣宫殿",
+   "text": "Sugar-Coated Palace"
+  },
+  {
+   "key": "S|4|55003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55004|0",
+   "bundle": "table 4",
+   "cn": "午后彩虹",
+   "text": "Afternoon Rainbow"
+  },
+  {
+   "key": "S|4|55004|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55004|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55005|0",
+   "bundle": "table 4",
+   "cn": "甜甜拱桥",
+   "text": "Sweet Arch Bridge"
+  },
+  {
+   "key": "S|4|55005|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55005|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55006|0",
+   "bundle": "table 4",
+   "cn": "焦糖派对",
+   "text": "Caramel Party"
+  },
+  {
+   "key": "S|4|55006|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55006|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55007|0",
+   "bundle": "table 4",
+   "cn": "熊熊野餐",
+   "text": "Bear Picnic"
+  },
+  {
+   "key": "S|4|55007|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55007|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55008|0",
+   "bundle": "table 4",
+   "cn": "甜蜜广场",
+   "text": "Sweet Plaza"
+  },
+  {
+   "key": "S|4|55008|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55008|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55009|0",
+   "bundle": "table 4",
+   "cn": "奶油筒塔",
+   "text": "Cream Puff Tower"
+  },
+  {
+   "key": "S|4|55009|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55009|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55010|0",
+   "bundle": "table 4",
+   "cn": "巧梦之城",
+   "text": "Dream City"
+  },
+  {
+   "key": "S|4|55010|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55010|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55011|0",
+   "bundle": "table 4",
+   "cn": "夹心小径",
+   "text": "Sandwich Trail"
+  },
+  {
+   "key": "S|4|55011|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55011|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55012|0",
+   "bundle": "table 4",
+   "cn": "饼干甜堂",
+   "text": "Biscuit Bakery"
+  },
+  {
+   "key": "S|4|55012|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55012|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55013|0",
+   "bundle": "table 4",
+   "cn": "蛋糕奇境",
+   "text": "Cake Wonderland"
+  },
+  {
+   "key": "S|4|55013|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55013|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55014|0",
+   "bundle": "table 4",
+   "cn": "白夜茶会",
+   "text": "White Night Tea Party"
+  },
+  {
+   "key": "S|4|55014|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55014|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|55015|0",
+   "bundle": "table 4",
+   "cn": "点心之家",
+   "text": "Snack House"
+  },
+  {
+   "key": "S|4|55015|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|55015|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|56001|0",
+   "bundle": "table 4",
+   "cn": "蛋糕实验[01]",
+   "text": "Cake Experiment [01]"
+  },
+  {
+   "key": "S|4|56001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56001|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|56002|0",
+   "bundle": "table 4",
+   "cn": "蛋糕实验[02]",
+   "text": "Cake Experiment [02]"
+  },
+  {
+   "key": "S|4|56002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56002|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|56003|0",
+   "bundle": "table 4",
+   "cn": "蛋糕实验[04]",
+   "text": "Cake Experiment [04]"
+  },
+  {
+   "key": "S|4|56003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56003|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|56004|0",
+   "bundle": "table 4",
+   "cn": "充满意外的采集[03]",
+   "text": "A Harvest Full of Surprises [03]"
+  },
+  {
+   "key": "S|4|56004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56004|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|56005|0",
+   "bundle": "table 4",
+   "cn": "蛋糕实验[03]",
+   "text": "Cake Experiment [03]"
+  },
+  {
+   "key": "S|4|56005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56005|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|56006|0",
+   "bundle": "table 4",
+   "cn": "充满意外的采集[02]",
+   "text": "A Harvest Full of Surprises [02]"
+  },
+  {
+   "key": "S|4|56006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56006|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|56007|0",
+   "bundle": "table 4",
+   "cn": "充满意外的采集[04]",
+   "text": "A Harvest Full of Surprises [04]"
+  },
+  {
+   "key": "S|4|56007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56007|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|56008|0",
+   "bundle": "table 4",
+   "cn": "充满意外的采集[01]",
+   "text": "A Harvest Full of Surprises [01]"
+  },
+  {
+   "key": "S|4|56008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|56008|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|57001|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[07]",
+   "text": "Protect Area Terminal [07]"
+  },
+  {
+   "key": "S|4|57001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|57001|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|57002|0",
+   "bundle": "table 4",
+   "cn": "保护区域装置[08]",
+   "text": "Protect Area Terminal [08]"
+  },
+  {
+   "key": "S|4|57002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|57002|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10010001|0",
+   "bundle": "table 4",
+   "cn": "企鹅雪屋",
+   "text": "Penguin Igloo"
+  },
+  {
+   "key": "S|4|10010001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10010002|0",
+   "bundle": "table 4",
+   "cn": "云朵之上",
+   "text": "Above the Clouds"
+  },
+  {
+   "key": "S|4|10010002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10010003|0",
+   "bundle": "table 4",
+   "cn": "礼物小山",
+   "text": "Hill of Gifts"
+  },
+  {
+   "key": "S|4|10010003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|515001|0",
+   "bundle": "table 4",
+   "cn": "落雪奇境",
+   "text": "Snowfall Wonderland"
+  },
+  {
+   "key": "S|4|515001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|515001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|515002|0",
+   "bundle": "table 4",
+   "cn": "礼物广场",
+   "text": "Square of Gifts"
+  },
+  {
+   "key": "S|4|515002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|515002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|515003|0",
+   "bundle": "table 4",
+   "cn": "圣夜庄园",
+   "text": "Manor on Christmas Eve"
+  },
+  {
+   "key": "S|4|515003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|515003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|515004|0",
+   "bundle": "table 4",
+   "cn": "雪花舞台",
+   "text": "Stage of Falling Snow"
+  },
+  {
+   "key": "S|4|515004|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|515004|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|515005|0",
+   "bundle": "table 4",
+   "cn": "美梦城堡",
+   "text": "Fantasy Castle"
+  },
+  {
+   "key": "S|4|515005|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|515005|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|10011001|0",
+   "bundle": "table 4",
+   "cn": "圣诞惊喜[01]",
+   "text": "Christmas Surprise[01]"
+  },
+  {
+   "key": "S|4|10011001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10011001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10011002|0",
+   "bundle": "table 4",
+   "cn": "圣诞惊喜[02]",
+   "text": "Christmas Surprise[02]"
+  },
+  {
+   "key": "S|4|10011002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10011002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10011003|0",
+   "bundle": "table 4",
+   "cn": "维修工作[01]",
+   "text": "Maintenance Work [01]"
+  },
+  {
+   "key": "S|4|10011003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10011003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10011004|0",
+   "bundle": "table 4",
+   "cn": "合适的礼物",
+   "text": "Suitable Gift"
+  },
+  {
+   "key": "S|4|10011004|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10011004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10013001|0",
+   "bundle": "table 4",
+   "cn": "维修工作[02]",
+   "text": "Maintenance Work [02]"
+  },
+  {
+   "key": "S|4|10013001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10013001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10016001|0",
+   "bundle": "table 4",
+   "cn": "礼物就是工作[01]",
+   "text": "Gifts, Our Duty [01]"
+  },
+  {
+   "key": "S|4|10016001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10016001|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10016002|0",
+   "bundle": "table 4",
+   "cn": "礼物就是工作[02]",
+   "text": "Gifts, Our Duty [02]"
+  },
+  {
+   "key": "S|4|10016002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10016002|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10016003|0",
+   "bundle": "table 4",
+   "cn": "圣诞的祝福[01]",
+   "text": "Christmas Blessing [01]"
+  },
+  {
+   "key": "S|4|10016003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10016003|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10016004|0",
+   "bundle": "table 4",
+   "cn": "圣诞的祝福[02]",
+   "text": "Christmas Blessing [02]"
+  },
+  {
+   "key": "S|4|10016004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10016004|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10016005|0",
+   "bundle": "table 4",
+   "cn": "送礼计划",
+   "text": "Plan to Send Gift"
+  },
+  {
+   "key": "S|4|10016005|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10016005|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10016006|0",
+   "bundle": "table 4",
+   "cn": "命运占卜[01]",
+   "text": "Divination [01]"
+  },
+  {
+   "key": "S|4|10016006|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10016006|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10017001|0",
+   "bundle": "table 4",
+   "cn": "不是圣诞老人[01]",
+   "text": "Not Santa Claus [01]"
+  },
+  {
+   "key": "S|4|10017001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10017001|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10017002|0",
+   "bundle": "table 4",
+   "cn": "不是圣诞老人[02]",
+   "text": "Not Santa Claus [02]"
+  },
+  {
+   "key": "S|4|10017002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10017002|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10017003|0",
+   "bundle": "table 4",
+   "cn": "不是圣诞老人[03]",
+   "text": "Not Santa Claus [03]"
+  },
+  {
+   "key": "S|4|10017003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10017003|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10020001|0",
+   "bundle": "table 4",
+   "cn": "翡翠玉塔",
+   "text": "Tower of Jade"
+  },
+  {
+   "key": "S|4|10020001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10020002|0",
+   "bundle": "table 4",
+   "cn": "熊猫多多",
+   "text": "DuoDuo the Panda"
+  },
+  {
+   "key": "S|4|10020002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10020003|0",
+   "bundle": "table 4",
+   "cn": "串串林",
+   "text": "Forest of Skewers"
+  },
+  {
+   "key": "S|4|10020003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10020004|0",
+   "bundle": "table 4",
+   "cn": "蒸笼山",
+   "text": "Mountain of Steamers"
+  },
+  {
+   "key": "S|4|10020004|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10020005|0",
+   "bundle": "table 4",
+   "cn": "熊猫大大",
+   "text": "DaDa the Panda"
+  },
+  {
+   "key": "S|4|10020005|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10020006|0",
+   "bundle": "table 4",
+   "cn": "甘有几味",
+   "text": "Many Tastes of Sugar"
+  },
+  {
+   "key": "S|4|10020006|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|525001|0",
+   "bundle": "table 4",
+   "cn": "田园白玉锅",
+   "text": "Pastoral Jade Hotpot"
+  },
+  {
+   "key": "S|4|525001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525002|0",
+   "bundle": "table 4",
+   "cn": "什锦卧雪",
+   "text": "Assorted Delights in Snow"
+  },
+  {
+   "key": "S|4|525002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525003|0",
+   "bundle": "table 4",
+   "cn": "粤香蒸堂",
+   "text": "Hall of Steamed Canton Flavors"
+  },
+  {
+   "key": "S|4|525003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525004|0",
+   "bundle": "table 4",
+   "cn": "菌汤红辣双拼锅",
+   "text": "Mushroom & Spicy Hot Pot"
+  },
+  {
+   "key": "S|4|525004|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525004|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525005|0",
+   "bundle": "table 4",
+   "cn": "过桥赏宴",
+   "text": "Banquet Over the Bridge"
+  },
+  {
+   "key": "S|4|525005|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525005|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525006|0",
+   "bundle": "table 4",
+   "cn": "青蔬宝塔",
+   "text": "Pagoda of Fresh Greens"
+  },
+  {
+   "key": "S|4|525006|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525006|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525007|0",
+   "bundle": "table 4",
+   "cn": "福寿小院",
+   "text": "Courtyard of Fortune and Longevity"
+  },
+  {
+   "key": "S|4|525007|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525007|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525008|0",
+   "bundle": "table 4",
+   "cn": "财圆滚滚",
+   "text": "Rolling Riches"
+  },
+  {
+   "key": "S|4|525008|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525008|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525009|0",
+   "bundle": "table 4",
+   "cn": "大蒸笼",
+   "text": "Giant Steamer"
+  },
+  {
+   "key": "S|4|525009|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525009|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|525010|0",
+   "bundle": "table 4",
+   "cn": "红云居",
+   "text": "Crimson Cloud Residence"
+  },
+  {
+   "key": "S|4|525010|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|525010|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the Stage Boss."
+  },
+  {
+   "key": "S|4|535001|0",
+   "bundle": "table 4",
+   "cn": "读书角",
+   "text": "Reading Nook"
+  },
+  {
+   "key": "S|4|535001|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|535001|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the stage boss"
+  },
+  {
+   "key": "S|4|535002|0",
+   "bundle": "table 4",
+   "cn": "纸飞机回廊",
+   "text": "Paper Plane Corridor"
+  },
+  {
+   "key": "S|4|535002|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|535002|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the stage boss"
+  },
+  {
+   "key": "S|4|535003|0",
+   "bundle": "table 4",
+   "cn": "幽影学园",
+   "text": "Shadow Academy"
+  },
+  {
+   "key": "S|4|535003|1",
+   "bundle": "table 4",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|4|535003|2",
+   "bundle": "table 4",
+   "cn": "击败关卡首领",
+   "text": "Defeat the stage boss"
+  },
+  {
+   "key": "S|4|10021001|0",
+   "bundle": "table 4",
+   "cn": "贪吃的灰物[01]",
+   "text": "Gluttonous Ashen Creatures [01]"
+  },
+  {
+   "key": "S|4|10021001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021002|0",
+   "bundle": "table 4",
+   "cn": "贪吃的灰物[02]",
+   "text": "Gluttonous Ashen Creatures [02]"
+  },
+  {
+   "key": "S|4|10021002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021003|0",
+   "bundle": "table 4",
+   "cn": "贪吃的灰物[03]",
+   "text": "Gluttonous Ashen Creatures [03]"
+  },
+  {
+   "key": "S|4|10021003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021003|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021004|0",
+   "bundle": "table 4",
+   "cn": "贪吃的灰物[04]",
+   "text": "Gluttonous Ashen Creatures [04]"
+  },
+  {
+   "key": "S|4|10021004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021004|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021005|0",
+   "bundle": "table 4",
+   "cn": "技术性辅助[01]",
+   "text": "Skilled Assistance [01]"
+  },
+  {
+   "key": "S|4|10021005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021005|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021006|0",
+   "bundle": "table 4",
+   "cn": "技术性辅助[02]",
+   "text": "Skilled Assistance [02]"
+  },
+  {
+   "key": "S|4|10021006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021006|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021007|0",
+   "bundle": "table 4",
+   "cn": "技术性辅助[03]",
+   "text": "Skilled Assistance [03]"
+  },
+  {
+   "key": "S|4|10021007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021007|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021008|0",
+   "bundle": "table 4",
+   "cn": "技术性辅助[04]",
+   "text": "Skilled Assistance [04]"
+  },
+  {
+   "key": "S|4|10021008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021008|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021009|0",
+   "bundle": "table 4",
+   "cn": "采集地的灰物[01]",
+   "text": "Ashen Creatures at the Collection Site [01]"
+  },
+  {
+   "key": "S|4|10021009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021009|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021010|0",
+   "bundle": "table 4",
+   "cn": "采集地的灰物[02]",
+   "text": "Ashen Creatures at the Collection Site [02]"
+  },
+  {
+   "key": "S|4|10021010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021010|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021011|0",
+   "bundle": "table 4",
+   "cn": "采集地的灰物[03]",
+   "text": "Ashen Creatures at the Collection Site [03]"
+  },
+  {
+   "key": "S|4|10021011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021011|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021012|0",
+   "bundle": "table 4",
+   "cn": "采集地的灰物[04]",
+   "text": "Ashen Creatures at the Collection Site [04]"
+  },
+  {
+   "key": "S|4|10021012|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10021012|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021013|0",
+   "bundle": "table 4",
+   "cn": "美食节的情况[02]",
+   "text": "About the Food Festival [02]"
+  },
+  {
+   "key": "S|4|10021013|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021013|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021014|0",
+   "bundle": "table 4",
+   "cn": "为了美食节！[01]",
+   "text": "For the Food Festival! [01]"
+  },
+  {
+   "key": "S|4|10021014|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021014|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021015|0",
+   "bundle": "table 4",
+   "cn": "为了美食节！[02]",
+   "text": "For the Food Festival! [02]"
+  },
+  {
+   "key": "S|4|10021015|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021015|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021016|0",
+   "bundle": "table 4",
+   "cn": "找到了！[01]",
+   "text": "Found It! [01]"
+  },
+  {
+   "key": "S|4|10021016|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021016|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021017|0",
+   "bundle": "table 4",
+   "cn": "找到了！[02]",
+   "text": "Found It! [02]"
+  },
+  {
+   "key": "S|4|10021017|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021017|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021018|0",
+   "bundle": "table 4",
+   "cn": "无能的虎[01]",
+   "text": "Inept Tiger [01]"
+  },
+  {
+   "key": "S|4|10021018|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021018|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021019|0",
+   "bundle": "table 4",
+   "cn": "无能的虎[02]",
+   "text": "Inept Tiger [02]"
+  },
+  {
+   "key": "S|4|10021019|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021019|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021020|0",
+   "bundle": "table 4",
+   "cn": "朱寅的心情[01]",
+   "text": "Zhu Yin's Mood[01]"
+  },
+  {
+   "key": "S|4|10021020|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10021020|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10021021|0",
+   "bundle": "table 4",
+   "cn": "令人难忘的火锅",
+   "text": "Unforgettable Hot Pot"
+  },
+  {
+   "key": "S|4|10021021|1",
+   "bundle": "table 4",
+   "cn": "外传",
+   "text": "Gaiden"
+  },
+  {
+   "key": "S|4|10021021|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10023001|0",
+   "bundle": "table 4",
+   "cn": "火锅-推进战1",
+   "text": "Hot Pot - Assault Battle 1"
+  },
+  {
+   "key": "S|4|10023001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10023001|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10023002|0",
+   "bundle": "table 4",
+   "cn": "火锅-推进战2",
+   "text": "Hot Pot - Assault Battle 2"
+  },
+  {
+   "key": "S|4|10023002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10023002|2",
+   "bundle": "table 4",
+   "cn": "击败所有敌人",
+   "text": "Defeat all enemies."
+  },
+  {
+   "key": "S|4|10026001|0",
+   "bundle": "table 4",
+   "cn": "研究需要[01]",
+   "text": "Research Needs [01]"
+  },
+  {
+   "key": "S|4|10026001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026001|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026002|0",
+   "bundle": "table 4",
+   "cn": "研究需要[02]",
+   "text": "Research Needs [02]"
+  },
+  {
+   "key": "S|4|10026002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026002|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026003|0",
+   "bundle": "table 4",
+   "cn": "研究需要[03]",
+   "text": "Research Needs [03]"
+  },
+  {
+   "key": "S|4|10026003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026003|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026004|0",
+   "bundle": "table 4",
+   "cn": "研究需要[04]",
+   "text": "Research Needs [04]"
+  },
+  {
+   "key": "S|4|10026004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026004|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026005|0",
+   "bundle": "table 4",
+   "cn": "红锅还是白锅[01]",
+   "text": "Hotpot Dilemma [01]"
+  },
+  {
+   "key": "S|4|10026005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026005|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026006|0",
+   "bundle": "table 4",
+   "cn": "红锅还是白锅[02]",
+   "text": "Hotpot Dilemma [02]"
+  },
+  {
+   "key": "S|4|10026006|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026006|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026007|0",
+   "bundle": "table 4",
+   "cn": "红锅还是白锅[03]",
+   "text": "Hotpot Dilemma [03]"
+  },
+  {
+   "key": "S|4|10026007|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026007|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026008|0",
+   "bundle": "table 4",
+   "cn": "红锅还是白锅[04]",
+   "text": "Hotpot Dilemma [04]"
+  },
+  {
+   "key": "S|4|10026008|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026008|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026009|0",
+   "bundle": "table 4",
+   "cn": "材料补充[01]",
+   "text": "Material Replenishment [01]"
+  },
+  {
+   "key": "S|4|10026009|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026009|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026010|0",
+   "bundle": "table 4",
+   "cn": "材料补充[02]",
+   "text": "Material Replenishment [02]"
+  },
+  {
+   "key": "S|4|10026010|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026010|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026011|0",
+   "bundle": "table 4",
+   "cn": "材料补充[03]",
+   "text": "Material Replenishment [03]"
+  },
+  {
+   "key": "S|4|10026011|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026011|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10026012|0",
+   "bundle": "table 4",
+   "cn": "材料补充[04]",
+   "text": "Material Replenishment [04]"
+  },
+  {
+   "key": "S|4|10026012|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10026012|2",
+   "bundle": "table 4",
+   "cn": "跟随指引采集目标物品",
+   "text": "Follow the instructions to collect the target item."
+  },
+  {
+   "key": "S|4|10027001|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[05]",
+   "text": "Skycart Guardian [05]"
+  },
+  {
+   "key": "S|4|10027001|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10027001|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10027002|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[06]",
+   "text": "Skycart Guardian [06]"
+  },
+  {
+   "key": "S|4|10027002|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10027002|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10027003|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[07]",
+   "text": "Skycart Guardian [07]"
+  },
+  {
+   "key": "S|4|10027003|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10027003|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10027004|0",
+   "bundle": "table 4",
+   "cn": "天车守卫[08]",
+   "text": "Skycart Guardian [08]"
+  },
+  {
+   "key": "S|4|10027004|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10027004|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10027005|0",
+   "bundle": "table 4",
+   "cn": "火锅-防御战5",
+   "text": "Hot Pot - Defense Battle 5"
+  },
+  {
+   "key": "S|4|10027005|1",
+   "bundle": "table 4",
+   "cn": "事件",
+   "text": "Event"
+  },
+  {
+   "key": "S|4|10027005|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10027006|0",
+   "bundle": "table 4",
+   "cn": "美食节的情况[01]",
+   "text": "About the Food Festival [01]"
+  },
+  {
+   "key": "S|4|10027006|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10027006|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|10027007|0",
+   "bundle": "table 4",
+   "cn": "无能的虎[03]",
+   "text": "Inept Tiger [03]"
+  },
+  {
+   "key": "S|4|10027007|1",
+   "bundle": "table 4",
+   "cn": "主线任务",
+   "text": "Main Quest"
+  },
+  {
+   "key": "S|4|10027007|2",
+   "bundle": "table 4",
+   "cn": "获取阵地增益，击败所有敌人",
+   "text": "Get the Stronghold Buff and defeat all enemies."
+  },
+  {
+   "key": "S|4|9600101|0",
+   "bundle": "table 4",
+   "cn": "时钟菇菇",
+   "text": "Shroomie"
+  },
+  {
+   "key": "S|4|9600101|1",
+   "bundle": "table 4",
+   "cn": "活动副本",
+   "text": "Event Dungeon"
+  },
+  {
+   "key": "S|4|9600101|2",
+   "bundle": "table 4",
+   "cn": "菇菇联动活动",
+   "text": "Shroomie Collaboration Event"
+  },
+  {
+   "key": "S|4|9600102|0",
+   "bundle": "table 4",
+   "cn": "幽冥庭院",
+   "text": "Nethergarden"
+  },
+  {
+   "key": "S|4|9600102|1",
+   "bundle": "table 4",
+   "cn": "活动副本",
+   "text": "Event Dungeon"
+  },
+  {
+   "key": "S|4|9600102|2",
+   "bundle": "table 4",
+   "cn": "跟随声波的指引",
+   "text": "Follow the guidance of the sound waves"
+  },
+  {
+   "key": "S|4|9600103|0",
+   "bundle": "table 4",
+   "cn": "樱花七日",
+   "text": "Sakura Week"
+  },
+  {
+   "key": "S|4|9600103|1",
+   "bundle": "table 4",
+   "cn": "活动副本",
+   "text": "Event Dungeon"
+  },
+  {
+   "key": "S|4|9600103|2",
+   "bundle": "table 4",
+   "cn": "樱花七日",
+   "text": "Sakura Week"
+  },
+  {
+   "key": "S|4|9600104|0",
+   "bundle": "table 4",
+   "cn": "樱花七日",
+   "text": "Sakura Week"
+  },
+  {
+   "key": "S|4|9600104|1",
+   "bundle": "table 4",
+   "cn": "活动副本",
+   "text": "Event Dungeon"
+  },
+  {
+   "key": "S|4|9600104|2",
+   "bundle": "table 4",
+   "cn": "樱花七日",
+   "text": "Sakura Week"
+  },
+  {
+   "key": "S|4|9600105|0",
+   "bundle": "table 4",
+   "cn": "蒸香笼屉",
+   "text": "Fragrant Steamer"
+  },
+  {
+   "key": "S|4|9600105|1",
+   "bundle": "table 4",
+   "cn": "活动副本",
+   "text": "Event Dungeon"
+  },
+  {
+   "key": "S|4|9600105|2",
+   "bundle": "table 4",
+   "cn": "击败斗牛大狮头",
+   "text": "Defeat the Giant Crimson Lionhead"
+  },
+  {
+   "key": "S|4|9600106|0",
+   "bundle": "table 4",
+   "cn": "雪穹姜饼屋",
+   "text": "Snow Dome Gingerbread House"
+  },
+  {
+   "key": "S|4|9600106|1",
+   "bundle": "table 4",
+   "cn": "活动副本",
+   "text": "Event Instance"
+  },
+  {
+   "key": "S|4|9600106|2",
+   "bundle": "table 4",
+   "cn": "击败圣诞雪王",
+   "text": "Defeat Christmas Frost Monarch"
+  },
+  {
+   "key": "S|4|9600110|0",
+   "bundle": "table 4",
+   "cn": "万家灯火",
+   "text": "Ten Thousand Lights"
+  },
+  {
+   "key": "S|4|9600110|1",
+   "bundle": "table 4",
+   "cn": "活动副本",
+   "text": "Event Dungeon"
+  },
+  {
+   "key": "S|4|9600110|2",
+   "bundle": "table 4",
+   "cn": "击败青铜鼎",
+   "text": "Defeat the Bronze Cauldron"
+  },
+  {
+   "key": "S|4|10030001|0",
+   "bundle": "table 4",
+   "cn": "缤纷庆典",
+   "text": "Colorful Festival"
+  },
+  {
+   "key": "S|4|10030001|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10030002|0",
+   "bundle": "table 4",
+   "cn": "写生角",
+   "text": "Sketch Corner"
+  },
+  {
+   "key": "S|4|10030002|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|4|10030003|0",
+   "bundle": "table 4",
+   "cn": "多彩校园",
+   "text": "Colorful Campus"
+  },
+  {
+   "key": "S|4|10030003|1",
+   "bundle": "table 4",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  }
+ ]
+}

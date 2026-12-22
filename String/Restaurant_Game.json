@@ -1,0 +1,103 @@
+{
+ "tab": "Restaurant_Game",
+ "language": "English",
+ "count": 16,
+ "rows": [
+  {
+   "key": "S|70|1|0",
+   "bundle": "table 70",
+   "cn": "通关第{0}关",
+   "text": "Clear Level {0}"
+  },
+  {
+   "key": "S|70|2|0",
+   "bundle": "table 70",
+   "cn": "每日登录",
+   "text": "Daily Login"
+  },
+  {
+   "key": "S|70|3|0",
+   "bundle": "table 70",
+   "cn": "完成每日随机关卡",
+   "text": "Complete Daily Levels"
+  },
+  {
+   "key": "S|70|1001|0",
+   "bundle": "table 70",
+   "cn": "所有客人已招待完毕，次日05:00后刷新",
+   "text": "All guests have been served. Will refresh after 05:00 the next day."
+  },
+  {
+   "key": "S|71|12000|0",
+   "bundle": "table 71",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|71|12000|1",
+   "bundle": "table 71",
+   "cn": "罗塔咖啡厅",
+   "text": "Rota Café"
+  },
+  {
+   "key": "S|71|12000|2",
+   "bundle": "table 71",
+   "cn": "街机小游戏",
+   "text": "Arcade Mini-Game"
+  },
+  {
+   "key": "S|71|12001|0",
+   "bundle": "table 71",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|71|12001|1",
+   "bundle": "table 71",
+   "cn": "罗塔火锅店",
+   "text": "Rota Hot Pot Restaurant"
+  },
+  {
+   "key": "S|71|12001|2",
+   "bundle": "table 71",
+   "cn": "街机小游戏",
+   "text": "Arcade Mini-Game"
+  },
+  {
+   "key": "S|71|12002|0",
+   "bundle": "table 71",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|71|12002|1",
+   "bundle": "table 71",
+   "cn": "罗塔圣诞屋",
+   "text": "Rota Christmas House"
+  },
+  {
+   "key": "S|71|12002|2",
+   "bundle": "table 71",
+   "cn": "街机小游戏",
+   "text": "Arcade Mini-Games"
+  },
+  {
+   "key": "S|71|12003|0",
+   "bundle": "table 71",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|71|12003|1",
+   "bundle": "table 71",
+   "cn": "罗塔年夜饭",
+   "text": "Rota Reunion Dinner"
+  },
+  {
+   "key": "S|71|12003|2",
+   "bundle": "table 71",
+   "cn": "街机小游戏",
+   "text": "Arcade Mini-Game"
+  }
+ ]
+}

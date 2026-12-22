@@ -1,0 +1,2929 @@
+{
+ "tab": "Scene",
+ "language": "English",
+ "count": 487,
+ "rows": [
+  {
+   "key": "S|18|9999|0",
+   "bundle": "table 18",
+   "cn": "罗塔花园广场",
+   "text": "Rota Garden Plaza"
+  },
+  {
+   "key": "S|18|9999|1",
+   "bundle": "table 18",
+   "cn": "现实世界",
+   "text": "Real World"
+  },
+  {
+   "key": "S|18|9999|2",
+   "bundle": "table 18",
+   "cn": "Rota garden",
+   "text": "Rota garden"
+  },
+  {
+   "key": "S|18|9999|3",
+   "bundle": "table 18",
+   "cn": "完成测试后解锁",
+   "text": "Complete the test to unlock"
+  },
+  {
+   "key": "S|18|1|0",
+   "bundle": "table 18",
+   "cn": "樱庭世界·昼",
+   "text": "Garden - Daytime"
+  },
+  {
+   "key": "S|18|1|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|1|2",
+   "bundle": "table 18",
+   "cn": "Garden Realm-Day",
+   "text": "Garden Realm-Day"
+  },
+  {
+   "key": "S|18|1|3",
+   "bundle": "table 18",
+   "cn": "完成剧情 序章 故事2 后解锁",
+   "text": "Complete the Prologue - Story 2 to unlock."
+  },
+  {
+   "key": "S|18|2|0",
+   "bundle": "table 18",
+   "cn": "贝海姆世界·正",
+   "text": "Behaim - Regular"
+  },
+  {
+   "key": "S|18|2|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|2|2",
+   "bundle": "table 18",
+   "cn": "Behaim Realm-Regular",
+   "text": "Behaim Realm-Regular"
+  },
+  {
+   "key": "S|18|2|3",
+   "bundle": "table 18",
+   "cn": "完成剧情 第二章 故事2 后解锁",
+   "text": "Complete Chapter 2 - Story 2 to unlock."
+  },
+  {
+   "key": "S|18|3|0",
+   "bundle": "table 18",
+   "cn": "樱庭世界·夜",
+   "text": "Garden - Night"
+  },
+  {
+   "key": "S|18|3|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|3|2",
+   "bundle": "table 18",
+   "cn": "Garden Realm-Night",
+   "text": "Garden Realm-Night"
+  },
+  {
+   "key": "S|18|3|3",
+   "bundle": "table 18",
+   "cn": "待剧情发展后解锁",
+   "text": "Progress the storyline to unlock."
+  },
+  {
+   "key": "S|18|4|0",
+   "bundle": "table 18",
+   "cn": "贝海姆世界·逆",
+   "text": "Behaim - Reverse"
+  },
+  {
+   "key": "S|18|4|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|4|2",
+   "bundle": "table 18",
+   "cn": "Behaim Realm-Reverse",
+   "text": "Behaim Realm-Reverse"
+  },
+  {
+   "key": "S|18|4|3",
+   "bundle": "table 18",
+   "cn": "完成外传【颠倒的世界】后解锁",
+   "text": "Unlocked after completing the side story [Inverted World]"
+  },
+  {
+   "key": "S|18|5|0",
+   "bundle": "table 18",
+   "cn": "谢尔盖蛋糕世界·蜜",
+   "text": "Sergei's Cake - Daytime"
+  },
+  {
+   "key": "S|18|5|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|5|2",
+   "bundle": "table 18",
+   "cn": "Sergey Realm-Day",
+   "text": "Sergey Realm-Day"
+  },
+  {
+   "key": "S|18|5|3",
+   "bundle": "table 18",
+   "cn": "完成外传【茶会前奏】后解锁",
+   "text": "Unlocked after completing the Side Story \"Prelude to a Tea Party\""
+  },
+  {
+   "key": "S|18|100|0",
+   "bundle": "table 18",
+   "cn": "瓶中小径",
+   "text": "Path in a Bottle"
+  },
+  {
+   "key": "S|18|100|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|100|2",
+   "bundle": "table 18",
+   "cn": "PATH IN THE BOTTLE",
+   "text": "PATH IN THE BOTTLE"
+  },
+  {
+   "key": "S|18|1000|0",
+   "bundle": "table 18",
+   "cn": "舞台",
+   "text": "Stage"
+  },
+  {
+   "key": "S|18|1000|1",
+   "bundle": "table 18",
+   "cn": "神秘空间",
+   "text": "Mysterious Field"
+  },
+  {
+   "key": "S|18|1000|2",
+   "bundle": "table 18",
+   "cn": "LIVE STAGE",
+   "text": "LIVE STAGE"
+  },
+  {
+   "key": "S|18|1000|3",
+   "bundle": "table 18",
+   "cn": "场景暂未解锁",
+   "text": "Scene locked."
+  },
+  {
+   "key": "S|18|1001|0",
+   "bundle": "table 18",
+   "cn": "水晶球",
+   "text": "Crystal Ball"
+  },
+  {
+   "key": "S|18|1001|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|1001|2",
+   "bundle": "table 18",
+   "cn": "SNOWFALL GLOBE",
+   "text": "SNOWFALL GLOBE"
+  },
+  {
+   "key": "S|18|1001|3",
+   "bundle": "table 18",
+   "cn": "完成外传任务【圣诞老人在哪里】后解锁",
+   "text": "Complete the gaiden quest [Where's Santa Claus?] to unlock."
+  },
+  {
+   "key": "S|18|1002|0",
+   "bundle": "table 18",
+   "cn": "鸳鸯锅",
+   "text": "Double-Flavor Hot Pot"
+  },
+  {
+   "key": "S|18|1002|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|1002|2",
+   "bundle": "table 18",
+   "cn": "YINGYANG HOTPOT",
+   "text": "YINGYANG HOTPOT"
+  },
+  {
+   "key": "S|18|1002|3",
+   "bundle": "table 18",
+   "cn": "完成外传任务【令人难忘的火锅】后解锁",
+   "text": "Complete the gaiden quest [Unforgettable Hot Pot] to unlock."
+  },
+  {
+   "key": "S|18|1003|0",
+   "bundle": "table 18",
+   "cn": "星愿学园",
+   "text": "Orison School"
+  },
+  {
+   "key": "S|18|1003|1",
+   "bundle": "table 18",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|18|1003|2",
+   "bundle": "table 18",
+   "cn": "ASTRAL WISH ACADEMY",
+   "text": "ASTRAL WISH ACADEMY"
+  },
+  {
+   "key": "S|18|1003|3",
+   "bundle": "table 18",
+   "cn": "完成外传任务【庆典前夕】后解锁",
+   "text": "Unlocked after completing the side story mission [Eve of Celebration]"
+  },
+  {
+   "key": "S|18|10000|0",
+   "bundle": "table 18",
+   "cn": "角色训练场",
+   "text": "Character Training Ground"
+  },
+  {
+   "key": "S|18|10000|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|10000|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10001|0",
+   "bundle": "table 18",
+   "cn": "绿荫双桥",
+   "text": "Bridges Under Verdant Shade"
+  },
+  {
+   "key": "S|18|10001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10002|0",
+   "bundle": "table 18",
+   "cn": "水上楼阁",
+   "text": "Overwater Pavilion"
+  },
+  {
+   "key": "S|18|10002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10003|0",
+   "bundle": "table 18",
+   "cn": "悬铃树下",
+   "text": "Under the Hanging Bells"
+  },
+  {
+   "key": "S|18|10003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10004|0",
+   "bundle": "table 18",
+   "cn": "祭典之路",
+   "text": "Festival Pathway"
+  },
+  {
+   "key": "S|18|10004|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10004|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10005|0",
+   "bundle": "table 18",
+   "cn": "樱花廊道",
+   "text": "Sakura Corridor"
+  },
+  {
+   "key": "S|18|10005|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10005|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10006|0",
+   "bundle": "table 18",
+   "cn": "湖心小岛",
+   "text": "Lakeheart Isle"
+  },
+  {
+   "key": "S|18|10006|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10006|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10007|0",
+   "bundle": "table 18",
+   "cn": "树下浮廊",
+   "text": "Floating Walkway Under the Tree"
+  },
+  {
+   "key": "S|18|10007|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10007|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10008|0",
+   "bundle": "table 18",
+   "cn": "通幽曲桥",
+   "text": "Bridge to Hidden Depths"
+  },
+  {
+   "key": "S|18|10008|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10008|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10009|0",
+   "bundle": "table 18",
+   "cn": "青松庭院",
+   "text": "Green Pine Courtyard"
+  },
+  {
+   "key": "S|18|10009|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10009|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10010|0",
+   "bundle": "table 18",
+   "cn": "送月仪式",
+   "text": "Lunar Farewell Rite"
+  },
+  {
+   "key": "S|18|10010|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10010|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10011|0",
+   "bundle": "table 18",
+   "cn": "风荷庭院",
+   "text": "Lotus Courtyard"
+  },
+  {
+   "key": "S|18|10011|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10011|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10012|0",
+   "bundle": "table 18",
+   "cn": "树影长廊",
+   "text": "Shaded Corridor"
+  },
+  {
+   "key": "S|18|10012|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10012|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10013|0",
+   "bundle": "table 18",
+   "cn": "天光荷影",
+   "text": "Lotus in Sunlight"
+  },
+  {
+   "key": "S|18|10013|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10013|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10014|0",
+   "bundle": "table 18",
+   "cn": "清波石台",
+   "text": "Terrace of Gentle Ripples"
+  },
+  {
+   "key": "S|18|10014|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10014|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10015|0",
+   "bundle": "table 18",
+   "cn": "竹桥双树",
+   "text": "Bamboo Bridge & Twin Trees"
+  },
+  {
+   "key": "S|18|10015|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|10015|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10101|0",
+   "bundle": "table 18",
+   "cn": "记录演练",
+   "text": "Drills for New Records"
+  },
+  {
+   "key": "S|18|10101|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|10101|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10102|0",
+   "bundle": "table 18",
+   "cn": "星币回收",
+   "text": "Starcoin Retrieval"
+  },
+  {
+   "key": "S|18|10102|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|10102|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10103|0",
+   "bundle": "table 18",
+   "cn": "斩击特训",
+   "text": "Slash Training"
+  },
+  {
+   "key": "S|18|10103|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|10103|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10104|0",
+   "bundle": "table 18",
+   "cn": "打击特训",
+   "text": "Melee Strike Training"
+  },
+  {
+   "key": "S|18|10104|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|10104|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10105|0",
+   "bundle": "table 18",
+   "cn": "射击特训",
+   "text": "Shooting Training"
+  },
+  {
+   "key": "S|18|10105|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|10105|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10106|0",
+   "bundle": "table 18",
+   "cn": "立场特训",
+   "text": "Forcefield Training"
+  },
+  {
+   "key": "S|18|10106|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|10106|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10201|0",
+   "bundle": "table 18",
+   "cn": "深渊·昏",
+   "text": "Abyss - Dusk"
+  },
+  {
+   "key": "S|18|10201|1",
+   "bundle": "table 18",
+   "cn": "深渊",
+   "text": "Abyss"
+  },
+  {
+   "key": "S|18|10201|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10202|0",
+   "bundle": "table 18",
+   "cn": "深渊·圣",
+   "text": "Abyss - Holy"
+  },
+  {
+   "key": "S|18|10202|1",
+   "bundle": "table 18",
+   "cn": "深渊",
+   "text": "Abyss"
+  },
+  {
+   "key": "S|18|10202|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10203|0",
+   "bundle": "table 18",
+   "cn": "深渊·星河",
+   "text": "Abyss - Starry River"
+  },
+  {
+   "key": "S|18|10203|1",
+   "bundle": "table 18",
+   "cn": "深渊",
+   "text": "Abyss"
+  },
+  {
+   "key": "S|18|10203|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10204|0",
+   "bundle": "table 18",
+   "cn": "深渊·炼狱",
+   "text": "Abyss - Purgatory"
+  },
+  {
+   "key": "S|18|10204|1",
+   "bundle": "table 18",
+   "cn": "深渊",
+   "text": "Abyss"
+  },
+  {
+   "key": "S|18|10204|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|10301|0",
+   "bundle": "table 18",
+   "cn": "采集岛·樱庭昼",
+   "text": "Resource Isle - Garden Realm (Daytime)"
+  },
+  {
+   "key": "S|18|10301|1",
+   "bundle": "table 18",
+   "cn": "采集空间",
+   "text": "Resource Field"
+  },
+  {
+   "key": "S|18|10301|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20001|0",
+   "bundle": "table 18",
+   "cn": "齿轮悬台",
+   "text": "Cogwheel Highstage"
+  },
+  {
+   "key": "S|18|20001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20002|0",
+   "bundle": "table 18",
+   "cn": "时钟阵列",
+   "text": "Clockwork Array"
+  },
+  {
+   "key": "S|18|20002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20003|0",
+   "bundle": "table 18",
+   "cn": "齿轮环道",
+   "text": "Cogwheel Loop"
+  },
+  {
+   "key": "S|18|20003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20004|0",
+   "bundle": "table 18",
+   "cn": "时空交错",
+   "text": "Interwoven Spacetime"
+  },
+  {
+   "key": "S|18|20004|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20004|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20005|0",
+   "bundle": "table 18",
+   "cn": "螺旋枢纽",
+   "text": "Spiral Nexus"
+  },
+  {
+   "key": "S|18|20005|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20005|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20006|0",
+   "bundle": "table 18",
+   "cn": "轮盘小径",
+   "text": "Roulette Path"
+  },
+  {
+   "key": "S|18|20006|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20006|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20007|0",
+   "bundle": "table 18",
+   "cn": "回环索道",
+   "text": "Loop Cableway"
+  },
+  {
+   "key": "S|18|20007|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20007|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20008|0",
+   "bundle": "table 18",
+   "cn": "时空枢纽",
+   "text": "Spacetime Nexus"
+  },
+  {
+   "key": "S|18|20008|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20008|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20009|0",
+   "bundle": "table 18",
+   "cn": "樱花钟庭",
+   "text": "Sakura Bell Courtyard"
+  },
+  {
+   "key": "S|18|20009|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20009|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20010|0",
+   "bundle": "table 18",
+   "cn": "光轮树径",
+   "text": "Halo Forest Trail"
+  },
+  {
+   "key": "S|18|20010|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20010|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20011|0",
+   "bundle": "table 18",
+   "cn": "齿轮世界",
+   "text": "World of Cogworks"
+  },
+  {
+   "key": "S|18|20011|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20011|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20012|0",
+   "bundle": "table 18",
+   "cn": "时序环路",
+   "text": "Temporal Loop"
+  },
+  {
+   "key": "S|18|20012|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20012|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20013|0",
+   "bundle": "table 18",
+   "cn": "时间穹顶",
+   "text": "Dome of Time"
+  },
+  {
+   "key": "S|18|20013|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20013|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20014|0",
+   "bundle": "table 18",
+   "cn": "静谧廊道",
+   "text": "Serene Corridor"
+  },
+  {
+   "key": "S|18|20014|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20014|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20015|0",
+   "bundle": "table 18",
+   "cn": "浮空齿门",
+   "text": "Floating Cog Gate"
+  },
+  {
+   "key": "S|18|20015|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20015|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20016|0",
+   "bundle": "table 18",
+   "cn": "浮空环桥",
+   "text": "Floating Ring Bridge"
+  },
+  {
+   "key": "S|18|20016|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20016|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20017|0",
+   "bundle": "table 18",
+   "cn": "钟塔楼阁",
+   "text": "Overwater Pavilion"
+  },
+  {
+   "key": "S|18|20017|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20017|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20018|0",
+   "bundle": "table 18",
+   "cn": "时光悬廊",
+   "text": "Suspended Corridor of Time"
+  },
+  {
+   "key": "S|18|20018|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20018|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20019|0",
+   "bundle": "table 18",
+   "cn": "螺旋阶梯",
+   "text": "Spiral Stairway"
+  },
+  {
+   "key": "S|18|20019|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20019|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20020|0",
+   "bundle": "table 18",
+   "cn": "光影花坛",
+   "text": "Flowerbed of Light and Shadows"
+  },
+  {
+   "key": "S|18|20020|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|20020|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20101|0",
+   "bundle": "table 18",
+   "cn": "高温模拟",
+   "text": "Heat Simulation"
+  },
+  {
+   "key": "S|18|20101|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|20101|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20102|0",
+   "bundle": "table 18",
+   "cn": "湿度模拟",
+   "text": "Humidity Simulation"
+  },
+  {
+   "key": "S|18|20102|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|20102|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20103|0",
+   "bundle": "table 18",
+   "cn": "气压模拟",
+   "text": "Air Pressure Simulation"
+  },
+  {
+   "key": "S|18|20103|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|20103|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20104|0",
+   "bundle": "table 18",
+   "cn": "光谱模拟",
+   "text": "Light Spectrum Simulation"
+  },
+  {
+   "key": "S|18|20104|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|20104|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20105|0",
+   "bundle": "table 18",
+   "cn": "暗箱模拟",
+   "text": "Darkroom Simulation"
+  },
+  {
+   "key": "S|18|20105|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|20105|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20106|0",
+   "bundle": "table 18",
+   "cn": "半月试炼",
+   "text": "Half Moon Trial"
+  },
+  {
+   "key": "S|18|20106|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|20106|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20107|0",
+   "bundle": "table 18",
+   "cn": "满月试炼",
+   "text": "Full Moon Trial"
+  },
+  {
+   "key": "S|18|20107|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|20107|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|20301|0",
+   "bundle": "table 18",
+   "cn": "采集岛·贝海姆·正",
+   "text": "Resource Isle - Behaim (Regular)"
+  },
+  {
+   "key": "S|18|20301|1",
+   "bundle": "table 18",
+   "cn": "采集空间",
+   "text": "Resource Field"
+  },
+  {
+   "key": "S|18|20301|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30001|0",
+   "bundle": "table 18",
+   "cn": "微光夜苑",
+   "text": "Garden Beneath the Stars"
+  },
+  {
+   "key": "S|18|30001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30002|0",
+   "bundle": "table 18",
+   "cn": "月下悬廊",
+   "text": "Moonlit Hanging Walk"
+  },
+  {
+   "key": "S|18|30002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30003|0",
+   "bundle": "table 18",
+   "cn": "镜波湖畔",
+   "text": "Lakeshore of Reflections"
+  },
+  {
+   "key": "S|18|30003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30004|0",
+   "bundle": "table 18",
+   "cn": "雾山旧忆",
+   "text": "Tales of Misty Hill"
+  },
+  {
+   "key": "S|18|30004|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30004|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30005|0",
+   "bundle": "table 18",
+   "cn": "她的过去",
+   "text": "Echoes of Her Past"
+  },
+  {
+   "key": "S|18|30005|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30005|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30006|0",
+   "bundle": "table 18",
+   "cn": "荷影石庭",
+   "text": "Pavilion Above Lotus Pond"
+  },
+  {
+   "key": "S|18|30006|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30006|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30007|0",
+   "bundle": "table 18",
+   "cn": "摘月楼台",
+   "text": "Moonreach Pavilion"
+  },
+  {
+   "key": "S|18|30007|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30007|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30008|0",
+   "bundle": "table 18",
+   "cn": "邀约与再会",
+   "text": "Invitation and Reunion"
+  },
+  {
+   "key": "S|18|30008|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30008|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30009|0",
+   "bundle": "table 18",
+   "cn": "静夜萍箱",
+   "text": "Driftbox in Silent Night"
+  },
+  {
+   "key": "S|18|30009|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30009|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30010|0",
+   "bundle": "table 18",
+   "cn": "环行中庭",
+   "text": "Circular Atrium"
+  },
+  {
+   "key": "S|18|30010|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30010|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30011|0",
+   "bundle": "table 18",
+   "cn": "祈祷与救赎",
+   "text": "Prayer and Redemption"
+  },
+  {
+   "key": "S|18|30011|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30011|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30012|0",
+   "bundle": "table 18",
+   "cn": "折扇成桥",
+   "text": "Bridge of Fans"
+  },
+  {
+   "key": "S|18|30012|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30012|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30013|0",
+   "bundle": "table 18",
+   "cn": "烟霞庭院",
+   "text": "Misty Courtyard"
+  },
+  {
+   "key": "S|18|30013|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30013|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30014|0",
+   "bundle": "table 18",
+   "cn": "古旧竹台",
+   "text": "Ancient Bamboo Platform"
+  },
+  {
+   "key": "S|18|30014|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30014|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30015|0",
+   "bundle": "table 18",
+   "cn": "绿意花圃",
+   "text": "Lush Bloom Parterre"
+  },
+  {
+   "key": "S|18|30015|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|30015|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30101|0",
+   "bundle": "table 18",
+   "cn": "冲击模拟",
+   "text": "Impact Simulation"
+  },
+  {
+   "key": "S|18|30101|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|30101|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30102|0",
+   "bundle": "table 18",
+   "cn": "重力模拟",
+   "text": "Gravity Simulation"
+  },
+  {
+   "key": "S|18|30102|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|30102|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30103|0",
+   "bundle": "table 18",
+   "cn": "震动模拟",
+   "text": "Vibration Simulation"
+  },
+  {
+   "key": "S|18|30103|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|30103|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|30301|0",
+   "bundle": "table 18",
+   "cn": "采集岛·樱庭夜",
+   "text": "Resource Isle - Garden Realm (Night)"
+  },
+  {
+   "key": "S|18|30301|1",
+   "bundle": "table 18",
+   "cn": "采集空间",
+   "text": "Resource Field"
+  },
+  {
+   "key": "S|18|30301|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40001|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[01]",
+   "text": "Realm in the Mirror - [01]"
+  },
+  {
+   "key": "S|18|40001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40002|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[02]",
+   "text": "Realm in the Mirror - [02]"
+  },
+  {
+   "key": "S|18|40002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40003|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[03]",
+   "text": "Realm in the Mirror - [03]"
+  },
+  {
+   "key": "S|18|40003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40004|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[04]",
+   "text": "Realm in the Mirror - [04]"
+  },
+  {
+   "key": "S|18|40004|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40004|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40005|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[05]",
+   "text": "Realm in the Mirror - [05]"
+  },
+  {
+   "key": "S|18|40005|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40005|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40006|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[06]",
+   "text": "Realm in the Mirror - [06]"
+  },
+  {
+   "key": "S|18|40006|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40006|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40007|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[07]",
+   "text": "Realm in the Mirror - [07]"
+  },
+  {
+   "key": "S|18|40007|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40007|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40008|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[08]",
+   "text": "Realm in the Mirror - [08]"
+  },
+  {
+   "key": "S|18|40008|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40008|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40009|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[09]",
+   "text": "Realm in the Mirror - [09]"
+  },
+  {
+   "key": "S|18|40009|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40009|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40010|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[10]",
+   "text": "Realm in the Mirror - [10]"
+  },
+  {
+   "key": "S|18|40010|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40010|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40011|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[11]",
+   "text": "Realm in the Mirror - [11]"
+  },
+  {
+   "key": "S|18|40011|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40011|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40012|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[12]",
+   "text": "Realm in the Mirror - [12]"
+  },
+  {
+   "key": "S|18|40012|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40012|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40013|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[13]",
+   "text": "Realm in the Mirror - [13]"
+  },
+  {
+   "key": "S|18|40013|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40013|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40014|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[14]",
+   "text": "Realm in the Mirror - [14]"
+  },
+  {
+   "key": "S|18|40014|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40014|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40015|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[15]",
+   "text": "Realm in the Mirror - [15]"
+  },
+  {
+   "key": "S|18|40015|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40015|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40016|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[16]",
+   "text": "Realm in the Mirror - [16]"
+  },
+  {
+   "key": "S|18|40016|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40016|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40017|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[17]",
+   "text": "Realm in the Mirror - [17]"
+  },
+  {
+   "key": "S|18|40017|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40017|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40018|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[18]",
+   "text": "Realm in the Mirror - [18]"
+  },
+  {
+   "key": "S|18|40018|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40018|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40019|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[19]",
+   "text": "Realm in the Mirror - [19]"
+  },
+  {
+   "key": "S|18|40019|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40019|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40020|0",
+   "bundle": "table 18",
+   "cn": "镜中界-[20]",
+   "text": "Realm in the Mirror - [20]"
+  },
+  {
+   "key": "S|18|40020|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|40020|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50001|0",
+   "bundle": "table 18",
+   "cn": "巧可浮岛",
+   "text": "Cacao Floating Islands"
+  },
+  {
+   "key": "S|18|50001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50002|0",
+   "bundle": "table 18",
+   "cn": "蛋糕小方",
+   "text": "Cake Cube"
+  },
+  {
+   "key": "S|18|50002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50003|0",
+   "bundle": "table 18",
+   "cn": "糖衣宫殿",
+   "text": "Sugar-Coated Palace"
+  },
+  {
+   "key": "S|18|50003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50004|0",
+   "bundle": "table 18",
+   "cn": "午后彩虹",
+   "text": "Afternoon Rainbow"
+  },
+  {
+   "key": "S|18|50004|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50004|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50005|0",
+   "bundle": "table 18",
+   "cn": "甜甜拱桥",
+   "text": "Sweet Arch Bridge"
+  },
+  {
+   "key": "S|18|50005|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50005|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50006|0",
+   "bundle": "table 18",
+   "cn": "焦糖派对",
+   "text": "Caramel Party"
+  },
+  {
+   "key": "S|18|50006|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50006|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50007|0",
+   "bundle": "table 18",
+   "cn": "熊熊野餐",
+   "text": "Bear Picnic"
+  },
+  {
+   "key": "S|18|50007|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50007|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50008|0",
+   "bundle": "table 18",
+   "cn": "甜蜜广场",
+   "text": "Sweet Plaza"
+  },
+  {
+   "key": "S|18|50008|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50008|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50009|0",
+   "bundle": "table 18",
+   "cn": "奶油筒塔",
+   "text": "Cream Puff Tower"
+  },
+  {
+   "key": "S|18|50009|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50009|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50010|0",
+   "bundle": "table 18",
+   "cn": "巧梦之城",
+   "text": "Dream City"
+  },
+  {
+   "key": "S|18|50010|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50010|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50011|0",
+   "bundle": "table 18",
+   "cn": "夹心小径",
+   "text": "Sandwich Trail"
+  },
+  {
+   "key": "S|18|50011|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50011|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50012|0",
+   "bundle": "table 18",
+   "cn": "饼干甜堂",
+   "text": "Biscuit Bakery"
+  },
+  {
+   "key": "S|18|50012|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50012|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50013|0",
+   "bundle": "table 18",
+   "cn": "蛋糕奇境",
+   "text": "Cake Wonderland"
+  },
+  {
+   "key": "S|18|50013|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50013|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50014|0",
+   "bundle": "table 18",
+   "cn": "白夜茶会",
+   "text": "White Night Tea Party"
+  },
+  {
+   "key": "S|18|50014|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50014|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50015|0",
+   "bundle": "table 18",
+   "cn": "点心之家",
+   "text": "Snack House"
+  },
+  {
+   "key": "S|18|50015|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|50015|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|40301|0",
+   "bundle": "table 18",
+   "cn": "采集岛·贝海姆·逆",
+   "text": "Resource Isle - Behaim (Reverse)"
+  },
+  {
+   "key": "S|18|40301|1",
+   "bundle": "table 18",
+   "cn": "采集空间",
+   "text": "Resource Field"
+  },
+  {
+   "key": "S|18|40301|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|50301|0",
+   "bundle": "table 18",
+   "cn": "采集岛·蛋糕昼",
+   "text": "Resource Isle - Cake (Daytime)"
+  },
+  {
+   "key": "S|18|50301|1",
+   "bundle": "table 18",
+   "cn": "采集空间",
+   "text": "Resource Field"
+  },
+  {
+   "key": "S|18|50301|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|60301|0",
+   "bundle": "table 18",
+   "cn": "采集岛·蛋糕夜",
+   "text": "Resource Isle - Cake (Night)"
+  },
+  {
+   "key": "S|18|60301|1",
+   "bundle": "table 18",
+   "cn": "采集空间",
+   "text": "Resource Field"
+  },
+  {
+   "key": "S|18|60301|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|510001|0",
+   "bundle": "table 18",
+   "cn": "水晶球的预言",
+   "text": "Crystal Ball's Prophecy"
+  },
+  {
+   "key": "S|18|510001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|510001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|510002|0",
+   "bundle": "table 18",
+   "cn": "水晶球的预言",
+   "text": "Crystal Ball's Prophecy"
+  },
+  {
+   "key": "S|18|510002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|510002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|510003|0",
+   "bundle": "table 18",
+   "cn": "水晶球的预言",
+   "text": "Crystal Ball's Prophecy"
+  },
+  {
+   "key": "S|18|510003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|510003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|510004|0",
+   "bundle": "table 18",
+   "cn": "水晶球的预言",
+   "text": "Crystal Ball's Prophecy"
+  },
+  {
+   "key": "S|18|510004|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|510004|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|510005|0",
+   "bundle": "table 18",
+   "cn": "水晶球的预言",
+   "text": "Crystal Ball's Prophecy"
+  },
+  {
+   "key": "S|18|510005|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|510005|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520001|0",
+   "bundle": "table 18",
+   "cn": "田园白玉锅",
+   "text": "Pastoral Jade Hotpot"
+  },
+  {
+   "key": "S|18|520001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520002|0",
+   "bundle": "table 18",
+   "cn": "什锦卧雪",
+   "text": "Assorted Delights in Snow"
+  },
+  {
+   "key": "S|18|520002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520003|0",
+   "bundle": "table 18",
+   "cn": "粤香蒸堂",
+   "text": "Hall of Steamed Canton Flavors"
+  },
+  {
+   "key": "S|18|520003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520004|0",
+   "bundle": "table 18",
+   "cn": "菌汤红辣双拼锅",
+   "text": "Mushroom & Spicy Hot Pot"
+  },
+  {
+   "key": "S|18|520004|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520004|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520005|0",
+   "bundle": "table 18",
+   "cn": "过桥赏宴",
+   "text": "Banquet Over the Bridge"
+  },
+  {
+   "key": "S|18|520005|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520005|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520006|0",
+   "bundle": "table 18",
+   "cn": "青蔬宝塔",
+   "text": "Pagoda of Fresh Greens"
+  },
+  {
+   "key": "S|18|520006|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520006|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520007|0",
+   "bundle": "table 18",
+   "cn": "福寿小院",
+   "text": "Courtyard of Fortune and Longevity"
+  },
+  {
+   "key": "S|18|520007|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520007|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520008|0",
+   "bundle": "table 18",
+   "cn": "财圆滚滚",
+   "text": "Rolling Riches"
+  },
+  {
+   "key": "S|18|520008|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520008|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520009|0",
+   "bundle": "table 18",
+   "cn": "大蒸笼",
+   "text": "Giant Steamer"
+  },
+  {
+   "key": "S|18|520009|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520009|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520010|0",
+   "bundle": "table 18",
+   "cn": "红云居",
+   "text": "Crimson Cloud Residence"
+  },
+  {
+   "key": "S|18|520010|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|520010|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|530001|0",
+   "bundle": "table 18",
+   "cn": "读书角",
+   "text": "Reading Nook"
+  },
+  {
+   "key": "S|18|530001|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|530001|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|530002|0",
+   "bundle": "table 18",
+   "cn": "纸飞机回廊",
+   "text": "Paper Plane Corridor"
+  },
+  {
+   "key": "S|18|530002|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|530002|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|530003|0",
+   "bundle": "table 18",
+   "cn": "幽影学园",
+   "text": "Shadow Academy"
+  },
+  {
+   "key": "S|18|530003|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|530003|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|520101|0",
+   "bundle": "table 18",
+   "cn": "暗箱模拟",
+   "text": "Darkroom Simulation"
+  },
+  {
+   "key": "S|18|520101|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|520101|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100101|0",
+   "bundle": "table 18",
+   "cn": "菇菇保卫战",
+   "text": "Shroomie Defense"
+  },
+  {
+   "key": "S|18|100101|1",
+   "bundle": "table 18",
+   "cn": "活动空间",
+   "text": "Event Field"
+  },
+  {
+   "key": "S|18|100101|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100102|0",
+   "bundle": "table 18",
+   "cn": "幽冥庭院",
+   "text": "Nether Courtyard"
+  },
+  {
+   "key": "S|18|100102|1",
+   "bundle": "table 18",
+   "cn": "活动空间",
+   "text": "Event Field"
+  },
+  {
+   "key": "S|18|100102|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100103|0",
+   "bundle": "table 18",
+   "cn": "浮樱茶寮",
+   "text": "Floating Sakura Teahouse"
+  },
+  {
+   "key": "S|18|100103|1",
+   "bundle": "table 18",
+   "cn": "活动空间",
+   "text": "Event Field"
+  },
+  {
+   "key": "S|18|100103|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100104|0",
+   "bundle": "table 18",
+   "cn": "落樱夜桥",
+   "text": "Sakura Bridge in Twilight"
+  },
+  {
+   "key": "S|18|100104|1",
+   "bundle": "table 18",
+   "cn": "活动空间",
+   "text": "Event Field"
+  },
+  {
+   "key": "S|18|100104|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100105|0",
+   "bundle": "table 18",
+   "cn": "火锅活动",
+   "text": "Hot Pot Event"
+  },
+  {
+   "key": "S|18|100105|1",
+   "bundle": "table 18",
+   "cn": "活动空间",
+   "text": "Event Field"
+  },
+  {
+   "key": "S|18|100105|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100106|0",
+   "bundle": "table 18",
+   "cn": "雪穹姜饼屋",
+   "text": "Snow Dome Gingerbread House"
+  },
+  {
+   "key": "S|18|100106|1",
+   "bundle": "table 18",
+   "cn": "活动空间",
+   "text": "Event Field"
+  },
+  {
+   "key": "S|18|100106|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100107|0",
+   "bundle": "table 18",
+   "cn": "万家灯火",
+   "text": "Ten Thousand Lights"
+  },
+  {
+   "key": "S|18|100107|1",
+   "bundle": "table 18",
+   "cn": "活动空间",
+   "text": "Event Field"
+  },
+  {
+   "key": "S|18|100107|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100201|0",
+   "bundle": "table 18",
+   "cn": "超限挑战",
+   "text": "Overlimit Challenge"
+  },
+  {
+   "key": "S|18|100201|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|100201|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100202|0",
+   "bundle": "table 18",
+   "cn": "超限挑战",
+   "text": "Overlimit Challenge"
+  },
+  {
+   "key": "S|18|100202|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|100202|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100203|0",
+   "bundle": "table 18",
+   "cn": "超限挑战",
+   "text": "Overlimit Challenge"
+  },
+  {
+   "key": "S|18|100203|1",
+   "bundle": "table 18",
+   "cn": "异变空间",
+   "text": "Aberrant Field"
+  },
+  {
+   "key": "S|18|100203|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100301|0",
+   "bundle": "table 18",
+   "cn": "联合演算",
+   "text": "United Calculation"
+  },
+  {
+   "key": "S|18|100301|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|100301|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|100302|0",
+   "bundle": "table 18",
+   "cn": "尘嚣水境",
+   "text": "Dust-Clamor Water Realm"
+  },
+  {
+   "key": "S|18|100302|1",
+   "bundle": "table 18",
+   "cn": "模拟空间",
+   "text": "Simulated Field"
+  },
+  {
+   "key": "S|18|100302|2",
+   "bundle": "table 18",
+   "cn": "Unknown Field",
+   "text": "Unknown Field"
+  },
+  {
+   "key": "S|18|1|0",
+   "bundle": "table 18",
+   "cn": "樱庭世界・昼",
+   "text": "Garden - Daytime"
+  },
+  {
+   "key": "S|18|2|0",
+   "bundle": "table 18",
+   "cn": "贝海姆世界・正",
+   "text": "Behaim - Regular"
+  },
+  {
+   "key": "S|18|3|0",
+   "bundle": "table 18",
+   "cn": "樱庭世界・夜",
+   "text": "Garden - Night"
+  },
+  {
+   "key": "S|18|4|0",
+   "bundle": "table 18",
+   "cn": "贝海姆世界・逆",
+   "text": "Behaim - Reverse"
+  },
+  {
+   "key": "S|18|5|0",
+   "bundle": "table 18",
+   "cn": "谢尔盖蛋糕世界・蜜",
+   "text": "Sergei's Cake - Daytime"
+  },
+  {
+   "key": "S|18|10201|0",
+   "bundle": "table 18",
+   "cn": "深渊・昏",
+   "text": "Abyss - Dusk"
+  },
+  {
+   "key": "S|18|10202|0",
+   "bundle": "table 18",
+   "cn": "深渊・圣",
+   "text": "Abyss - Holy"
+  },
+  {
+   "key": "S|18|10203|0",
+   "bundle": "table 18",
+   "cn": "深渊・星河",
+   "text": "Abyss - Starry River"
+  },
+  {
+   "key": "S|18|10204|0",
+   "bundle": "table 18",
+   "cn": "深渊・炼狱",
+   "text": "Abyss - Purgatory"
+  },
+  {
+   "key": "S|18|10301|0",
+   "bundle": "table 18",
+   "cn": "采集岛・樱庭昼",
+   "text": "Resource Isle - Garden Realm (Daytime)"
+  },
+  {
+   "key": "S|18|20301|0",
+   "bundle": "table 18",
+   "cn": "采集岛・贝海姆・正",
+   "text": "Resource Isle - Behaim (Regular)"
+  },
+  {
+   "key": "S|18|30301|0",
+   "bundle": "table 18",
+   "cn": "采集岛・樱庭夜",
+   "text": "Resource Isle - Garden Realm (Night)"
+  },
+  {
+   "key": "S|18|40301|0",
+   "bundle": "table 18",
+   "cn": "采集岛・贝海姆・逆",
+   "text": "Resource Isle - Behaim (Reverse)"
+  },
+  {
+   "key": "S|18|50301|0",
+   "bundle": "table 18",
+   "cn": "采集岛・蛋糕昼",
+   "text": "Resource Isle - Cake (Daytime)"
+  },
+  {
+   "key": "S|18|60301|0",
+   "bundle": "table 18",
+   "cn": "采集岛・蛋糕夜",
+   "text": "Resource Isle - Cake (Night)"
+  }
+ ]
+}

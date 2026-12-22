@@ -1,0 +1,277 @@
+{
+ "tab": "NPC",
+ "language": "English",
+ "count": 45,
+ "rows": [
+  {
+   "key": "S|8|1152|0",
+   "bundle": "table 8",
+   "cn": "52",
+   "text": "52"
+  },
+  {
+   "key": "S|8|1152|1",
+   "bundle": "table 8",
+   "cn": "No.1152",
+   "text": "No.1152"
+  },
+  {
+   "key": "S|8|10001|0",
+   "bundle": "table 8",
+   "cn": "绫",
+   "text": "Evelyn"
+  },
+  {
+   "key": "S|8|10001|1",
+   "bundle": "table 8",
+   "cn": "咖啡厅女仆",
+   "text": "Cafe Maid"
+  },
+  {
+   "key": "S|8|10001|2",
+   "bundle": "table 8",
+   "cn": "咖啡店的<color=blue>小绫</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Evelyn</color> at the cafe has a new Commission for you."
+  },
+  {
+   "key": "S|8|10001|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>小绫</color>的委托已完成，快去咖啡店领取酬劳吧。",
+   "text": "<color=blue>Evelyn</color>'s Commission is complete. Head to the cafe to claim your reward!"
+  },
+  {
+   "key": "S|8|10002|0",
+   "bundle": "table 8",
+   "cn": "梓",
+   "text": "Zoe"
+  },
+  {
+   "key": "S|8|10002|1",
+   "bundle": "table 8",
+   "cn": "咖啡厅女仆",
+   "text": "Cafe Maid"
+  },
+  {
+   "key": "S|8|10002|2",
+   "bundle": "table 8",
+   "cn": "咖啡店的<color=blue>小梓</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Zoe</color> at the cafe has a new Commission for you."
+  },
+  {
+   "key": "S|8|10002|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>小梓</color>的委托已完成，快去咖啡店领取酬劳吧。",
+   "text": "<color=blue>Zoe</color>'s Commission is complete. Head to the cafe to claim your reward!"
+  },
+  {
+   "key": "S|8|10003|0",
+   "bundle": "table 8",
+   "cn": "雪莉",
+   "text": "Sherry"
+  },
+  {
+   "key": "S|8|10003|1",
+   "bundle": "table 8",
+   "cn": "杂货店姐姐",
+   "text": "General Store Sis"
+  },
+  {
+   "key": "S|8|10003|2",
+   "bundle": "table 8",
+   "cn": "杂货店的<color=blue>雪莉</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Sherry</color> at the general store has a new Commission for you."
+  },
+  {
+   "key": "S|8|10003|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>雪莉</color>的委托已完成，快去杂货店领取酬劳吧。",
+   "text": "<color=blue>Sherry</color>'s Commission is complete. Head to the general store to claim your reward!"
+  },
+  {
+   "key": "S|8|10004|0",
+   "bundle": "table 8",
+   "cn": "理查德",
+   "text": "Richard"
+  },
+  {
+   "key": "S|8|10004|1",
+   "bundle": "table 8",
+   "cn": "服装店老板",
+   "text": "Boutique Owner"
+  },
+  {
+   "key": "S|8|10004|2",
+   "bundle": "table 8",
+   "cn": "服装店老板<color=blue>理查德</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Richard</color> at the apparel store has a new Commission for you."
+  },
+  {
+   "key": "S|8|10004|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>理查德</color>的委托已完成，快去服装店领取酬劳吧。",
+   "text": "<color=blue>Richard</color>'s Commission is complete. Head to the apparel store to claim your reward!"
+  },
+  {
+   "key": "S|8|10005|0",
+   "bundle": "table 8",
+   "cn": "芳汀",
+   "text": "Fantine"
+  },
+  {
+   "key": "S|8|10005|1",
+   "bundle": "table 8",
+   "cn": "公司前台",
+   "text": "Company Receptionist"
+  },
+  {
+   "key": "S|8|10005|2",
+   "bundle": "table 8",
+   "cn": "公司前台的<color=blue>芳汀</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Fantine</color> at the company reception has a new Commission for you."
+  },
+  {
+   "key": "S|8|10005|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>芳汀</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>Fantine</color>'s Commission is complete. Head to the Company to claim your reward!"
+  },
+  {
+   "key": "S|8|10006|0",
+   "bundle": "table 8",
+   "cn": "荧荧",
+   "text": "Irene"
+  },
+  {
+   "key": "S|8|10006|1",
+   "bundle": "table 8",
+   "cn": "引导内勤",
+   "text": "Guide Office Clerk"
+  },
+  {
+   "key": "S|8|10006|2",
+   "bundle": "table 8",
+   "cn": "<color=blue>荧荧</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Irene</color> has a new Commission for you."
+  },
+  {
+   "key": "S|8|10006|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>荧荧</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>Irene</color>'s Commission is complete. Head to the Company to claim your reward!"
+  },
+  {
+   "key": "S|8|10007|0",
+   "bundle": "table 8",
+   "cn": "夕月",
+   "text": "Yuzuki"
+  },
+  {
+   "key": "S|8|10007|1",
+   "bundle": "table 8",
+   "cn": "饰品店店长",
+   "text": "Accessory Shop Manager"
+  },
+  {
+   "key": "S|8|10007|2",
+   "bundle": "table 8",
+   "cn": "饰品店的<color=blue>夕月</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Yuzuki</color> at the accessory shop has a new Commission for you."
+  },
+  {
+   "key": "S|8|10007|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>夕月</color>的委托已完成，快去饰品店领取酬劳吧。",
+   "text": "<color=blue>Yuzuki</color>'s Commission is complete. Head to the accessory shop to claim your reward!"
+  },
+  {
+   "key": "S|8|10008|0",
+   "bundle": "table 8",
+   "cn": "常苔石",
+   "text": "Chang Taishi"
+  },
+  {
+   "key": "S|8|10008|1",
+   "bundle": "table 8",
+   "cn": "小吃店大爷",
+   "text": "Beach Hut Grandpa"
+  },
+  {
+   "key": "S|8|10008|2",
+   "bundle": "table 8",
+   "cn": "小吃店的<color=blue>常苔石</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>Chang Taishi</color> at the Beach Hut has a new Commission for you."
+  },
+  {
+   "key": "S|8|10008|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>常苔石</color>的委托已完成，快去小吃店领取酬劳吧。",
+   "text": "<color=blue>Chang Taishi</color>'s Commission is complete. Head to the Beach Hut to claim your reward!"
+  },
+  {
+   "key": "S|8|10009|0",
+   "bundle": "table 8",
+   "cn": "周漆园",
+   "text": "Zhou Qiyuan"
+  },
+  {
+   "key": "S|8|10009|1",
+   "bundle": "table 8",
+   "cn": "探索部部长",
+   "text": "Exploration Dept. Director"
+  },
+  {
+   "key": "S|8|10009|2",
+   "bundle": "table 8",
+   "cn": "<color=blue>探索部部长</color>似乎有新的委托需要帮忙",
+   "text": "The <color=blue>Exploration Dept. Director</color> has a new Commission for you."
+  },
+  {
+   "key": "S|8|10009|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>探索部部长</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "The <color=blue>Exploration Dept. Director</color>'s Commission is complete. Head to the Company to claim your reward!"
+  },
+  {
+   "key": "S|8|1021101|0",
+   "bundle": "table 8",
+   "cn": "富有万圣节气息的风车路牌，指引着前往某处破败庭院的方向。",
+   "text": "A Halloween-themed windmill signpost points the way to a ruined courtyard."
+  },
+  {
+   "key": "S|8|1021201|0",
+   "bundle": "table 8",
+   "cn": "装满了不知名液体的大锅，里面正在咕嘟咕嘟地冒着泡泡。",
+   "text": "A large cauldron full of some unknown liquid bubbles and gurgles away."
+  },
+  {
+   "key": "S|8|1027101|0",
+   "bundle": "table 8",
+   "cn": "雪人手中的风车哗啦啦转着，不见一点要融化的迹象。",
+   "text": "Snowman The pinwheel in hand spins with a clatter, showing no sign of melting at all."
+  },
+  {
+   "key": "S|8|120141101|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|120141201|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|320141101|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|320141201|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  }
+ ]
+}

@@ -1,0 +1,1699 @@
+{
+ "tab": "Mail",
+ "language": "English",
+ "count": 282,
+ "rows": [
+  {
+   "key": "S|52|1|0",
+   "bundle": "table 52",
+   "cn": "探险遗失宝藏",
+   "text": "Treasure(s) Lost During Exploration(s)"
+  },
+  {
+   "key": "S|52|1|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|1|2",
+   "bundle": "table 52",
+   "cn": "你在探索过程中遗失的物品，有其他探索队的好心人给你寄了过来~",
+   "text": "You lost something while exploring, and a kind soul from another exploration team has sent it to you~"
+  },
+  {
+   "key": "S|52|2|0",
+   "bundle": "table 52",
+   "cn": "探险掉落物品",
+   "text": "Exploration Drop(s)"
+  },
+  {
+   "key": "S|52|2|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|2|2",
+   "bundle": "table 52",
+   "cn": "你在探索过程中遗失的物品，有其他探索队的好心人给你寄了过来~",
+   "text": "Items you lost during Explore have been sent to you by a kind soul from another exploration team~"
+  },
+  {
+   "key": "S|52|3|0",
+   "bundle": "table 52",
+   "cn": "挑战遗失物",
+   "text": "Item(s) Lost During Challenge(s)"
+  },
+  {
+   "key": "S|52|3|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|3|2",
+   "bundle": "table 52",
+   "cn": "你在探索过程中遗失的物品，有其他探索队的好心人给你寄了过来~",
+   "text": "You lost this during Explore, sent by a kind soul from another team~"
+  },
+  {
+   "key": "S|52|4|0",
+   "bundle": "table 52",
+   "cn": "战斗结算奖励",
+   "text": "Battle Reward"
+  },
+  {
+   "key": "S|52|4|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|4|2",
+   "bundle": "table 52",
+   "cn": "你在探索过程中遗失的物品，有其他探索队的好心人给你寄了过来~",
+   "text": "Items you lost during Explore have been sent to you by kind souls from another team~"
+  },
+  {
+   "key": "S|52|5|0",
+   "bundle": "table 52",
+   "cn": "探索活动奖励",
+   "text": "Exploration Rewards"
+  },
+  {
+   "key": "S|52|5|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|5|2",
+   "bundle": "table 52",
+   "cn": "你在探索过程中遗失的物品，有其他探索队的好心人给你寄了过来~",
+   "text": "You lost something while exploring， and a kind soul from another exploration team has sent it to you~"
+  },
+  {
+   "key": "S|52|6|0",
+   "bundle": "table 52",
+   "cn": "好友间隙奖励",
+   "text": "Friend Rift Reward"
+  },
+  {
+   "key": "S|52|6|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|6|2",
+   "bundle": "table 52",
+   "cn": "你在好友间隙过程中遗失的物品，有好心人……给你寄了过来？",
+   "text": "An item you lost during a Friend Interstice, a kind soul... mailed it to you?"
+  },
+  {
+   "key": "S|52|7|0",
+   "bundle": "table 52",
+   "cn": "商品购买成功",
+   "text": "Purchase successful"
+  },
+  {
+   "key": "S|52|7|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|7|2",
+   "bundle": "table 52",
+   "cn": "您购买的物品已经成功发放到背包内，请查收！",
+   "text": "The items you purchased have been successfully delivered to your Backpack. Please check!"
+  },
+  {
+   "key": "S|52|8|0",
+   "bundle": "table 52",
+   "cn": "测试充值返利",
+   "text": "Test Top-Up Rebate"
+  },
+  {
+   "key": "S|52|8|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|9|0",
+   "bundle": "table 52",
+   "cn": "遗失的任务奖励",
+   "text": "Lost Quest Reward"
+  },
+  {
+   "key": "S|52|9|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|9|2",
+   "bundle": "table 52",
+   "cn": "你有忘记领取的任务奖励，其他探索队的好心人帮给你寄了过来~",
+   "text": "You have Quest rewards to claim. A kind soul from another Exploration Team sent them to you~"
+  },
+  {
+   "key": "S|52|10|0",
+   "bundle": "table 52",
+   "cn": "H5邮件",
+   "text": "H5 Mail"
+  },
+  {
+   "key": "S|52|10|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|11|0",
+   "bundle": "table 52",
+   "cn": "点赞",
+   "text": "Like"
+  },
+  {
+   "key": "S|52|11|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|11|2",
+   "bundle": "table 52",
+   "cn": "在过去一段时间内个人家园频道被访问点赞的邮件通知",
+   "text": "Mails notifying visits and Likes received by your Personal Homestead Channel over a certain amount of time."
+  },
+  {
+   "key": "S|52|12|0",
+   "bundle": "table 52",
+   "cn": "活动结束",
+   "text": "Event is over"
+  },
+  {
+   "key": "S|52|12|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|12|2",
+   "bundle": "table 52",
+   "cn": "相关活动已经结束，相关资源按比例转化为特殊兑换素材，请注意领取。",
+   "text": "The event is over. Related resources have been converted into special redeemable materials at a certain ratio. Please claim them."
+  },
+  {
+   "key": "S|52|14|0",
+   "bundle": "table 52",
+   "cn": "探索的回忆",
+   "text": "Memories of Explorations"
+  },
+  {
+   "key": "S|52|14|1",
+   "bundle": "table 52",
+   "cn": "菲",
+   "text": "Fei"
+  },
+  {
+   "key": "S|52|14|2",
+   "bundle": "table 52",
+   "cn": "队长，技术部给我们准备了回忆的纪念品——请收下吧！",
+   "text": "Capt., the Technology Department prepared some keepsakes for us. Please accept them!"
+  },
+  {
+   "key": "S|52|15|0",
+   "bundle": "table 52",
+   "cn": "蛇年特别奖励发放！",
+   "text": "Dispensation of Special Year-of-the-Snake Rewards!"
+  },
+  {
+   "key": "S|52|15|1",
+   "bundle": "table 52",
+   "cn": "《开放空间》运营团队",
+   "text": "Over Field Operations Team"
+  },
+  {
+   "key": "S|52|16|0",
+   "bundle": "table 52",
+   "cn": "祝你生日快乐，队长。",
+   "text": "Happy birthday, Captain."
+  },
+  {
+   "key": "S|52|16|1",
+   "bundle": "table 52",
+   "cn": "罗塔综合部",
+   "text": "Rota General Affairs Department"
+  },
+  {
+   "key": "S|52|17|0",
+   "bundle": "table 52",
+   "cn": "连续通行证奖励",
+   "text": "Consecutive Pass Reward"
+  },
+  {
+   "key": "S|52|17|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|18|0",
+   "bundle": "table 52",
+   "cn": "ROTA 积分规则更新",
+   "text": "ROTA Point Rules Update"
+  },
+  {
+   "key": "S|52|18|1",
+   "bundle": "table 52",
+   "cn": "ROTA 积分商店",
+   "text": "ROTA Point Shop"
+  },
+  {
+   "key": "S|52|19|0",
+   "bundle": "table 52",
+   "cn": "深渊赛季奖励",
+   "text": "Abyss Season Reward"
+  },
+  {
+   "key": "S|52|19|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|19|2",
+   "bundle": "table 52",
+   "cn": "你在上个深渊赛季有未领取的奖励，其他探索队的好心人给你寄了过来。",
+   "text": "Your unclaimed rewards from the last Abyss Season have been mailed to you by a warm-hearted fellow adventurer."
+  },
+  {
+   "key": "S|52|20|0",
+   "bundle": "table 52",
+   "cn": "祈愿任务奖励",
+   "text": "Orison Quest Reward"
+  },
+  {
+   "key": "S|52|20|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|20|2",
+   "bundle": "table 52",
+   "cn": "你似乎忘记领取昨天的祈愿奖励，其他探索队的好心人给你寄了过来。",
+   "text": "You seem to have forgotten to claim your Orison Reward(s) from yesterday. A warm-hearted fellow adventurer has mailed them to you."
+  },
+  {
+   "key": "S|52|21|0",
+   "bundle": "table 52",
+   "cn": "ROTA积分商场积分返还通知",
+   "text": "ROTA Points Shop Points Refund Notice"
+  },
+  {
+   "key": "S|52|21|1",
+   "bundle": "table 52",
+   "cn": "ROTA商场售后部",
+   "text": "ROTA Points Shop Customer Service Department"
+  },
+  {
+   "key": "S|52|22|0",
+   "bundle": "table 52",
+   "cn": "来自{0}的赠礼",
+   "text": "A Gift from {0}"
+  },
+  {
+   "key": "S|52|22|1",
+   "bundle": "table 52",
+   "cn": "罗塔售后部",
+   "text": "Rota After-Sales Department"
+  },
+  {
+   "key": "S|52|23|0",
+   "bundle": "table 52",
+   "cn": "ROTA速达",
+   "text": "ROTA Express"
+  },
+  {
+   "key": "S|52|23|1",
+   "bundle": "table 52",
+   "cn": "罗塔售后部",
+   "text": "Rota After-Sales Department"
+  },
+  {
+   "key": "S|52|24|0",
+   "bundle": "table 52",
+   "cn": "来自{0}的赠礼",
+   "text": "A Gift from {0}"
+  },
+  {
+   "key": "S|52|24|1",
+   "bundle": "table 52",
+   "cn": "罗塔售后部",
+   "text": "Rota After-Sales Department"
+  },
+  {
+   "key": "S|52|25|0",
+   "bundle": "table 52",
+   "cn": "赛季奖励",
+   "text": "Season Rewards"
+  },
+  {
+   "key": "S|52|25|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|25|2",
+   "bundle": "table 52",
+   "cn": "本赛季已结束，根据您的排名发放以下奖励。",
+   "text": "This season has ended. The following rewards have been issued based on your ranking."
+  },
+  {
+   "key": "S|52|26|0",
+   "bundle": "table 52",
+   "cn": "未领取的赛季成就奖励",
+   "text": "Unclaimed Season Achievement Reward"
+  },
+  {
+   "key": "S|52|26|1",
+   "bundle": "table 52",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|52|26|2",
+   "bundle": "table 52",
+   "cn": "在上个赛季中有未领取的奖励，在此进行补发。",
+   "text": "You have unclaimed rewards from the previous season, which are being distributed now."
+  },
+  {
+   "key": "S|52|27|0",
+   "bundle": "table 52",
+   "cn": "罗塔锦鲤特别奖励发放！",
+   "text": "Lota Koi special rewards are distributed!"
+  },
+  {
+   "key": "S|52|27|1",
+   "bundle": "table 52",
+   "cn": "《开放空间》运营团队",
+   "text": "Over Field Operations Team"
+  },
+  {
+   "key": "S|52|101001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|101001|1",
+   "bundle": "table 52",
+   "cn": "菲",
+   "text": "Fei"
+  },
+  {
+   "key": "S|52|101001|2",
+   "bundle": "table 52",
+   "cn": "1月1日菲的生日送给你的特别礼物。",
+   "text": "Jan. 1st, Fei's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|101002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|101002|1",
+   "bundle": "table 52",
+   "cn": "芙",
+   "text": "Flavoure"
+  },
+  {
+   "key": "S|52|101002|2",
+   "bundle": "table 52",
+   "cn": "7月9日芙的生日送给你的特别礼物。",
+   "text": "Jul. 9th, Flavoure's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|101003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|101003|1",
+   "bundle": "table 52",
+   "cn": "光",
+   "text": "Hikari"
+  },
+  {
+   "key": "S|52|101003|2",
+   "bundle": "table 52",
+   "cn": "3月3日光的生日送给你的特别礼物。",
+   "text": "Mar. 3rd, Hikari's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|101004|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|101004|1",
+   "bundle": "table 52",
+   "cn": "格",
+   "text": "Gazetter"
+  },
+  {
+   "key": "S|52|101004|2",
+   "bundle": "table 52",
+   "cn": "1月7日格的生日送给你的特别礼物。",
+   "text": "A special gift for you on Gazetter's birthday, January 7."
+  },
+  {
+   "key": "S|52|102001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|102001|1",
+   "bundle": "table 52",
+   "cn": "诗",
+   "text": "Shiika"
+  },
+  {
+   "key": "S|52|102001|2",
+   "bundle": "table 52",
+   "cn": "2月6日诗的生日送给你的特别礼物。",
+   "text": "Feb. 6th, Shiika's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|102002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|102002|1",
+   "bundle": "table 52",
+   "cn": "可",
+   "text": "Cacao"
+  },
+  {
+   "key": "S|52|102002|2",
+   "bundle": "table 52",
+   "cn": "3月8日可的生日送给你的特别礼物。",
+   "text": "Mar. 8th, Cacao's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|102003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|102003|1",
+   "bundle": "table 52",
+   "cn": "威",
+   "text": "Will"
+  },
+  {
+   "key": "S|52|102003|2",
+   "bundle": "table 52",
+   "cn": "1月22日威的生日送给你的特别礼物。",
+   "text": "Jan. 22nd, Will's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|102004|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|102004|1",
+   "bundle": "table 52",
+   "cn": "潘",
+   "text": "Pan"
+  },
+  {
+   "key": "S|52|102004|2",
+   "bundle": "table 52",
+   "cn": "2月22日潘的生日送给你的特别礼物。",
+   "text": "A special gift from Pan for his birthday on February 22nd."
+  },
+  {
+   "key": "S|52|103001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|103001|1",
+   "bundle": "table 52",
+   "cn": "帕",
+   "text": "Par"
+  },
+  {
+   "key": "S|52|103001|2",
+   "bundle": "table 52",
+   "cn": "7月12日帕的生日送给你的特别礼物。",
+   "text": "Jul. 12th, Par's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|103002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|103002|1",
+   "bundle": "table 52",
+   "cn": "鸽",
+   "text": "Dove"
+  },
+  {
+   "key": "S|52|103002|2",
+   "bundle": "table 52",
+   "cn": "7月4日鸽的生日送给你的特别礼物。",
+   "text": "Jul. 4th, Dove's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|201001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|201001|1",
+   "bundle": "table 52",
+   "cn": "伏",
+   "text": "Musubi"
+  },
+  {
+   "key": "S|52|201001|2",
+   "bundle": "table 52",
+   "cn": "9月30日伏的生日送给你的特别礼物。",
+   "text": "Sept. 30th, Musubi's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|201002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|201002|1",
+   "bundle": "table 52",
+   "cn": "寅",
+   "text": "Jean"
+  },
+  {
+   "key": "S|52|201002|2",
+   "bundle": "table 52",
+   "cn": "2月15日寅的生日送给你的特别礼物。",
+   "text": "Feb. 15th, Jean's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|201003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|201003|1",
+   "bundle": "table 52",
+   "cn": "橙",
+   "text": "Tangerine"
+  },
+  {
+   "key": "S|52|201003|2",
+   "bundle": "table 52",
+   "cn": "8月4日橙的生日送给你的特别礼物。",
+   "text": "Aug. 4th, Tangerine's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|301004|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|301004|1",
+   "bundle": "table 52",
+   "cn": "辉",
+   "text": "Joray"
+  },
+  {
+   "key": "S|52|301004|2",
+   "bundle": "table 52",
+   "cn": "9月23日辉的生日送给你的特别礼物。",
+   "text": "Sept. 23rd, Joray's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|202001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|202001|1",
+   "bundle": "table 52",
+   "cn": "珂",
+   "text": "Coco"
+  },
+  {
+   "key": "S|52|202001|2",
+   "bundle": "table 52",
+   "cn": "2月6日珂的生日送给你的特别礼物。",
+   "text": "Feb. 6th, Coco's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|202002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|202002|1",
+   "bundle": "table 52",
+   "cn": "莫",
+   "text": "Molly"
+  },
+  {
+   "key": "S|52|202002|2",
+   "bundle": "table 52",
+   "cn": "1月28日莫的生日送给你的特别礼物。",
+   "text": "November 1st is Molly's birthday. Please accept this special gift."
+  },
+  {
+   "key": "S|52|202003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|202003|1",
+   "bundle": "table 52",
+   "cn": "芥",
+   "text": "Sage"
+  },
+  {
+   "key": "S|52|202003|2",
+   "bundle": "table 52",
+   "cn": "？芥的生日送给你的特别礼物。",
+   "text": "?, Sage's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|202004|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|202004|1",
+   "bundle": "table 52",
+   "cn": "乌",
+   "text": "Unna"
+  },
+  {
+   "key": "S|52|202004|2",
+   "bundle": "table 52",
+   "cn": "8月9日乌的生日送给你的特别礼物。",
+   "text": "August 9th Special gift for you from Unna on her birthday."
+  },
+  {
+   "key": "S|52|301002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|301002|1",
+   "bundle": "table 52",
+   "cn": "琳",
+   "text": "Lynn"
+  },
+  {
+   "key": "S|52|301002|2",
+   "bundle": "table 52",
+   "cn": "4月4日琳的生日送给你的特别礼物。",
+   "text": "Apr. 4th, Lynn's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|301003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|301003|1",
+   "bundle": "table 52",
+   "cn": "丹",
+   "text": "Dan"
+  },
+  {
+   "key": "S|52|301003|2",
+   "bundle": "table 52",
+   "cn": "9月5日丹的生日送给你的特别礼物。",
+   "text": "Sept. 5th, Dan's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|302001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|302001|1",
+   "bundle": "table 52",
+   "cn": "卡",
+   "text": "Catherine"
+  },
+  {
+   "key": "S|52|302001|2",
+   "bundle": "table 52",
+   "cn": "10月31日卡的生日送给你的特别礼物。",
+   "text": "Oct. 31st, Catherine's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|302002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|302002|1",
+   "bundle": "table 52",
+   "cn": "莱",
+   "text": "Lexy"
+  },
+  {
+   "key": "S|52|302002|2",
+   "bundle": "table 52",
+   "cn": "2月16日莱的生日送给你的特别礼物。",
+   "text": "Feb. 16th, Lexy's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|302003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday Gift"
+  },
+  {
+   "key": "S|52|302003|1",
+   "bundle": "table 52",
+   "cn": "莉",
+   "text": "Millia"
+  },
+  {
+   "key": "S|52|302003|2",
+   "bundle": "table 52",
+   "cn": "4月1日莉的生日送给你的特别礼物。",
+   "text": "Apr. 1st, Millia's Birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|302004|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|302004|1",
+   "bundle": "table 52",
+   "cn": "蕾",
+   "text": "Lei"
+  },
+  {
+   "key": "S|52|302004|2",
+   "bundle": "table 52",
+   "cn": "11月29日蕾的生日送给你的特别礼物。",
+   "text": "A special gift for you on Lei's birthday, November 29th."
+  },
+  {
+   "key": "S|52|401001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|401001|1",
+   "bundle": "table 52",
+   "cn": "妙",
+   "text": "Miao"
+  },
+  {
+   "key": "S|52|401001|2",
+   "bundle": "table 52",
+   "cn": "9月7日妙的生日送给你的特别礼物。",
+   "text": "September 7th, Miao's birthday, a special gift for you."
+  },
+  {
+   "key": "S|52|401002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|401002|1",
+   "bundle": "table 52",
+   "cn": "梦",
+   "text": "Moon"
+  },
+  {
+   "key": "S|52|401002|2",
+   "bundle": "table 52",
+   "cn": "3月21日梦的生日送给你的特别礼物。",
+   "text": "A special gift for you on March 21st, Moon's birthday."
+  },
+  {
+   "key": "S|52|401003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|401003|1",
+   "bundle": "table 52",
+   "cn": "蓝",
+   "text": "Lacy"
+  },
+  {
+   "key": "S|52|401003|2",
+   "bundle": "table 52",
+   "cn": "1月9日蓝的生日送给你的特别礼物。",
+   "text": "Special gift for you on Lacy's birthday, January 9th."
+  },
+  {
+   "key": "S|52|401004|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|401004|1",
+   "bundle": "table 52",
+   "cn": "爱",
+   "text": "Aurele"
+  },
+  {
+   "key": "S|52|401004|2",
+   "bundle": "table 52",
+   "cn": "1月6日爱的生日送给你的特别礼物。",
+   "text": "A special gift for you on Aurele's birthday, January 6th."
+  },
+  {
+   "key": "S|52|401005|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|401005|1",
+   "bundle": "table 52",
+   "cn": "喜",
+   "text": "Xi"
+  },
+  {
+   "key": "S|52|401005|2",
+   "bundle": "table 52",
+   "cn": "2月1日喜的生日送给你的特别礼物。",
+   "text": "A special gift for you on February 1st, Xi's birthday."
+  },
+  {
+   "key": "S|52|402001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|402001|1",
+   "bundle": "table 52",
+   "cn": "良",
+   "text": "Bo Liang"
+  },
+  {
+   "key": "S|52|402001|2",
+   "bundle": "table 52",
+   "cn": "5月9日良的生日送给你的特别礼物。",
+   "text": "A special gift sent to you for Bo Liang's birthday on May 9th."
+  },
+  {
+   "key": "S|52|402002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|402002|1",
+   "bundle": "table 52",
+   "cn": "洛",
+   "text": "Lolomay"
+  },
+  {
+   "key": "S|52|402002|2",
+   "bundle": "table 52",
+   "cn": "5月22日洛的生日送给你的特别礼物。",
+   "text": "A special gift for you on Lolomay's birthday, May 22nd."
+  },
+  {
+   "key": "S|52|402003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|402003|1",
+   "bundle": "table 52",
+   "cn": "奈",
+   "text": "Nicy"
+  },
+  {
+   "key": "S|52|402003|2",
+   "bundle": "table 52",
+   "cn": "5月13日奈的生日送给你的特别礼物。",
+   "text": "A special gift for you from Nicy on her birthday, May 13th."
+  },
+  {
+   "key": "S|52|403001|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|403001|1",
+   "bundle": "table 52",
+   "cn": "桃",
+   "text": "Momo"
+  },
+  {
+   "key": "S|52|403001|2",
+   "bundle": "table 52",
+   "cn": "8月9日桃的生日送给你的特别礼物。",
+   "text": "A special gift for you from Momo's birthday on August 9th."
+  },
+  {
+   "key": "S|52|403002|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|403002|1",
+   "bundle": "table 52",
+   "cn": "兔",
+   "text": "Tutu"
+  },
+  {
+   "key": "S|52|403003|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|403003|1",
+   "bundle": "table 52",
+   "cn": "琪",
+   "text": "Qiqi"
+  },
+  {
+   "key": "S|52|403003|2",
+   "bundle": "table 52",
+   "cn": "5月7日琪的生日送给你的特别礼物。",
+   "text": "A special gift for you on May 7th, Qiqi's birthday."
+  },
+  {
+   "key": "S|52|403004|0",
+   "bundle": "table 52",
+   "cn": "生日礼物",
+   "text": "Birthday gift"
+  },
+  {
+   "key": "S|52|403004|1",
+   "bundle": "table 52",
+   "cn": "宁",
+   "text": "Ning"
+  },
+  {
+   "key": "S|52|403004|2",
+   "bundle": "table 52",
+   "cn": "6月6日宁的生日送给你的特别礼物。",
+   "text": "A special gift from Ning on her birthday, June 6th."
+  },
+  {
+   "key": "S|52|1010011|0",
+   "bundle": "table 52",
+   "cn": "菲的馈赠",
+   "text": "Fei's Gift"
+  },
+  {
+   "key": "S|52|1010011|1",
+   "bundle": "table 52",
+   "cn": "菲",
+   "text": "Fei"
+  },
+  {
+   "key": "S|52|1010011|2",
+   "bundle": "table 52",
+   "cn": "菲特意为你准备的精心小礼物。",
+   "text": "A carefully crafted small gift prepared specially for you by Fei."
+  },
+  {
+   "key": "S|52|1010021|0",
+   "bundle": "table 52",
+   "cn": "芙的馈赠",
+   "text": "Flavoure's gift"
+  },
+  {
+   "key": "S|52|1010021|1",
+   "bundle": "table 52",
+   "cn": "芙",
+   "text": "Flavoure"
+  },
+  {
+   "key": "S|52|1010021|2",
+   "bundle": "table 52",
+   "cn": "芙特意为你准备的精心小礼物。",
+   "text": "Flavoure specially prepared this carefully crafted small gift for you."
+  },
+  {
+   "key": "S|52|1010031|0",
+   "bundle": "table 52",
+   "cn": "光的馈赠",
+   "text": "Hikari's Gift"
+  },
+  {
+   "key": "S|52|1010031|1",
+   "bundle": "table 52",
+   "cn": "光",
+   "text": "Hikari"
+  },
+  {
+   "key": "S|52|1010031|2",
+   "bundle": "table 52",
+   "cn": "光特意为你准备的精心小礼物。",
+   "text": "A little gift from Hikari, thoughtfully prepared just for you."
+  },
+  {
+   "key": "S|52|1010041|0",
+   "bundle": "table 52",
+   "cn": "格的馈赠",
+   "text": "Gazetter's Gift"
+  },
+  {
+   "key": "S|52|1010041|1",
+   "bundle": "table 52",
+   "cn": "格",
+   "text": "Gazetter"
+  },
+  {
+   "key": "S|52|1010041|2",
+   "bundle": "table 52",
+   "cn": "格特意为你准备的精心小礼物。",
+   "text": "This elaborate small gift was specially prepared for you by Gazetter。"
+  },
+  {
+   "key": "S|52|1020011|0",
+   "bundle": "table 52",
+   "cn": "诗的馈赠",
+   "text": "Poetic Offering"
+  },
+  {
+   "key": "S|52|1020011|1",
+   "bundle": "table 52",
+   "cn": "诗",
+   "text": "Shiika"
+  },
+  {
+   "key": "S|52|1020011|2",
+   "bundle": "table 52",
+   "cn": "诗特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift that Shiika carefully prepared for you."
+  },
+  {
+   "key": "S|52|1020021|0",
+   "bundle": "table 52",
+   "cn": "可的馈赠",
+   "text": "Cacao's Gift"
+  },
+  {
+   "key": "S|52|1020021|1",
+   "bundle": "table 52",
+   "cn": "可",
+   "text": "Cacao"
+  },
+  {
+   "key": "S|52|1020021|2",
+   "bundle": "table 52",
+   "cn": "可特意为你准备的精心小礼物。",
+   "text": "Cacao specially prepared this exquisite little gift for you."
+  },
+  {
+   "key": "S|52|1020031|0",
+   "bundle": "table 52",
+   "cn": "威的馈赠",
+   "text": "Vel's Gift"
+  },
+  {
+   "key": "S|52|1020031|1",
+   "bundle": "table 52",
+   "cn": "威",
+   "text": "Vel"
+  },
+  {
+   "key": "S|52|1020031|2",
+   "bundle": "table 52",
+   "cn": "威特意为你准备的精心小礼物。",
+   "text": "A carefully prepared little gift from Vel, specifically for you."
+  },
+  {
+   "key": "S|52|1020041|0",
+   "bundle": "table 52",
+   "cn": "潘的馈赠",
+   "text": "Pan's Gift"
+  },
+  {
+   "key": "S|52|1020041|1",
+   "bundle": "table 52",
+   "cn": "潘",
+   "text": "Pan"
+  },
+  {
+   "key": "S|52|1020041|2",
+   "bundle": "table 52",
+   "cn": "潘特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift Pan specially prepared for you。"
+  },
+  {
+   "key": "S|52|1030011|0",
+   "bundle": "table 52",
+   "cn": "帕的馈赠",
+   "text": "Parsifal's Gift"
+  },
+  {
+   "key": "S|52|1030011|1",
+   "bundle": "table 52",
+   "cn": "帕",
+   "text": "Parsifal"
+  },
+  {
+   "key": "S|52|1030011|2",
+   "bundle": "table 52",
+   "cn": "帕特意为你准备的精心小礼物。",
+   "text": "Parsifal specially prepared a small, meticulously crafted gift for you."
+  },
+  {
+   "key": "S|52|1030021|0",
+   "bundle": "table 52",
+   "cn": "鸽的馈赠",
+   "text": "Dove's Gift"
+  },
+  {
+   "key": "S|52|1030021|1",
+   "bundle": "table 52",
+   "cn": "鸽",
+   "text": "Dove"
+  },
+  {
+   "key": "S|52|1030021|2",
+   "bundle": "table 52",
+   "cn": "鸽特意为你准备的精心小礼物。",
+   "text": "Dove specially prepared a thoughtful little gift for you."
+  },
+  {
+   "key": "S|52|2010011|0",
+   "bundle": "table 52",
+   "cn": "伏的馈赠",
+   "text": "Kobushi's Gift"
+  },
+  {
+   "key": "S|52|2010011|1",
+   "bundle": "table 52",
+   "cn": "伏",
+   "text": "Kobushi"
+  },
+  {
+   "key": "S|52|2010011|2",
+   "bundle": "table 52",
+   "cn": "伏特意为你准备的精心小礼物。",
+   "text": "Kobushi's carefully prepared little gift for you."
+  },
+  {
+   "key": "S|52|2010021|0",
+   "bundle": "table 52",
+   "cn": "虎的馈赠",
+   "text": "Tiger's Gift"
+  },
+  {
+   "key": "S|52|2010021|1",
+   "bundle": "table 52",
+   "cn": "虎",
+   "text": "Tiger"
+  },
+  {
+   "key": "S|52|2010021|2",
+   "bundle": "table 52",
+   "cn": "虎特意为你准备的精心小礼物。",
+   "text": "Tiger's carefully prepared little gift for you."
+  },
+  {
+   "key": "S|52|2010031|0",
+   "bundle": "table 52",
+   "cn": "橙的馈赠",
+   "text": "CC's Gift"
+  },
+  {
+   "key": "S|52|2010031|1",
+   "bundle": "table 52",
+   "cn": "橙",
+   "text": "CC"
+  },
+  {
+   "key": "S|52|2010031|2",
+   "bundle": "table 52",
+   "cn": "橙特意为你准备的精心小礼物。",
+   "text": "CC has specially prepared a thoughtful little gift for you."
+  },
+  {
+   "key": "S|52|3010041|0",
+   "bundle": "table 52",
+   "cn": "辉的馈赠",
+   "text": "Naoki's Gift"
+  },
+  {
+   "key": "S|52|3010041|1",
+   "bundle": "table 52",
+   "cn": "辉",
+   "text": "Naoki"
+  },
+  {
+   "key": "S|52|3010041|2",
+   "bundle": "table 52",
+   "cn": "辉特意为你准备的精心小礼物。",
+   "text": "Naoki specially prepared this exquisite little gift for you."
+  },
+  {
+   "key": "S|52|2020011|0",
+   "bundle": "table 52",
+   "cn": "珂的馈赠",
+   "text": "Cho's Gift"
+  },
+  {
+   "key": "S|52|2020011|1",
+   "bundle": "table 52",
+   "cn": "珂",
+   "text": "Cho"
+  },
+  {
+   "key": "S|52|2020011|2",
+   "bundle": "table 52",
+   "cn": "珂特意为你准备的精心小礼物。",
+   "text": "An exquisite little gift specially prepared for you by Cho."
+  },
+  {
+   "key": "S|52|2020021|0",
+   "bundle": "table 52",
+   "cn": "莫的馈赠",
+   "text": "Molly's Gift"
+  },
+  {
+   "key": "S|52|2020021|1",
+   "bundle": "table 52",
+   "cn": "莫",
+   "text": "Molly"
+  },
+  {
+   "key": "S|52|2020021|2",
+   "bundle": "table 52",
+   "cn": "莫特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift from Molly, prepared especially for you."
+  },
+  {
+   "key": "S|52|2020031|0",
+   "bundle": "table 52",
+   "cn": "芥的馈赠",
+   "text": "Sagel's Gift"
+  },
+  {
+   "key": "S|52|2020031|1",
+   "bundle": "table 52",
+   "cn": "芥",
+   "text": "Sagel"
+  },
+  {
+   "key": "S|52|2020031|2",
+   "bundle": "table 52",
+   "cn": "芥特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift specially prepared for you by Sagel."
+  },
+  {
+   "key": "S|52|2020041|0",
+   "bundle": "table 52",
+   "cn": "乌的馈赠",
+   "text": "Unna's Gift"
+  },
+  {
+   "key": "S|52|2020041|1",
+   "bundle": "table 52",
+   "cn": "乌",
+   "text": "Unna"
+  },
+  {
+   "key": "S|52|2020041|2",
+   "bundle": "table 52",
+   "cn": "乌特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift specially prepared for you by Unna。"
+  },
+  {
+   "key": "S|52|3010021|0",
+   "bundle": "table 52",
+   "cn": "琳的馈赠",
+   "text": "Lynn's Gift"
+  },
+  {
+   "key": "S|52|3010021|1",
+   "bundle": "table 52",
+   "cn": "琳",
+   "text": "Lynn"
+  },
+  {
+   "key": "S|52|3010021|2",
+   "bundle": "table 52",
+   "cn": "琳特意为你准备的精心小礼物。",
+   "text": "A small gift exclusively and carefully prepared for you by Lynn."
+  },
+  {
+   "key": "S|52|3010031|0",
+   "bundle": "table 52",
+   "cn": "丹的馈赠",
+   "text": "Deningha's Gift"
+  },
+  {
+   "key": "S|52|3010031|1",
+   "bundle": "table 52",
+   "cn": "丹",
+   "text": "Deningha"
+  },
+  {
+   "key": "S|52|3010031|2",
+   "bundle": "table 52",
+   "cn": "丹特意为你准备的精心小礼物。",
+   "text": "A carefully prepared little gift for you by Deningha."
+  },
+  {
+   "key": "S|52|3020011|0",
+   "bundle": "table 52",
+   "cn": "卡的馈赠",
+   "text": "Catherine's Gift"
+  },
+  {
+   "key": "S|52|3020011|1",
+   "bundle": "table 52",
+   "cn": "卡",
+   "text": "Kat"
+  },
+  {
+   "key": "S|52|3020011|2",
+   "bundle": "table 52",
+   "cn": "卡特意为你准备的精心小礼物。",
+   "text": "Carter's specially prepared little gift for you, crafted with care."
+  },
+  {
+   "key": "S|52|3020021|0",
+   "bundle": "table 52",
+   "cn": "莱的馈赠",
+   "text": "Lexy's Gift"
+  },
+  {
+   "key": "S|52|3020021|1",
+   "bundle": "table 52",
+   "cn": "莱",
+   "text": "Lexy"
+  },
+  {
+   "key": "S|52|3020021|2",
+   "bundle": "table 52",
+   "cn": "莱特意为你准备的精心小礼物。",
+   "text": "A small gift carefully chosen and specially prepared by Lexy for you."
+  },
+  {
+   "key": "S|52|3020031|0",
+   "bundle": "table 52",
+   "cn": "莉的馈赠",
+   "text": "Millia's Gift"
+  },
+  {
+   "key": "S|52|3020031|1",
+   "bundle": "table 52",
+   "cn": "莉",
+   "text": "Millia"
+  },
+  {
+   "key": "S|52|3020031|2",
+   "bundle": "table 52",
+   "cn": "莉特意为你准备的精心小礼物。",
+   "text": "Millia has specially prepared a thoughtful little gift for you."
+  },
+  {
+   "key": "S|52|3020041|0",
+   "bundle": "table 52",
+   "cn": "蕾的馈赠",
+   "text": "Lei's Gift"
+  },
+  {
+   "key": "S|52|3020041|1",
+   "bundle": "table 52",
+   "cn": "蕾",
+   "text": "Lei"
+  },
+  {
+   "key": "S|52|3020041|2",
+   "bundle": "table 52",
+   "cn": "蕾特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift that Lei prepared especially for you。"
+  },
+  {
+   "key": "S|52|4010011|0",
+   "bundle": "table 52",
+   "cn": "妙的馈赠",
+   "text": "Miao's Gift"
+  },
+  {
+   "key": "S|52|4010011|1",
+   "bundle": "table 52",
+   "cn": "妙",
+   "text": "Miao"
+  },
+  {
+   "key": "S|52|4010011|2",
+   "bundle": "table 52",
+   "cn": "妙特意为你准备的精心小礼物。",
+   "text": "Miao specially prepared a thoughtful little gift for you."
+  },
+  {
+   "key": "S|52|4010021|0",
+   "bundle": "table 52",
+   "cn": "梦的馈赠",
+   "text": "Gift of Dreams"
+  },
+  {
+   "key": "S|52|4010021|1",
+   "bundle": "table 52",
+   "cn": "梦",
+   "text": "Moon"
+  },
+  {
+   "key": "S|52|4010021|2",
+   "bundle": "table 52",
+   "cn": "梦特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift Moon personally prepared for you."
+  },
+  {
+   "key": "S|52|4010031|0",
+   "bundle": "table 52",
+   "cn": "蓝的馈赠",
+   "text": "Lacy's gift"
+  },
+  {
+   "key": "S|52|4010031|1",
+   "bundle": "table 52",
+   "cn": "蓝",
+   "text": "Lacy"
+  },
+  {
+   "key": "S|52|4010031|2",
+   "bundle": "table 52",
+   "cn": "蓝特意为你准备的精心小礼物。",
+   "text": "A small gift that Lacy carefully prepared especially for you."
+  },
+  {
+   "key": "S|52|4010041|0",
+   "bundle": "table 52",
+   "cn": "爱的馈赠",
+   "text": "Gift of Love"
+  },
+  {
+   "key": "S|52|4010041|1",
+   "bundle": "table 52",
+   "cn": "爱",
+   "text": "Aurele"
+  },
+  {
+   "key": "S|52|4010041|2",
+   "bundle": "table 52",
+   "cn": "爱特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift specially prepared for you by Aurele."
+  },
+  {
+   "key": "S|52|4010051|0",
+   "bundle": "table 52",
+   "cn": "喜的馈赠",
+   "text": "Xi's Gift"
+  },
+  {
+   "key": "S|52|4010051|1",
+   "bundle": "table 52",
+   "cn": "喜",
+   "text": "Xi"
+  },
+  {
+   "key": "S|52|4010051|2",
+   "bundle": "table 52",
+   "cn": "喜特意为你准备的精心小礼物。",
+   "text": "A small gift meticulously prepared for you by Xi。"
+  },
+  {
+   "key": "S|52|4020011|0",
+   "bundle": "table 52",
+   "cn": "良的馈赠",
+   "text": "Bo Liang's Gift"
+  },
+  {
+   "key": "S|52|4020011|1",
+   "bundle": "table 52",
+   "cn": "良",
+   "text": "Bo Liang"
+  },
+  {
+   "key": "S|52|4020011|2",
+   "bundle": "table 52",
+   "cn": "良特意为你准备的精心小礼物。",
+   "text": "Bo Liang's specially prepared thoughtful little gift."
+  },
+  {
+   "key": "S|52|4020021|0",
+   "bundle": "table 52",
+   "cn": "洛的馈赠",
+   "text": "Lolomay's Offering"
+  },
+  {
+   "key": "S|52|4020021|1",
+   "bundle": "table 52",
+   "cn": "洛",
+   "text": "Lolomay"
+  },
+  {
+   "key": "S|52|4020021|2",
+   "bundle": "table 52",
+   "cn": "洛特意为你准备的精心小礼物。",
+   "text": "Lolomay meticulously prepared a small gift for you."
+  },
+  {
+   "key": "S|52|4020031|0",
+   "bundle": "table 52",
+   "cn": "奈的馈赠",
+   "text": "Nicy's Gift"
+  },
+  {
+   "key": "S|52|4020031|1",
+   "bundle": "table 52",
+   "cn": "奈",
+   "text": "Nicy"
+  },
+  {
+   "key": "S|52|4020031|2",
+   "bundle": "table 52",
+   "cn": "奈特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift from Nicy, specially prepared for you."
+  },
+  {
+   "key": "S|52|4030011|0",
+   "bundle": "table 52",
+   "cn": "桃的馈赠",
+   "text": "Momo's Gift"
+  },
+  {
+   "key": "S|52|4030011|1",
+   "bundle": "table 52",
+   "cn": "桃",
+   "text": "Momo"
+  },
+  {
+   "key": "S|52|4030011|2",
+   "bundle": "table 52",
+   "cn": "桃特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift specially prepared for you by Momo."
+  },
+  {
+   "key": "S|52|4030021|0",
+   "bundle": "table 52",
+   "cn": "兔的馈赠",
+   "text": "Rabbit's Gift"
+  },
+  {
+   "key": "S|52|4030021|1",
+   "bundle": "table 52",
+   "cn": "兔",
+   "text": "Tutu"
+  },
+  {
+   "key": "S|52|4030021|2",
+   "bundle": "table 52",
+   "cn": "兔特意为你准备的精心小礼物。",
+   "text": "Tutu specially prepared a thoughtful little gift for you."
+  },
+  {
+   "key": "S|52|4030031|0",
+   "bundle": "table 52",
+   "cn": "琪的馈赠",
+   "text": "Qiqi's Gift"
+  },
+  {
+   "key": "S|52|4030031|1",
+   "bundle": "table 52",
+   "cn": "琪",
+   "text": "Qiqi"
+  },
+  {
+   "key": "S|52|4030031|2",
+   "bundle": "table 52",
+   "cn": "琪特意为你准备的精心小礼物。",
+   "text": "Qiqi has specially prepared a thoughtful little gift for you."
+  },
+  {
+   "key": "S|52|4030041|0",
+   "bundle": "table 52",
+   "cn": "宁的馈赠",
+   "text": "Ning's Gift"
+  },
+  {
+   "key": "S|52|4030041|1",
+   "bundle": "table 52",
+   "cn": "宁",
+   "text": "Ning"
+  },
+  {
+   "key": "S|52|4030041|2",
+   "bundle": "table 52",
+   "cn": "宁特意为你准备的精心小礼物。",
+   "text": "A thoughtful little gift Ning prepared especially for you。"
+  }
+ ]
+}

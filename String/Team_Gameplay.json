@@ -1,0 +1,79 @@
+{
+ "tab": "Team_Gameplay",
+ "language": "English",
+ "count": 12,
+ "rows": [
+  {
+   "key": "S|62|1001|0",
+   "bundle": "table 62",
+   "cn": "破坏气球",
+   "text": "Pop Balloons"
+  },
+  {
+   "key": "S|62|1001|1",
+   "bundle": "table 62",
+   "cn": "ATTACK BALLON",
+   "text": "ATTACK BALLON"
+  },
+  {
+   "key": "S|62|1001|2",
+   "bundle": "table 62",
+   "cn": "罗塔花园广场",
+   "text": "Rota Plaza"
+  },
+  {
+   "key": "S|62|1002|0",
+   "bundle": "table 62",
+   "cn": "浮空冒险",
+   "text": "Aerial Adventure"
+  },
+  {
+   "key": "S|62|1002|1",
+   "bundle": "table 62",
+   "cn": "FLOAT PLATFORM",
+   "text": "Floating Platform"
+  },
+  {
+   "key": "S|62|1002|2",
+   "bundle": "table 62",
+   "cn": "罗塔花园广场",
+   "text": "Rota Plaza"
+  },
+  {
+   "key": "S|62|1003|0",
+   "bundle": "table 62",
+   "cn": "鱼叉大战",
+   "text": "Harpoon Battle"
+  },
+  {
+   "key": "S|62|1003|1",
+   "bundle": "table 62",
+   "cn": "SPEAR FIGHT",
+   "text": "SPEAR FIGHT"
+  },
+  {
+   "key": "S|62|1003|2",
+   "bundle": "table 62",
+   "cn": "罗塔花园广场",
+   "text": "Rota Plaza"
+  },
+  {
+   "key": "S|62|100101|0",
+   "bundle": "table 62",
+   "cn": "破坏气球 「3-16人」",
+   "text": "Pop Balloons 「3-16 players」"
+  },
+  {
+   "key": "S|62|100201|0",
+   "bundle": "table 62",
+   "cn": "浮空冒险 「3-16人」",
+   "text": "Aerial Adventure 「3-16 players」"
+  },
+  {
+   "key": "S|62|100301|0",
+   "bundle": "table 62",
+   "cn": "鱼叉大战 「6-20人」",
+   "text": "Harpoon Battle 「6-20」"
+  }
+ ]
+}

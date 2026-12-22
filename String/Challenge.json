@@ -1,0 +1,427 @@
+{
+ "tab": "Challenge",
+ "language": "English",
+ "count": 70,
+ "rows": [
+  {
+   "key": "S|35|1|1",
+   "bundle": "table 35",
+   "cn": "挑战未触发，请从起点开始",
+   "text": "Challenge not started. Please begin from the starting point."
+  },
+  {
+   "key": "S|35|1|2",
+   "bundle": "table 35",
+   "cn": "从起点触发，抵达终点",
+   "text": "Start from the beginning and reach the finish."
+  },
+  {
+   "key": "S|35|1|3",
+   "bundle": "table 35",
+   "cn": "距离终点",
+   "text": "Distance to Finish:"
+  },
+  {
+   "key": "S|35|1|4",
+   "bundle": "table 35",
+   "cn": "米",
+   "text": "m"
+  },
+  {
+   "key": "S|35|1|5",
+   "bundle": "table 35",
+   "cn": "限时赛跑",
+   "text": "Race Against Time"
+  },
+  {
+   "key": "S|35|2|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|2|2",
+   "bundle": "table 35",
+   "cn": "收集全部星星",
+   "text": "Collect all the stars."
+  },
+  {
+   "key": "S|35|2|3",
+   "bundle": "table 35",
+   "cn": "星星剩余",
+   "text": "Stars Left:"
+  },
+  {
+   "key": "S|35|2|4",
+   "bundle": "table 35",
+   "cn": "颗",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|2|5",
+   "bundle": "table 35",
+   "cn": "收集星星",
+   "text": "Collect Stars"
+  },
+  {
+   "key": "S|35|3|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|3|2",
+   "bundle": "table 35",
+   "cn": "穿过所有路径环",
+   "text": "Go through all the rings along the path."
+  },
+  {
+   "key": "S|35|3|3",
+   "bundle": "table 35",
+   "cn": "路径环还剩",
+   "text": "Rings Left:"
+  },
+  {
+   "key": "S|35|3|4",
+   "bundle": "table 35",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|3|5",
+   "bundle": "table 35",
+   "cn": "加速跑酷",
+   "text": "Speedrun Challenge"
+  },
+  {
+   "key": "S|35|4|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|4|2",
+   "bundle": "table 35",
+   "cn": "打破所有气球",
+   "text": "Pop all balloons."
+  },
+  {
+   "key": "S|35|4|3",
+   "bundle": "table 35",
+   "cn": "剩余气球",
+   "text": "Balloons Left:"
+  },
+  {
+   "key": "S|35|4|4",
+   "bundle": "table 35",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|4|5",
+   "bundle": "table 35",
+   "cn": "破坏气球",
+   "text": "Pop Balloons"
+  },
+  {
+   "key": "S|35|5|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|5|2",
+   "bundle": "table 35",
+   "cn": "收集所有音符",
+   "text": "Collect all musical notes."
+  },
+  {
+   "key": "S|35|5|3",
+   "bundle": "table 35",
+   "cn": "音符还剩",
+   "text": "Musical Notes Left:"
+  },
+  {
+   "key": "S|35|5|4",
+   "bundle": "table 35",
+   "cn": "组",
+   "text": "set(s)"
+  },
+  {
+   "key": "S|35|5|5",
+   "bundle": "table 35",
+   "cn": "收集音符",
+   "text": "Collect Musical Notes"
+  },
+  {
+   "key": "S|35|6|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|6|2",
+   "bundle": "table 35",
+   "cn": "触发所有法阵",
+   "text": "Trigger all magic arrays."
+  },
+  {
+   "key": "S|35|6|3",
+   "bundle": "table 35",
+   "cn": "法阵还剩",
+   "text": "Arrays Left:"
+  },
+  {
+   "key": "S|35|6|4",
+   "bundle": "table 35",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|6|5",
+   "bundle": "table 35",
+   "cn": "浮空平台",
+   "text": "Floating Platform"
+  },
+  {
+   "key": "S|35|7|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|7|2",
+   "bundle": "table 35",
+   "cn": "收集全部光球",
+   "text": "Collect all light orbs."
+  },
+  {
+   "key": "S|35|7|3",
+   "bundle": "table 35",
+   "cn": "光球还剩",
+   "text": "Light Orbs Left:"
+  },
+  {
+   "key": "S|35|7|4",
+   "bundle": "table 35",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|7|5",
+   "bundle": "table 35",
+   "cn": "闪避光环",
+   "text": "Dodge Light Rings"
+  },
+  {
+   "key": "S|35|8|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|8|2",
+   "bundle": "table 35",
+   "cn": "追上逃跑的闪光",
+   "text": "Catch the fleeing Glimmer."
+  },
+  {
+   "key": "S|35|8|3",
+   "bundle": "table 35",
+   "cn": "距离闪光",
+   "text": "Distance to the Glimmer:"
+  },
+  {
+   "key": "S|35|8|4",
+   "bundle": "table 35",
+   "cn": "米",
+   "text": "m"
+  },
+  {
+   "key": "S|35|8|5",
+   "bundle": "table 35",
+   "cn": "追逐闪光",
+   "text": "Chase the Glimmer"
+  },
+  {
+   "key": "S|35|9|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|9|2",
+   "bundle": "table 35",
+   "cn": "吸取全部食材",
+   "text": "Suck up all ingredients."
+  },
+  {
+   "key": "S|35|9|3",
+   "bundle": "table 35",
+   "cn": "食材剩余",
+   "text": "Ingredients Left:"
+  },
+  {
+   "key": "S|35|9|4",
+   "bundle": "table 35",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|9|5",
+   "bundle": "table 35",
+   "cn": "吸收食材",
+   "text": "Suck up Ingredients"
+  },
+  {
+   "key": "S|35|10|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|10|2",
+   "bundle": "table 35",
+   "cn": "让白色瓷盘消失",
+   "text": "Make the white plates disappear."
+  },
+  {
+   "key": "S|35|10|3",
+   "bundle": "table 35",
+   "cn": "瓷盘剩余",
+   "text": "White Plates Left:"
+  },
+  {
+   "key": "S|35|10|4",
+   "bundle": "table 35",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|10|5",
+   "bundle": "table 35",
+   "cn": "盘中时光",
+   "text": "Time on the Plates"
+  },
+  {
+   "key": "S|35|11|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|11|2",
+   "bundle": "table 35",
+   "cn": "打破所有气球",
+   "text": "Pop all balloons."
+  },
+  {
+   "key": "S|35|11|3",
+   "bundle": "table 35",
+   "cn": "剩余气球",
+   "text": "Balloons Left:"
+  },
+  {
+   "key": "S|35|11|4",
+   "bundle": "table 35",
+   "cn": "组",
+   "text": "set(s)"
+  },
+  {
+   "key": "S|35|11|5",
+   "bundle": "table 35",
+   "cn": "爆炸气球",
+   "text": "Explosive Balloons"
+  },
+  {
+   "key": "S|35|12|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|12|2",
+   "bundle": "table 35",
+   "cn": "搬运所有松饼",
+   "text": "Carry all the pancakes."
+  },
+  {
+   "key": "S|35|12|3",
+   "bundle": "table 35",
+   "cn": "剩余松饼",
+   "text": "Pancakes Left:"
+  },
+  {
+   "key": "S|35|12|4",
+   "bundle": "table 35",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|12|5",
+   "bundle": "table 35",
+   "cn": "搬运松饼",
+   "text": "Carry Pancakes"
+  },
+  {
+   "key": "S|35|13|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|13|2",
+   "bundle": "table 35",
+   "cn": "连续击打雪人",
+   "text": "Hit Snowman consecutively"
+  },
+  {
+   "key": "S|35|13|3",
+   "bundle": "table 35",
+   "cn": "剩余攻击",
+   "text": "Hits Left:"
+  },
+  {
+   "key": "S|35|13|4",
+   "bundle": "table 35",
+   "cn": "下",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|13|5",
+   "bundle": "table 35",
+   "cn": "连击雪熊",
+   "text": "Combo Snowman"
+  },
+  {
+   "key": "S|35|99991|1",
+   "bundle": "table 35",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|35|99991|2",
+   "bundle": "table 35",
+   "cn": "收集全部因结晶",
+   "text": "Collect all Stein Crystals."
+  },
+  {
+   "key": "S|35|99991|3",
+   "bundle": "table 35",
+   "cn": "水晶剩余",
+   "text": "Crystals Left:"
+  },
+  {
+   "key": "S|35|99991|4",
+   "bundle": "table 35",
+   "cn": "颗",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|35|99991|5",
+   "bundle": "table 35",
+   "cn": "收集水晶",
+   "text": "Collect Crystals"
+  }
+ ]
+}

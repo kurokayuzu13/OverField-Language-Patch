@@ -1,0 +1,4711 @@
+{
+ "tab": "Story",
+ "language": "English",
+ "count": 784,
+ "rows": [
+  {
+   "key": "S|42|10000|0",
+   "bundle": "table 42",
+   "cn": "序章 开放空间",
+   "text": "Prologue: Over Field"
+  },
+  {
+   "key": "S|42|10001|0",
+   "bundle": "table 42",
+   "cn": "第一章 “眼”",
+   "text": "Chapter 1: \"Oculus\""
+  },
+  {
+   "key": "S|42|10002|0",
+   "bundle": "table 42",
+   "cn": "第二章  尘封秘话",
+   "text": "Chapter 2: Long-Buried Secrets"
+  },
+  {
+   "key": "S|42|10003|0",
+   "bundle": "table 42",
+   "cn": "第三章 拾光",
+   "text": "Chapter 3: Embracing Glimmer"
+  },
+  {
+   "key": "S|42|10005|0",
+   "bundle": "table 42",
+   "cn": "第四章 兔子与饭团",
+   "text": "Chapter 4: Bunny and Rice Balls"
+  },
+  {
+   "key": "S|42|10006|0",
+   "bundle": "table 42",
+   "cn": "第五章 美食节",
+   "text": "Chapter 5: Food Festival"
+  },
+  {
+   "key": "S|42|10007|0",
+   "bundle": "table 42",
+   "cn": "第六章 最棒的礼物",
+   "text": "Chapter 6: The Best Present"
+  },
+  {
+   "key": "S|42|10008|0",
+   "bundle": "table 42",
+   "cn": "第七章 魔女的茶会",
+   "text": "Chapter 7: Witch's Tea Party"
+  },
+  {
+   "key": "S|42|10009|0",
+   "bundle": "table 42",
+   "cn": "第八章 罗塔庆典",
+   "text": "Chapter 8: Rota Festival"
+  },
+  {
+   "key": "S|42|1000111|0",
+   "bundle": "table 42",
+   "cn": "新的伙伴-1",
+   "text": "New Companion - 1"
+  },
+  {
+   "key": "S|42|1000112|0",
+   "bundle": "table 42",
+   "cn": "新的伙伴-2",
+   "text": "New Companion - 2"
+  },
+  {
+   "key": "S|42|1000122|0",
+   "bundle": "table 42",
+   "cn": "新的伙伴-3",
+   "text": "New Companion - 3"
+  },
+  {
+   "key": "S|42|1000133|0",
+   "bundle": "table 42",
+   "cn": "新的伙伴-4",
+   "text": "New Companion - 4"
+  },
+  {
+   "key": "S|42|1000212|0",
+   "bundle": "table 42",
+   "cn": "初入空间-1",
+   "text": "First Steps - 1"
+  },
+  {
+   "key": "S|42|1000223|0",
+   "bundle": "table 42",
+   "cn": "初入空间-2",
+   "text": "First Steps - 2"
+  },
+  {
+   "key": "S|42|1000233|0",
+   "bundle": "table 42",
+   "cn": "初入空间-3",
+   "text": "First Steps - 3"
+  },
+  {
+   "key": "S|42|1000243|0",
+   "bundle": "table 42",
+   "cn": "初入空间-4",
+   "text": "First Steps - 4"
+  },
+  {
+   "key": "S|42|1000253|0",
+   "bundle": "table 42",
+   "cn": "初入空间-5",
+   "text": "First Steps - 5"
+  },
+  {
+   "key": "S|42|1000263|0",
+   "bundle": "table 42",
+   "cn": "初入空间-6",
+   "text": "First Steps - 6"
+  },
+  {
+   "key": "S|42|1000312|0",
+   "bundle": "table 42",
+   "cn": "上上下下-1",
+   "text": "Ups and Downs - 1"
+  },
+  {
+   "key": "S|42|1000323|0",
+   "bundle": "table 42",
+   "cn": "上上下下-2",
+   "text": "Ups and Downs - 2"
+  },
+  {
+   "key": "S|42|1000333|0",
+   "bundle": "table 42",
+   "cn": "上上下下-3",
+   "text": "Ups and Downs - 3"
+  },
+  {
+   "key": "S|42|1000343|0",
+   "bundle": "table 42",
+   "cn": "上上下下-4",
+   "text": "Ups and Downs - 4"
+  },
+  {
+   "key": "S|42|1000353|0",
+   "bundle": "table 42",
+   "cn": "上上下下-5",
+   "text": "Ups and Downs - 5"
+  },
+  {
+   "key": "S|42|1000412|0",
+   "bundle": "table 42",
+   "cn": "采集是种工作-1",
+   "text": "Gathering Things Is Part of the Job - 1"
+  },
+  {
+   "key": "S|42|1000423|0",
+   "bundle": "table 42",
+   "cn": "采集是种工作-2",
+   "text": "Gathering Things Is Part of the Job - 2"
+  },
+  {
+   "key": "S|42|1000433|0",
+   "bundle": "table 42",
+   "cn": "采集是种工作-3",
+   "text": "Gathering Things Is Part of the Job - 3"
+  },
+  {
+   "key": "S|42|1000443|0",
+   "bundle": "table 42",
+   "cn": "采集是种工作-4",
+   "text": "Gathering Things Is Part of the Job - 4"
+  },
+  {
+   "key": "S|42|1000453|0",
+   "bundle": "table 42",
+   "cn": "采集是种工作-5",
+   "text": "Gathering Things Is Part of the Job - 5"
+  },
+  {
+   "key": "S|42|1000512|0",
+   "bundle": "table 42",
+   "cn": "危险也是工作-1",
+   "text": "Danger Is Part of the Job Too - 1"
+  },
+  {
+   "key": "S|42|1000522|0",
+   "bundle": "table 42",
+   "cn": "危险也是工作-2",
+   "text": "Danger Is Part of the Job Too - 2"
+  },
+  {
+   "key": "S|42|1000523|0",
+   "bundle": "table 42",
+   "cn": "危险也是工作-3",
+   "text": "Danger Is Part of the Job Too - 3"
+  },
+  {
+   "key": "S|42|1000533|0",
+   "bundle": "table 42",
+   "cn": "危险也是工作-4",
+   "text": "Danger Is Part of the Job Too - 4"
+  },
+  {
+   "key": "S|42|1000543|0",
+   "bundle": "table 42",
+   "cn": "危险也是工作-5",
+   "text": "Danger Is Part of the Job Too - 5"
+  },
+  {
+   "key": "S|42|1000552|0",
+   "bundle": "table 42",
+   "cn": "危险也是工作-6",
+   "text": "Danger Is Part of the Job Too - 6"
+  },
+  {
+   "key": "S|42|1000612|0",
+   "bundle": "table 42",
+   "cn": "研究部的委托-1",
+   "text": "Research Department's Commission - 1"
+  },
+  {
+   "key": "S|42|1000623|0",
+   "bundle": "table 42",
+   "cn": "研究部的委托-2",
+   "text": "Research Department's Commission - 2"
+  },
+  {
+   "key": "S|42|1000641|0",
+   "bundle": "table 42",
+   "cn": "研究部的委托-3",
+   "text": "Research Department's Commission - 3"
+  },
+  {
+   "key": "S|42|1000643|0",
+   "bundle": "table 42",
+   "cn": "研究部的委托-4",
+   "text": "Research Department's Commission - 4"
+  },
+  {
+   "key": "S|42|1000653|0",
+   "bundle": "table 42",
+   "cn": "研究部的委托-5",
+   "text": "Research Department's Commission - 5"
+  },
+  {
+   "key": "S|42|1000662|0",
+   "bundle": "table 42",
+   "cn": "研究部的委托-6",
+   "text": "Research Department's Commission - 6"
+  },
+  {
+   "key": "S|42|1000712|0",
+   "bundle": "table 42",
+   "cn": "水车上的风景-1",
+   "text": "The View From Atop the Waterwheel - 1"
+  },
+  {
+   "key": "S|42|1000723|0",
+   "bundle": "table 42",
+   "cn": "水车上的风景-2",
+   "text": "The View From Atop the Waterwheel - 2"
+  },
+  {
+   "key": "S|42|1000733|0",
+   "bundle": "table 42",
+   "cn": "水车上的风景-3",
+   "text": "The View From Atop the Waterwheel - 3"
+  },
+  {
+   "key": "S|42|1000743|0",
+   "bundle": "table 42",
+   "cn": "水车上的风景-4",
+   "text": "The View From Atop the Waterwheel - 4"
+  },
+  {
+   "key": "S|42|1000752|0",
+   "bundle": "table 42",
+   "cn": "水车上的风景-5",
+   "text": "The View From Atop the Waterwheel - 5"
+  },
+  {
+   "key": "S|42|1000812|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-1",
+   "text": "Welcome to the Exploration Department - 1"
+  },
+  {
+   "key": "S|42|1000822|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-2",
+   "text": "Welcome to the Exploration Department - 2"
+  },
+  {
+   "key": "S|42|1000833|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-3",
+   "text": "Welcome to the Exploration Department - 3"
+  },
+  {
+   "key": "S|42|1000842|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-4",
+   "text": "Welcome to the Exploration Department - 4"
+  },
+  {
+   "key": "S|42|1000852|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-5",
+   "text": "Welcome to the Exploration Department - 5"
+  },
+  {
+   "key": "S|42|1000872|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-6",
+   "text": "Welcome to the Exploration Department - 6"
+  },
+  {
+   "key": "S|42|1000882|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-7",
+   "text": "Welcome to the Exploration Department - 7"
+  },
+  {
+   "key": "S|42|1000892|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-8",
+   "text": "Welcome to the Exploration Department - 8"
+  },
+  {
+   "key": "S|42|1000903|0",
+   "bundle": "table 42",
+   "cn": "欢迎加入探索部-9",
+   "text": "Welcome to the Exploration Department - 9"
+  },
+  {
+   "key": "S|42|1000912|0",
+   "bundle": "table 42",
+   "cn": "深入探索-1",
+   "text": "Deeper Exploration - 1"
+  },
+  {
+   "key": "S|42|1000923|0",
+   "bundle": "table 42",
+   "cn": "深入探索-2",
+   "text": "Deeper Exploration - 2"
+  },
+  {
+   "key": "S|42|1000933|0",
+   "bundle": "table 42",
+   "cn": "深入探索-3",
+   "text": "Deeper Exploration - 3"
+  },
+  {
+   "key": "S|42|1000942|0",
+   "bundle": "table 42",
+   "cn": "深入探索-4",
+   "text": "Deeper Exploration - 4"
+  },
+  {
+   "key": "S|42|1010112|0",
+   "bundle": "table 42",
+   "cn": "探索员前辈-1",
+   "text": "Veteran Adventurer - 1"
+  },
+  {
+   "key": "S|42|1010123|0",
+   "bundle": "table 42",
+   "cn": "探索员前辈-2",
+   "text": "Veteran Adventurer - 2"
+  },
+  {
+   "key": "S|42|1010133|0",
+   "bundle": "table 42",
+   "cn": "探索员前辈-3",
+   "text": "Veteran Adventurer - 3"
+  },
+  {
+   "key": "S|42|1010152|0",
+   "bundle": "table 42",
+   "cn": "探索员前辈-4",
+   "text": "Veteran Adventurer - 4"
+  },
+  {
+   "key": "S|42|1010163|0",
+   "bundle": "table 42",
+   "cn": "探索员前辈-5",
+   "text": "Veteran Adventurer - 5"
+  },
+  {
+   "key": "S|42|1010183|0",
+   "bundle": "table 42",
+   "cn": "探索员前辈-6",
+   "text": "Veteran Adventurer - 6"
+  },
+  {
+   "key": "S|42|1010212|0",
+   "bundle": "table 42",
+   "cn": "第二块木片-1",
+   "text": "The 2nd Wooden Piece - 1"
+  },
+  {
+   "key": "S|42|1010223|0",
+   "bundle": "table 42",
+   "cn": "第二块木片-2",
+   "text": "The 2nd Wooden Piece - 2"
+  },
+  {
+   "key": "S|42|1010232|0",
+   "bundle": "table 42",
+   "cn": "第二块木片-3",
+   "text": "The 2nd Wooden Piece - 3"
+  },
+  {
+   "key": "S|42|1010252|0",
+   "bundle": "table 42",
+   "cn": "第二块木片-4",
+   "text": "Second Wooden Fragment - 4"
+  },
+  {
+   "key": "S|42|1010312|0",
+   "bundle": "table 42",
+   "cn": "木片之谜-1",
+   "text": "Mystery of the Wooden Pieces - 1"
+  },
+  {
+   "key": "S|42|1010323|0",
+   "bundle": "table 42",
+   "cn": "木片之谜-2",
+   "text": "Mystery of the Wooden Pieces - 2"
+  },
+  {
+   "key": "S|42|1010342|0",
+   "bundle": "table 42",
+   "cn": "木片之谜-3",
+   "text": "Mystery of the Wooden Pieces - 3"
+  },
+  {
+   "key": "S|42|1010362|0",
+   "bundle": "table 42",
+   "cn": "木片之谜-4",
+   "text": "Mystery of the Wooden Pieces - 4"
+  },
+  {
+   "key": "S|42|1010412|0",
+   "bundle": "table 42",
+   "cn": "被发现的秘密-1",
+   "text": "Uncovered Secrets - 1"
+  },
+  {
+   "key": "S|42|1010423|0",
+   "bundle": "table 42",
+   "cn": "被发现的秘密-2",
+   "text": "Uncovered Secrets - 2"
+  },
+  {
+   "key": "S|42|1010442|0",
+   "bundle": "table 42",
+   "cn": "被发现的秘密-3",
+   "text": "Uncovered Secrets - 3"
+  },
+  {
+   "key": "S|42|1010512|0",
+   "bundle": "table 42",
+   "cn": "不是意外的意外-1",
+   "text": "Unsurprising Surprise - 1"
+  },
+  {
+   "key": "S|42|1010523|0",
+   "bundle": "table 42",
+   "cn": "不是意外的意外-2",
+   "text": "Unsurprising Surprise - 2"
+  },
+  {
+   "key": "S|42|1010533|0",
+   "bundle": "table 42",
+   "cn": "不是意外的意外-3",
+   "text": "Unsurprising Surprise - 3"
+  },
+  {
+   "key": "S|42|1010543|0",
+   "bundle": "table 42",
+   "cn": "不是意外的意外-4",
+   "text": "Unsurprising Surprise - 4"
+  },
+  {
+   "key": "S|42|1010553|0",
+   "bundle": "table 42",
+   "cn": "不是意外的意外-5",
+   "text": "Unsurprising Surprise - 5"
+  },
+  {
+   "key": "S|42|1010562|0",
+   "bundle": "table 42",
+   "cn": "不是意外的意外-6",
+   "text": "Unsurprising Surprise - 6"
+  },
+  {
+   "key": "S|42|1010572|0",
+   "bundle": "table 42",
+   "cn": "不是意外的意外-7",
+   "text": "Unsurprising Surprise - 7"
+  },
+  {
+   "key": "S|42|1010612|0",
+   "bundle": "table 42",
+   "cn": "一人遮目-1",
+   "text": "Blindfolded One - 1"
+  },
+  {
+   "key": "S|42|1010623|0",
+   "bundle": "table 42",
+   "cn": "一人遮目-2",
+   "text": "Blindfolded One - 2"
+  },
+  {
+   "key": "S|42|1010632|0",
+   "bundle": "table 42",
+   "cn": "一人遮目-3",
+   "text": "Blindfolded One - 3"
+  },
+  {
+   "key": "S|42|1010642|0",
+   "bundle": "table 42",
+   "cn": "一人遮目-4",
+   "text": "Blindfolded One - 4"
+  },
+  {
+   "key": "S|42|1010653|0",
+   "bundle": "table 42",
+   "cn": "一人遮目-5",
+   "text": "Blindfolded One - 5"
+  },
+  {
+   "key": "S|42|1010662|0",
+   "bundle": "table 42",
+   "cn": "一人遮目-6",
+   "text": "Blindfolded One - 6"
+  },
+  {
+   "key": "S|42|1010712|0",
+   "bundle": "table 42",
+   "cn": "芳汀的帮助-1",
+   "text": "Fantine's Help - 1"
+  },
+  {
+   "key": "S|42|1010723|0",
+   "bundle": "table 42",
+   "cn": "芳汀的帮助-2",
+   "text": "Fantine's Help - 2"
+  },
+  {
+   "key": "S|42|1010732|0",
+   "bundle": "table 42",
+   "cn": "芳汀的帮助-3",
+   "text": "Fantine's Help - 3"
+  },
+  {
+   "key": "S|42|1010743|0",
+   "bundle": "table 42",
+   "cn": "芳汀的帮助-4",
+   "text": "Fantine's Help - 4"
+  },
+  {
+   "key": "S|42|1010753|0",
+   "bundle": "table 42",
+   "cn": "芳汀的帮助-5",
+   "text": "Fantine's Help - 5"
+  },
+  {
+   "key": "S|42|1010812|0",
+   "bundle": "table 42",
+   "cn": "面具与咲-1",
+   "text": "Mask and Saki - 1"
+  },
+  {
+   "key": "S|42|1010823|0",
+   "bundle": "table 42",
+   "cn": "面具与咲-2",
+   "text": "Mask and Saki - 2"
+  },
+  {
+   "key": "S|42|1010832|0",
+   "bundle": "table 42",
+   "cn": "面具与咲-3",
+   "text": "Mask and Saki - 3"
+  },
+  {
+   "key": "S|42|1010843|0",
+   "bundle": "table 42",
+   "cn": "面具与咲-4",
+   "text": "Mask and Saki - 4"
+  },
+  {
+   "key": "S|42|1010912|0",
+   "bundle": "table 42",
+   "cn": "“眼”-1",
+   "text": "Oculus - 1"
+  },
+  {
+   "key": "S|42|1010923|0",
+   "bundle": "table 42",
+   "cn": "“眼”-2",
+   "text": "Oculus - 2"
+  },
+  {
+   "key": "S|42|1010932|0",
+   "bundle": "table 42",
+   "cn": "“眼”-3",
+   "text": "Oculus - 3"
+  },
+  {
+   "key": "S|42|1010952|0",
+   "bundle": "table 42",
+   "cn": "“眼”-4",
+   "text": "Oculus - 4"
+  },
+  {
+   "key": "S|42|1010962|0",
+   "bundle": "table 42",
+   "cn": "“眼”-5",
+   "text": "Oculus - 5"
+  },
+  {
+   "key": "S|42|1011012|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-1",
+   "text": "Saki's Idea - 1"
+  },
+  {
+   "key": "S|42|1011022|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-2",
+   "text": "Saki's Idea - 2"
+  },
+  {
+   "key": "S|42|1011033|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-3",
+   "text": "Saki's Idea - 3"
+  },
+  {
+   "key": "S|42|1011042|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-4",
+   "text": "Saki's Idea - 4"
+  },
+  {
+   "key": "S|42|1011052|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-5",
+   "text": "Saki's Idea - 5"
+  },
+  {
+   "key": "S|42|1011062|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-6",
+   "text": "Saki's Idea - 6"
+  },
+  {
+   "key": "S|42|1011073|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-7",
+   "text": "Saki's Idea - 7"
+  },
+  {
+   "key": "S|42|1011082|0",
+   "bundle": "table 42",
+   "cn": "咲的想法-8",
+   "text": "Saki's Idea - 8"
+  },
+  {
+   "key": "S|42|1011112|0",
+   "bundle": "table 42",
+   "cn": "夜晚降临-1",
+   "text": "Nightfall - 1"
+  },
+  {
+   "key": "S|42|1011123|0",
+   "bundle": "table 42",
+   "cn": "夜晚降临-2",
+   "text": "Nightfall - 2"
+  },
+  {
+   "key": "S|42|1011132|0",
+   "bundle": "table 42",
+   "cn": "夜晚降临-3",
+   "text": "Nightfall - 3"
+  },
+  {
+   "key": "S|42|1011152|0",
+   "bundle": "table 42",
+   "cn": "夜晚降临-4",
+   "text": "Nightfall - 4"
+  },
+  {
+   "key": "S|42|1011163|0",
+   "bundle": "table 42",
+   "cn": "夜晚降临-5",
+   "text": "Nightfall - 5"
+  },
+  {
+   "key": "S|42|1011212|0",
+   "bundle": "table 42",
+   "cn": "送月仪式-1",
+   "text": "Lunar Farewell Ceremony - 1"
+  },
+  {
+   "key": "S|42|1011223|0",
+   "bundle": "table 42",
+   "cn": "送月仪式-2",
+   "text": "Lunar Farewell Ceremony - 2"
+  },
+  {
+   "key": "S|42|1011232|0",
+   "bundle": "table 42",
+   "cn": "送月仪式-3",
+   "text": "Lunar Farewell Ceremony - 3"
+  },
+  {
+   "key": "S|42|1011242|0",
+   "bundle": "table 42",
+   "cn": "送月仪式-4",
+   "text": "Lunar Farewell Ceremony - 4"
+  },
+  {
+   "key": "S|42|1011253|0",
+   "bundle": "table 42",
+   "cn": "送月仪式-5",
+   "text": "Lunar Farewell Ceremony - 5"
+  },
+  {
+   "key": "S|42|1011263|0",
+   "bundle": "table 42",
+   "cn": "送月仪式-6",
+   "text": "Lunar Farewell Ceremony - 6"
+  },
+  {
+   "key": "S|42|1011272|0",
+   "bundle": "table 42",
+   "cn": "送月仪式-7",
+   "text": "Lunar Farewell Ceremony - 7"
+  },
+  {
+   "key": "S|42|1011312|0",
+   "bundle": "table 42",
+   "cn": "遗憾与约定-1",
+   "text": "Regrets and Promises - 1"
+  },
+  {
+   "key": "S|42|1011322|0",
+   "bundle": "table 42",
+   "cn": "遗憾与约定-2",
+   "text": "Regrets and Promises - 2"
+  },
+  {
+   "key": "S|42|1020112|0",
+   "bundle": "table 42",
+   "cn": "意外的帮助-1",
+   "text": "Unexpected Help - 1"
+  },
+  {
+   "key": "S|42|1020123|0",
+   "bundle": "table 42",
+   "cn": "意外的帮助-2",
+   "text": "Unexpected Help - 2"
+  },
+  {
+   "key": "S|42|1020134|0",
+   "bundle": "table 42",
+   "cn": "意外的帮助-3",
+   "text": "Unexpected Help - 3"
+  },
+  {
+   "key": "S|42|1020143|0",
+   "bundle": "table 42",
+   "cn": "意外的帮助-4",
+   "text": "Unexpected Help - 4"
+  },
+  {
+   "key": "S|42|1020153|0",
+   "bundle": "table 42",
+   "cn": "意外的帮助-5",
+   "text": "Unexpected Help - 5"
+  },
+  {
+   "key": "S|42|1020212|0",
+   "bundle": "table 42",
+   "cn": "新的空间-1",
+   "text": "New Field - 1"
+  },
+  {
+   "key": "S|42|1020223|0",
+   "bundle": "table 42",
+   "cn": "新的空间-2",
+   "text": "New Field - 2"
+  },
+  {
+   "key": "S|42|1020234|0",
+   "bundle": "table 42",
+   "cn": "新的空间-3",
+   "text": "New Field - 3"
+  },
+  {
+   "key": "S|42|1020243|0",
+   "bundle": "table 42",
+   "cn": "新的空间-4",
+   "text": "New Field - 4"
+  },
+  {
+   "key": "S|42|1020312|0",
+   "bundle": "table 42",
+   "cn": "珂的委托-1",
+   "text": "Cho's Commission - 1"
+  },
+  {
+   "key": "S|42|1020323|0",
+   "bundle": "table 42",
+   "cn": "珂的委托-2",
+   "text": "Cho's Commission - 2"
+  },
+  {
+   "key": "S|42|1020334|0",
+   "bundle": "table 42",
+   "cn": "珂的委托-3",
+   "text": "Cho's Commission - 3"
+  },
+  {
+   "key": "S|42|1020344|0",
+   "bundle": "table 42",
+   "cn": "珂的委托-4",
+   "text": "Cho's Commission - 4"
+  },
+  {
+   "key": "S|42|1020353|0",
+   "bundle": "table 42",
+   "cn": "珂的委托-5",
+   "text": "Cho's Commission - 5"
+  },
+  {
+   "key": "S|42|1020364|0",
+   "bundle": "table 42",
+   "cn": "珂的委托-6",
+   "text": "Cho's Commission - 6"
+  },
+  {
+   "key": "S|42|1020372|0",
+   "bundle": "table 42",
+   "cn": "珂的委托-7",
+   "text": "Cho's Commission - 7"
+  },
+  {
+   "key": "S|42|1020412|0",
+   "bundle": "table 42",
+   "cn": "探索转盘-1",
+   "text": "Explore the Wheel -1"
+  },
+  {
+   "key": "S|42|1020423|0",
+   "bundle": "table 42",
+   "cn": "探索转盘-2",
+   "text": "Explore the Wheel - 2"
+  },
+  {
+   "key": "S|42|1020434|0",
+   "bundle": "table 42",
+   "cn": "探索转盘-3",
+   "text": "Explore the Wheel - 3"
+  },
+  {
+   "key": "S|42|1020444|0",
+   "bundle": "table 42",
+   "cn": "探索转盘-4",
+   "text": "Explore the Wheel - 4"
+  },
+  {
+   "key": "S|42|1020453|0",
+   "bundle": "table 42",
+   "cn": "探索转盘-5",
+   "text": "Explore the Wheel - 5"
+  },
+  {
+   "key": "S|42|1020512|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（一）-1",
+   "text": "Ghosts and Music Box (I) - 1"
+  },
+  {
+   "key": "S|42|1020523|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（一）-2",
+   "text": "Ghosts and Music Box (I) - 2"
+  },
+  {
+   "key": "S|42|1020534|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（一）-3",
+   "text": "Ghosts and Music Box (I) - 3"
+  },
+  {
+   "key": "S|42|1020544|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（一）-4",
+   "text": "Ghosts and Music Box (I) - 4"
+  },
+  {
+   "key": "S|42|1020553|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（一）-5",
+   "text": "Ghosts and Music Box (I) - 5"
+  },
+  {
+   "key": "S|42|1020562|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（一）-6",
+   "text": "Ghosts and Music Box (I) - 6"
+  },
+  {
+   "key": "S|42|1020612|0",
+   "bundle": "table 42",
+   "cn": "音乐与灰物-1",
+   "text": "Music and Ashen Creatures - 1"
+  },
+  {
+   "key": "S|42|1020623|0",
+   "bundle": "table 42",
+   "cn": "音乐与灰物-2",
+   "text": "Music and Ashen Creatures - 2"
+  },
+  {
+   "key": "S|42|1020634|0",
+   "bundle": "table 42",
+   "cn": "音乐与灰物-3",
+   "text": "Music and Ashen Creatures - 3"
+  },
+  {
+   "key": "S|42|1020644|0",
+   "bundle": "table 42",
+   "cn": "音乐与灰物-4",
+   "text": "Music and Ashen Creatures - 4"
+  },
+  {
+   "key": "S|42|1020653|0",
+   "bundle": "table 42",
+   "cn": "音乐与灰物-5",
+   "text": "Music and Ashen Creatures - 5"
+  },
+  {
+   "key": "S|42|1020663|0",
+   "bundle": "table 42",
+   "cn": "音乐与灰物-6",
+   "text": "Music and Ashen Creatures - 6"
+  },
+  {
+   "key": "S|42|1020712|0",
+   "bundle": "table 42",
+   "cn": "封闭的空间-1",
+   "text": "Enclosed Field - 1"
+  },
+  {
+   "key": "S|42|1020723|0",
+   "bundle": "table 42",
+   "cn": "封闭的空间-2",
+   "text": "Enclosed Field - 2"
+  },
+  {
+   "key": "S|42|1020734|0",
+   "bundle": "table 42",
+   "cn": "封闭的空间-3",
+   "text": "Enclosed Field - 3"
+  },
+  {
+   "key": "S|42|1020743|0",
+   "bundle": "table 42",
+   "cn": "封闭的空间-4",
+   "text": "Enclosed Field - 4"
+  },
+  {
+   "key": "S|42|1020754|0",
+   "bundle": "table 42",
+   "cn": "封闭的空间-5",
+   "text": "Enclosed Field - 5"
+  },
+  {
+   "key": "S|42|1020763|0",
+   "bundle": "table 42",
+   "cn": "封闭的空间-6",
+   "text": "Enclosed Field - 6"
+  },
+  {
+   "key": "S|42|1020812|0",
+   "bundle": "table 42",
+   "cn": "罗塔夫人的喜好-1",
+   "text": "Madame Rota's preferences-1"
+  },
+  {
+   "key": "S|42|1020823|0",
+   "bundle": "table 42",
+   "cn": "罗塔夫人的喜好-2",
+   "text": "Madame Rota's Preferences - 2"
+  },
+  {
+   "key": "S|42|1020834|0",
+   "bundle": "table 42",
+   "cn": "罗塔夫人的喜好-3",
+   "text": "Madame Rota's Preferences - 3"
+  },
+  {
+   "key": "S|42|1020843|0",
+   "bundle": "table 42",
+   "cn": "罗塔夫人的喜好-4",
+   "text": "Madame Rota's Preferences - 4"
+  },
+  {
+   "key": "S|42|1020912|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（二）-1",
+   "text": "Ghosts and Music Box (II) - 1"
+  },
+  {
+   "key": "S|42|1020923|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（二）-2",
+   "text": "Ghosts and Music Box (II) - 2"
+  },
+  {
+   "key": "S|42|1020974|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（二）-3",
+   "text": "Ghosts and Music Box (II) - 3"
+  },
+  {
+   "key": "S|42|1021012|0",
+   "bundle": "table 42",
+   "cn": "浪漫片与恐怖片-1",
+   "text": "Romance Movies and Horror Movies - 1"
+  },
+  {
+   "key": "S|42|1021023|0",
+   "bundle": "table 42",
+   "cn": "浪漫片与恐怖片-2",
+   "text": "Romance Movies and Horror Movies - 2"
+  },
+  {
+   "key": "S|42|1021034|0",
+   "bundle": "table 42",
+   "cn": "浪漫片与恐怖片-3",
+   "text": "Romance Movies and Horror Movies - 3"
+  },
+  {
+   "key": "S|42|1021043|0",
+   "bundle": "table 42",
+   "cn": "浪漫片与恐怖片-4",
+   "text": "Romance Movies and Horror Movies - 4"
+  },
+  {
+   "key": "S|42|1021053|0",
+   "bundle": "table 42",
+   "cn": "浪漫片与恐怖片-5",
+   "text": "Romance Movies and Horror Movies - 5"
+  },
+  {
+   "key": "S|42|1021062|0",
+   "bundle": "table 42",
+   "cn": "浪漫片与恐怖片-6",
+   "text": "Romance Movies and Horror Movies - 6"
+  },
+  {
+   "key": "S|42|1021112|0",
+   "bundle": "table 42",
+   "cn": "给亲爱的海伦-1",
+   "text": "To Dear Helen - 1"
+  },
+  {
+   "key": "S|42|1021123|0",
+   "bundle": "table 42",
+   "cn": "给亲爱的海伦-2",
+   "text": "To Dear Helen - 2"
+  },
+  {
+   "key": "S|42|1021134|0",
+   "bundle": "table 42",
+   "cn": "给亲爱的海伦-3",
+   "text": "To Dear Helen - 3"
+  },
+  {
+   "key": "S|42|1021143|0",
+   "bundle": "table 42",
+   "cn": "给亲爱的海伦-4",
+   "text": "To Dear Helen - 4"
+  },
+  {
+   "key": "S|42|1021152|0",
+   "bundle": "table 42",
+   "cn": "给亲爱的海伦-5",
+   "text": "To Dear Helen - 5"
+  },
+  {
+   "key": "S|42|1021212|0",
+   "bundle": "table 42",
+   "cn": "找回发条-1",
+   "text": "Recover the Clockwork - 1"
+  },
+  {
+   "key": "S|42|1021223|0",
+   "bundle": "table 42",
+   "cn": "找回发条-2",
+   "text": "Recover the Clockwork - 2"
+  },
+  {
+   "key": "S|42|1021234|0",
+   "bundle": "table 42",
+   "cn": "找回发条-3",
+   "text": "Recover the Clockwork - 3"
+  },
+  {
+   "key": "S|42|1021244|0",
+   "bundle": "table 42",
+   "cn": "找回发条-4",
+   "text": "Recover the Clockwork - 4"
+  },
+  {
+   "key": "S|42|1021254|0",
+   "bundle": "table 42",
+   "cn": "找回发条-5",
+   "text": "Recover the Clockwork - 5"
+  },
+  {
+   "key": "S|42|1021264|0",
+   "bundle": "table 42",
+   "cn": "找回发条-6",
+   "text": "Recover the Clockwork - 6"
+  },
+  {
+   "key": "S|42|1021274|0",
+   "bundle": "table 42",
+   "cn": "找回发条-7",
+   "text": "Recover the Clockwork - 7"
+  },
+  {
+   "key": "S|42|1021312|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（三）-1",
+   "text": "Ghosts and Music Box (III) - 1"
+  },
+  {
+   "key": "S|42|1021323|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（三）-2",
+   "text": "Ghosts and Music Box (III) - 2"
+  },
+  {
+   "key": "S|42|1021333|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（三）-3",
+   "text": "Ghosts and Music Box (III) - 3"
+  },
+  {
+   "key": "S|42|1021343|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（三）-4",
+   "text": "Ghosts and Music Box (III) - 4"
+  },
+  {
+   "key": "S|42|1021352|0",
+   "bundle": "table 42",
+   "cn": "幽灵与八音盒（三）-5",
+   "text": "Ghosts and Music Box (III) - 5"
+  },
+  {
+   "key": "S|42|1021412|0",
+   "bundle": "table 42",
+   "cn": "神秘人-1",
+   "text": "Mysterious Person - 1"
+  },
+  {
+   "key": "S|42|1030112|0",
+   "bundle": "table 42",
+   "cn": "神秘的哭声-1",
+   "text": "Mysterious Sobs - 1"
+  },
+  {
+   "key": "S|42|1030123|0",
+   "bundle": "table 42",
+   "cn": "神秘的哭声-2",
+   "text": "Mysterious Sobs - 2"
+  },
+  {
+   "key": "S|42|1030132|0",
+   "bundle": "table 42",
+   "cn": "神秘的哭声-3",
+   "text": "Mysterious Sobs - 3"
+  },
+  {
+   "key": "S|42|1030143|0",
+   "bundle": "table 42",
+   "cn": "神秘的哭声-4",
+   "text": "Mysterious Sobs - 4"
+  },
+  {
+   "key": "S|42|1030153|0",
+   "bundle": "table 42",
+   "cn": "神秘的哭声-5",
+   "text": "Mysterious Sobs - 5"
+  },
+  {
+   "key": "S|42|1030162|0",
+   "bundle": "table 42",
+   "cn": "神秘的哭声-6",
+   "text": "Mysterious Sobs - 6"
+  },
+  {
+   "key": "S|42|1030212|0",
+   "bundle": "table 42",
+   "cn": "灵会的委托-1",
+   "text": "Astral Coterie's Commission - 1"
+  },
+  {
+   "key": "S|42|1030223|0",
+   "bundle": "table 42",
+   "cn": "灵会的委托-2",
+   "text": "Astral Coterie's Commission - 2"
+  },
+  {
+   "key": "S|42|1030233|0",
+   "bundle": "table 42",
+   "cn": "灵会的委托-3",
+   "text": "Astral Coterie's Commission - 3"
+  },
+  {
+   "key": "S|42|1030243|0",
+   "bundle": "table 42",
+   "cn": "灵会的委托-4",
+   "text": "Astral Coterie's Commission - 4"
+  },
+  {
+   "key": "S|42|1030253|0",
+   "bundle": "table 42",
+   "cn": "灵会的委托-5",
+   "text": "Astral Coterie's Commission - 5"
+  },
+  {
+   "key": "S|42|1030273|0",
+   "bundle": "table 42",
+   "cn": "灵会的委托-6",
+   "text": "Astral Coterie's Commission - 6"
+  },
+  {
+   "key": "S|42|1030293|0",
+   "bundle": "table 42",
+   "cn": "灵会的委托-7",
+   "text": "Astral Coterie's Commission - 7"
+  },
+  {
+   "key": "S|42|1030312|0",
+   "bundle": "table 42",
+   "cn": "旅行博主-1",
+   "text": "Travel Vlogger - 1"
+  },
+  {
+   "key": "S|42|1030323|0",
+   "bundle": "table 42",
+   "cn": "旅行博主-2",
+   "text": "Travel Vlogger - 2"
+  },
+  {
+   "key": "S|42|1030333|0",
+   "bundle": "table 42",
+   "cn": "旅行博主-3",
+   "text": "Travel Vlogger - 3"
+  },
+  {
+   "key": "S|42|1030343|0",
+   "bundle": "table 42",
+   "cn": "旅行博主-4",
+   "text": "Travel Vlogger - 4"
+  },
+  {
+   "key": "S|42|1030353|0",
+   "bundle": "table 42",
+   "cn": "旅行博主-5",
+   "text": "Travel Vlogger - 5"
+  },
+  {
+   "key": "S|42|1030363|0",
+   "bundle": "table 42",
+   "cn": "旅行博主-6",
+   "text": "Travel Vlogger - 6"
+  },
+  {
+   "key": "S|42|1030412|0",
+   "bundle": "table 42",
+   "cn": "山茶花少女-1",
+   "text": "Camellia Girl - 1"
+  },
+  {
+   "key": "S|42|1030423|0",
+   "bundle": "table 42",
+   "cn": "山茶花少女-2",
+   "text": "Camellia Girl - 2"
+  },
+  {
+   "key": "S|42|1030433|0",
+   "bundle": "table 42",
+   "cn": "山茶花少女-3",
+   "text": "Camellia Girl - 3"
+  },
+  {
+   "key": "S|42|1030443|0",
+   "bundle": "table 42",
+   "cn": "山茶花少女-4",
+   "text": "Camellia Girl - 4"
+  },
+  {
+   "key": "S|42|1030453|0",
+   "bundle": "table 42",
+   "cn": "山茶花少女-5",
+   "text": "Camellia Girl - 5"
+  },
+  {
+   "key": "S|42|1030473|0",
+   "bundle": "table 42",
+   "cn": "山茶花少女-6",
+   "text": "Camellia Girl - 6"
+  },
+  {
+   "key": "S|42|1030493|0",
+   "bundle": "table 42",
+   "cn": "山茶花少女-7",
+   "text": "Camellia Girl - 7"
+  },
+  {
+   "key": "S|42|1030512|0",
+   "bundle": "table 42",
+   "cn": "雾山旧忆-1",
+   "text": "Tales of Misty Hill - 1"
+  },
+  {
+   "key": "S|42|1030522|0",
+   "bundle": "table 42",
+   "cn": "雾山旧忆-2",
+   "text": "Tales of Misty Hill - 2"
+  },
+  {
+   "key": "S|42|1030533|0",
+   "bundle": "table 42",
+   "cn": "雾山旧忆-3",
+   "text": "Tales of Misty Hill - 3"
+  },
+  {
+   "key": "S|42|1030543|0",
+   "bundle": "table 42",
+   "cn": "雾山旧忆-4",
+   "text": "Tales of Misty Hill - 4"
+  },
+  {
+   "key": "S|42|1030553|0",
+   "bundle": "table 42",
+   "cn": "雾山旧忆-5",
+   "text": "Tales of Misty Hill - 5"
+  },
+  {
+   "key": "S|42|1030573|0",
+   "bundle": "table 42",
+   "cn": "雾山旧忆-6",
+   "text": "Tales of Misty Hill - 6"
+  },
+  {
+   "key": "S|42|1030583|0",
+   "bundle": "table 42",
+   "cn": "雾山旧忆-7",
+   "text": "Tales of Misty Hill - 7"
+  },
+  {
+   "key": "S|42|1030612|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-1",
+   "text": "Mores of Shimohara - 1"
+  },
+  {
+   "key": "S|42|1030622|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-2",
+   "text": "Mores of Shimohara - 2"
+  },
+  {
+   "key": "S|42|1030633|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-3",
+   "text": "Mores of Shimohara - 3"
+  },
+  {
+   "key": "S|42|1030643|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-4",
+   "text": "Mores of Shimohara - 4"
+  },
+  {
+   "key": "S|42|1030663|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-5",
+   "text": "Mores of Shimohara - 5"
+  },
+  {
+   "key": "S|42|1030673|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-6",
+   "text": "Mores of Shimohara - 6"
+  },
+  {
+   "key": "S|42|1030682|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-7",
+   "text": "Mores of Shimohara - 7"
+  },
+  {
+   "key": "S|42|1030693|0",
+   "bundle": "table 42",
+   "cn": "下原风土记-8",
+   "text": "Mores of Shimohara - 8"
+  },
+  {
+   "key": "S|42|1030712|0",
+   "bundle": "table 42",
+   "cn": "再会与初次对话-1",
+   "text": "Reunion and First Conversation - 1"
+  },
+  {
+   "key": "S|42|1030722|0",
+   "bundle": "table 42",
+   "cn": "再会与初次对话-2",
+   "text": "Reunion and First Conversation - 2"
+  },
+  {
+   "key": "S|42|1030733|0",
+   "bundle": "table 42",
+   "cn": "再会与初次对话-3",
+   "text": "Reunion and First Conversation - 3"
+  },
+  {
+   "key": "S|42|1030763|0",
+   "bundle": "table 42",
+   "cn": "再会与初次对话-4",
+   "text": "Reunion and First Conversation - 4"
+  },
+  {
+   "key": "S|42|1030772|0",
+   "bundle": "table 42",
+   "cn": "再会与初次对话-5",
+   "text": "Reunion and First Conversation - 5"
+  },
+  {
+   "key": "S|42|1030783|0",
+   "bundle": "table 42",
+   "cn": "再会与初次对话-6",
+   "text": "Reunion and First Conversation - 6"
+  },
+  {
+   "key": "S|42|1030812|0",
+   "bundle": "table 42",
+   "cn": "心意-1",
+   "text": "Goodwill - 1"
+  },
+  {
+   "key": "S|42|1030822|0",
+   "bundle": "table 42",
+   "cn": "心意-2",
+   "text": "Goodwill - 2"
+  },
+  {
+   "key": "S|42|1030833|0",
+   "bundle": "table 42",
+   "cn": "心意-3",
+   "text": "Goodwill - 3"
+  },
+  {
+   "key": "S|42|1030843|0",
+   "bundle": "table 42",
+   "cn": "心意-4",
+   "text": "Goodwill - 4"
+  },
+  {
+   "key": "S|42|1030853|0",
+   "bundle": "table 42",
+   "cn": "心意-5",
+   "text": "Goodwill - 5"
+  },
+  {
+   "key": "S|42|1030863|0",
+   "bundle": "table 42",
+   "cn": "心意-6",
+   "text": "Goodwill - 6"
+  },
+  {
+   "key": "S|42|1030873|0",
+   "bundle": "table 42",
+   "cn": "心意-7",
+   "text": "Goodwill - 7"
+  },
+  {
+   "key": "S|42|1030882|0",
+   "bundle": "table 42",
+   "cn": "心意-8",
+   "text": "Goodwill - 8"
+  },
+  {
+   "key": "S|42|1030893|0",
+   "bundle": "table 42",
+   "cn": "心意-9",
+   "text": "Goodwill - 9"
+  },
+  {
+   "key": "S|42|1030912|0",
+   "bundle": "table 42",
+   "cn": "今昔的交汇-1",
+   "text": "Crossing of Past and Present - 1"
+  },
+  {
+   "key": "S|42|1030922|0",
+   "bundle": "table 42",
+   "cn": "今昔的交汇-2",
+   "text": "Crossing of Past and Present - 2"
+  },
+  {
+   "key": "S|42|1030933|0",
+   "bundle": "table 42",
+   "cn": "今昔的交汇-3",
+   "text": "Crossing of Past and Present - 3"
+  },
+  {
+   "key": "S|42|1030952|0",
+   "bundle": "table 42",
+   "cn": "今昔的交汇-4",
+   "text": "Crossing of Past and Present - 4"
+  },
+  {
+   "key": "S|42|1030963|0",
+   "bundle": "table 42",
+   "cn": "今昔的交汇-5",
+   "text": "Crossing of Past and Present - 5"
+  },
+  {
+   "key": "S|42|1030972|0",
+   "bundle": "table 42",
+   "cn": "今昔的交汇-6",
+   "text": "Crossing of Past and Present - 6"
+  },
+  {
+   "key": "S|42|1030983|0",
+   "bundle": "table 42",
+   "cn": "今昔的交汇-7",
+   "text": "Crossing of Past and Present - 7"
+  },
+  {
+   "key": "S|42|1031012|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-1",
+   "text": "Another Conversation - 1"
+  },
+  {
+   "key": "S|42|1031023|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-2",
+   "text": "Another Conversation - 2"
+  },
+  {
+   "key": "S|42|1031033|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-3",
+   "text": "Another Conversation - 3"
+  },
+  {
+   "key": "S|42|1031043|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-4",
+   "text": "Another Conversation - 4"
+  },
+  {
+   "key": "S|42|1031053|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-5",
+   "text": "Another Conversation - 5"
+  },
+  {
+   "key": "S|42|1031062|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-6",
+   "text": "Another Conversation - 6"
+  },
+  {
+   "key": "S|42|1031072|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-7",
+   "text": "Another Conversation - 7"
+  },
+  {
+   "key": "S|42|1031083|0",
+   "bundle": "table 42",
+   "cn": "再一次对话-8",
+   "text": "Another Conversation - 8"
+  },
+  {
+   "key": "S|42|1031112|0",
+   "bundle": "table 42",
+   "cn": "暂别-1",
+   "text": "Till Next Time - 1"
+  },
+  {
+   "key": "S|42|1031123|0",
+   "bundle": "table 42",
+   "cn": "暂别-2",
+   "text": "Till Next Time - 2"
+  },
+  {
+   "key": "S|42|1031133|0",
+   "bundle": "table 42",
+   "cn": "暂别-3",
+   "text": "Till Next Time - 3"
+  },
+  {
+   "key": "S|42|1031143|0",
+   "bundle": "table 42",
+   "cn": "暂别-4",
+   "text": "Till Next Time - 4"
+  },
+  {
+   "key": "S|42|1031153|0",
+   "bundle": "table 42",
+   "cn": "暂别-5",
+   "text": "Till Next Time - 5"
+  },
+  {
+   "key": "S|42|1031163|0",
+   "bundle": "table 42",
+   "cn": "暂别-6",
+   "text": "Till Next Time - 6"
+  },
+  {
+   "key": "S|42|1031173|0",
+   "bundle": "table 42",
+   "cn": "暂别-7",
+   "text": "Till Next Time - 7"
+  },
+  {
+   "key": "S|42|1031182|0",
+   "bundle": "table 42",
+   "cn": "暂别-8",
+   "text": "Till Next Time - 8"
+  },
+  {
+   "key": "S|42|1031212|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-1",
+   "text": "Inspiration and Hope - 1"
+  },
+  {
+   "key": "S|42|1031222|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-2",
+   "text": "Inspiration and Hope - 2"
+  },
+  {
+   "key": "S|42|1031233|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-3",
+   "text": "Inspiration and Hope - 3"
+  },
+  {
+   "key": "S|42|1031243|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-4",
+   "text": "Inspiration and Hope - 4"
+  },
+  {
+   "key": "S|42|1031253|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-5",
+   "text": "Inspiration and Hope - 5"
+  },
+  {
+   "key": "S|42|1031263|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-6",
+   "text": "Inspiration and Hope - 6"
+  },
+  {
+   "key": "S|42|1031273|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-7",
+   "text": "Inspiration and Hope - 7"
+  },
+  {
+   "key": "S|42|1031283|0",
+   "bundle": "table 42",
+   "cn": "灵感与希望-8",
+   "text": "Inspiration and Hope - 8"
+  },
+  {
+   "key": "S|42|1031313|0",
+   "bundle": "table 42",
+   "cn": "等待与希望-1",
+   "text": "Waiting and Hope - 1"
+  },
+  {
+   "key": "S|42|1031323|0",
+   "bundle": "table 42",
+   "cn": "等待与希望-2",
+   "text": "Waiting and Hope - 2"
+  },
+  {
+   "key": "S|42|1031333|0",
+   "bundle": "table 42",
+   "cn": "等待与希望-3",
+   "text": "Waiting and Hope - 3"
+  },
+  {
+   "key": "S|42|1031343|0",
+   "bundle": "table 42",
+   "cn": "等待与希望-4",
+   "text": "Waiting and Hope - 4"
+  },
+  {
+   "key": "S|42|1031352|0",
+   "bundle": "table 42",
+   "cn": "等待与希望-5",
+   "text": "Waiting and Hope - 5"
+  },
+  {
+   "key": "S|42|1031412|0",
+   "bundle": "table 42",
+   "cn": "于阳光下-1",
+   "text": "In the Sun - 1"
+  },
+  {
+   "key": "S|42|1031423|0",
+   "bundle": "table 42",
+   "cn": "于阳光下-2",
+   "text": "In the Sun - 2"
+  },
+  {
+   "key": "S|42|1031433|0",
+   "bundle": "table 42",
+   "cn": "于阳光下-3",
+   "text": "In the Sun - 3"
+  },
+  {
+   "key": "S|42|1031443|0",
+   "bundle": "table 42",
+   "cn": "于阳光下-4",
+   "text": "In the Sun - 4"
+  },
+  {
+   "key": "S|42|1031452|0",
+   "bundle": "table 42",
+   "cn": "于阳光下-5",
+   "text": "In the Sun - 5"
+  },
+  {
+   "key": "S|42|1031462|0",
+   "bundle": "table 42",
+   "cn": "于阳光下-6",
+   "text": "In the Sun - 6"
+  },
+  {
+   "key": "S|42|1040112|0",
+   "bundle": "table 42",
+   "cn": "新人调查员-1",
+   "text": "Tyro Investigator - 1"
+  },
+  {
+   "key": "S|42|1040123|0",
+   "bundle": "table 42",
+   "cn": "新人调查员-2",
+   "text": "Tyro Investigator - 2"
+  },
+  {
+   "key": "S|42|1040133|0",
+   "bundle": "table 42",
+   "cn": "新人调查员-3",
+   "text": "Tyro Investigator - 3"
+  },
+  {
+   "key": "S|42|1040143|0",
+   "bundle": "table 42",
+   "cn": "新人调查员-4",
+   "text": "Tyro Investigator - 4"
+  },
+  {
+   "key": "S|42|1040153|0",
+   "bundle": "table 42",
+   "cn": "新人调查员-5",
+   "text": "Tyro Investigator - 5"
+  },
+  {
+   "key": "S|42|1040172|0",
+   "bundle": "table 42",
+   "cn": "新人调查员-6",
+   "text": "Tyro Investigator - 6"
+  },
+  {
+   "key": "S|42|1040182|0",
+   "bundle": "table 42",
+   "cn": "新人调查员-7",
+   "text": "Tyro Investigator - 7"
+  },
+  {
+   "key": "S|42|1040212|0",
+   "bundle": "table 42",
+   "cn": "黑手套的魔术-1",
+   "text": "Black Gloves Conjuring - 1"
+  },
+  {
+   "key": "S|42|1040223|0",
+   "bundle": "table 42",
+   "cn": "黑手套的魔术-2",
+   "text": "Black Gloves Conjuring - 2"
+  },
+  {
+   "key": "S|42|1040233|0",
+   "bundle": "table 42",
+   "cn": "黑手套的魔术-3",
+   "text": "Black Gloves Conjuring - 3"
+  },
+  {
+   "key": "S|42|1040243|0",
+   "bundle": "table 42",
+   "cn": "黑手套的魔术-4",
+   "text": "Black Gloves Conjuring - 4"
+  },
+  {
+   "key": "S|42|1040253|0",
+   "bundle": "table 42",
+   "cn": "黑手套的魔术-5",
+   "text": "Black Gloves Conjuring - 5"
+  },
+  {
+   "key": "S|42|1040263|0",
+   "bundle": "table 42",
+   "cn": "黑手套的魔术-6",
+   "text": "Black Gloves Conjuring - 6"
+  },
+  {
+   "key": "S|42|1040272|0",
+   "bundle": "table 42",
+   "cn": "黑手套的魔术-7",
+   "text": "Black Gloves Conjuring - 7"
+  },
+  {
+   "key": "S|42|1040312|0",
+   "bundle": "table 42",
+   "cn": "研究员的委托-1",
+   "text": "Researcher's Commission - 1"
+  },
+  {
+   "key": "S|42|1040323|0",
+   "bundle": "table 42",
+   "cn": "研究员的委托-2",
+   "text": "Researcher's Commission - 2"
+  },
+  {
+   "key": "S|42|1040333|0",
+   "bundle": "table 42",
+   "cn": "研究员的委托-3",
+   "text": "Researcher's Commission - 3"
+  },
+  {
+   "key": "S|42|1040343|0",
+   "bundle": "table 42",
+   "cn": "研究员的委托-4",
+   "text": "Researcher's Commission - 4"
+  },
+  {
+   "key": "S|42|1040353|0",
+   "bundle": "table 42",
+   "cn": "研究员的委托-5",
+   "text": "Researcher's Commission - 5"
+  },
+  {
+   "key": "S|42|1040373|0",
+   "bundle": "table 42",
+   "cn": "研究员的委托-6",
+   "text": "Researcher's Commission - 6"
+  },
+  {
+   "key": "S|42|1040412|0",
+   "bundle": "table 42",
+   "cn": "又是朵拉-1",
+   "text": "Dora Again - 1"
+  },
+  {
+   "key": "S|42|1040423|0",
+   "bundle": "table 42",
+   "cn": "又是朵拉-2",
+   "text": "Dora Again - 2"
+  },
+  {
+   "key": "S|42|1040433|0",
+   "bundle": "table 42",
+   "cn": "又是朵拉-3",
+   "text": "Dora Again - 3"
+  },
+  {
+   "key": "S|42|1040443|0",
+   "bundle": "table 42",
+   "cn": "又是朵拉-4",
+   "text": "Dora Again - 4"
+  },
+  {
+   "key": "S|42|1040453|0",
+   "bundle": "table 42",
+   "cn": "又是朵拉-5",
+   "text": "Dora Again - 5"
+  },
+  {
+   "key": "S|42|1040463|0",
+   "bundle": "table 42",
+   "cn": "又是朵拉-6",
+   "text": "Dora Again - 6"
+  },
+  {
+   "key": "S|42|1040472|0",
+   "bundle": "table 42",
+   "cn": "又是朵拉-7",
+   "text": "Dora Again - 7"
+  },
+  {
+   "key": "S|42|1040512|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-1",
+   "text": "Meta's Work - 1"
+  },
+  {
+   "key": "S|42|1040523|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-2",
+   "text": "Meta's Work - 2"
+  },
+  {
+   "key": "S|42|1040533|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-3",
+   "text": "Meta's Work - 3"
+  },
+  {
+   "key": "S|42|1040543|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-4",
+   "text": "Meta's Work - 4"
+  },
+  {
+   "key": "S|42|1040553|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-5",
+   "text": "Meta's Work - 5"
+  },
+  {
+   "key": "S|42|1040563|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-6",
+   "text": "Meta's Work - 6"
+  },
+  {
+   "key": "S|42|1040573|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-7",
+   "text": "Meta's Work - 7"
+  },
+  {
+   "key": "S|42|1040582|0",
+   "bundle": "table 42",
+   "cn": "麦塔的工作-8",
+   "text": "Meta's Work - 8"
+  },
+  {
+   "key": "S|42|1040612|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-1",
+   "text": "The Rumored Peeker Group - 1"
+  },
+  {
+   "key": "S|42|1040623|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-2",
+   "text": "The Rumored Peeker Group - 2"
+  },
+  {
+   "key": "S|42|1040633|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-3",
+   "text": "The Rumored Peeker Group - 3"
+  },
+  {
+   "key": "S|42|1040643|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-4",
+   "text": "The Rumored Peeker Group - 4"
+  },
+  {
+   "key": "S|42|1040653|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-5",
+   "text": "The Rumored Peeker Group - 5"
+  },
+  {
+   "key": "S|42|1040663|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-6",
+   "text": "The Rumored Peeker Group - 6"
+  },
+  {
+   "key": "S|42|1040672|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-7",
+   "text": "The Rumored Peeker Group - 7"
+  },
+  {
+   "key": "S|42|1040683|0",
+   "bundle": "table 42",
+   "cn": "传闻中的瞅瞅团-8",
+   "text": "The Rumored Peeker Group - 8"
+  },
+  {
+   "key": "S|42|1040712|0",
+   "bundle": "table 42",
+   "cn": "隐秘的过去-1",
+   "text": "Secret Past - 1"
+  },
+  {
+   "key": "S|42|1040723|0",
+   "bundle": "table 42",
+   "cn": "隐秘的过去-2",
+   "text": "Secret Past - 2"
+  },
+  {
+   "key": "S|42|1040733|0",
+   "bundle": "table 42",
+   "cn": "隐秘的过去-3",
+   "text": "Secret Past - 3"
+  },
+  {
+   "key": "S|42|1040743|0",
+   "bundle": "table 42",
+   "cn": "隐秘的过去-4",
+   "text": "Secret Past - 4"
+  },
+  {
+   "key": "S|42|1040753|0",
+   "bundle": "table 42",
+   "cn": "隐秘的过去-5",
+   "text": "Secret Past - 5"
+  },
+  {
+   "key": "S|42|1040762|0",
+   "bundle": "table 42",
+   "cn": "隐秘的过去-6",
+   "text": "Secret Past - 6"
+  },
+  {
+   "key": "S|42|1040812|0",
+   "bundle": "table 42",
+   "cn": "诗的困惑-1",
+   "text": "Shiika's Confusion - 1"
+  },
+  {
+   "key": "S|42|1040823|0",
+   "bundle": "table 42",
+   "cn": "诗的困惑-2",
+   "text": "Shiika's Confusion - 2"
+  },
+  {
+   "key": "S|42|1040833|0",
+   "bundle": "table 42",
+   "cn": "诗的困惑-3",
+   "text": "Shiika's Confusion - 3"
+  },
+  {
+   "key": "S|42|1040843|0",
+   "bundle": "table 42",
+   "cn": "诗的困惑-4",
+   "text": "Shiika's Confusion - 4"
+  },
+  {
+   "key": "S|42|1040853|0",
+   "bundle": "table 42",
+   "cn": "诗的困惑-5",
+   "text": "Shiika's Confusion - 5"
+  },
+  {
+   "key": "S|42|1040863|0",
+   "bundle": "table 42",
+   "cn": "诗的困惑-6",
+   "text": "Shiika's Confusion - 6"
+  },
+  {
+   "key": "S|42|1040872|0",
+   "bundle": "table 42",
+   "cn": "诗的困惑-7",
+   "text": "Shiika's Confusion - 7"
+  },
+  {
+   "key": "S|42|1040912|0",
+   "bundle": "table 42",
+   "cn": "神秘装置-1",
+   "text": "Mysterious Device - 1"
+  },
+  {
+   "key": "S|42|1040923|0",
+   "bundle": "table 42",
+   "cn": "神秘装置-2",
+   "text": "Mysterious Device - 2"
+  },
+  {
+   "key": "S|42|1040933|0",
+   "bundle": "table 42",
+   "cn": "神秘装置-3",
+   "text": "Mysterious Device - 3"
+  },
+  {
+   "key": "S|42|1040943|0",
+   "bundle": "table 42",
+   "cn": "神秘装置-4",
+   "text": "Mysterious Device - 4"
+  },
+  {
+   "key": "S|42|1040953|0",
+   "bundle": "table 42",
+   "cn": "神秘装置-5",
+   "text": "Mysterious Device - 5"
+  },
+  {
+   "key": "S|42|1040962|0",
+   "bundle": "table 42",
+   "cn": "神秘装置-6",
+   "text": "Mysterious Device - 6"
+  },
+  {
+   "key": "S|42|1041012|0",
+   "bundle": "table 42",
+   "cn": "“异化器”-1",
+   "text": "Mutator - 1"
+  },
+  {
+   "key": "S|42|1041023|0",
+   "bundle": "table 42",
+   "cn": "“异化器”-2",
+   "text": "Mutator - 2"
+  },
+  {
+   "key": "S|42|1041033|0",
+   "bundle": "table 42",
+   "cn": "“异化器”-3",
+   "text": "Mutator - 3"
+  },
+  {
+   "key": "S|42|1041043|0",
+   "bundle": "table 42",
+   "cn": "“异化器”-4",
+   "text": "Mutator - 4"
+  },
+  {
+   "key": "S|42|1041053|0",
+   "bundle": "table 42",
+   "cn": "“异化器”-5",
+   "text": "Mutator - 5"
+  },
+  {
+   "key": "S|42|1041062|0",
+   "bundle": "table 42",
+   "cn": "“异化器”-6",
+   "text": "Mutator - 6"
+  },
+  {
+   "key": "S|42|1041112|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-1",
+   "text": "She's Come (I) - 1"
+  },
+  {
+   "key": "S|42|1041123|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-2",
+   "text": "She's Come (I) - 2"
+  },
+  {
+   "key": "S|42|1041133|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-3",
+   "text": "She's Come (I) - 3"
+  },
+  {
+   "key": "S|42|1041143|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-4",
+   "text": "She's Come (I) - 4"
+  },
+  {
+   "key": "S|42|1041153|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-5",
+   "text": "She's Come (I) - 5"
+  },
+  {
+   "key": "S|42|1041163|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-6",
+   "text": "She's Come (I) - 6"
+  },
+  {
+   "key": "S|42|1041173|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-7",
+   "text": "She's Come (I) - 7"
+  },
+  {
+   "key": "S|42|1041183|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-8",
+   "text": "She's Come (I) - 8"
+  },
+  {
+   "key": "S|42|1041192|0",
+   "bundle": "table 42",
+   "cn": "她来了（一）-9",
+   "text": "She's Come (I) - 9"
+  },
+  {
+   "key": "S|42|1041212|0",
+   "bundle": "table 42",
+   "cn": "她来了（二）-1",
+   "text": "She's Come (II) - 1"
+  },
+  {
+   "key": "S|42|1041223|0",
+   "bundle": "table 42",
+   "cn": "她来了（二）-2",
+   "text": "She's Come (II) - 2"
+  },
+  {
+   "key": "S|42|1041233|0",
+   "bundle": "table 42",
+   "cn": "她来了（二）-3",
+   "text": "She's Come (II) - 3"
+  },
+  {
+   "key": "S|42|1041243|0",
+   "bundle": "table 42",
+   "cn": "她来了（二）-4",
+   "text": "She's Come (II) - 4"
+  },
+  {
+   "key": "S|42|1041253|0",
+   "bundle": "table 42",
+   "cn": "她来了（二）-5",
+   "text": "She's Come (II) - 5"
+  },
+  {
+   "key": "S|42|1041263|0",
+   "bundle": "table 42",
+   "cn": "她来了（二）-6",
+   "text": "She's Come (II) - 6"
+  },
+  {
+   "key": "S|42|1041272|0",
+   "bundle": "table 42",
+   "cn": "她来了（二）-7",
+   "text": "She's Come (II) - 7"
+  },
+  {
+   "key": "S|42|1041312|0",
+   "bundle": "table 42",
+   "cn": "她来了（三）-1",
+   "text": "She's Come (III) - 1"
+  },
+  {
+   "key": "S|42|1041322|0",
+   "bundle": "table 42",
+   "cn": "她来了（三）-2",
+   "text": "She's Come (III) - 2"
+  },
+  {
+   "key": "S|42|1041333|0",
+   "bundle": "table 42",
+   "cn": "她来了（三）-3",
+   "text": "She's Come (III) - 3"
+  },
+  {
+   "key": "S|42|1041343|0",
+   "bundle": "table 42",
+   "cn": "她来了（三）-4",
+   "text": "She's Come (III) - 4"
+  },
+  {
+   "key": "S|42|1041353|0",
+   "bundle": "table 42",
+   "cn": "她来了（三）-5",
+   "text": "She's Come (III) - 5"
+  },
+  {
+   "key": "S|42|1041363|0",
+   "bundle": "table 42",
+   "cn": "她来了（三）-6",
+   "text": "She's Come (III) - 6"
+  },
+  {
+   "key": "S|42|1041373|0",
+   "bundle": "table 42",
+   "cn": "她来了（三）-7",
+   "text": "She's Come (III) - 7"
+  },
+  {
+   "key": "S|42|1041412|0",
+   "bundle": "table 42",
+   "cn": "她的意图-1",
+   "text": "Her Intentions - 1"
+  },
+  {
+   "key": "S|42|1041423|0",
+   "bundle": "table 42",
+   "cn": "她的意图-2",
+   "text": "Her Intentions - 2"
+  },
+  {
+   "key": "S|42|1041433|0",
+   "bundle": "table 42",
+   "cn": "她的意图-3",
+   "text": "Her Intentions - 3"
+  },
+  {
+   "key": "S|42|1041443|0",
+   "bundle": "table 42",
+   "cn": "她的意图-4",
+   "text": "Her Intentions - 4"
+  },
+  {
+   "key": "S|42|1041453|0",
+   "bundle": "table 42",
+   "cn": "她的意图-5",
+   "text": "Her Intentions - 5"
+  },
+  {
+   "key": "S|42|1041463|0",
+   "bundle": "table 42",
+   "cn": "她的意图-6",
+   "text": "Her Intentions - 6"
+  },
+  {
+   "key": "S|42|1041472|0",
+   "bundle": "table 42",
+   "cn": "她的意图-7",
+   "text": "Her Intentions - 7"
+  },
+  {
+   "key": "S|42|1050112|0",
+   "bundle": "table 42",
+   "cn": "新的朋友-1",
+   "text": "New Friend - 1"
+  },
+  {
+   "key": "S|42|1050123|0",
+   "bundle": "table 42",
+   "cn": "新的朋友-2",
+   "text": "New Friend - 2"
+  },
+  {
+   "key": "S|42|1050133|0",
+   "bundle": "table 42",
+   "cn": "新的朋友-3",
+   "text": "New Friend - 3"
+  },
+  {
+   "key": "S|42|1050143|0",
+   "bundle": "table 42",
+   "cn": "新的朋友-4",
+   "text": "New Friend - 4"
+  },
+  {
+   "key": "S|42|1050153|0",
+   "bundle": "table 42",
+   "cn": "新的朋友-5",
+   "text": "New Friend - 5"
+  },
+  {
+   "key": "S|42|1050163|0",
+   "bundle": "table 42",
+   "cn": "新的朋友-6",
+   "text": "New Friend - 6"
+  },
+  {
+   "key": "S|42|1050172|0",
+   "bundle": "table 42",
+   "cn": "新的朋友-7",
+   "text": "New Friend - 7"
+  },
+  {
+   "key": "S|42|1050212|0",
+   "bundle": "table 42",
+   "cn": "小小的散步-1",
+   "text": "A Short Stroll - 1"
+  },
+  {
+   "key": "S|42|1050223|0",
+   "bundle": "table 42",
+   "cn": "小小的散步-2",
+   "text": "A Short Stroll - 2"
+  },
+  {
+   "key": "S|42|1050233|0",
+   "bundle": "table 42",
+   "cn": "小小的散步-3",
+   "text": "A Short Stroll - 3"
+  },
+  {
+   "key": "S|42|1050243|0",
+   "bundle": "table 42",
+   "cn": "小小的散步-4",
+   "text": "A Short Stroll - 4"
+  },
+  {
+   "key": "S|42|1050253|0",
+   "bundle": "table 42",
+   "cn": "小小的散步-5",
+   "text": "A Short Stroll - 5"
+  },
+  {
+   "key": "S|42|1050263|0",
+   "bundle": "table 42",
+   "cn": "小小的散步-6",
+   "text": "A Short Stroll - 6"
+  },
+  {
+   "key": "S|42|1050273|0",
+   "bundle": "table 42",
+   "cn": "小小的散步-7",
+   "text": "A Short Stroll - 7"
+  },
+  {
+   "key": "S|42|1050312|0",
+   "bundle": "table 42",
+   "cn": "天车异常-1",
+   "text": "Skycart Anomaly - 1"
+  },
+  {
+   "key": "S|42|1050323|0",
+   "bundle": "table 42",
+   "cn": "天车异常-2",
+   "text": "Skycart Anomaly - 2"
+  },
+  {
+   "key": "S|42|1050333|0",
+   "bundle": "table 42",
+   "cn": "天车异常-3",
+   "text": "Skycart Anomaly - 3"
+  },
+  {
+   "key": "S|42|1050343|0",
+   "bundle": "table 42",
+   "cn": "天车异常-4",
+   "text": "Skycart Anomaly - 4"
+  },
+  {
+   "key": "S|42|1050353|0",
+   "bundle": "table 42",
+   "cn": "天车异常-5",
+   "text": "Skycart Anomaly - 5"
+  },
+  {
+   "key": "S|42|1050363|0",
+   "bundle": "table 42",
+   "cn": "天车异常-6",
+   "text": "Skycart Anomaly - 6"
+  },
+  {
+   "key": "S|42|1050373|0",
+   "bundle": "table 42",
+   "cn": "天车异常-7",
+   "text": "Skycart Anomaly - 7"
+  },
+  {
+   "key": "S|42|1050412|0",
+   "bundle": "table 42",
+   "cn": "散落的水晶-1",
+   "text": "Scattered Crystals - 1"
+  },
+  {
+   "key": "S|42|1050423|0",
+   "bundle": "table 42",
+   "cn": "散落的水晶-2",
+   "text": "Scattered Crystals - 2"
+  },
+  {
+   "key": "S|42|1050433|0",
+   "bundle": "table 42",
+   "cn": "散落的水晶-3",
+   "text": "Scattered Crystals - 3"
+  },
+  {
+   "key": "S|42|1050443|0",
+   "bundle": "table 42",
+   "cn": "散落的水晶-4",
+   "text": "Scattered Crystals - 4"
+  },
+  {
+   "key": "S|42|1050453|0",
+   "bundle": "table 42",
+   "cn": "散落的水晶-5",
+   "text": "Scattered Crystals - 5"
+  },
+  {
+   "key": "S|42|1050463|0",
+   "bundle": "table 42",
+   "cn": "散落的水晶-6",
+   "text": "Scattered Crystals - 6"
+  },
+  {
+   "key": "S|42|1050512|0",
+   "bundle": "table 42",
+   "cn": "水晶的来源-1",
+   "text": "Source of the Crystals - 1"
+  },
+  {
+   "key": "S|42|1050523|0",
+   "bundle": "table 42",
+   "cn": "水晶的来源-2",
+   "text": "Source of the Crystals - 2"
+  },
+  {
+   "key": "S|42|1050533|0",
+   "bundle": "table 42",
+   "cn": "水晶的来源-3",
+   "text": "Source of the Crystals - 3"
+  },
+  {
+   "key": "S|42|1050543|0",
+   "bundle": "table 42",
+   "cn": "水晶的来源-4",
+   "text": "Source of the Crystals - 4"
+  },
+  {
+   "key": "S|42|1050553|0",
+   "bundle": "table 42",
+   "cn": "水晶的来源-5",
+   "text": "Source of the Crystals - 5"
+  },
+  {
+   "key": "S|42|1050563|0",
+   "bundle": "table 42",
+   "cn": "水晶的来源-6",
+   "text": "Source of the Crystals - 6"
+  },
+  {
+   "key": "S|42|1050612|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-1",
+   "text": "The Missing Skycarts - 1"
+  },
+  {
+   "key": "S|42|1050623|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-2",
+   "text": "The Missing Skycarts - 2"
+  },
+  {
+   "key": "S|42|1050633|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-3",
+   "text": "The Missing Skycarts - 3"
+  },
+  {
+   "key": "S|42|1050653|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-4",
+   "text": "The Missing Skycarts - 4"
+  },
+  {
+   "key": "S|42|1050663|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-5",
+   "text": "The Missing Skycarts - 5"
+  },
+  {
+   "key": "S|42|1050673|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-6",
+   "text": "The Missing Skycarts - 6"
+  },
+  {
+   "key": "S|42|1050683|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-7",
+   "text": "The Missing Skycarts - 7"
+  },
+  {
+   "key": "S|42|1050692|0",
+   "bundle": "table 42",
+   "cn": "消失的天车-8",
+   "text": "The Missing Skycarts - 8"
+  },
+  {
+   "key": "S|42|1050712|0",
+   "bundle": "table 42",
+   "cn": "在黑夜中寻找-1",
+   "text": "Search in the Night - 1"
+  },
+  {
+   "key": "S|42|1050723|0",
+   "bundle": "table 42",
+   "cn": "在黑夜中寻找-2",
+   "text": "Search in the Night - 2"
+  },
+  {
+   "key": "S|42|1050733|0",
+   "bundle": "table 42",
+   "cn": "在黑夜中寻找-3",
+   "text": "Search in the Night - 3"
+  },
+  {
+   "key": "S|42|1050753|0",
+   "bundle": "table 42",
+   "cn": "在黑夜中寻找-4",
+   "text": "Search in the Night - 4"
+  },
+  {
+   "key": "S|42|1050763|0",
+   "bundle": "table 42",
+   "cn": "在黑夜中寻找-5",
+   "text": "Search in the Night - 5"
+  },
+  {
+   "key": "S|42|1050773|0",
+   "bundle": "table 42",
+   "cn": "在黑夜中寻找-6",
+   "text": "Search in the Night - 6"
+  },
+  {
+   "key": "S|42|1050783|0",
+   "bundle": "table 42",
+   "cn": "在黑夜中寻找-7",
+   "text": "Search in the Night - 7"
+  },
+  {
+   "key": "S|42|1050812|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-1",
+   "text": "Straining to Solve the Problem - 1"
+  },
+  {
+   "key": "S|42|1050822|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-2",
+   "text": "Straining to Solve the Problem - 2"
+  },
+  {
+   "key": "S|42|1050833|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-3",
+   "text": "Straining to Solve the Problem - 3"
+  },
+  {
+   "key": "S|42|1050843|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-4",
+   "text": "Straining to Solve the Problem - 4"
+  },
+  {
+   "key": "S|42|1050853|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-5",
+   "text": "Straining to Solve the Problem - 5"
+  },
+  {
+   "key": "S|42|1050863|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-6",
+   "text": "Straining to Solve the Problem - 6"
+  },
+  {
+   "key": "S|42|1050873|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-7",
+   "text": "Straining to Solve the Problem - 7"
+  },
+  {
+   "key": "S|42|1050883|0",
+   "bundle": "table 42",
+   "cn": "用力解决问题-8",
+   "text": "Straining to Solve the Problem - 8"
+  },
+  {
+   "key": "S|42|1050912|0",
+   "bundle": "table 42",
+   "cn": "满肚疑团-1",
+   "text": "Bewildered - 1"
+  },
+  {
+   "key": "S|42|1050923|0",
+   "bundle": "table 42",
+   "cn": "满肚疑团-2",
+   "text": "Bewildered - 2"
+  },
+  {
+   "key": "S|42|1050943|0",
+   "bundle": "table 42",
+   "cn": "满肚疑团-3",
+   "text": "Bewildered - 3"
+  },
+  {
+   "key": "S|42|1050953|0",
+   "bundle": "table 42",
+   "cn": "满肚疑团-4",
+   "text": "Bewildered - 4"
+  },
+  {
+   "key": "S|42|1050962|0",
+   "bundle": "table 42",
+   "cn": "满肚疑团-5",
+   "text": "Bewildered - 5"
+  },
+  {
+   "key": "S|42|1051012|0",
+   "bundle": "table 42",
+   "cn": "打消疑虑-1",
+   "text": "Dissolve Misgivings - 1"
+  },
+  {
+   "key": "S|42|1051023|0",
+   "bundle": "table 42",
+   "cn": "打消疑虑-2",
+   "text": "Dissolve Misgivings - 2"
+  },
+  {
+   "key": "S|42|1051033|0",
+   "bundle": "table 42",
+   "cn": "打消疑虑-3",
+   "text": "Dissolve Misgivings - 3"
+  },
+  {
+   "key": "S|42|1051043|0",
+   "bundle": "table 42",
+   "cn": "打消疑虑-4",
+   "text": "Dissolve Misgivings - 4"
+  },
+  {
+   "key": "S|42|1051053|0",
+   "bundle": "table 42",
+   "cn": "打消疑虑-5",
+   "text": "Dissolve Misgivings - 5"
+  },
+  {
+   "key": "S|42|1051062|0",
+   "bundle": "table 42",
+   "cn": "打消疑虑-6",
+   "text": "Dissolve Misgivings - 6"
+  },
+  {
+   "key": "S|42|1051112|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-1",
+   "text": "A Shower of Crystals - 1"
+  },
+  {
+   "key": "S|42|1051123|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-2",
+   "text": "A Shower of Crystals - 2"
+  },
+  {
+   "key": "S|42|1051133|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-3",
+   "text": "A Shower of Crystals - 3"
+  },
+  {
+   "key": "S|42|1051143|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-4",
+   "text": "A Shower of Crystals - 4"
+  },
+  {
+   "key": "S|42|1051153|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-5",
+   "text": "A Shower of Crystals - 5"
+  },
+  {
+   "key": "S|42|1051163|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-6",
+   "text": "A Shower of Crystals - 6"
+  },
+  {
+   "key": "S|42|1051173|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-7",
+   "text": "A Shower of Crystals - 7"
+  },
+  {
+   "key": "S|42|1051183|0",
+   "bundle": "table 42",
+   "cn": "漫天的水晶-8",
+   "text": "A Shower of Crystals - 8"
+  },
+  {
+   "key": "S|42|1051212|0",
+   "bundle": "table 42",
+   "cn": "暂时分别-1",
+   "text": "Temporary Farewell - 1"
+  },
+  {
+   "key": "S|42|1051223|0",
+   "bundle": "table 42",
+   "cn": "暂时分别-2",
+   "text": "Temporary Farewell - 2"
+  },
+  {
+   "key": "S|42|1051233|0",
+   "bundle": "table 42",
+   "cn": "暂时分别-3",
+   "text": "Temporary Farewell - 3"
+  },
+  {
+   "key": "S|42|1051243|0",
+   "bundle": "table 42",
+   "cn": "暂时分别-4",
+   "text": "Temporary Farewell - 4"
+  },
+  {
+   "key": "S|42|1051253|0",
+   "bundle": "table 42",
+   "cn": "暂时分别-5",
+   "text": "Temporary Farewell - 5"
+  },
+  {
+   "key": "S|42|1051262|0",
+   "bundle": "table 42",
+   "cn": "暂时分别-6",
+   "text": "Temporary Farewell - 6"
+  },
+  {
+   "key": "S|42|1060112|0",
+   "bundle": "table 42",
+   "cn": "美食节在哪？-1",
+   "text": "Where's the Food Festival? - 1"
+  },
+  {
+   "key": "S|42|1060122|0",
+   "bundle": "table 42",
+   "cn": "美食节在哪？-2",
+   "text": "Where's the Food Festival? - 2"
+  },
+  {
+   "key": "S|42|1060133|0",
+   "bundle": "table 42",
+   "cn": "美食节在哪？-3",
+   "text": "Where's the Food Festival? - 3"
+  },
+  {
+   "key": "S|42|1060142|0",
+   "bundle": "table 42",
+   "cn": "美食节在哪？-4",
+   "text": "Where's the Food Festival? - 4"
+  },
+  {
+   "key": "S|42|1060152|0",
+   "bundle": "table 42",
+   "cn": "美食节在哪？-5",
+   "text": "Where's the Food Festival? - 5"
+  },
+  {
+   "key": "S|42|1060162|0",
+   "bundle": "table 42",
+   "cn": "美食节在哪？-6",
+   "text": "Where's the Food Festival? - 6"
+  },
+  {
+   "key": "S|42|1060172|0",
+   "bundle": "table 42",
+   "cn": "美食节在哪？-7",
+   "text": "Where's the Food Festival? - 7"
+  },
+  {
+   "key": "S|42|1060212|0",
+   "bundle": "table 42",
+   "cn": "美食节的情况-1",
+   "text": "About the Food Festival - 1"
+  },
+  {
+   "key": "S|42|1060222|0",
+   "bundle": "table 42",
+   "cn": "美食节的情况-2",
+   "text": "About the Food Festival - 2"
+  },
+  {
+   "key": "S|42|1060233|0",
+   "bundle": "table 42",
+   "cn": "美食节的情况-3",
+   "text": "About the Food Festival - 3"
+  },
+  {
+   "key": "S|42|1060243|0",
+   "bundle": "table 42",
+   "cn": "美食节的情况-4",
+   "text": "About the Food Festival - 4"
+  },
+  {
+   "key": "S|42|1060253|0",
+   "bundle": "table 42",
+   "cn": "美食节的情况-5",
+   "text": "About the Food Festival - 5"
+  },
+  {
+   "key": "S|42|1060263|0",
+   "bundle": "table 42",
+   "cn": "美食节的情况-6",
+   "text": "About the Food Festival - 6"
+  },
+  {
+   "key": "S|42|1060273|0",
+   "bundle": "table 42",
+   "cn": "美食节的情况-7",
+   "text": "About the Food Festival - 7"
+  },
+  {
+   "key": "S|42|1060312|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-1",
+   "text": "For the Food Festival! - 1"
+  },
+  {
+   "key": "S|42|1060323|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-2",
+   "text": "For the Food Festival! - 2"
+  },
+  {
+   "key": "S|42|1060333|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-3",
+   "text": "For the Food Festival! - 3"
+  },
+  {
+   "key": "S|42|1060343|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-4",
+   "text": "For the Food Festival! - 4"
+  },
+  {
+   "key": "S|42|1060353|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-5",
+   "text": "For the Food Festival! - 5"
+  },
+  {
+   "key": "S|42|1060363|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-6",
+   "text": "For the Food Festival! - 6"
+  },
+  {
+   "key": "S|42|1060373|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-7",
+   "text": "For the Food Festival! - 7"
+  },
+  {
+   "key": "S|42|1060383|0",
+   "bundle": "table 42",
+   "cn": "为了美食节！-8",
+   "text": "For the Food Festival! - 8"
+  },
+  {
+   "key": "S|42|1060412|0",
+   "bundle": "table 42",
+   "cn": "找到了！-1",
+   "text": "Found It! - 1"
+  },
+  {
+   "key": "S|42|1060423|0",
+   "bundle": "table 42",
+   "cn": "找到了！-2",
+   "text": "Found It! - 2"
+  },
+  {
+   "key": "S|42|1060433|0",
+   "bundle": "table 42",
+   "cn": "找到了！-3",
+   "text": "Found It! - 3"
+  },
+  {
+   "key": "S|42|1060443|0",
+   "bundle": "table 42",
+   "cn": "找到了！-4",
+   "text": "Found It! - 4"
+  },
+  {
+   "key": "S|42|1060453|0",
+   "bundle": "table 42",
+   "cn": "找到了！-5",
+   "text": "Found It! - 5"
+  },
+  {
+   "key": "S|42|1060463|0",
+   "bundle": "table 42",
+   "cn": "找到了！-6",
+   "text": "Found It! - 6"
+  },
+  {
+   "key": "S|42|1060473|0",
+   "bundle": "table 42",
+   "cn": "找到了！-7",
+   "text": "Found It! - 7"
+  },
+  {
+   "key": "S|42|1060512|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-1",
+   "text": "Inept Tiger - 1"
+  },
+  {
+   "key": "S|42|1060523|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-2",
+   "text": "Inept Tiger - 2"
+  },
+  {
+   "key": "S|42|1060533|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-3",
+   "text": "Inept Tiger - 3"
+  },
+  {
+   "key": "S|42|1060543|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-4",
+   "text": "Inept Tiger - 4"
+  },
+  {
+   "key": "S|42|1060553|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-5",
+   "text": "Inept Tiger - 5"
+  },
+  {
+   "key": "S|42|1060563|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-6",
+   "text": "Inept Tiger - 6"
+  },
+  {
+   "key": "S|42|1060583|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-7",
+   "text": "Inept Tiger - 7"
+  },
+  {
+   "key": "S|42|1060593|0",
+   "bundle": "table 42",
+   "cn": "无能的虎-8",
+   "text": "Inept Tiger - 8"
+  },
+  {
+   "key": "S|42|1060612|0",
+   "bundle": "table 42",
+   "cn": "节日的高潮-1",
+   "text": "Culmination of the Festival - 1"
+  },
+  {
+   "key": "S|42|1060622|0",
+   "bundle": "table 42",
+   "cn": "节日的高潮-2",
+   "text": "Culmination of the Festival - 2"
+  },
+  {
+   "key": "S|42|1060712|0",
+   "bundle": "table 42",
+   "cn": "朱寅的心情-1",
+   "text": "Zhu Yin's Mood-1"
+  },
+  {
+   "key": "S|42|1060723|0",
+   "bundle": "table 42",
+   "cn": "朱寅的心情-2",
+   "text": "Zhu Yin's Mood-2"
+  },
+  {
+   "key": "S|42|1060733|0",
+   "bundle": "table 42",
+   "cn": "朱寅的心情-3",
+   "text": "Zhu Yin's Mood-3"
+  },
+  {
+   "key": "S|42|1060743|0",
+   "bundle": "table 42",
+   "cn": "朱寅的心情-4",
+   "text": "Zhu Yin's Mood-4"
+  },
+  {
+   "key": "S|42|1060753|0",
+   "bundle": "table 42",
+   "cn": "朱寅的心情-5",
+   "text": "Zhu Yin's Mood-5"
+  },
+  {
+   "key": "S|42|1060763|0",
+   "bundle": "table 42",
+   "cn": "朱寅的心情-6",
+   "text": "Zhu Yin's Mood-6"
+  },
+  {
+   "key": "S|42|1060812|0",
+   "bundle": "table 42",
+   "cn": "阿虎与狮-1",
+   "text": "Tiger and Lion - 1"
+  },
+  {
+   "key": "S|42|1070112|0",
+   "bundle": "table 42",
+   "cn": "水晶球-1",
+   "text": "Crystal Ball - 1"
+  },
+  {
+   "key": "S|42|1070122|0",
+   "bundle": "table 42",
+   "cn": "水晶球-2",
+   "text": "Crystal Ball - 2"
+  },
+  {
+   "key": "S|42|1070132|0",
+   "bundle": "table 42",
+   "cn": "水晶球-3",
+   "text": "Crystal Ball - 3"
+  },
+  {
+   "key": "S|42|1070142|0",
+   "bundle": "table 42",
+   "cn": "水晶球-4",
+   "text": "Crystal Ball - 4"
+  },
+  {
+   "key": "S|42|1070153|0",
+   "bundle": "table 42",
+   "cn": "水晶球-5",
+   "text": "Crystal Ball - 5"
+  },
+  {
+   "key": "S|42|1070213|0",
+   "bundle": "table 42",
+   "cn": "琳的朋友-1",
+   "text": "Lynn's Friend - 1"
+  },
+  {
+   "key": "S|42|1070223|0",
+   "bundle": "table 42",
+   "cn": "琳的朋友-2",
+   "text": "Lynn's Friend - 2"
+  },
+  {
+   "key": "S|42|1070233|0",
+   "bundle": "table 42",
+   "cn": "琳的朋友-3",
+   "text": "Lynn's Friend - 3"
+  },
+  {
+   "key": "S|42|1070313|0",
+   "bundle": "table 42",
+   "cn": "送礼计划-1",
+   "text": "Plan to Send Gift - 1"
+  },
+  {
+   "key": "S|42|1070323|0",
+   "bundle": "table 42",
+   "cn": "送礼计划-2",
+   "text": "Plan to Send Gift - 2"
+  },
+  {
+   "key": "S|42|1070333|0",
+   "bundle": "table 42",
+   "cn": "送礼计划-3",
+   "text": "Plan to Send Gift - 3"
+  },
+  {
+   "key": "S|42|1070343|0",
+   "bundle": "table 42",
+   "cn": "送礼计划-4",
+   "text": "Plan to Send Gift - 4"
+  },
+  {
+   "key": "S|42|1070353|0",
+   "bundle": "table 42",
+   "cn": "送礼计划-5",
+   "text": "Plan to Send Gift - 5"
+  },
+  {
+   "key": "S|42|1070363|0",
+   "bundle": "table 42",
+   "cn": "送礼计划-6",
+   "text": "Plan to Send Gift - 6"
+  },
+  {
+   "key": "S|42|1070413|0",
+   "bundle": "table 42",
+   "cn": "合适的礼物-1",
+   "text": "Suitable Gift - 1"
+  },
+  {
+   "key": "S|42|1070433|0",
+   "bundle": "table 42",
+   "cn": "合适的礼物-2",
+   "text": "Suitable Gift - 2"
+  },
+  {
+   "key": "S|42|1070443|0",
+   "bundle": "table 42",
+   "cn": "合适的礼物-3",
+   "text": "Suitable Gift - 3"
+  },
+  {
+   "key": "S|42|1070512|0",
+   "bundle": "table 42",
+   "cn": "网络占卜师-1",
+   "text": "Online Diviner - 1"
+  },
+  {
+   "key": "S|42|1070522|0",
+   "bundle": "table 42",
+   "cn": "网络占卜师-2",
+   "text": "Online Diviner - 2"
+  },
+  {
+   "key": "S|42|1070532|0",
+   "bundle": "table 42",
+   "cn": "网络占卜师-3",
+   "text": "Online Diviner - 3"
+  },
+  {
+   "key": "S|42|1070613|0",
+   "bundle": "table 42",
+   "cn": "命运占卜（一）-1",
+   "text": "Divination (I) - 1"
+  },
+  {
+   "key": "S|42|1070623|0",
+   "bundle": "table 42",
+   "cn": "命运占卜（一）-2",
+   "text": "Divination (I) - 2"
+  },
+  {
+   "key": "S|42|1070633|0",
+   "bundle": "table 42",
+   "cn": "命运占卜（一）-3",
+   "text": "Divination (I) - 3"
+  },
+  {
+   "key": "S|42|1070643|0",
+   "bundle": "table 42",
+   "cn": "命运占卜（一）-4",
+   "text": "Divination (I) - 4"
+  },
+  {
+   "key": "S|42|1070713|0",
+   "bundle": "table 42",
+   "cn": "命运占卜（二）-1",
+   "text": "Divination (II) - 1"
+  },
+  {
+   "key": "S|42|1070723|0",
+   "bundle": "table 42",
+   "cn": "命运占卜（二）-2",
+   "text": "Divination (II) - 2"
+  },
+  {
+   "key": "S|42|1070743|0",
+   "bundle": "table 42",
+   "cn": "命运占卜（二）-3",
+   "text": "Divination (II) - 3"
+  },
+  {
+   "key": "S|42|1070813|0",
+   "bundle": "table 42",
+   "cn": "占卜不到的礼物-1",
+   "text": "Unforeseeable Present - 1"
+  },
+  {
+   "key": "S|42|1070823|0",
+   "bundle": "table 42",
+   "cn": "占卜不到的礼物-2",
+   "text": "Unforeseeable Present - 2"
+  },
+  {
+   "key": "S|42|1080112|0",
+   "bundle": "table 42",
+   "cn": "罗格斯的孩子们-1",
+   "text": "Children of Logos-1"
+  },
+  {
+   "key": "S|42|1080122|0",
+   "bundle": "table 42",
+   "cn": "罗格斯的孩子们-2",
+   "text": "Children of Logos-2"
+  },
+  {
+   "key": "S|42|1080132|0",
+   "bundle": "table 42",
+   "cn": "罗格斯的孩子们-3",
+   "text": "Children of Logos-3"
+  },
+  {
+   "key": "S|42|1080142|0",
+   "bundle": "table 42",
+   "cn": "罗格斯的孩子们-4",
+   "text": "Children of Logos-4"
+  },
+  {
+   "key": "S|42|1080152|0",
+   "bundle": "table 42",
+   "cn": "罗格斯的孩子们-5",
+   "text": "Children of Logos-5"
+  },
+  {
+   "key": "S|42|1080212|0",
+   "bundle": "table 42",
+   "cn": "星之王冠-1",
+   "text": "Star Crown-1"
+  },
+  {
+   "key": "S|42|1080222|0",
+   "bundle": "table 42",
+   "cn": "星之王冠-2",
+   "text": "Star Crown-2"
+  },
+  {
+   "key": "S|42|1080232|0",
+   "bundle": "table 42",
+   "cn": "星之王冠-3",
+   "text": "Star Crown-3"
+  },
+  {
+   "key": "S|42|1080242|0",
+   "bundle": "table 42",
+   "cn": "星之王冠-4",
+   "text": "Star Crown-4"
+  },
+  {
+   "key": "S|42|1080252|0",
+   "bundle": "table 42",
+   "cn": "星之王冠-5",
+   "text": "Star Crown-5"
+  },
+  {
+   "key": "S|42|1080262|0",
+   "bundle": "table 42",
+   "cn": "星之王冠-6",
+   "text": "Star Crown-6"
+  },
+  {
+   "key": "S|42|1080312|0",
+   "bundle": "table 42",
+   "cn": "魔女研究者-1",
+   "text": "Witch Researcher-1"
+  },
+  {
+   "key": "S|42|1080322|0",
+   "bundle": "table 42",
+   "cn": "魔女研究者-2",
+   "text": "Witch Researcher-2"
+  },
+  {
+   "key": "S|42|1080332|0",
+   "bundle": "table 42",
+   "cn": "魔女研究者-3",
+   "text": "Witch Researcher-3"
+  },
+  {
+   "key": "S|42|1080342|0",
+   "bundle": "table 42",
+   "cn": "魔女研究者-4",
+   "text": "Witch Researcher-4"
+  },
+  {
+   "key": "S|42|1080412|0",
+   "bundle": "table 42",
+   "cn": "魔女之书-1",
+   "text": "Witch's Book-1"
+  },
+  {
+   "key": "S|42|1080422|0",
+   "bundle": "table 42",
+   "cn": "魔女之书-2",
+   "text": "Witch's Book-2"
+  },
+  {
+   "key": "S|42|1080432|0",
+   "bundle": "table 42",
+   "cn": "魔女之书-3",
+   "text": "Witch's Book-3"
+  },
+  {
+   "key": "S|42|1080442|0",
+   "bundle": "table 42",
+   "cn": "魔女之书-4",
+   "text": "Witch's Book-4"
+  },
+  {
+   "key": "S|42|1080452|0",
+   "bundle": "table 42",
+   "cn": "魔女之书-5",
+   "text": "Witch's Book-5"
+  },
+  {
+   "key": "S|42|1080512|0",
+   "bundle": "table 42",
+   "cn": "神秘书页-1",
+   "text": "Mysterious Page-1"
+  },
+  {
+   "key": "S|42|1080522|0",
+   "bundle": "table 42",
+   "cn": "神秘书页-2",
+   "text": "Mysterious Page-2"
+  },
+  {
+   "key": "S|42|1080532|0",
+   "bundle": "table 42",
+   "cn": "神秘书页-3",
+   "text": "Mysterious Page-3"
+  },
+  {
+   "key": "S|42|1080542|0",
+   "bundle": "table 42",
+   "cn": "神秘书页-4",
+   "text": "Mysterious Page-4"
+  },
+  {
+   "key": "S|42|1080552|0",
+   "bundle": "table 42",
+   "cn": "神秘书页-5",
+   "text": "Mysterious Page-5"
+  },
+  {
+   "key": "S|42|1080612|0",
+   "bundle": "table 42",
+   "cn": "小孩子的游戏-1",
+   "text": "Child's Game - 1"
+  },
+  {
+   "key": "S|42|1080622|0",
+   "bundle": "table 42",
+   "cn": "小孩子的游戏-2",
+   "text": "Child's Game - 2"
+  },
+  {
+   "key": "S|42|1080632|0",
+   "bundle": "table 42",
+   "cn": "小孩子的游戏-3",
+   "text": "Child's Game - 3"
+  },
+  {
+   "key": "S|42|1080642|0",
+   "bundle": "table 42",
+   "cn": "小孩子的游戏-4",
+   "text": "Child's Game - 4"
+  },
+  {
+   "key": "S|42|1080652|0",
+   "bundle": "table 42",
+   "cn": "小孩子的游戏-5",
+   "text": "Child's Game - 5"
+  },
+  {
+   "key": "S|42|1080662|0",
+   "bundle": "table 42",
+   "cn": "小孩子的游戏-6",
+   "text": "Child's Game - 6"
+  },
+  {
+   "key": "S|42|1080672|0",
+   "bundle": "table 42",
+   "cn": "小孩子的游戏-7",
+   "text": "Child's Game - 7"
+  },
+  {
+   "key": "S|42|1080712|0",
+   "bundle": "table 42",
+   "cn": "魔女的故事-1",
+   "text": "Witch's Story - 1"
+  },
+  {
+   "key": "S|42|1080722|0",
+   "bundle": "table 42",
+   "cn": "魔女的故事-2",
+   "text": "Witch's Story - 2"
+  },
+  {
+   "key": "S|42|1080732|0",
+   "bundle": "table 42",
+   "cn": "魔女的故事-3",
+   "text": "Witch's Story - 3"
+  },
+  {
+   "key": "S|42|1080742|0",
+   "bundle": "table 42",
+   "cn": "魔女的故事-4",
+   "text": "Witch's Story - 4"
+  },
+  {
+   "key": "S|42|1080812|0",
+   "bundle": "table 42",
+   "cn": "茶会邀请函-1",
+   "text": "Tea Party Invitation-1"
+  },
+  {
+   "key": "S|42|1080822|0",
+   "bundle": "table 42",
+   "cn": "茶会邀请函-2",
+   "text": "Tea Party Invitation-2"
+  },
+  {
+   "key": "S|42|1080832|0",
+   "bundle": "table 42",
+   "cn": "茶会邀请函-3",
+   "text": "Tea Party Invitation-3"
+  },
+  {
+   "key": "S|42|1080842|0",
+   "bundle": "table 42",
+   "cn": "茶会邀请函-4",
+   "text": "Tea Party Invitation-4"
+  },
+  {
+   "key": "S|42|1080912|0",
+   "bundle": "table 42",
+   "cn": "茶会前的准备-1",
+   "text": "Preparations before the Tea Party - 1"
+  },
+  {
+   "key": "S|42|1080922|0",
+   "bundle": "table 42",
+   "cn": "茶会前的准备-2",
+   "text": "Preparations before the Tea Party - 2"
+  },
+  {
+   "key": "S|42|1080932|0",
+   "bundle": "table 42",
+   "cn": "茶会前的准备-3",
+   "text": "Preparations before the Tea Party - 3"
+  },
+  {
+   "key": "S|42|1080942|0",
+   "bundle": "table 42",
+   "cn": "茶会前的准备-4",
+   "text": "Preparations before the Tea Party - 4"
+  },
+  {
+   "key": "S|42|1080952|0",
+   "bundle": "table 42",
+   "cn": "茶会前的准备-5",
+   "text": "Preparations before the Tea Party-5"
+  },
+  {
+   "key": "S|42|1081012|0",
+   "bundle": "table 42",
+   "cn": "魔女的茶会-1",
+   "text": "Witch's Tea Party - 1"
+  },
+  {
+   "key": "S|42|1081022|0",
+   "bundle": "table 42",
+   "cn": "魔女的茶会-2",
+   "text": "Witch's Tea Party - 2"
+  },
+  {
+   "key": "S|42|1081032|0",
+   "bundle": "table 42",
+   "cn": "魔女的茶会-3",
+   "text": "Witch's Tea Party - 3"
+  },
+  {
+   "key": "S|42|1081042|0",
+   "bundle": "table 42",
+   "cn": "魔女的茶会-4",
+   "text": "Witch's Tea Party - 4"
+  },
+  {
+   "key": "S|42|1081112|0",
+   "bundle": "table 42",
+   "cn": "故事的后续-1",
+   "text": "Story Continuation - 1"
+  },
+  {
+   "key": "S|42|1081122|0",
+   "bundle": "table 42",
+   "cn": "故事的后续-2",
+   "text": "Story Continuation - 2"
+  },
+  {
+   "key": "S|42|1081132|0",
+   "bundle": "table 42",
+   "cn": "故事的后续-3",
+   "text": "Story Continuation - 3"
+  },
+  {
+   "key": "S|42|1090112|0",
+   "bundle": "table 42",
+   "cn": "庆典即将开始-1",
+   "text": "Festival begins in 1"
+  },
+  {
+   "key": "S|42|1090122|0",
+   "bundle": "table 42",
+   "cn": "庆典即将开始-2",
+   "text": "Festival begins in 2"
+  },
+  {
+   "key": "S|42|1090132|0",
+   "bundle": "table 42",
+   "cn": "庆典即将开始-3",
+   "text": "Festival begins in 3..."
+  },
+  {
+   "key": "S|42|1090212|0",
+   "bundle": "table 42",
+   "cn": "点心、服装、故事书-1",
+   "text": "Snack, Clothing, Story Book-1"
+  },
+  {
+   "key": "S|42|1090222|0",
+   "bundle": "table 42",
+   "cn": "点心、服装、故事书-2",
+   "text": "Snack, Clothing, Story Book-2"
+  },
+  {
+   "key": "S|42|1090232|0",
+   "bundle": "table 42",
+   "cn": "点心、服装、故事书-3",
+   "text": "Snack, Clothing, Story Book-3"
+  },
+  {
+   "key": "S|42|1090242|0",
+   "bundle": "table 42",
+   "cn": "点心、服装、故事书-4",
+   "text": "Snack, Clothing, Story Book-4"
+  },
+  {
+   "key": "S|42|1090312|0",
+   "bundle": "table 42",
+   "cn": "各自的故事，心中的学园-1",
+   "text": "Each Story， the School in Our Hearts -1"
+  },
+  {
+   "key": "S|42|1090322|0",
+   "bundle": "table 42",
+   "cn": "各自的故事，心中的学园-2",
+   "text": "Each Story， the School in Our Hearts -2"
+  },
+  {
+   "key": "S|42|1090332|0",
+   "bundle": "table 42",
+   "cn": "各自的故事，心中的学园-3",
+   "text": "Each Story, the School in Our Hearts -3"
+  },
+  {
+   "key": "S|42|1090342|0",
+   "bundle": "table 42",
+   "cn": "各自的故事，心中的学园-4",
+   "text": "Each Story, the School in Our Hearts -4"
+  },
+  {
+   "key": "S|42|1090352|0",
+   "bundle": "table 42",
+   "cn": "各自的故事，心中的学园-5",
+   "text": "Each Story, the School in Our Hearts -5"
+  },
+  {
+   "key": "S|42|1090412|0",
+   "bundle": "table 42",
+   "cn": "学园里的孩子们-1",
+   "text": "The Children in School-1"
+  },
+  {
+   "key": "S|42|1090422|0",
+   "bundle": "table 42",
+   "cn": "学园里的孩子们-2",
+   "text": "The Children in School-2"
+  },
+  {
+   "key": "S|42|1090432|0",
+   "bundle": "table 42",
+   "cn": "学园里的孩子们-3",
+   "text": "The Children in School-3"
+  },
+  {
+   "key": "S|42|1090442|0",
+   "bundle": "table 42",
+   "cn": "学园里的孩子们-4",
+   "text": "The Children in School-4"
+  },
+  {
+   "key": "S|42|1090452|0",
+   "bundle": "table 42",
+   "cn": "学园里的孩子们-5",
+   "text": "The Children in School-5"
+  },
+  {
+   "key": "S|42|1090512|0",
+   "bundle": "table 42",
+   "cn": "探秘学园-1",
+   "text": "School Exploration-1"
+  },
+  {
+   "key": "S|42|1090522|0",
+   "bundle": "table 42",
+   "cn": "探秘学园-2",
+   "text": "School Exploration - 2"
+  },
+  {
+   "key": "S|42|1090532|0",
+   "bundle": "table 42",
+   "cn": "探秘学园-3",
+   "text": "School Exploration-3"
+  },
+  {
+   "key": "S|42|1090542|0",
+   "bundle": "table 42",
+   "cn": "探秘学园-4",
+   "text": "School Exploration-4"
+  },
+  {
+   "key": "S|42|1090552|0",
+   "bundle": "table 42",
+   "cn": "探秘学园-5",
+   "text": "School Exploration-5"
+  },
+  {
+   "key": "S|42|1090612|0",
+   "bundle": "table 42",
+   "cn": "齐聚一堂-1",
+   "text": "All Together - 1"
+  },
+  {
+   "key": "S|42|1090622|0",
+   "bundle": "table 42",
+   "cn": "齐聚一堂-2",
+   "text": "All Together - 2"
+  },
+  {
+   "key": "S|42|1090632|0",
+   "bundle": "table 42",
+   "cn": "齐聚一堂-3",
+   "text": "All Together - 3"
+  },
+  {
+   "key": "S|42|1090642|0",
+   "bundle": "table 42",
+   "cn": "齐聚一堂-4",
+   "text": "All Together - 4"
+  },
+  {
+   "key": "S|42|1090652|0",
+   "bundle": "table 42",
+   "cn": "齐聚一堂-5",
+   "text": "All Together - 5"
+  },
+  {
+   "key": "S|42|1090662|0",
+   "bundle": "table 42",
+   "cn": "齐聚一堂-6",
+   "text": "All Together - 6"
+  },
+  {
+   "key": "S|42|1090712|0",
+   "bundle": "table 42",
+   "cn": "实现心愿的庆典-1",
+   "text": "Festival of Wishes - 1"
+  },
+  {
+   "key": "S|42|1090722|0",
+   "bundle": "table 42",
+   "cn": "实现心愿的庆典-2",
+   "text": "Festival of Wishes - 2"
+  },
+  {
+   "key": "S|42|1090732|0",
+   "bundle": "table 42",
+   "cn": "实现心愿的庆典-3",
+   "text": "Festival of Wishes - 3"
+  },
+  {
+   "key": "S|42|1090742|0",
+   "bundle": "table 42",
+   "cn": "实现心愿的庆典-4",
+   "text": "Festival of Wishes - 4"
+  },
+  {
+   "key": "S|42|1090752|0",
+   "bundle": "table 42",
+   "cn": "实现心愿的庆典-5",
+   "text": "Festival of Wishes - 5"
+  },
+  {
+   "key": "S|42|2000012|0",
+   "bundle": "table 42",
+   "cn": "令人难忘的火锅-1",
+   "text": "Unforgettable Hot Pot - 1"
+  },
+  {
+   "key": "S|42|2000023|0",
+   "bundle": "table 42",
+   "cn": "令人难忘的火锅-2",
+   "text": "Unforgettable Hot Pot - 2"
+  },
+  {
+   "key": "S|42|2000033|0",
+   "bundle": "table 42",
+   "cn": "令人难忘的火锅-3",
+   "text": "Unforgettable Hot Pot - 3"
+  },
+  {
+   "key": "S|42|2000043|0",
+   "bundle": "table 42",
+   "cn": "令人难忘的火锅-4",
+   "text": "Unforgettable Hot Pot - 4"
+  },
+  {
+   "key": "S|42|2000053|0",
+   "bundle": "table 42",
+   "cn": "令人难忘的火锅-5",
+   "text": "Unforgettable Hot Pot - 5"
+  },
+  {
+   "key": "S|42|2000063|0",
+   "bundle": "table 42",
+   "cn": "令人难忘的火锅-6",
+   "text": "Unforgettable Hot Pot - 6"
+  },
+  {
+   "key": "S|42|2000072|0",
+   "bundle": "table 42",
+   "cn": "令人难忘的火锅-7",
+   "text": "Unforgettable Hot Pot - 7"
+  },
+  {
+   "key": "S|42|2000112|0",
+   "bundle": "table 42",
+   "cn": "圣诞老人在哪里-1",
+   "text": "Where's Santa Claus? - 1"
+  },
+  {
+   "key": "S|42|2000123|0",
+   "bundle": "table 42",
+   "cn": "圣诞老人在哪里-2",
+   "text": "Where's Santa Claus? - 2"
+  },
+  {
+   "key": "S|42|2000133|0",
+   "bundle": "table 42",
+   "cn": "圣诞老人在哪里-3",
+   "text": "Where's Santa Claus? - 3"
+  },
+  {
+   "key": "S|42|2001212|0",
+   "bundle": "table 42",
+   "cn": "茶会前奏-1",
+   "text": "Prelude to a Tea Party - 1"
+  },
+  {
+   "key": "S|42|2001222|0",
+   "bundle": "table 42",
+   "cn": "茶会前奏-2",
+   "text": "Prelude to a Tea Party - 2"
+  },
+  {
+   "key": "S|42|2001312|0",
+   "bundle": "table 42",
+   "cn": "庆典前夕-1",
+   "text": "Festival Eve - 1"
+  },
+  {
+   "key": "S|42|2001322|0",
+   "bundle": "table 42",
+   "cn": "庆典前夕-2",
+   "text": "Festival Eve - 2"
+  },
+  {
+   "key": "S|42|2001332|0",
+   "bundle": "table 42",
+   "cn": "庆典前夕-3",
+   "text": "Pre-Festival - 3"
+  },
+  {
+   "key": "S|42|2001412|0",
+   "bundle": "table 42",
+   "cn": "颠倒的世界-1",
+   "text": "Upside Down World-1"
+  },
+  {
+   "key": "S|42|2001422|0",
+   "bundle": "table 42",
+   "cn": "颠倒的世界-2",
+   "text": "Upside Down World-2"
+  },
+  {
+   "key": "S|42|2200112|0",
+   "bundle": "table 42",
+   "cn": "月之岛-1",
+   "text": "Isle of Moon - 1"
+  },
+  {
+   "key": "S|42|2200122|0",
+   "bundle": "table 42",
+   "cn": "月之岛-2",
+   "text": "Isle of Moon - 2"
+  },
+  {
+   "key": "S|42|2200212|0",
+   "bundle": "table 42",
+   "cn": "岛的藤壶-1",
+   "text": "Barnacles on the Island - 1"
+  },
+  {
+   "key": "S|42|2200222|0",
+   "bundle": "table 42",
+   "cn": "岛的藤壶-2",
+   "text": "Barnacles on the Island - 2"
+  },
+  {
+   "key": "S|42|2200232|0",
+   "bundle": "table 42",
+   "cn": "岛的藤壶-3",
+   "text": "Barnacles on the Island - 3"
+  },
+  {
+   "key": "S|42|2200312|0",
+   "bundle": "table 42",
+   "cn": "月与山茶花-1",
+   "text": "The Moon and the Camellia - 1"
+  },
+  {
+   "key": "S|42|2200322|0",
+   "bundle": "table 42",
+   "cn": "月与山茶花-2",
+   "text": "The Moon and the Camellia - 2"
+  },
+  {
+   "key": "S|42|2200412|0",
+   "bundle": "table 42",
+   "cn": "与光同行-1",
+   "text": "With the Light-1"
+  },
+  {
+   "key": "S|42|2200422|0",
+   "bundle": "table 42",
+   "cn": "与光同行-2",
+   "text": "With the Light-2"
+  },
+  {
+   "key": "S|42|2200432|0",
+   "bundle": "table 42",
+   "cn": "与光同行-3",
+   "text": "With the Light-3"
+  },
+  {
+   "key": "S|42|2200442|0",
+   "bundle": "table 42",
+   "cn": "与光同行-4",
+   "text": "With the Light-4"
+  },
+  {
+   "key": "S|42|2200452|0",
+   "bundle": "table 42",
+   "cn": "与光同行-5",
+   "text": "With the Light-5"
+  },
+  {
+   "key": "S|42|2200462|0",
+   "bundle": "table 42",
+   "cn": "与光同行-6",
+   "text": "With the Light-6"
+  },
+  {
+   "key": "S|42|2200472|0",
+   "bundle": "table 42",
+   "cn": "与光同行-7",
+   "text": "With the Light-7"
+  },
+  {
+   "key": "S|42|2200512|0",
+   "bundle": "table 42",
+   "cn": "不速之客-1",
+   "text": "Uninvited Guest-1"
+  },
+  {
+   "key": "S|42|2200522|0",
+   "bundle": "table 42",
+   "cn": "不速之客-2",
+   "text": "Uninvited Guest-2"
+  },
+  {
+   "key": "S|42|2200532|0",
+   "bundle": "table 42",
+   "cn": "不速之客-3",
+   "text": "Uninvited Guest-3"
+  },
+  {
+   "key": "S|42|2200542|0",
+   "bundle": "table 42",
+   "cn": "不速之客-4",
+   "text": "Uninvited Guest-4"
+  },
+  {
+   "key": "S|42|2200552|0",
+   "bundle": "table 42",
+   "cn": "不速之客-5",
+   "text": "Uninvited Guest-5"
+  },
+  {
+   "key": "S|42|2200562|0",
+   "bundle": "table 42",
+   "cn": "不速之客-6",
+   "text": "Uninvited Guest-6"
+  },
+  {
+   "key": "S|42|2200612|0",
+   "bundle": "table 42",
+   "cn": "魔女的过去-1",
+   "text": "Witch's Past - 1"
+  },
+  {
+   "key": "S|42|2200712|0",
+   "bundle": "table 42",
+   "cn": "然后魔女选择了死亡-1",
+   "text": "Then the Witch chose death-1"
+  },
+  {
+   "key": "S|42|2200812|0",
+   "bundle": "table 42",
+   "cn": "久别重逢的朋友-1",
+   "text": "Friends Reunited After Long Separation-1"
+  },
+  {
+   "key": "S|42|2200822|0",
+   "bundle": "table 42",
+   "cn": "久别重逢的朋友-2",
+   "text": "Long-lost Friends - 2"
+  },
+  {
+   "key": "S|42|2200912|0",
+   "bundle": "table 42",
+   "cn": "各自的前辈-1",
+   "text": "Each One's Senior-1"
+  },
+  {
+   "key": "S|42|2200922|0",
+   "bundle": "table 42",
+   "cn": "各自的前辈-2",
+   "text": "Each One's Senior-2"
+  },
+  {
+   "key": "S|42|2200932|0",
+   "bundle": "table 42",
+   "cn": "各自的前辈-3",
+   "text": "Each One's Senior - 3"
+  },
+  {
+   "key": "S|42|2201012|0",
+   "bundle": "table 42",
+   "cn": "看穿命运的眼-1",
+   "text": "The Eye That Sees Through Fate - 1"
+  },
+  {
+   "key": "S|42|2201022|0",
+   "bundle": "table 42",
+   "cn": "看穿命运的眼-2",
+   "text": "Fate-Piercing Eye-2"
+  },
+  {
+   "key": "S|42|2300113|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-1",
+   "text": "Fei's First Exploration - 1"
+  },
+  {
+   "key": "S|42|2300123|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-2",
+   "text": "Fei's First Exploration - 2"
+  },
+  {
+   "key": "S|42|2300133|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-3",
+   "text": "Fei's First Exploration - 3"
+  },
+  {
+   "key": "S|42|2300143|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-4",
+   "text": "Fei's First Exploration - 4"
+  },
+  {
+   "key": "S|42|2300153|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-5",
+   "text": "Fei's First Exploration - 5"
+  },
+  {
+   "key": "S|42|2300163|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-6",
+   "text": "Fei's First Exploration - 6"
+  },
+  {
+   "key": "S|42|2300173|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-7",
+   "text": "Fei's First Exploration - 7"
+  },
+  {
+   "key": "S|42|2300183|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-8",
+   "text": "Fei's First Exploration - 8"
+  },
+  {
+   "key": "S|42|2300193|0",
+   "bundle": "table 42",
+   "cn": "菲的首次探索-9",
+   "text": "Fei's First Exploration - 9"
+  },
+  {
+   "key": "S|42|2300213|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-1",
+   "text": "Lost Cat - 1"
+  },
+  {
+   "key": "S|42|2300223|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-2",
+   "text": "Lost Cat - 2"
+  },
+  {
+   "key": "S|42|2300233|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-3",
+   "text": "Lost Cat - 3"
+  },
+  {
+   "key": "S|42|2300243|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-4",
+   "text": "Lost Cat - 4"
+  },
+  {
+   "key": "S|42|2300253|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-5",
+   "text": "Lost Cat - 5"
+  },
+  {
+   "key": "S|42|2300263|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-6",
+   "text": "Lost Cat - 6"
+  },
+  {
+   "key": "S|42|2300273|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-7",
+   "text": "Lost Cat - 7"
+  },
+  {
+   "key": "S|42|2300283|0",
+   "bundle": "table 42",
+   "cn": "迷路的猫-8",
+   "text": "Lost Cat - 8"
+  },
+  {
+   "key": "S|42|2300313|0",
+   "bundle": "table 42",
+   "cn": "回忆与祭典-1",
+   "text": "Memories and Fetes - 1"
+  },
+  {
+   "key": "S|42|2300323|0",
+   "bundle": "table 42",
+   "cn": "回忆与祭典-2",
+   "text": "Memories and Fetes - 2"
+  },
+  {
+   "key": "S|42|2300333|0",
+   "bundle": "table 42",
+   "cn": "回忆与祭典-3",
+   "text": "Memories and Fetes - 3"
+  },
+  {
+   "key": "S|42|2300342|0",
+   "bundle": "table 42",
+   "cn": "回忆与祭典-4",
+   "text": "Memories and Fetes - 4"
+  },
+  {
+   "key": "S|42|2300353|0",
+   "bundle": "table 42",
+   "cn": "回忆与祭典-5",
+   "text": "Memories and Fetes - 5"
+  },
+  {
+   "key": "S|42|2300363|0",
+   "bundle": "table 42",
+   "cn": "回忆与祭典-6",
+   "text": "Memories and Fetes - 6"
+  },
+  {
+   "key": "S|42|2300412|0",
+   "bundle": "table 42",
+   "cn": "另一个人-1",
+   "text": "Another Person - 1"
+  },
+  {
+   "key": "S|42|2300422|0",
+   "bundle": "table 42",
+   "cn": "另一个人-2",
+   "text": "Another Person - 2"
+  },
+  {
+   "key": "S|42|2300432|0",
+   "bundle": "table 42",
+   "cn": "另一个人-3",
+   "text": "Another Person - 3"
+  },
+  {
+   "key": "S|42|2300442|0",
+   "bundle": "table 42",
+   "cn": "另一个人-4",
+   "text": "Another Person - 4"
+  },
+  {
+   "key": "S|42|2300452|0",
+   "bundle": "table 42",
+   "cn": "另一个人-5",
+   "text": "Another Person - 5"
+  },
+  {
+   "key": "S|42|2300462|0",
+   "bundle": "table 42",
+   "cn": "另一个人-6",
+   "text": "Another Person - 6"
+  },
+  {
+   "key": "S|42|2400112|0",
+   "bundle": "table 42",
+   "cn": "变，幸福的魔术-1",
+   "text": "Magic of Happiness-1"
+  },
+  {
+   "key": "S|42|2400122|0",
+   "bundle": "table 42",
+   "cn": "变，幸福的魔术-2",
+   "text": "Magic of Happiness - 2"
+  },
+  {
+   "key": "S|42|2400132|0",
+   "bundle": "table 42",
+   "cn": "变，幸福的魔术-3",
+   "text": "Magic of Happiness - 3"
+  },
+  {
+   "key": "S|42|2400142|0",
+   "bundle": "table 42",
+   "cn": "变，幸福的魔术-4",
+   "text": "Magic of Happiness -4"
+  },
+  {
+   "key": "S|42|2400152|0",
+   "bundle": "table 42",
+   "cn": "变，幸福的魔术-5",
+   "text": "Magic of Happiness - 5"
+  },
+  {
+   "key": "S|42|2400162|0",
+   "bundle": "table 42",
+   "cn": "变，幸福的魔术-6",
+   "text": "Magic of Happiness-6"
+  },
+  {
+   "key": "S|42|2400172|0",
+   "bundle": "table 42",
+   "cn": "变，幸福的魔术-7",
+   "text": "Magic of Happiness-7"
+  },
+  {
+   "key": "S|42|2400212|0",
+   "bundle": "table 42",
+   "cn": "午后闲话-1",
+   "text": "Afternoon Chat - 1"
+  },
+  {
+   "key": "S|42|2400222|0",
+   "bundle": "table 42",
+   "cn": "午后闲话-2",
+   "text": "Afternoon Chat - 2"
+  },
+  {
+   "key": "S|42|2400232|0",
+   "bundle": "table 42",
+   "cn": "午后闲话-3",
+   "text": "Afternoon Chat-3"
+  },
+  {
+   "key": "S|42|2400242|0",
+   "bundle": "table 42",
+   "cn": "午后闲话-4",
+   "text": "Afternoon Chat-4"
+  },
+  {
+   "key": "S|42|2400252|0",
+   "bundle": "table 42",
+   "cn": "午后闲话-5",
+   "text": "Afternoon Chat - 5"
+  },
+  {
+   "key": "S|42|2400312|0",
+   "bundle": "table 42",
+   "cn": "歌声依然-1",
+   "text": "The Song Still Lingers-1"
+  },
+  {
+   "key": "S|42|2400322|0",
+   "bundle": "table 42",
+   "cn": "歌声依然-2",
+   "text": "The Song Still Lingers-2"
+  },
+  {
+   "key": "S|42|2400332|0",
+   "bundle": "table 42",
+   "cn": "歌声依然-3",
+   "text": "The Song Still Lingers-3"
+  },
+  {
+   "key": "S|42|2400342|0",
+   "bundle": "table 42",
+   "cn": "歌声依然-4",
+   "text": "The Song Still Lingers-4"
+  },
+  {
+   "key": "S|42|2400352|0",
+   "bundle": "table 42",
+   "cn": "歌声依然-5",
+   "text": "The Song Still Lingers-5"
+  },
+  {
+   "key": "S|42|2400412|0",
+   "bundle": "table 42",
+   "cn": "线索交汇-1",
+   "text": "Clue Convergence-1"
+  },
+  {
+   "key": "S|42|2400422|0",
+   "bundle": "table 42",
+   "cn": "线索交汇-2",
+   "text": "Clue Convergence-2"
+  },
+  {
+   "key": "S|42|2400432|0",
+   "bundle": "table 42",
+   "cn": "线索交汇-3",
+   "text": "Clue Convergence-3"
+  },
+  {
+   "key": "S|42|2400512|0",
+   "bundle": "table 42",
+   "cn": "给孩子们的糖果-1",
+   "text": "Candy for Children -1"
+  },
+  {
+   "key": "S|42|2400522|0",
+   "bundle": "table 42",
+   "cn": "给孩子们的糖果-2",
+   "text": "Candy for Children -2"
+  },
+  {
+   "key": "S|42|2400532|0",
+   "bundle": "table 42",
+   "cn": "给孩子们的糖果-3",
+   "text": "Candy for Children -3"
+  },
+  {
+   "key": "S|42|2400542|0",
+   "bundle": "table 42",
+   "cn": "给孩子们的糖果-4",
+   "text": "Children's Candy -4"
+  },
+  {
+   "key": "S|42|2400552|0",
+   "bundle": "table 42",
+   "cn": "给孩子们的糖果-5",
+   "text": "Candy for Children - 5"
+  },
+  {
+   "key": "S|43|200001|0",
+   "bundle": "table 43",
+   "cn": "令人难忘的火锅",
+   "text": "Unforgettable Hot Pot"
+  },
+  {
+   "key": "S|43|200001|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节1故事9",
+   "text": "Complete main story chapter 1 story 9"
+  },
+  {
+   "key": "S|43|200011|0",
+   "bundle": "table 43",
+   "cn": "圣诞老人在哪里",
+   "text": "Where is Santa Claus"
+  },
+  {
+   "key": "S|43|200011|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节1故事9",
+   "text": "Complete main story chapter 1 story 9"
+  },
+  {
+   "key": "S|43|200121|0",
+   "bundle": "table 43",
+   "cn": "茶会前奏",
+   "text": "Prelude to a Tea Party"
+  },
+  {
+   "key": "S|43|200121|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节2故事14",
+   "text": "Complete main story chapter 2 story 14"
+  },
+  {
+   "key": "S|43|200131|0",
+   "bundle": "table 43",
+   "cn": "庆典前夕",
+   "text": "On the Eve of the Festival"
+  },
+  {
+   "key": "S|43|200131|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节1故事9",
+   "text": "Complete main story chapter 1 story 9"
+  },
+  {
+   "key": "S|43|200141|0",
+   "bundle": "table 43",
+   "cn": "颠倒的世界",
+   "text": "upside down world"
+  },
+  {
+   "key": "S|43|200141|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节7故事11",
+   "text": "Complete main story chapter 7 story 11"
+  },
+  {
+   "key": "S|43|220011|0",
+   "bundle": "table 43",
+   "cn": "月之岛",
+   "text": "Isle of Moon"
+  },
+  {
+   "key": "S|43|220011|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节1故事13",
+   "text": "Complete main story chapter 1 story 13"
+  },
+  {
+   "key": "S|43|220021|0",
+   "bundle": "table 43",
+   "cn": "岛的藤壶",
+   "text": "Barnacles of the Island"
+  },
+  {
+   "key": "S|43|220021|1",
+   "bundle": "table 43",
+   "cn": "完成外传【月之岛】",
+   "text": "Complete the side story [Moon Island]"
+  },
+  {
+   "key": "S|43|220031|0",
+   "bundle": "table 43",
+   "cn": "月与山茶花",
+   "text": "The Moon and Camellia"
+  },
+  {
+   "key": "S|43|220031|1",
+   "bundle": "table 43",
+   "cn": "完成外传【岛的藤壶】",
+   "text": "Complete the side story [Barnacles of the Island]"
+  },
+  {
+   "key": "S|43|220041|0",
+   "bundle": "table 43",
+   "cn": "与光同行",
+   "text": "With the Light"
+  },
+  {
+   "key": "S|43|220041|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节3故事14",
+   "text": "Complete main story chapter 3 story 14"
+  },
+  {
+   "key": "S|43|220051|0",
+   "bundle": "table 43",
+   "cn": "不速之客",
+   "text": "Uninvited Guest"
+  },
+  {
+   "key": "S|43|220051|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节7",
+   "text": "Complete main story chapter 7"
+  },
+  {
+   "key": "S|43|220061|0",
+   "bundle": "table 43",
+   "cn": "魔女的过去",
+   "text": "Witch's Past"
+  },
+  {
+   "key": "S|43|220061|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节7",
+   "text": "Complete main story chapter 7"
+  },
+  {
+   "key": "S|43|220071|0",
+   "bundle": "table 43",
+   "cn": "然后魔女选择了死亡",
+   "text": "Then the Witch chose death."
+  },
+  {
+   "key": "S|43|220071|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节7",
+   "text": "Complete main story chapter 7"
+  },
+  {
+   "key": "S|43|220081|0",
+   "bundle": "table 43",
+   "cn": "久别重逢的朋友",
+   "text": "Long-lost Friend"
+  },
+  {
+   "key": "S|43|220081|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节2",
+   "text": "Complete main story chapter 2"
+  },
+  {
+   "key": "S|43|220091|0",
+   "bundle": "table 43",
+   "cn": "各自的前辈",
+   "text": "their respective senior"
+  },
+  {
+   "key": "S|43|220091|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节8",
+   "text": "Complete main story chapter 8"
+  },
+  {
+   "key": "S|43|220101|0",
+   "bundle": "table 43",
+   "cn": "看穿命运的眼",
+   "text": "EYE that sees through Fate"
+  },
+  {
+   "key": "S|43|220101|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节6",
+   "text": "Complete main story chapter 6"
+  },
+  {
+   "key": "S|43|230011|0",
+   "bundle": "table 43",
+   "cn": "菲的首次探索",
+   "text": "Fei's First Expedition"
+  },
+  {
+   "key": "S|43|230011|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节1故事13",
+   "text": "Complete main story chapter 1 story 13"
+  },
+  {
+   "key": "S|43|230021|0",
+   "bundle": "table 43",
+   "cn": "迷路的猫",
+   "text": "Lost Cat"
+  },
+  {
+   "key": "S|43|230021|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节2故事14",
+   "text": "Complete main story chapter 2 story 14"
+  },
+  {
+   "key": "S|43|230031|0",
+   "bundle": "table 43",
+   "cn": "回忆与祭典",
+   "text": "Reminiscence and Festival"
+  },
+  {
+   "key": "S|43|230031|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节5故事8",
+   "text": "Complete main chapter 5 story 8"
+  },
+  {
+   "key": "S|43|230041|0",
+   "bundle": "table 43",
+   "cn": "另一个人",
+   "text": "Another person"
+  },
+  {
+   "key": "S|43|230041|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节3故事14",
+   "text": "Complete main story chapter 3 story 14"
+  },
+  {
+   "key": "S|43|240011|0",
+   "bundle": "table 43",
+   "cn": "变，幸福的魔术",
+   "text": "Magic of Happiness"
+  },
+  {
+   "key": "S|43|240011|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节7",
+   "text": "Complete main story chapter 7"
+  },
+  {
+   "key": "S|43|240021|0",
+   "bundle": "table 43",
+   "cn": "午后闲话",
+   "text": "Afternoon Chat"
+  },
+  {
+   "key": "S|43|240021|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节1",
+   "text": "Complete main story chapter 1"
+  },
+  {
+   "key": "S|43|240031|0",
+   "bundle": "table 43",
+   "cn": "歌声依然",
+   "text": "The Song Still Lingers"
+  },
+  {
+   "key": "S|43|240031|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节7",
+   "text": "Complete main story chapter 7"
+  },
+  {
+   "key": "S|43|240041|0",
+   "bundle": "table 43",
+   "cn": "线索交汇",
+   "text": "Clue Convergence"
+  },
+  {
+   "key": "S|43|240041|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节4",
+   "text": "Complete main story chapter 4"
+  },
+  {
+   "key": "S|43|240051|0",
+   "bundle": "table 43",
+   "cn": "给孩子们的糖果",
+   "text": "Candy for the Children"
+  },
+  {
+   "key": "S|43|240051|1",
+   "bundle": "table 43",
+   "cn": "完成主线章节8",
+   "text": "Complete main story chapter 8"
+  },
+  {
+   "key": "S|44|1001|0",
+   "bundle": "table 44",
+   "cn": "间章",
+   "text": "Interlude"
+  },
+  {
+   "key": "S|44|2001|0",
+   "bundle": "table 44",
+   "cn": "后日谈",
+   "text": "Epilogue"
+  },
+  {
+   "key": "S|44|3001|0",
+   "bundle": "table 44",
+   "cn": "探索员",
+   "text": "Salvager"
+  },
+  {
+   "key": "S|44|4001|0",
+   "bundle": "table 44",
+   "cn": "闲谈",
+   "text": "Small Talk"
+  }
+ ]
+}

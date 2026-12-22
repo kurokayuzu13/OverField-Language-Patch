@@ -1,0 +1,2845 @@
+{
+ "tab": "Player_Name",
+ "language": "English",
+ "count": 473,
+ "rows": [
+  {
+   "key": "S|5|1001|0",
+   "bundle": "table 5",
+   "cn": "瘦细豆芽菜",
+   "text": "Withered Beanling"
+  },
+  {
+   "key": "S|5|1002|0",
+   "bundle": "table 5",
+   "cn": "魔法师",
+   "text": "Mage"
+  },
+  {
+   "key": "S|5|1003|0",
+   "bundle": "table 5",
+   "cn": "弓箭手",
+   "text": "Archer"
+  },
+  {
+   "key": "S|5|1004|0",
+   "bundle": "table 5",
+   "cn": "笑脸长刀",
+   "text": "Grinning Longblade"
+  },
+  {
+   "key": "S|5|1005|0",
+   "bundle": "table 5",
+   "cn": "炮兵",
+   "text": "Gunner"
+  },
+  {
+   "key": "S|5|1006|0",
+   "bundle": "table 5",
+   "cn": "伞妖",
+   "text": "Umbrella Yokai"
+  },
+  {
+   "key": "S|5|1007|0",
+   "bundle": "table 5",
+   "cn": "吹笛人",
+   "text": "Piper"
+  },
+  {
+   "key": "S|5|1008|0",
+   "bundle": "table 5",
+   "cn": "结界师",
+   "text": "Barrier Master"
+  },
+  {
+   "key": "S|5|1009|0",
+   "bundle": "table 5",
+   "cn": "晴天娃娃",
+   "text": "Sunshine Doll"
+  },
+  {
+   "key": "S|5|1010|0",
+   "bundle": "table 5",
+   "cn": "女武士",
+   "text": "Onna-musha"
+  },
+  {
+   "key": "S|5|1011|0",
+   "bundle": "table 5",
+   "cn": "章鱼怪",
+   "text": "Kraken"
+  },
+  {
+   "key": "S|5|1012|0",
+   "bundle": "table 5",
+   "cn": "小灯笼",
+   "text": "Lantern Imp"
+  },
+  {
+   "key": "S|5|1013|0",
+   "bundle": "table 5",
+   "cn": "蜡烛人",
+   "text": "Candleman"
+  },
+  {
+   "key": "S|5|1014|0",
+   "bundle": "table 5",
+   "cn": "刺河豚",
+   "text": "Spiked Pufferfish"
+  },
+  {
+   "key": "S|5|1015|0",
+   "bundle": "table 5",
+   "cn": "恶灵斩藏",
+   "text": "Phantom Samurai"
+  },
+  {
+   "key": "S|5|1016|0",
+   "bundle": "table 5",
+   "cn": "鹿头将军",
+   "text": "Antlered General"
+  },
+  {
+   "key": "S|5|1017|0",
+   "bundle": "table 5",
+   "cn": "笑脸长刀(小)",
+   "text": "Grinning Longblade (Small)"
+  },
+  {
+   "key": "S|5|1018|0",
+   "bundle": "table 5",
+   "cn": "怒脸刺锤",
+   "text": "Wrathful Mace"
+  },
+  {
+   "key": "S|5|1019|0",
+   "bundle": "table 5",
+   "cn": "三味线僧人",
+   "text": "Shamisen Monk"
+  },
+  {
+   "key": "S|5|1020|0",
+   "bundle": "table 5",
+   "cn": "蜡烛火枪手",
+   "text": "Candle Musketeer"
+  },
+  {
+   "key": "S|5|1021|0",
+   "bundle": "table 5",
+   "cn": "兜帽狼牙",
+   "text": "Hooded Fang"
+  },
+  {
+   "key": "S|5|1022|0",
+   "bundle": "table 5",
+   "cn": "蜡烛人",
+   "text": "Candleman"
+  },
+  {
+   "key": "S|5|1101|0",
+   "bundle": "table 5",
+   "cn": "时钟斧头",
+   "text": "Clock Axe"
+  },
+  {
+   "key": "S|5|1102|0",
+   "bundle": "table 5",
+   "cn": "电锯小鬼",
+   "text": "Chainsaw Imp"
+  },
+  {
+   "key": "S|5|1103|0",
+   "bundle": "table 5",
+   "cn": "乌鸦伯爵",
+   "text": "Crow Earl"
+  },
+  {
+   "key": "S|5|1104|0",
+   "bundle": "table 5",
+   "cn": "猫猫男爵",
+   "text": "Cat Baron"
+  },
+  {
+   "key": "S|5|1105|0",
+   "bundle": "table 5",
+   "cn": "留声机",
+   "text": "Gramophone"
+  },
+  {
+   "key": "S|5|1106|0",
+   "bundle": "table 5",
+   "cn": "电磁炮",
+   "text": "Railgun"
+  },
+  {
+   "key": "S|5|1107|0",
+   "bundle": "table 5",
+   "cn": "铁臂屠夫",
+   "text": "Ironarm Butcher"
+  },
+  {
+   "key": "S|5|1108|0",
+   "bundle": "table 5",
+   "cn": "金属巨像",
+   "text": "Metal Colossus"
+  },
+  {
+   "key": "S|5|1109|0",
+   "bundle": "table 5",
+   "cn": "蜡烛女王",
+   "text": "Candle Queen"
+  },
+  {
+   "key": "S|5|1110|0",
+   "bundle": "table 5",
+   "cn": "淤泥潜水员",
+   "text": "Sludge Diver"
+  },
+  {
+   "key": "S|5|1111|0",
+   "bundle": "table 5",
+   "cn": "怪手飞盒",
+   "text": "Jack-in-the-box"
+  },
+  {
+   "key": "S|5|1112|0",
+   "bundle": "table 5",
+   "cn": "电池怪",
+   "text": "Battery Fiend"
+  },
+  {
+   "key": "S|5|1113|0",
+   "bundle": "table 5",
+   "cn": "弹簧头",
+   "text": "Springhead"
+  },
+  {
+   "key": "S|5|1114|0",
+   "bundle": "table 5",
+   "cn": "魔眼黑手",
+   "text": "Gloomeye Enforcer"
+  },
+  {
+   "key": "S|5|1115|0",
+   "bundle": "table 5",
+   "cn": "电视钉锤人",
+   "text": "Screenhead Basher"
+  },
+  {
+   "key": "S|5|1116|0",
+   "bundle": "table 5",
+   "cn": "巨齿巫师",
+   "text": "Megatooth Wizard"
+  },
+  {
+   "key": "S|5|1201|0",
+   "bundle": "table 5",
+   "cn": "糖果炸弹",
+   "text": "Candy Bomb"
+  },
+  {
+   "key": "S|5|1202|0",
+   "bundle": "table 5",
+   "cn": "姜饼喽啰",
+   "text": "Gingerbread Minion"
+  },
+  {
+   "key": "S|5|1203|0",
+   "bundle": "table 5",
+   "cn": "蛋筒鼓槌",
+   "text": "Cone Mallet"
+  },
+  {
+   "key": "S|5|1204|0",
+   "bundle": "table 5",
+   "cn": "巧克力汪",
+   "text": "Chocolate Pup"
+  },
+  {
+   "key": "S|5|1205|0",
+   "bundle": "table 5",
+   "cn": "布丁汪汪",
+   "text": "Pudding Pup"
+  },
+  {
+   "key": "S|5|1206|0",
+   "bundle": "table 5",
+   "cn": "布丁汪汪",
+   "text": "Pudding Pup"
+  },
+  {
+   "key": "S|5|1207|0",
+   "bundle": "table 5",
+   "cn": "吸吸猫",
+   "text": "Slurp Cat"
+  },
+  {
+   "key": "S|5|1208|0",
+   "bundle": "table 5",
+   "cn": "雪王",
+   "text": "Frost Monarch"
+  },
+  {
+   "key": "S|5|1209|0",
+   "bundle": "table 5",
+   "cn": "糖果绅士",
+   "text": "Candy Pistolman"
+  },
+  {
+   "key": "S|5|1210|0",
+   "bundle": "table 5",
+   "cn": "哭泣先生",
+   "text": "Mr. Crybaby"
+  },
+  {
+   "key": "S|5|1211|0",
+   "bundle": "table 5",
+   "cn": "巧克礼",
+   "text": "Chocolate Gift"
+  },
+  {
+   "key": "S|5|1212|0",
+   "bundle": "table 5",
+   "cn": "巧脆雪人",
+   "text": "Crunchy Snowman"
+  },
+  {
+   "key": "S|5|1213|0",
+   "bundle": "table 5",
+   "cn": "草莓白熊",
+   "text": "Strawberry Polar Bear"
+  },
+  {
+   "key": "S|5|1214|0",
+   "bundle": "table 5",
+   "cn": "插排卫士",
+   "text": "Power Strip Guardian"
+  },
+  {
+   "key": "S|5|1215|0",
+   "bundle": "table 5",
+   "cn": "机攻枪兵",
+   "text": "Machine Gunner"
+  },
+  {
+   "key": "S|5|1216|0",
+   "bundle": "table 5",
+   "cn": "长腿怪（旧名）",
+   "text": "Long-leg Monster (old name)"
+  },
+  {
+   "key": "S|5|1217|0",
+   "bundle": "table 5",
+   "cn": "圣诞雪王",
+   "text": "Christmas Frost Monarch"
+  },
+  {
+   "key": "S|5|1301|0",
+   "bundle": "table 5",
+   "cn": "针筒兔子",
+   "text": "Syringe Bunny"
+  },
+  {
+   "key": "S|5|1302|0",
+   "bundle": "table 5",
+   "cn": "纸板恐龙",
+   "text": "Cardboard Dino"
+  },
+  {
+   "key": "S|5|1303|0",
+   "bundle": "table 5",
+   "cn": "纸怪人",
+   "text": "Paperling"
+  },
+  {
+   "key": "S|5|1304|0",
+   "bundle": "table 5",
+   "cn": "独轮角马",
+   "text": "Unicycle Unicorn"
+  },
+  {
+   "key": "S|5|1305|0",
+   "bundle": "table 5",
+   "cn": "纸板飞机",
+   "text": "Cardboard Plane"
+  },
+  {
+   "key": "S|5|1306|0",
+   "bundle": "table 5",
+   "cn": "疯狂的查理",
+   "text": "Slot Machine"
+  },
+  {
+   "key": "S|5|1307|0",
+   "bundle": "table 5",
+   "cn": "狼外婆",
+   "text": "Big Bad Wolf"
+  },
+  {
+   "key": "S|5|912051|0",
+   "bundle": "table 5",
+   "cn": "巨型布丁汪",
+   "text": "Giant Pudding Pup"
+  },
+  {
+   "key": "S|5|1401|0",
+   "bundle": "table 5",
+   "cn": "无面傀",
+   "text": "Faceless Puppet"
+  },
+  {
+   "key": "S|5|1402|0",
+   "bundle": "table 5",
+   "cn": "白银狮头",
+   "text": "Silvermane"
+  },
+  {
+   "key": "S|5|1403|0",
+   "bundle": "table 5",
+   "cn": "白无常",
+   "text": "White Wuchang"
+  },
+  {
+   "key": "S|5|1404|0",
+   "bundle": "table 5",
+   "cn": "青铜鼎",
+   "text": "Bronze Cauldron"
+  },
+  {
+   "key": "S|5|1405|0",
+   "bundle": "table 5",
+   "cn": "绣球龙",
+   "text": "Silk Ball Dragon"
+  },
+  {
+   "key": "S|5|1406|0",
+   "bundle": "table 5",
+   "cn": "青铜巨手",
+   "text": "Bronze Hand"
+  },
+  {
+   "key": "S|5|1407|0",
+   "bundle": "table 5",
+   "cn": "花脸将军",
+   "text": "Masque Warlord"
+  },
+  {
+   "key": "S|5|1408|0",
+   "bundle": "table 5",
+   "cn": "利齿蒸笼",
+   "text": "Fanged Steamer"
+  },
+  {
+   "key": "S|5|1409|0",
+   "bundle": "table 5",
+   "cn": "红袍狮头",
+   "text": "Crimson Lionhead"
+  },
+  {
+   "key": "S|5|8001|0",
+   "bundle": "table 5",
+   "cn": "天车",
+   "text": "MERKABA"
+  },
+  {
+   "key": "S|5|2101|0",
+   "bundle": "table 5",
+   "cn": "蛋糕汪汪",
+   "text": "Cake Pup"
+  },
+  {
+   "key": "S|5|2102|0",
+   "bundle": "table 5",
+   "cn": "咖啡汪汪",
+   "text": "Coffee Pup"
+  },
+  {
+   "key": "S|5|2103|0",
+   "bundle": "table 5",
+   "cn": "麻将汪汪",
+   "text": "Mahjong Pup"
+  },
+  {
+   "key": "S|5|2104|0",
+   "bundle": "table 5",
+   "cn": "照烧汪汪",
+   "text": "Teriyaki Pup"
+  },
+  {
+   "key": "S|5|101001|0",
+   "bundle": "table 5",
+   "cn": "菲",
+   "text": "Fei"
+  },
+  {
+   "key": "S|5|101001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|101001|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升30%。",
+   "text": "Increases Normal Attack damage by 30%."
+  },
+  {
+   "key": "S|5|101001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|101001|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>每当队内成员装备一种不同系别的武器时，菲的剩余未被装备的武器系别的攻击力提升20%。此外，在涂鸦纸棒命中敌人时，会掉落纸上的涂鸦，对敌人造成额外伤害。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>For each unique weapon type equipped by an ally that differs from Fei's equipped weapon type, the ATK of Fei's unequipped weapon types increases by 20%. When Graffiti Stick hits an enemy, the doodles on the paper peel off and deal additional damage.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|101001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|101001|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|101001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|101001|8",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Reduces Skill cooldowns by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|101001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|101001|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>菲的无人机开始在空闲时投下友方补给，拾取后获得各类增益效果。无人机的持续时间延长40%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随菲的专属特效。",
+   "text": "Battle Enhancement<br>While out of combat, the drone summoned by Delivery Service drops supplies that grant a buff when collected by an ally. Increases the drone's duration by 40%.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Fei while Sprinting."
+  },
+  {
+   "key": "S|5|101002|0",
+   "bundle": "table 5",
+   "cn": "芙",
+   "text": "Flavoure"
+  },
+  {
+   "key": "S|5|101002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|101002|2",
+   "bundle": "table 5",
+   "cn": "斩击系技能伤害提升25%。",
+   "text": "Increases Slash-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|101002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|101002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>芙扔出的玫瑰会以玫瑰印记标记被命中的目标，被标记的目标受到的所有伤害提升20%。标记持续8秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When a rose thrown by Flavoure hits an enemy, it applies Rose Mark for 8s. Enemies with Rose Mark take 20% increased damage.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|101002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|101002|6",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|101002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|101002|8",
+   "bundle": "table 5",
+   "cn": "暴击率提升10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT Rate by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|101002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|101002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>穿花舞步命中被标记的的目标时，造成暴击并移除标记。每命中一个被标记的敌人，芙的必杀技能量槽充能恢复20%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随芙的专属特效。",
+   "text": "Battle Enhancement<br>Floral Waltz is guaranteed to score a CRIT against enemies with Rose Mark and removes Rose Mark on hit. Flavoure restores 20% of her Ultimate Gauge for each enemy with Rose Mark hit.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Flavoure while Sprinting."
+  },
+  {
+   "key": "S|5|101003|0",
+   "bundle": "table 5",
+   "cn": "光",
+   "text": "Hikari"
+  },
+  {
+   "key": "S|5|101003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|101003|2",
+   "bundle": "table 5",
+   "cn": "斩击系技能伤害提升25%。",
+   "text": "Increases Slash-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|101003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|101003|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>释放引渡技能时，光获得短暂的无敌效果。穿越每扇鸟居后获得的减伤效果变为全队共享。光穿越第一扇鸟居时获得的长刀姿态持续时间延长5秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When Soul Ferry is activated, Hikari becomes immune to all but certain types of damage for a short time. The damage reduction granted each time Hikari passes through a torii is also granted to all allies. Longsword Stance granted by the first torii lasts 5s longer.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|101003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|101003|6",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|101003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|101003|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|101003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|101003|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>破晓的暗黑领域命中敌人时打断其施法并持续给予硬直，破晓一闪和长刀姿态下一字横斩的伤害提升50%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随光的专属特效。",
+   "text": "Battle Enhancement<br>While Dawn is active, enemies hit by its Darkfield are interrupted and immobilized for a short time. Increases the damage dealt by Dawn Flash and Dawn's sweeping horizontal slash in Longsword Stance by 50%.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Hikari while Sprinting."
+  },
+  {
+   "key": "S|5|101004|0",
+   "bundle": "table 5",
+   "cn": "格",
+   "text": "Gazetter"
+  },
+  {
+   "key": "S|5|101004|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|101004|2",
+   "bundle": "table 5",
+   "cn": "斩击系技能伤害提升25%。",
+   "text": "Increases Slash-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|101004|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|101004|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>格在破碎谎言的挥砍过程中额外提升15%的固有暴击率。每次挥砍命中触发暴击时，折断一截刀片，每折断一截刀片都将为终结斩击累计额外15%的最终伤害提升量，最大提升不超过240%的最终伤害。终结斩击命中敌人时，回复的行动力值提升100%。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>During the slashes of Shattered Lie, Gazetter gains an additional 15% innate CRIT Rate. Each slash that hits and scores a CRIT snaps off 1 Blade segment. Each snapped-off segment increases the final damage dealt by Final Slash by 15%, up to 240%. When Final Slash hits an enemy, it restores 100% more AP.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|101004|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|101004|6",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升36%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Normal Attack damage by 36%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|101004|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|101004|8",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升25%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT damage by 25%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|101004|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|101004|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>每当击败一名敌人和对一名敌人造成Break时，格的攻击力分别提升30%和15%，持续8秒。通过该效果获得的攻击力提升最高不超过90%。此外，格在施放必杀技圆谎之道时，如果半径10米范围内只存在1个敌人，格的攻击力提升30%，持续15秒。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随格的专属特效。",
+   "text": "Battle Enhancement<br>Each enemy Gazetter defeats increases her ATK by 30%, and each enemy she Breaks increases her ATK by 15%. Each increase lasts 8s. The total ATK increase from this effect is capped at 90%. When Gazetter uses Blade Whirl, if exactly 1 enemy is within 10m, her ATK increases by 30% for 15s.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Gazetter while Sprinting."
+  },
+  {
+   "key": "S|5|102001|0",
+   "bundle": "table 5",
+   "cn": "诗",
+   "text": "Shiika"
+  },
+  {
+   "key": "S|5|102001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|102001|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升30%。",
+   "text": "Increases Normal Attack damage by 30%."
+  },
+  {
+   "key": "S|5|102001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|102001|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>诗的回旋时针命中时间停止状态下的敌人时，减少时之飞刃的冷却时间0.35秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When Rotating Clock Hand hits a time-stopped enemy, it reduces Hands of Time's cooldown by 0.35s.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|102001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|102001|6",
+   "bundle": "table 5",
+   "cn": "暴击率提升8%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases CRIT Rate by 8%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|102001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|102001|8",
+   "bundle": "table 5",
+   "cn": "斩击系技能伤害提升20%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Slash-type Skill damage by 20%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|102001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|102001|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>诗的普通攻击命中时间停止中的目标时，可以随机延长目标身上的时间停止效果0.25~0.5秒，时间停止效果的最大持续时间不超过7.5秒。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随诗的专属特效。",
+   "text": "Battle Enhancement<br>When Shiika's Normal Attack hits a time-stopped enemy, it extends the time-stopped state by 0.25–0.5s at random, up to a total duration of 7.5s.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Shiika while Sprinting."
+  },
+  {
+   "key": "S|5|102002|0",
+   "bundle": "table 5",
+   "cn": "可",
+   "text": "Cacao"
+  },
+  {
+   "key": "S|5|102002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|102002|2",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。",
+   "text": "Reduces Skill cooldowns by 10%."
+  },
+  {
+   "key": "S|5|102002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|102002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>当队内成员施放饮食类的技能时，5秒内恢复可可最大AP值的15%，餐饮计数+1。累计5点计数后，下一次可可施放提神特饮时，消耗所有餐饮计数，恢复范围内队友最大生命值的30%，降低范围内队友受到的Break值50%，持续8秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When an ally uses a Meal-type Skill, Cacao restores AP equal to 15% of her Max AP over 5s and gains 1 Meal Count. When Meal Count reaches 5, using Special Blend consumes all Meal Counts, restores 30% of Max HP to allies in the area, and reduces their Break value taken by 50% for 8s.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|102002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|102002|6",
+   "bundle": "table 5",
+   "cn": "斩击系技能伤害提升20%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Slash-type Skill damage by 20%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|102002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|102002|8",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升25%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Break Hit damage by 25%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|102002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|102002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>可可施放餐具袭击时，技能的伤害提升30%，餐具落地时有几率掉落一份点心，可可拾取后可回复8%的AP值，并增加1点餐饮计数。终结餐具造成Break一击时，伤害提升100%，并眩晕范围内的所有目标，持续5秒。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随可可的专属特效。",
+   "text": "Battle Enhancement<br>Increases Tableware Assault's damage by 30%. When a piece of tableware lands, it has a chance to drop a Snack. Picking up a Snack restores AP equal to 8% of Cacao's Max AP and grants 1 Meal Count. If the final piece of tableware Breaks an enemy, that hit deals 100% increased damage and Stuns all enemies in the area for 5s.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Cacao while Sprinting."
+  },
+  {
+   "key": "S|5|102003|0",
+   "bundle": "table 5",
+   "cn": "威",
+   "text": "Vel"
+  },
+  {
+   "key": "S|5|102003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|102003|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升30%。",
+   "text": "Increases Normal Attack damage by 30%."
+  },
+  {
+   "key": "S|5|102003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|102003|4",
+   "bundle": "table 5",
+   "cn": "技能描述20%。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Skill Description 20%.<br><br>Unlocks Trait<br>Adventurer Profile [1]."
+  },
+  {
+   "key": "S|5|102003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|102003|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|102003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|102003|8",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Reduces Skill cooldowns by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|102003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|102003|10",
+   "bundle": "table 5",
+   "cn": "技能描述40%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随威尔的专属特效。",
+   "text": "Skill Description 40%.<br><br>Unlocks Trait<br>Adventurer Profile [4]<br>Will now leaves a unique trail effect when he sprints."
+  },
+  {
+   "key": "S|5|102004|0",
+   "bundle": "table 5",
+   "cn": "潘",
+   "text": "Pan"
+  },
+  {
+   "key": "S|5|102004|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|102004|2",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|102004|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|102004|4",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|102004|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|102004|6",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|102004|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|102004|8",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|102004|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|102004|10",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|103001|0",
+   "bundle": "table 5",
+   "cn": "帕",
+   "text": "Par"
+  },
+  {
+   "key": "S|5|103001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|103001|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升30%。",
+   "text": "Increases Normal Attack damage by 30%."
+  },
+  {
+   "key": "S|5|103001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|103001|4",
+   "bundle": "table 5",
+   "cn": "技能描述20%。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Skill Description 20%.<br><br>Unlocks Trait<br>Adventurer Profile [1]."
+  },
+  {
+   "key": "S|5|103001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|103001|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|103001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|103001|8",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Reduces Skill cooldowns by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|103001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|103001|10",
+   "bundle": "table 5",
+   "cn": "技能描述40%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随帕的专属特效。",
+   "text": "Skill Description 40%.<br><br>Unlocks Trait<br>Adventurer Profile [4]<br>Par now leaves a unique trail effect when he sprints."
+  },
+  {
+   "key": "S|5|103002|0",
+   "bundle": "table 5",
+   "cn": "鸽",
+   "text": "Dove"
+  },
+  {
+   "key": "S|5|103002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|103002|2",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。",
+   "text": "Reduces Skill cooldowns by 10%."
+  },
+  {
+   "key": "S|5|103002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|103002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>鸽的稿件发送时会留下一道发送记录，提升区域内友方的移动速度并降低敌方的移动速度。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Using Manuscript Launch creates an area along the blank manuscript's path. Allies in the area gain increased movement speed, while enemies have reduced movement speed.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|103002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|103002|6",
+   "bundle": "table 5",
+   "cn": "受到的Break值降低30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Reduces Break value taken by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|103002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|103002|8",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升20%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Forcefield-type Skill damage by 20%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|103002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|103002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>鸽处于书页鸟环绕状态下时，受到致命伤害时不会进入死亡状态，生命值会残留至1并立即获得8秒无敌状态，回复自身100%AP值，重置所有技能冷却并在8秒内提升100%攻击力。该效果每60秒只能触发一次。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随鸽的专属特效。",
+   "text": "Battle Enhancement<br>While Bookbirds from Bookbird Guard are orbiting Dove, taking lethal damage instead leaves Dove at 1 HP. This fully restores Dove's AP, resets all Skill cooldowns, grants immunity to all but certain types of damage for 8s, and increases Dove's ATK by 100% for 8s. This effect can trigger only once every 60s.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Dove while Sprinting."
+  },
+  {
+   "key": "S|5|201001|0",
+   "bundle": "table 5",
+   "cn": "伏",
+   "text": "Kobushi"
+  },
+  {
+   "key": "S|5|201001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|201001|2",
+   "bundle": "table 5",
+   "cn": "打击系技能伤害提升20%。",
+   "text": "Increases Strike-type Skill damage by 20%."
+  },
+  {
+   "key": "S|5|201001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|201001|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>吃下饭团后，普通攻击会附加额外的火焰伤害。每间隔5秒，伏的普通攻击会进行强化充能，施放时使用飞踢攻击敌人。强化飞踢命中目标时，重置升龙拳的冷却时间。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>After Kobushi eats the rice ball from Rice Balls Time!, her Normal Attacks deal additional fire damage. Every 5s, her next Normal Attack becomes charge-enhanced. Using this enhanced Normal Attack makes Kobushi perform a Flying Kick. When the enhanced Flying Kick hits an enemy, it resets the cooldown of Draconic Punch!<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|201001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|201001|6",
+   "bundle": "table 5",
+   "cn": "生命值上限提升10%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Max HP by 10%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|201001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|201001|8",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升25%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Break Hit damage by 25%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|201001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|201001|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>当伏完美闪避敌人的攻击时，恢复最大AP值的30%。8秒内降低出招过程中受到Break值的80%和伤害值的40%，并在攻击造成反击时，伤害和Break值提升100%。该效果每10秒只能触发一次。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随伏的专属特效。",
+   "text": "Battle Enhancement<br>When Kobushi performs a Perfect Dodge, she restores AP equal to 30% of Max AP. For 8s, Kobushi takes 80% less Break value and 40% less damage during attack animations, and her counterattack damage and Break value are increased by 100%. This effect can trigger only once every 10s.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Kobushi while Sprinting."
+  },
+  {
+   "key": "S|5|201002|0",
+   "bundle": "table 5",
+   "cn": "寅",
+   "text": "Yin"
+  },
+  {
+   "key": "S|5|201002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|201002|2",
+   "bundle": "table 5",
+   "cn": "打击系技能伤害提升25%。",
+   "text": "Increases Strike-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|201002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|201002|4",
+   "bundle": "table 5",
+   "cn": "寅的基础移动速度提升5%。寅处在舞狮姿态中时，移除不可使用技能的限制，可以以较短的行动硬直施放狮吼功和扔鞭炮技能。此状态下施放的狮吼功技能仅对敌人造成近距离命中时的伤害效果。寅处在鞭炮影响范围内时，额外提升8%的暴击率。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Increases Yin's base movement speed by 5%. While in Lion Dance Stance, Yin can use Lion Roar and Firecracker Toss with shorter recovery. When used this way, Lion Roar deals only its close-range hit damage and does not knock enemies back. While Yin is within Firecracker Toss's area, his CRIT Rate increases by an additional 8%.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|201002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|201002|6",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|201002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|201002|8",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|201002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|201002|10",
+   "bundle": "table 5",
+   "cn": "寅在舞狮姿态中踢倒爆竹筒为强力踢击充能的计数需求减少1，踢倒爆竹筒时的生命值回复效果增加50%。在舞狮姿态中，使用突进攻击、上冲攻击和强力踢击命中敌人时，如果下一次命中敌人时使用的攻击方式与前次不同，造成的伤害提升40%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随寅的专属特效。",
+   "text": "Battle Enhancement<br>During Lion Dance Stance, kicking away a Firework Tube grants 1 Power Kick charge. HP restored from kicking away a Firework Tube is increased by 50%. If a Dash Attack, Jump Attack, or Power Kick hits an enemy and differs from the last attack that hit that enemy, it deals 40% increased damage.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Yin while Sprinting."
+  },
+  {
+   "key": "S|5|201003|0",
+   "bundle": "table 5",
+   "cn": "橙",
+   "text": "CC"
+  },
+  {
+   "key": "S|5|201003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|201003|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|201003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|201003|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>橙的火龙卷命中冰冻状态下的敌人时，造成的首段伤害提高220%并立刻解除其冰冻状态，在一定时间内提升其受到来自橙的火属性攻击时造成的伤害，持续8秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When Fire Tornado hits an enemy affected by Freeze, its first hit deals 220% increased damage and immediately removes Freeze. For 8s, the target takes increased damage from CC's fire attacks.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|201003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|201003|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2.5% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|201003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|201003|8",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|201003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|201003|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>橙的雷雨云在落下雨滴时，如果场上投射有冰雪天气，雷雨云降下雨滴的频率提升，并混杂降下造成160%雨滴伤害的冰锥。当橙施放气象投射时，如果该次生成的天气与前一次不同，橙获得额外30%的移动速度提升，并对处于异常状态中的敌人造成的伤害提升30%，持续12秒。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随橙的专属特效。",
+   "text": "Battle Enhancement<br>While the stormcloud summoned by Thunderstorm is automatically dropping raindrops, if Snowy weather is active on the field, raindrops fall more frequently and are joined by icicles that each deal 160% of a raindrop's damage. When Weather Projection creates a different weather type than the previous one, CC's movement speed increases by 30%, and she deals 30% increased damage to enemies affected by status effects for 12s.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind CC while Sprinting."
+  },
+  {
+   "key": "S|5|202001|0",
+   "bundle": "table 5",
+   "cn": "珂",
+   "text": "Cho"
+  },
+  {
+   "key": "S|5|202001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|202001|2",
+   "bundle": "table 5",
+   "cn": "打击系技能伤害提升25%。",
+   "text": "Increases Strike-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|202001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|202001|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>珂在出招的过程中受到的伤害值降低20%。珂的力场盾牌在闪避过程中触发精准招架时，对附近的敌人额外造成眩晕效果，持续3秒。未触发精准招架时，额外返还该技能1秒的冷却时间。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Cho takes 20% less damage during attack animations. If a Dodge performed while Surefire's shield is active triggers Perfect Guard, nearby enemies are Stunned for 3s. If Perfect Guard is not triggered, Surefire's cooldown is reduced by 1s.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|202001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|202001|6",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短12.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Reduces Skill cooldowns by 12.5%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|202001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|202001|8",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|202001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|202001|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>珂在旅行准备中掷出的行李箱在场期间，释放的下一次万无一失技能会转变为挥起巨斧，在招架攻击的同时对敌人进行突击，精准招架时，应用万无一失的暴击效果。此外，珂的行李箱在进行挥击之后，会额外生成持续一段时间的小型黑洞，对范围内的敌人造成持续吸附效果。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随珂的专属特效。",
+   "text": "Battle Enhancement<br>While the suitcase thrown by Travel Prep remains on the field, the next use of Surefire becomes a rushing axe attack that guards against incoming attacks. If this attack triggers Perfect Guard, it is guaranteed to score a CRIT. Swinging the suitcase with Travel Prep also creates a small black hole that continuously pulls in nearby enemies for a short time.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Cho while Sprinting."
+  },
+  {
+   "key": "S|5|202002|0",
+   "bundle": "table 5",
+   "cn": "莫",
+   "text": "Molly"
+  },
+  {
+   "key": "S|5|202002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|202002|2",
+   "bundle": "table 5",
+   "cn": "打击系技能伤害提升25%。",
+   "text": "Increases Strike-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|202002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|202002|4",
+   "bundle": "table 5",
+   "cn": "指证射击消耗证物线索时，有75%几率回收消耗的线索；追踪指证返还50%消耗的线索。线索被收集时，在原地发生爆炸，对周围的敌人造成50%的指证射击伤害。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>An Accusation Shot that hits an enemy has a 75% chance to refund the Evidence spent. Firing a Homing Accusation refunds 50% of the Evidence spent. Evidence collected in Accusation Mode also explodes on the spot, dealing 80% of Accusation Shot damage to nearby enemies.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|202002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|202002|6",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|202002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|202002|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|202002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|202002|10",
+   "bundle": "table 5",
+   "cn": "莫的指证射击和追踪指证将分别对敌人造成1层和4层叠加指证，被指证的目标将列为嫌疑人。释放必杀[真相大白]时，如果场上所有嫌疑人的叠加指证共计超过8层，额外召唤探员莱进行追加攻击[正义执行]。受到莱攻击的嫌疑人，依据当前自身叠加指证的层数，受到的伤害在20秒内提升，每层指证提升10%，最高提升不超过80%。所有线索的超时回收时间减少3秒。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随莫的专属特效。",
+   "text": "Battle Enhancement<br>Molly's Accusation Shots and Homing Accusations apply 1 stack of Suspicion to enemies hit. Enemies with Suspicion become Suspects, and each stack increases the Break value they take by 10%. When Molly uses Truth Revealed while a Suspect is present, she calls in Inspector Lexy for a follow-up attack, Justice Served. For 15s, Suspects hit by Lexy take 10% increased damage per stack of Suspicion they had when hit, up to 80%. Evidence is also collected automatically 3s sooner.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Molly while Sprinting."
+  },
+  {
+   "key": "S|5|202003|0",
+   "bundle": "table 5",
+   "cn": "芥",
+   "text": "Sagel"
+  },
+  {
+   "key": "S|5|202003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|202003|2",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|202003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|202003|4",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|202003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|202003|6",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|202003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|202003|8",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|202003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|202003|10",
+   "bundle": "table 5",
+   "cn": "#N/A ()",
+   "text": "#N/A ()"
+  },
+  {
+   "key": "S|5|202004|0",
+   "bundle": "table 5",
+   "cn": "乌",
+   "text": "Unna"
+  },
+  {
+   "key": "S|5|202004|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|202004|2",
+   "bundle": "table 5",
+   "cn": "打击系技能伤害提升25%。",
+   "text": "Increases Strike-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|202004|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|202004|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>棺中蝠影蝙蝠化身持续期间每击命中一个敌方单位，提升自身20%攻击力，持续5秒，最高提升60%。死神契约镰刀姿态普攻斩击得到强化。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>While in Bat Form during Phantom in the Coffin, each enemy hit increases Unna's ATK by 20% for 5s. This effect stacks up to 3 times, for a maximum increase of 60%. Normal Attack slashes are also enhanced during Pact with Death's Scythe Stance.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|202004|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|202004|6",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases CRIT damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|202004|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|202004|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|202004|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|202004|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>血影天降生成的蝙蝠风暴爆炸时使被命中的敌人晶体化时长提升为7.5秒，处于晶体化的敌人受到的伤害提升至50%，且当前场上每存在一个晶体化的敌人时，敌人受到的伤害额外增加15%，最高额外增加75%。当安努终结斩击命中晶体化的敌人时，可对目标造成击碎效果，造成大量Break值，每击碎一个目标，回复100点行动值。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随乌的专属特效。",
+   "text": "Battle Enhancement<br>When the Bat Storm created by Bloodshadow Descent explodes, the Crystallized duration of enemies hit is extended to 7.5s. Crystallized enemies take 50% increased damage. For each Crystallized enemy nearby, enemies take an additional 15% damage, up to 75%. When Annu's finishing slash hits a Crystallized enemy, it shatters the target and deals a large amount of Break value. Unna restores 100 AP for each enemy shattered.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Unna while Sprinting."
+  },
+  {
+   "key": "S|5|301002|0",
+   "bundle": "table 5",
+   "cn": "琳",
+   "text": "Lynn"
+  },
+  {
+   "key": "S|5|301002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|301002|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升36%。",
+   "text": "Increases Normal Attack damage by 36%."
+  },
+  {
+   "key": "S|5|301002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|301002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>琳的远程攻击造成的Break值提高25%。造成Break一击时，以被Break目标为中心，提高范围内友军对Break中目标造成的伤害25%，持续6秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Increases the Break value dealt by Lynn's ranged attacks by 25%. For 6s after Lynn Breaks an enemy, allies near that enemy deal 25% increased damage to it while it remains in the Break state.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|301002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|301002|6",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|301002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|301002|8",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|301002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|301002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>琳的饮食类攻击现在可以命中并治疗队友，命中队友时为其恢复技能基础伤害量10%的生命值，并提升其20%攻击力，持续6秒。同时恢复自身50点AP值，并减少技能冷却时间的30%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随琳的专属特效。",
+   "text": "Battle Enhancement<br>Lynn's Meal-type Skills can now hit allies. When one hits an ally, the ally recovers HP equal to 10% of that Skill's base damage, and the ally's ATK increases by 20% for 6s. Lynn also restores 50 AP, and that Skill's cooldown is reduced by 30%.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Lynn while Sprinting."
+  },
+  {
+   "key": "S|5|301003|0",
+   "bundle": "table 5",
+   "cn": "丹",
+   "text": "Deningha"
+  },
+  {
+   "key": "S|5|301003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|301003|2",
+   "bundle": "table 5",
+   "cn": "刺击系技能伤害提升25%。",
+   "text": "Increases Thrust-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|301003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|301003|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>丹的基础暴击率提升8%。当有敌人处于走线状态下时，点击[游丝]技能按钮，可使用剪刀剪击敌人，剪刀对末端的敌人造成更高的伤害。[游丝]的突刺攻击命中敌人后，重置剪击技能的冷却时间。[游丝]的终结刺斩命中目标时，每次命中减少1秒[燕返]的冷却时间，最多减少5秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Increases Deningha's base CRIT Rate by 8%. While any enemy is Stitched, pressing the Skill button for Gossamer makes Deningha snip at enemies with her scissors, dealing increased damage to the enemy at the end of the thread. When Gossamer's thrust hits an enemy, it resets the scissor snip's cooldown. Each hit of Gossamer's finishing piercing slashes reduces Swallow Reversal's cooldown by 1s, up to 5s.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|301003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|301003|6",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短12.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Reduces Skill cooldowns by 12.5%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|301003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|301003|8",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升25%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT damage by 25%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|301003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|301003|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>[裂锦]（空中终结技）会向周围释放更多的刀刃。丹对敌人造成的基础伤害提升9%。如果3秒内的后续技能命中走线状态下的敌人时，使用的技能与前一次造成伤害时不同，该增益的效果可额外叠加提升9%。最多可以叠加提升9层。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随丹的专属特效。",
+   "text": "Battle Enhancement<br>Brocade Rend, Deningha's aerial finisher, releases more blades all around. Increases Deningha's base damage dealt by 9%. If, within 3s, a Stitched enemy is hit by a different Skill from the one that last dealt damage, this effect gains 1 stack, increasing base damage dealt by an additional 9% per stack, up to 9 stacks.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Deningha while Sprinting."
+  },
+  {
+   "key": "S|5|301004|0",
+   "bundle": "table 5",
+   "cn": "辉",
+   "text": "Naoki"
+  },
+  {
+   "key": "S|5|301004|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|301004|2",
+   "bundle": "table 5",
+   "cn": "刺击系技能伤害提升25%。",
+   "text": "Increases Thrust-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|301004|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|301004|4",
+   "bundle": "table 5",
+   "cn": "直辉的基础暴击率提升5%。当地标打卡点生成时，将对附近的目标造成嘲讽效果，使其向地标中心聚集，持续2.5秒。该效果在目标受到攻击后解除。当场上不存在地标打卡点时，直辉的相机将可以作为远程打卡技能的位置锚点，箭雨将以相机前方3米位置为中心降下。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Increases Naoki's base CRIT Rate by 5%. When a checkpoint is created, it Taunts nearby enemies and draws them toward its center for 2.5s. This effect ends when an affected enemy is attacked. If no checkpoint is active when Remote Snapshot is used, the camera serves as the Skill's anchor, and Arrow Rain falls around a point 3m in front of the camera.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|301004|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|301004|6",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases CRIT damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|301004|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|301004|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|301004|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|301004|10",
+   "bundle": "table 5",
+   "cn": "直辉在拾起相机的状态下，移动速度提升20%。当直辉的攻击命中目标时，依据与目标之间的水平距离，提升所造成的伤害。当直辉与受到攻击的目标水平距离为15米时，该效果发挥最大提升值，伤害提升30%。若直辉命中目标时距离目标过近或过远，伤害提升值会进行衰减，最小提升6%的伤害。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随直辉的专属特效。",
+   "text": "Battle Enhancement<br>While Naoki is carrying the camera, his movement speed increases by 20%. His attacks deal 6–30% increased damage based on the horizontal distance from the target, reaching the maximum at 15m. The bonus decreases at distances shorter or longer than 15m, to a minimum of 6%.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Naoki while Sprinting."
+  },
+  {
+   "key": "S|5|302001|0",
+   "bundle": "table 5",
+   "cn": "卡",
+   "text": "Catherine"
+  },
+  {
+   "key": "S|5|302001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|302001|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升30%。",
+   "text": "Increases Normal Attack damage by 30%."
+  },
+  {
+   "key": "S|5|302001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|302001|4",
+   "bundle": "table 5",
+   "cn": "技能描述20%。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Skill Description 20%.<br><br>Unlocks Trait<br>Adventurer Profile [1]."
+  },
+  {
+   "key": "S|5|302001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|302001|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|302001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|302001|8",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Reduces Skill cooldowns by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|302001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|302001|10",
+   "bundle": "table 5",
+   "cn": "技能描述40%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随卡特的专属特效。",
+   "text": "Skill Description 40%.<br><br>Unlocks Trait<br>Adventurer Profile [4]<br>Catherine now leaves a unique trail effect when she sprints."
+  },
+  {
+   "key": "S|5|302002|0",
+   "bundle": "table 5",
+   "cn": "莱",
+   "text": "Lexy"
+  },
+  {
+   "key": "S|5|302002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|302002|2",
+   "bundle": "table 5",
+   "cn": "暴击率提升10%。",
+   "text": "Increases CRIT Rate by 10%."
+  },
+  {
+   "key": "S|5|302002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|302002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>莱可以多储存一副手铐。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Increases the maximum number of Handcuffs Lexy can carry by 1.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|302002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|302002|6",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|302002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|302002|8",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|302002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|302002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>当莱的手铐命中逮捕令状态下的目标时，立刻对目标造成持续5秒的眩晕。其间下一次攻击如果造成Break一击，伤害提升100%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随莱的专属特效。",
+   "text": "Battle Enhancement<br>When Lexy's Handcuffs hit an enemy with Arrest Warrant, the enemy is Stunned for 5s. If the next attack Breaks the enemy while it is Stunned, that attack deals 100% increased damage.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Lexy while Sprinting."
+  },
+  {
+   "key": "S|5|302003|0",
+   "bundle": "table 5",
+   "cn": "莉",
+   "text": "Millia"
+  },
+  {
+   "key": "S|5|302003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|302003|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|302003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|302003|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>莉对异常状态下的敌人造成的伤害提升15%。莉的流星回旋扫帚轨迹正中目标时，造成的Break值提升100%。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Millia deals 15% increased damage to enemies affected by status effects. When the broom path created by Meteoic Spiral directly hits an enemy, it deals 100% more Break value.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|302003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|302003|6",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>莉的必杀魔炮命中扫帚烟尘缠绕状态下的目标时，将引爆烟尘触发魔女火花，额外对范围内的敌人造成魔炮40%的伤害。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "When Justice Spark hits an enemy affected by Broom Stardust, it detonates Broom Stardust, dealing additional damage to enemies in the area equal to 40% of Justice Spark's damage.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|302003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|302003|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|302003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|302003|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>莉的魔法子弹消耗的行动力值降低20%。莉的技能命中扫帚烟尘缠绕状态下的目标时，有额外33.3%几率造成暴击，且暴击伤害提升30%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随莉的专属特效。",
+   "text": "Battle Enhancement<br>Reduces Magic Bullets' AP cost by 20%. When one of Millia's Skills hits an enemy affected by Broom Stardust, that attack gains 33.3% CRIT Rate and 30% CRIT damage.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Millia while Sprinting."
+  },
+  {
+   "key": "S|5|302004|0",
+   "bundle": "table 5",
+   "cn": "蕾",
+   "text": "Aleta"
+  },
+  {
+   "key": "S|5|302004|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|302004|2",
+   "bundle": "table 5",
+   "cn": "打击系技能伤害提升25%。",
+   "text": "Increases Strike-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|302004|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|302004|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>蕾的紧急采访技能在每一次强力子弹命中敌人时会取回情报，每次情报收回时，回复自身15%的行动力值，并依据技能等级提升3%~6%的暴击率，持续8秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When a powerful shot from Urgent Interview applies Intel Extraction, Aleta restores AP equal to 15% of her Max AP and gains 3–6% CRIT Rate, based on Skill level, for 8s.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|302004|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|302004|6",
+   "bundle": "table 5",
+   "cn": "蕾的技能冷却时间缩短10%。蕾的秘密取材技能在拍照时现在可以叠加2次情报提取标记，并且在怪物正面拍照时也不会被察觉。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Reduces Aleta's Skill cooldowns by 10%. A photo taken with Undercover Scoop now applies 2 stacks of Intel Extraction, and enemies do not notice Aleta when photographed from the front.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|302004|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|302004|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|302004|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|302004|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>蕾的每4次攻击命中时必定能造成暴击。在裁决枪阵的持续时间内，蕾的紧急采访技能的强力子弹命中敌人时必定造成暴击。蕾的所有攻击在2秒内造成连击时，提升所有攻击的暴击伤害。每次连击命中时提高1.2%的暴击伤害，最高提升不超过120%。在裁决枪阵切换到环绕射击模式时，额外召唤一轮枪阵扫射。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随蕾的专属特效。",
+   "text": "Battle Enhancement<br>Every fourth hit from Aleta's attacks is guaranteed to score a CRIT. While Judgment Phalanx is active, powerful shots from Urgent Interview are guaranteed to score a CRIT. Each consecutive hit landed within 2s of the previous hit increases Aleta's CRIT damage by 1.2%, up to 120%. When Judgment Phalanx switches to its circling fire mode, it repeats its deployment barrage once.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Aleta while Sprinting."
+  },
+  {
+   "key": "S|5|401001|0",
+   "bundle": "table 5",
+   "cn": "妙",
+   "text": "Miao"
+  },
+  {
+   "key": "S|5|401001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|401001|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|401001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|401001|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>妙的茶壶倒出的热茶可以治愈队友，为其恢复技能基础伤害量8%的生命值。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Hot tea poured by Stay Hydrated restores allies' HP equal to 8% of the Skill's base damage, ignoring the target's DEF when calculating HP restored.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|401001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|401001|6",
+   "bundle": "table 5",
+   "cn": "生命值上限提升12.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases Max HP by 12.5%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|401001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|401001|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|401001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|401001|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>妙的茶壶在移动时倒出的热茶溅射范围提升，且有几率附加潮湿减速效果。热水对敌人同时造成潮湿和灼伤状态时，造成一次175%基础攻击力的蒸发伤害，并移除状态。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随妙的专属特效。",
+   "text": "Battle Enhancement<br>Increases Stay Hydrated's attack area and gives its hot tea a chance to inflict Wet and Slow. A target affected by both Wet and Burn takes Vaporize damage equal to 175% of Miao's base ATK, and both status effects are removed.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Miao while Sprinting."
+  },
+  {
+   "key": "S|5|401002|0",
+   "bundle": "table 5",
+   "cn": "梦",
+   "text": "Moon"
+  },
+  {
+   "key": "S|5|401002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|401002|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|401002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|401002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>梦在对处于异常状态下的敌人造成伤害时，对其施加噩梦印记，该状态下的敌人在印记施加时，每有一种异常状态，造成的伤害降低15%，受到的伤害提升10%，最多叠加不超过5层，持续12秒。持有噩梦印记的敌人在进入睡眠状态时，其和周围的敌人持续受到噩梦袭扰攻击，每段造成75%攻击力的伤害。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When Moon damages an enemy affected by a status effect, she applies Nightmare Mark. Nightmare Mark gains 1 stack for each different status effect on the target when applied. Each stack reduces the damage dealt by the target by 15% and increases the damage it takes by 10%. Stacks up to 5 times and lasts 12s. When an enemy with Nightmare Mark falls asleep, Nightmare Erosion repeatedly attacks that enemy and nearby enemies, dealing damage equal to 75% of Moon's ATK per hit.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|401002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|401002|6",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短12.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Reduces Skill cooldowns by 12.5%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|401002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|401002|8",
+   "bundle": "table 5",
+   "cn": "对异常状态下的敌人造成的伤害提升20%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies affected by status effects by 20%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|401002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|401002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>梦在3秒内对敌人造成伤害或回复生命值时，技能和普通攻击造成的伤害会增加。每次造成伤害或回复时，提高0.4%的技能伤害和1.2%的普通攻击伤害，最高提升不超过40%的技能伤害和120%的普通攻击伤害。升星2效果中的噩梦袭扰攻击视为普通攻击。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随梦的专属特效。",
+   "text": "Battle Enhancement<br>Whenever Moon deals damage or restores HP, her Skill damage increases by 0.4% and Normal Attack damage increases by 1.2% for 3s. This effect stacks, up to 40% Skill damage and 120% Normal Attack damage. Nightmare Erosion from Rank II is treated as Normal Attack damage.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Moon while Sprinting."
+  },
+  {
+   "key": "S|5|401003|0",
+   "bundle": "table 5",
+   "cn": "蓝",
+   "text": "Lacy"
+  },
+  {
+   "key": "S|5|401003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|401003|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|401003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|401003|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>蓝在一定时间内连续拾取[请大家吃糖！]所召唤的糖果盒子掉落的糖果时，每拾取一个糖果，[请你吃糖！]和[请大家吃糖！]技能命中敌人时造成的伤害提升5%，伤害提升最高不超过60%。拾取糖果最大间隔为8秒。蓝使用[请你吃糖！]技能的甜品击中糖果盒子时，[请你吃糖！]技能的冷却时间减少3秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Each candy Lacy picks up from the Candy Box summoned by Candy for All! increases the damage dealt by Candy for You! and Candy for All! by 5%, up to 60%. Picking up another candy within 8s maintains the effect. When a dessert from Candy for You! hits the Candy Box, Candy for You!'s cooldown is reduced by 3s.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|401003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|401003|6",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短12.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Reduces Skill cooldowns by 12.5%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|401003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|401003|8",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|401003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|401003|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>蓝的[请大家吃糖！]所召唤的糖果盒子在被[请你吃糖！]技能中的任意三种甜品分别击中一次后，将生成稀有的巨大金色糖果！拾取金色糖果时，恢复自身100%的必杀槽、行动力槽，并重置所有技能的冷却时间。在使用甜品击中糖果盒子时，如果下一次命中敌人时使用的甜品与前次不同，甜品与击中糖果盒子所触发的范围攻击造成的伤害均提升40%。场上最多只能同时存在2个糖果盒子。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随蓝的专属特效。",
+   "text": "Battle Enhancement<br>After the Candy Box is hit once by each of 3 different desserts from Candy for You!, it creates a giant Golden Candy. Picking it up fully restores Lacy's Ultimate Gauge and AP and resets all Skill cooldowns. After a dessert hits the Candy Box, if the next dessert to hit an enemy is a different type, both that dessert and the area attack triggered by the Candy Box deal 40% increased damage. Up to 2 Candy Boxes can exist at once.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Lacy while Sprinting."
+  },
+  {
+   "key": "S|5|401004|0",
+   "bundle": "table 5",
+   "cn": "爱",
+   "text": "Aurele"
+  },
+  {
+   "key": "S|5|401004|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|401004|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|401004|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|401004|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>爱的生命值上限提升10%。爱的小水母跳跃在起跳过程中可以触发完美闪避，触发完美闪避时，在落地时额外生成一次涟漪，造成起跳涟漪100%的伤害，并在短时间内降低50%受到伤害值。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Increases Aurele's Max HP by 10%. While the jellyfish is airborne during Romantic Ripple, Aurele can trigger Perfect Dodge. Triggering Perfect Dodge creates an additional ripple upon landing that deals damage equal to 100% of the takeoff ripple's damage and grants Aurele 50% damage reduction for a short time.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|401004|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|401004|6",
+   "bundle": "table 5",
+   "cn": "爱的巨大水母蹦床在触发弹跳时，会向角色面朝的方向发射波动光波，额外对命中的敌人造成蹦床冲击波动60%的伤害，并治愈沿途触碰到的队友，为其恢复技能基础伤害量8%的生命值。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Bouncing on the giant jellyfish created by Moment of Fantasy fires a wave of light in the direction Aurele is facing. The wave deals additional damage equal to 60% of Moment of Fantasy's shockwave damage and restores HP equal to 8% of the Skill's base damage to allies it passes through.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|401004|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|401004|8",
+   "bundle": "table 5",
+   "cn": "对异常状态下的敌人造成的伤害提升20%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies affected by status effects by 20%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|401004|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|401004|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>爱在释放技能的过程中，每次离开其所处在的表面时，下一次技能命中时造成的伤害会提高5%，该效果可以在3秒的时间内进行叠加，最高提升不超过50%的伤害。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随爱的专属特效。",
+   "text": "Battle Enhancement<br>Each time Aurele leaves the surface she is touching while using a Skill, her next Skill hit deals 5% increased damage. The effect stacks when triggered again within 3s, up to 50%.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Aurele while Sprinting."
+  },
+  {
+   "key": "S|5|401005|0",
+   "bundle": "table 5",
+   "cn": "喜",
+   "text": "Sixi"
+  },
+  {
+   "key": "S|5|401005|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|401005|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|401005|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|401005|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>新增“东风字牌”，听牌时可释放强化必杀；听牌时当手牌中已拥有三张同花色或一对同花色时，会自动将剩余的不同花色牌替换为当前花色数量最多的牌；优先触发“东风听牌”。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Adds East Wind tiles. While in Tenpai, Sixi can use an enhanced Ultimate Skill. Upon entering Tenpai, if her hand contains either 3 matching tiles or 1 matching pair, all remaining tiles of other types are automatically replaced with the most common tile type in her hand, prioritizing East Wind Tenpai.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|401005|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|401005|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2.5%。<br>听牌时，根据听牌牌型获得以下效果：<br>东风听牌：减少50%必杀冷却并回复100点能量。<br>万/条/筒听牌：减少25%必杀冷却并回复75点能量。<br>混色听牌：回复50点能量。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2.5% of Max AP every second.<br>While in Tenpai, Sixi gains one of the following effects based on her hand:<br>East Wind Tenpai: Reduces the Ultimate Skill's cooldown by 50% and restores 100 Ultimate Gauge.<br>Characters/Bamboos/Dots Tenpai: Reduces the Ultimate Skill's cooldown by 25% and restores 75 Ultimate Gauge.<br>Mixed-Suit Tenpai: Restores 50 Ultimate Gauge.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|401005|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|401005|8",
+   "bundle": "table 5",
+   "cn": "暴击率提升10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT Rate by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|401005|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|401005|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>当四喜不持有麻将时使用技能【牌势·碰】，下一次使用技能【牌山·起】召唤出的麻将花色必定为“东风字牌”；听牌时，若牌型中包含“东风字牌”，即可激活强化必杀，且每拥有一张“东风字牌”，必杀技的暴击伤害提升10%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随喜的专属特效。",
+   "text": "Battle Enhancement<br>If Sixi uses Seize the Momentum while holding no Mahjong tiles, the next tile summoned by Stack the Tiles is guaranteed to be an East Wind tile. While in Tenpai, if her hand contains an East Wind tile, Sixi can use the enhanced Ultimate Skill, whose CRIT damage increases by 10% for each East Wind tile in hand.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Sixi while Sprinting."
+  },
+  {
+   "key": "S|5|402001|0",
+   "bundle": "table 5",
+   "cn": "良",
+   "text": "Liang"
+  },
+  {
+   "key": "S|5|402001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|402001|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升30%。",
+   "text": "Increases Normal Attack damage by 30%."
+  },
+  {
+   "key": "S|5|402001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|402001|4",
+   "bundle": "table 5",
+   "cn": "技能描述20%。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Skill Description 20%.<br><br>Unlocks Trait<br>Adventurer Profile [1]."
+  },
+  {
+   "key": "S|5|402001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|402001|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|402001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|402001|8",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Reduces Skill cooldowns by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|402001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|402001|10",
+   "bundle": "table 5",
+   "cn": "技能描述40%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随泊的专属特效。",
+   "text": "Skill Description 40%.<br><br>Unlocks Trait<br>Adventurer Profile [4]<br>Ryo now leaves a unique trail effect when he sprints."
+  },
+  {
+   "key": "S|5|402002|0",
+   "bundle": "table 5",
+   "cn": "洛",
+   "text": "Lolomay"
+  },
+  {
+   "key": "S|5|402002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|402002|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|402002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|402002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>洛的魔法提灯火力全开！魔法火焰的攻击范围变宽，并提升2点提灯的魔法燃油储量。魔法提灯在受到来自敌人的攻击时，会自动转向敌人。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Magic Lantern goes all out! The attack range of its magical flames increases, and its Magic Fuel capacity increases by 2. When the Lantern is attacked, it automatically turns toward the attacker.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|402002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|402002|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2.5% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|402002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|402002|8",
+   "bundle": "table 5",
+   "cn": "对Break状态下的敌人造成的伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases damage dealt to enemies in the Break state by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|402002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|402002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>洛的所有攻击在1秒内造成连击时，技能造成的伤害会增加。每次连击命中时提高0.5%的技能伤害，最高提升不超过50%。此外，洛在释放必杀技占星领域时，解锁占星之力的瞬间会生成定身魔炮，攻击区域中心的敌人。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随洛的专属特效。",
+   "text": "Battle Enhancement<br>Each consecutive hit landed by Lolomay within 1s of the previous hit increases her Skill damage by 0.5%, up to 50%. Activating Astrological Realm triggers an attack at the center of the area as its astrological power is released, immobilizing enemies hit.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Lolomay while Sprinting."
+  },
+  {
+   "key": "S|5|402003|0",
+   "bundle": "table 5",
+   "cn": "奈",
+   "text": "Nicy"
+  },
+  {
+   "key": "S|5|402003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|402003|2",
+   "bundle": "table 5",
+   "cn": "打击系技能伤害提升25%。",
+   "text": "Increases Strike-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|402003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|402003|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>茜的行李箱挥击现在无需击中目标也可以触发上涨箭头。箭头命中复数敌人时，我方全体队友的攻击力提升20%，持续8秒。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>The suitcase swing from Skyrocketing Stocks! now creates a stock-price arrow even if it hits no enemy. If the arrow hits more than 1 enemy, all allies' ATK increases by 20% for 8s.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|402003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|402003|6",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短12.5%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Reduces Skill cooldowns by 12.5%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|402003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|402003|8",
+   "bundle": "table 5",
+   "cn": "暴击率提升10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases CRIT Rate by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|402003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|402003|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>茜在施放财源滚滚后的10秒内，根据硬币命中的次数，提升自身技能的暴击率和暴击伤害，每次命中提升6%的暴击率和12%的暴击伤害，最多提升8次。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随茜的专属特效。",
+   "text": "Battle Enhancement<br>For 10s after Nicy uses Money Flow, her Skills gain 6% CRIT Rate and 12% CRIT damage for each hit by the coin. This effect stacks up to 8 times.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Nicy while Sprinting."
+  },
+  {
+   "key": "S|5|403001|0",
+   "bundle": "table 5",
+   "cn": "桃",
+   "text": "Momoko"
+  },
+  {
+   "key": "S|5|403001|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|403001|2",
+   "bundle": "table 5",
+   "cn": "生命值上限提升12.5%。",
+   "text": "Increases Max HP by 12.5%."
+  },
+  {
+   "key": "S|5|403001|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|403001|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>桃的爱心发射命中目标时，以着迷状态标记目标。着迷状态下的目标攻击我方队员时，有较小几率不造成伤害。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When Heartshot hits an enemy, it inflicts Charmed. Charmed enemies' attacks against allies have a small chance to deal no damage.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|403001|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|403001|6",
+   "bundle": "table 5",
+   "cn": "桃受到的伤害降低25%。施放偶像节奏时，演唱会范围内的玩家会一起跳舞！<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Momoko takes 25% less damage. When Idol Rhythm is activated, players within the stage area also dance!<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|403001|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|403001|8",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2.5%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Restores AP equal to 2.5% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|403001|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|403001|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>桃的回声合唱命中的目标时，每个着迷状态下的目标提供双倍的暴击伤害加成，最高不超过120%。在释放偶像节奏时，范围内每有一个着迷状态下的目标，额外提供6%的暴击率加成。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随桃的专属特效。",
+   "text": "Battle Enhancement<br>When Echo Chorus hits enemies, each Charmed enemy hit counts as 2 enemies when calculating the Skill's CRIT damage bonus, up to 120%. When Idol Rhythm is activated, Momoko gains an additional 6% CRIT Rate for each Charmed enemy in the area.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Momoko while Sprinting."
+  },
+  {
+   "key": "S|5|403002|0",
+   "bundle": "table 5",
+   "cn": "兔",
+   "text": "Tutu"
+  },
+  {
+   "key": "S|5|403002|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|403002|2",
+   "bundle": "table 5",
+   "cn": "生命值上限提升10%。",
+   "text": "Increases Max HP by 10%."
+  },
+  {
+   "key": "S|5|403002|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|403002|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>拔出萝卜大炮时，击退附近的敌人。<br>兔在制作兔兔年糕过程中，受到的伤害值降低80%，并降低50%受到攻击时累计的Break值。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>When Tutu pulls out the carrot for Carrot Cannon, she knocks back nearby enemies. While making Bunny Mochi, she takes 80% less damage and her Break value taken is reduced by 50%.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|403002|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|403002|6",
+   "bundle": "table 5",
+   "cn": "暴击伤害提升25%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Increases CRIT damage by 25%.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|403002|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|403002|8",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Reduces Skill cooldowns by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|403002|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|403002|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>兔的兔兔炸弹现在会吸引敌人的注意力，并且爆炸时造成的伤害提升50%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随兔的专属特效。",
+   "text": "Battle Enhancement<br>Bunny Bomb now Taunts enemies, and its explosion deals 50% increased damage.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Tutu while Sprinting."
+  },
+  {
+   "key": "S|5|403003|0",
+   "bundle": "table 5",
+   "cn": "琪",
+   "text": "Qi"
+  },
+  {
+   "key": "S|5|403003|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|403003|2",
+   "bundle": "table 5",
+   "cn": "普通攻击伤害提升30%。",
+   "text": "Increases Normal Attack damage by 30%."
+  },
+  {
+   "key": "S|5|403003|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|403003|4",
+   "bundle": "table 5",
+   "cn": "技能描述20%。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Skill Description 20%.<br><br>Unlocks Trait<br>Adventurer Profile [1]."
+  },
+  {
+   "key": "S|5|403003|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|403003|6",
+   "bundle": "table 5",
+   "cn": "每秒额外恢复AP值最大值的2%。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Restores AP equal to 2% of Max AP every second.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|403003|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|403003|8",
+   "bundle": "table 5",
+   "cn": "技能的冷却时间缩短10%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Reduces Skill cooldowns by 10%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|403003|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|403003|10",
+   "bundle": "table 5",
+   "cn": "技能描述40%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随琪的专属特效。",
+   "text": "Skill Description 40%.<br><br>Unlocks Trait<br>Adventurer Profile [4]<br>Cheryl now leaves a unique trail effect when she sprints."
+  },
+  {
+   "key": "S|5|403004|0",
+   "bundle": "table 5",
+   "cn": "宁",
+   "text": "Ning"
+  },
+  {
+   "key": "S|5|403004|1",
+   "bundle": "table 5",
+   "cn": "晋升等级I",
+   "text": "Rank I"
+  },
+  {
+   "key": "S|5|403004|2",
+   "bundle": "table 5",
+   "cn": "魔法系技能伤害提升25%。",
+   "text": "Increases Forcefield-type Skill damage by 25%."
+  },
+  {
+   "key": "S|5|403004|3",
+   "bundle": "table 5",
+   "cn": "晋升等级II",
+   "text": "Rank II"
+  },
+  {
+   "key": "S|5|403004|4",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>宁受到的伤害值降低10%。碳酸音符技能进行谢幕演出时，依据柠檬片积攒的充能数量，以自身为中心额外发射一圈柠檬飞镖，每段造成环绕柠檬飞镖180%的伤害。<br><br>解锁特性<br>探索员档案[1]",
+   "text": "Battle Enhancement<br>Ning takes 10% less damage. When Soda Melody's Encore activates, it fires an additional ring of Lemon Wedges around Ning, with the number of wedges determined by her Lemon Slice stacks. Each additional wedge deals 180% of an orbiting Lemon Wedge's damage.<br><br>Special Unlocks<br>Salvager Profile [1]"
+  },
+  {
+   "key": "S|5|403004|5",
+   "bundle": "table 5",
+   "cn": "晋升等级III",
+   "text": "Rank III"
+  },
+  {
+   "key": "S|5|403004|6",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>宁对异常状态下的敌人造成的伤害提升15%。当与桃共同作战时，命中异常状态下的敌人时将触发爱心闪耀效果，降低小范围内敌人的魔法系和打击系伤害抗性，持续4.5秒。该效果每5秒最多触发一次。<br><br>解锁特性<br>探索员档案[2]<br>激活映像槽位[3]",
+   "text": "Ning deals 15% increased damage to enemies affected by status effects. If Momoko is in the party, hitting such an enemy triggers Heart Shine, reducing the resistance of enemies in a small area to Forcefield-type and Strike-type damage for 4.5s. This effect can trigger once every 5s.<br><br>Special Unlocks<br>Salvager Profile [2]<br>Unlocks Image Slot [3]"
+  },
+  {
+   "key": "S|5|403004|7",
+   "bundle": "table 5",
+   "cn": "晋升等级IV",
+   "text": "Rank IV"
+  },
+  {
+   "key": "S|5|403004|8",
+   "bundle": "table 5",
+   "cn": "Break一击伤害提升30%。<br><br>解锁特性<br>探索员档案[3]",
+   "text": "Increases Break Hit damage by 30%.<br><br>Special Unlocks<br>Salvager Profile [3]"
+  },
+  {
+   "key": "S|5|403004|9",
+   "bundle": "table 5",
+   "cn": "晋升等级V",
+   "text": "Rank V"
+  },
+  {
+   "key": "S|5|403004|10",
+   "bundle": "table 5",
+   "cn": "解锁效果<br>宁的跳跃星光在弹射过程中可以对路径上的敌人造成伤害。宁在施放热烈声浪技能时，宁的周身半径15米范围内每存在一名敌人，范围内的全体友方角色获得技能伤害提升10%的效果，当范围内存在桃时，全体友方角色获得技能伤害提升20%的效果。持续15秒。该项伤害的提升最大不超过60%。<br><br>解锁特性<br>探索员档案[4]<br>奔跑时身后会跟随宁的专属特效。",
+   "text": "Battle Enhancement<br>Jumping Starlight damages enemies it passes through while ricocheting. When Ning activates Passion Wave, each enemy within 15m grants all allies within that area 10% increased Skill damage. If Momoko is also in the area, the bonus increases by another 20%. The total bonus lasts 15s and is capped at 60%.<br><br>Special Unlocks<br>Salvager Profile [4]<br>An exclusive visual effect appears behind Ning while Sprinting."
+  }
+ ]
+}

@@ -1,0 +1,1087 @@
+{
+ "tab": "Cooking",
+ "language": "English",
+ "count": 180,
+ "rows": [
+  {
+   "key": "S|16|30101|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30101|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+1%",
+   "text": "Increases cooking success rate by 1%."
+  },
+  {
+   "key": "S|16|30101|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+5",
+   "text": "Adventurer ATK +5"
+  },
+  {
+   "key": "S|16|30102|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30102|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+2%",
+   "text": "Increases cooking success rate by 2%."
+  },
+  {
+   "key": "S|16|30102|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+10",
+   "text": "Adventurer ATK +10"
+  },
+  {
+   "key": "S|16|30103|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30103|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+3%",
+   "text": "Increases cooking success rate by 3%."
+  },
+  {
+   "key": "S|16|30103|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+15",
+   "text": "Adventurer ATK +15"
+  },
+  {
+   "key": "S|16|30104|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30104|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+4%",
+   "text": "Increases cooking success rate by 4%."
+  },
+  {
+   "key": "S|16|30104|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+20",
+   "text": "Adventurer ATK +20"
+  },
+  {
+   "key": "S|16|30105|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30105|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+5%",
+   "text": "Increases cooking success rate by 5%."
+  },
+  {
+   "key": "S|16|30105|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+25",
+   "text": "Adventurer ATK +25"
+  },
+  {
+   "key": "S|16|30106|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30106|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+6%",
+   "text": "Increases cooking success rate by 6%."
+  },
+  {
+   "key": "S|16|30106|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+30",
+   "text": "Adventurer ATK +30"
+  },
+  {
+   "key": "S|16|30107|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30107|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+7%",
+   "text": "Increases cooking success rate by 7%."
+  },
+  {
+   "key": "S|16|30107|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+35",
+   "text": "Adventurer ATK +35"
+  },
+  {
+   "key": "S|16|30108|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30108|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+8%",
+   "text": "Increases cooking success rate by 8%."
+  },
+  {
+   "key": "S|16|30108|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+40",
+   "text": "Adventurer ATK +40"
+  },
+  {
+   "key": "S|16|30109|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30109|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+9%",
+   "text": "Increases cooking success rate by 9%."
+  },
+  {
+   "key": "S|16|30109|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+45",
+   "text": "Adventurer ATK +45"
+  },
+  {
+   "key": "S|16|30110|0",
+   "bundle": "table 16",
+   "cn": "料理精通",
+   "text": "Cooking Mastery"
+  },
+  {
+   "key": "S|16|30110|1",
+   "bundle": "table 16",
+   "cn": "提升料理成功率+10%",
+   "text": "Increases cooking success rate by 10%."
+  },
+  {
+   "key": "S|16|30110|2",
+   "bundle": "table 16",
+   "cn": "探索员攻击力+50",
+   "text": "Adventurer ATK +50"
+  },
+  {
+   "key": "S|16|30201|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30201|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率1%",
+   "text": "Increases processing success rate by 1%."
+  },
+  {
+   "key": "S|16|30201|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|16|30202|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30202|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率2%",
+   "text": "Increases processing success rate by 2%."
+  },
+  {
+   "key": "S|16|30202|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|16|30203|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30203|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率3%",
+   "text": "Increases processing success rate by 3%."
+  },
+  {
+   "key": "S|16|30203|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|16|30204|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30204|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率4%",
+   "text": "Increases processing success rate by 4%."
+  },
+  {
+   "key": "S|16|30204|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|16|30205|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30205|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率5%",
+   "text": "Increases processing success rate by 5%."
+  },
+  {
+   "key": "S|16|30205|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|16|30206|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30206|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率6%",
+   "text": "Increases processing success rate by 6%."
+  },
+  {
+   "key": "S|16|30206|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|16|30207|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30207|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率7%",
+   "text": "Increases processing success rate by 7%."
+  },
+  {
+   "key": "S|16|30207|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|16|30208|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30208|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率8%",
+   "text": "Increases processing success rate by 8%."
+  },
+  {
+   "key": "S|16|30208|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|16|30209|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30209|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率9%",
+   "text": "Increases processing success rate by 9%."
+  },
+  {
+   "key": "S|16|30209|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|16|30210|0",
+   "bundle": "table 16",
+   "cn": "加工专精",
+   "text": "Process Mastery"
+  },
+  {
+   "key": "S|16|30210|1",
+   "bundle": "table 16",
+   "cn": "提升加工成功率10%",
+   "text": "Increases processing success rate by 10%."
+  },
+  {
+   "key": "S|16|30210|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  },
+  {
+   "key": "S|16|30301|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30301|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加10%",
+   "text": "Increases cuisine buff duration by 10%."
+  },
+  {
+   "key": "S|16|30301|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+5",
+   "text": "Adventurer DEF +5"
+  },
+  {
+   "key": "S|16|30302|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30302|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加15%",
+   "text": "Increases cuisine buff duration by 15%."
+  },
+  {
+   "key": "S|16|30302|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+10",
+   "text": "Adventurer DEF +10"
+  },
+  {
+   "key": "S|16|30303|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30303|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加20%",
+   "text": "Increases cuisine buff duration by 20%."
+  },
+  {
+   "key": "S|16|30303|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+15",
+   "text": "Adventurer DEF +15"
+  },
+  {
+   "key": "S|16|30304|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30304|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加25%",
+   "text": "Increases cuisine buff duration by 25%."
+  },
+  {
+   "key": "S|16|30304|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+20",
+   "text": "Adventurer DEF +20"
+  },
+  {
+   "key": "S|16|30305|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30305|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加30%",
+   "text": "Increases cuisine buff duration by 30%."
+  },
+  {
+   "key": "S|16|30305|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+25",
+   "text": "Adventurer DEF +25"
+  },
+  {
+   "key": "S|16|30306|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30306|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加35%",
+   "text": "Increases cuisine buff duration by 35%."
+  },
+  {
+   "key": "S|16|30306|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+30",
+   "text": "Adventurer DEF +30"
+  },
+  {
+   "key": "S|16|30307|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30307|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加40%",
+   "text": "Increases cuisine buff duration by 40%."
+  },
+  {
+   "key": "S|16|30307|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+35",
+   "text": "Adventurer DEF +35"
+  },
+  {
+   "key": "S|16|30308|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30308|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加45%",
+   "text": "Increases cuisine buff duration by 45%."
+  },
+  {
+   "key": "S|16|30308|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+40",
+   "text": "Adventurer DEF +40"
+  },
+  {
+   "key": "S|16|30309|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30309|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加50%",
+   "text": "Increases cuisine buff duration by 50%."
+  },
+  {
+   "key": "S|16|30309|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+45",
+   "text": "Adventurer DEF +45"
+  },
+  {
+   "key": "S|16|30310|0",
+   "bundle": "table 16",
+   "cn": "吃货",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|16|30310|1",
+   "bundle": "table 16",
+   "cn": "料理效果时间增加55%",
+   "text": "Increases cuisine buff duration by 55%."
+  },
+  {
+   "key": "S|16|30310|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+50",
+   "text": "Adventurer DEF +50"
+  },
+  {
+   "key": "S|16|30401|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30401|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有5%的概率额外获得一份料理",
+   "text": "5% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30401|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+5",
+   "text": "Adventurer DEF +5"
+  },
+  {
+   "key": "S|16|30402|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30402|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有7%的概率额外获得一份料理",
+   "text": "7% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30402|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+10",
+   "text": "Adventurer DEF +10"
+  },
+  {
+   "key": "S|16|30403|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30403|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有9%的概率额外获得一份料理",
+   "text": "9% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30403|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+15",
+   "text": "Adventurer DEF +15"
+  },
+  {
+   "key": "S|16|30404|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30404|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有11%的概率额外获得一份料理",
+   "text": "11% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30404|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+20",
+   "text": "Adventurer DEF +20"
+  },
+  {
+   "key": "S|16|30405|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30405|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有13%的概率额外获得一份料理",
+   "text": "13% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30405|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+25",
+   "text": "Adventurer DEF +25"
+  },
+  {
+   "key": "S|16|30406|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30406|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有15%的概率额外获得一份料理",
+   "text": "15% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30406|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+30",
+   "text": "Adventurer DEF +30"
+  },
+  {
+   "key": "S|16|30407|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30407|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有17%的概率额外获得一份料理",
+   "text": "17% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30407|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+35",
+   "text": "Adventurer DEF +35"
+  },
+  {
+   "key": "S|16|30408|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30408|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有19%的概率额外获得一份料理",
+   "text": "19% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30408|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+40",
+   "text": "Adventurer DEF +40"
+  },
+  {
+   "key": "S|16|30409|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30409|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有21%的概率额外获得一份料理",
+   "text": "21% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30409|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+45",
+   "text": "Adventurer DEF +45"
+  },
+  {
+   "key": "S|16|30410|0",
+   "bundle": "table 16",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|16|30410|1",
+   "bundle": "table 16",
+   "cn": "烹饪时有23%的概率额外获得一份料理",
+   "text": "23% chance to get an extra cuisine when cooking."
+  },
+  {
+   "key": "S|16|30410|2",
+   "bundle": "table 16",
+   "cn": "探索员防御值+50",
+   "text": "Adventurer DEF +50"
+  },
+  {
+   "key": "S|16|30501|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30501|1",
+   "bundle": "table 16",
+   "cn": "制作时减少5%的食材消耗",
+   "text": "Reduces ingredient consumption by 5% when cooking."
+  },
+  {
+   "key": "S|16|30501|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|16|30502|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30502|1",
+   "bundle": "table 16",
+   "cn": "制作时减少10%的食材消耗",
+   "text": "Reduces ingredient consumption by 10% when cooking."
+  },
+  {
+   "key": "S|16|30502|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|16|30503|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30503|1",
+   "bundle": "table 16",
+   "cn": "制作时减少15%的食材消耗",
+   "text": "Reduces ingredient consumption by 15% when cooking."
+  },
+  {
+   "key": "S|16|30503|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|16|30504|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30504|1",
+   "bundle": "table 16",
+   "cn": "制作时减少20%的食材消耗",
+   "text": "Reduces ingredient consumption by 20% when cooking."
+  },
+  {
+   "key": "S|16|30504|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|16|30505|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30505|1",
+   "bundle": "table 16",
+   "cn": "制作时减少25%的食材消耗",
+   "text": "Reduces ingredient consumption by 25% when cooking."
+  },
+  {
+   "key": "S|16|30505|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|16|30506|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30506|1",
+   "bundle": "table 16",
+   "cn": "制作时减少30%的食材消耗",
+   "text": "Reduces ingredient consumption by 30% when cooking."
+  },
+  {
+   "key": "S|16|30506|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|16|30507|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30507|1",
+   "bundle": "table 16",
+   "cn": "制作时减少35%的食材消耗",
+   "text": "Reduces ingredient consumption by 35% when cooking."
+  },
+  {
+   "key": "S|16|30507|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|16|30508|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30508|1",
+   "bundle": "table 16",
+   "cn": "制作时减少40%的食材消耗",
+   "text": "Reduces ingredient consumption by 40% when cooking."
+  },
+  {
+   "key": "S|16|30508|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|16|30509|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30509|1",
+   "bundle": "table 16",
+   "cn": "制作时减少45%的食材消耗",
+   "text": "Reduces ingredient consumption by 45% when cooking."
+  },
+  {
+   "key": "S|16|30509|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|16|30510|0",
+   "bundle": "table 16",
+   "cn": "节省",
+   "text": "Efficient Cooking"
+  },
+  {
+   "key": "S|16|30510|1",
+   "bundle": "table 16",
+   "cn": "制作时减少50%的食材消耗",
+   "text": "Reduces ingredient consumption by 50% when cooking."
+  },
+  {
+   "key": "S|16|30510|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  },
+  {
+   "key": "S|16|30601|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30601|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升1%",
+   "text": "Increases cooking success rate by 1% when near a campfire."
+  },
+  {
+   "key": "S|16|30601|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|16|30602|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30602|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升2%",
+   "text": "Increases cooking success rate by 2% when near a campfire."
+  },
+  {
+   "key": "S|16|30602|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|16|30603|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30603|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升3%",
+   "text": "Increases cooking success rate by 3% when near a campfire."
+  },
+  {
+   "key": "S|16|30603|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|16|30604|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30604|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升4%",
+   "text": "Increases cooking success rate by 4% when near a campfire."
+  },
+  {
+   "key": "S|16|30604|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|16|30605|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30605|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升5%",
+   "text": "Increases cooking success rate by 5% when near a campfire."
+  },
+  {
+   "key": "S|16|30605|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|16|30606|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30606|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升6%",
+   "text": "Increases cooking success rate by 6% when near a campfire."
+  },
+  {
+   "key": "S|16|30606|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|16|30607|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30607|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升7%",
+   "text": "Increases cooking success rate by 7% when near a campfire."
+  },
+  {
+   "key": "S|16|30607|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|16|30608|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30608|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升8%",
+   "text": "Increases cooking success rate by 8% when near a campfire."
+  },
+  {
+   "key": "S|16|30608|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|16|30609|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30609|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升9%",
+   "text": "Increases cooking success rate by 9% when near a campfire."
+  },
+  {
+   "key": "S|16|30609|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|16|30610|0",
+   "bundle": "table 16",
+   "cn": "篝火达人",
+   "text": "Campfire Expert"
+  },
+  {
+   "key": "S|16|30610|1",
+   "bundle": "table 16",
+   "cn": "篝火附近制作料理成功率提升10%",
+   "text": "Increases cooking success rate by 10% when near a campfire."
+  },
+  {
+   "key": "S|16|30610|2",
+   "bundle": "table 16",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tab": "Pet",
+ "language": "English",
+ "count": 6,
+ "rows": [
+  {
+   "key": "S|72|100000|0",
+   "bundle": "table 72",
+   "cn": "完美无瑕",
+   "text": "Flawless"
+  },
+  {
+   "key": "S|72|100010|0",
+   "bundle": "table 72",
+   "cn": "艺术品",
+   "text": "Artworks"
+  },
+  {
+   "key": "S|72|100020|0",
+   "bundle": "table 72",
+   "cn": "非常好",
+   "text": "Excellent"
+  },
+  {
+   "key": "S|72|100030|0",
+   "bundle": "table 72",
+   "cn": "还不错",
+   "text": "Not bad"
+  },
+  {
+   "key": "S|72|100040|0",
+   "bundle": "table 72",
+   "cn": "不是很完整",
+   "text": "Not quite complete"
+  },
+  {
+   "key": "S|72|100050|0",
+   "bundle": "table 72",
+   "cn": "残缺",
+   "text": "Incomplete"
+  }
+ ]
+}

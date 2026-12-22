@@ -1,0 +1,3403 @@
+{
+ "tab": "Global",
+ "language": "English",
+ "count": 566,
+ "rows": [
+  {
+   "key": "S|31|10000|0",
+   "bundle": "table 31",
+   "cn": "武器强化等级上限+5",
+   "text": "Weapon Enhancement Level Cap +5"
+  },
+  {
+   "key": "S|31|10000|1",
+   "bundle": "table 31",
+   "cn": "升级后武器强化等级上限+5",
+   "text": "Weapon Enhancement Level Cap +5 after upgrade."
+  },
+  {
+   "key": "S|31|10001|0",
+   "bundle": "table 31",
+   "cn": "武器开启镶嵌功能",
+   "text": "Inlay feature unlocked for weapons."
+  },
+  {
+   "key": "S|31|10001|1",
+   "bundle": "table 31",
+   "cn": "升级后武器开启镶嵌功能",
+   "text": "Inlay feature unlocked for weapons after upgrade."
+  },
+  {
+   "key": "S|31|10002|0",
+   "bundle": "table 31",
+   "cn": "武器强化等级上限+5",
+   "text": "Weapon Enhancement Level Cap +5"
+  },
+  {
+   "key": "S|31|10002|1",
+   "bundle": "table 31",
+   "cn": "升级后武器强化等级上限+5",
+   "text": "Weapon Enhancement Level Cap +5 after upgrade."
+  },
+  {
+   "key": "S|31|10003|0",
+   "bundle": "table 31",
+   "cn": "武器强化等级上限+5",
+   "text": "Weapon Enhancement Level Cap +5"
+  },
+  {
+   "key": "S|31|10003|1",
+   "bundle": "table 31",
+   "cn": "升级后武器强化等级上限+5",
+   "text": "Weapon Enhancement Level Cap +5 after upgrade."
+  },
+  {
+   "key": "S|31|10004|0",
+   "bundle": "table 31",
+   "cn": "武器星级已达上限",
+   "text": "Max Star Rating reached for the weapon."
+  },
+  {
+   "key": "S|31|10004|1",
+   "bundle": "table 31",
+   "cn": "武器星级已达上限",
+   "text": "Max Star Rating reached for the weapon."
+  },
+  {
+   "key": "S|31|11001|0",
+   "bundle": "table 31",
+   "cn": "新人考核",
+   "text": "Beginner Trial"
+  },
+  {
+   "key": "S|31|11001|1",
+   "bundle": "table 31",
+   "cn": "模拟空间瓶中小径",
+   "text": "Simulated Field: Path in a Bottle"
+  },
+  {
+   "key": "S|31|11001|2",
+   "bundle": "table 31",
+   "cn": "完成入职考核测试",
+   "text": "Complete class trial."
+  },
+  {
+   "key": "S|31|11002|0",
+   "bundle": "table 31",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|31|11002|1",
+   "bundle": "table 31",
+   "cn": "编号F-11樱庭世界",
+   "text": "Code F-11: Garden Realm"
+  },
+  {
+   "key": "S|31|11002|2",
+   "bundle": "table 31",
+   "cn": "初次探索",
+   "text": "First Exploration"
+  },
+  {
+   "key": "S|31|11003|0",
+   "bundle": "table 31",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|31|11003|1",
+   "bundle": "table 31",
+   "cn": "编号F-07贝海姆世界",
+   "text": "Code F-07: Behaim Realm"
+  },
+  {
+   "key": "S|31|11003|2",
+   "bundle": "table 31",
+   "cn": "新的空间",
+   "text": "New Field"
+  },
+  {
+   "key": "S|31|11004|0",
+   "bundle": "table 31",
+   "cn": "开放空间",
+   "text": "Open space"
+  },
+  {
+   "key": "S|31|11004|1",
+   "bundle": "table 31",
+   "cn": "编号F-10谢尔盖蛋糕世界",
+   "text": "ID F-10 Sergei's Cake World"
+  },
+  {
+   "key": "S|31|11004|2",
+   "bundle": "table 31",
+   "cn": "新的空间",
+   "text": "New Field"
+  },
+  {
+   "key": "S|31|11051|0",
+   "bundle": "table 31",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|31|11051|1",
+   "bundle": "table 31",
+   "cn": "编号F-25水晶球",
+   "text": "Code F-25: Crystal Ball"
+  },
+  {
+   "key": "S|31|11051|2",
+   "bundle": "table 31",
+   "cn": "初次探索",
+   "text": "First Exploration"
+  },
+  {
+   "key": "S|31|11052|0",
+   "bundle": "table 31",
+   "cn": "开放空间",
+   "text": "Over Field"
+  },
+  {
+   "key": "S|31|11052|1",
+   "bundle": "table 31",
+   "cn": "编号F-20鸳鸯锅",
+   "text": "Code F-20: Double-Flavor Hot Pot"
+  },
+  {
+   "key": "S|31|11052|2",
+   "bundle": "table 31",
+   "cn": "初次探索",
+   "text": "First Exploration"
+  },
+  {
+   "key": "S|31|11053|0",
+   "bundle": "table 31",
+   "cn": "开放空间",
+   "text": "Open space"
+  },
+  {
+   "key": "S|31|11053|1",
+   "bundle": "table 31",
+   "cn": "编号M-03星愿学园",
+   "text": "ID M-03 Starwish Academy"
+  },
+  {
+   "key": "S|31|11053|2",
+   "bundle": "table 31",
+   "cn": "初次探索",
+   "text": "First Exploration"
+  },
+  {
+   "key": "S|31|11101|0",
+   "bundle": "table 31",
+   "cn": "拍照赶走幽灵",
+   "text": "Take photos to drive away ghosts."
+  },
+  {
+   "key": "S|31|11101|1",
+   "bundle": "table 31",
+   "cn": "幽冥庭院",
+   "text": "Nether Courtyard"
+  },
+  {
+   "key": "S|31|11101|2",
+   "bundle": "table 31",
+   "cn": "被遗忘在时间缝隙中的旧庭园，院子里那疯长的蜘蛛网上凝结了不知多久的漫长时光。",
+   "text": "An old courtyard lost in the cracks of time, where thick spider webs hold centuries of silence."
+  },
+  {
+   "key": "S|31|11102|0",
+   "bundle": "table 31",
+   "cn": "驱散灰物",
+   "text": "Eliminate Ashen Creatures"
+  },
+  {
+   "key": "S|31|11102|1",
+   "bundle": "table 31",
+   "cn": "浮樱茶寮",
+   "text": "Floating Sakura Teahouse"
+  },
+  {
+   "key": "S|31|11102|2",
+   "bundle": "table 31",
+   "cn": "驱散灰物，重现此地往日繁盛的时光",
+   "text": "Drive away Ashen Creatures and restore the teahouse to its former glory."
+  },
+  {
+   "key": "S|31|11103|0",
+   "bundle": "table 31",
+   "cn": "敲响铃铛",
+   "text": "Ring the bells"
+  },
+  {
+   "key": "S|31|11103|1",
+   "bundle": "table 31",
+   "cn": "落樱夜桥",
+   "text": "Sakura Bridge in Twilight"
+  },
+  {
+   "key": "S|31|11103|2",
+   "bundle": "table 31",
+   "cn": "寻找铃铛，消弭漫长时间中堆积的寂静",
+   "text": "Find the bells and dispel the silence built up over the ages."
+  },
+  {
+   "key": "S|31|11104|0",
+   "bundle": "table 31",
+   "cn": "击败舞狮",
+   "text": "Defeat the Dancing Lion"
+  },
+  {
+   "key": "S|31|11104|1",
+   "bundle": "table 31",
+   "cn": "蒸香笼屉",
+   "text": "Fragrant Steamer"
+  },
+  {
+   "key": "S|31|11104|2",
+   "bundle": "table 31",
+   "cn": "借助机关，消灭巨大的舞狮",
+   "text": "Use mechanisms to destroy the colossal dancing lion."
+  },
+  {
+   "key": "S|31|20000|0",
+   "bundle": "table 31",
+   "cn": "HP",
+   "text": "HP"
+  },
+  {
+   "key": "S|31|20001|0",
+   "bundle": "table 31",
+   "cn": "MP",
+   "text": "MP"
+  },
+  {
+   "key": "S|31|20002|0",
+   "bundle": "table 31",
+   "cn": "攻击力",
+   "text": "ATK"
+  },
+  {
+   "key": "S|31|20003|0",
+   "bundle": "table 31",
+   "cn": "防御值",
+   "text": "DEF"
+  },
+  {
+   "key": "S|31|20004|0",
+   "bundle": "table 31",
+   "cn": "伤害平衡",
+   "text": "DMG Balance"
+  },
+  {
+   "key": "S|31|20005|0",
+   "bundle": "table 31",
+   "cn": "暴击率",
+   "text": "CRIT Rate"
+  },
+  {
+   "key": "S|31|20006|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害",
+   "text": "CRIT DMG"
+  },
+  {
+   "key": "S|31|20007|0",
+   "bundle": "table 31",
+   "cn": "暴击率抵消",
+   "text": "CRIT Rate RED"
+  },
+  {
+   "key": "S|31|20008|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害抵消",
+   "text": "CRIT DMG RED"
+  },
+  {
+   "key": "S|31|20009|0",
+   "bundle": "table 31",
+   "cn": "格挡率",
+   "text": "Block Rate"
+  },
+  {
+   "key": "S|31|20010|0",
+   "bundle": "table 31",
+   "cn": "格挡伤害抵消",
+   "text": "Block Damage Mitigation"
+  },
+  {
+   "key": "S|31|20011|0",
+   "bundle": "table 31",
+   "cn": "破甲",
+   "text": "Armor Break"
+  },
+  {
+   "key": "S|31|20012|0",
+   "bundle": "table 31",
+   "cn": "近战抗性",
+   "text": "Melee DMG RES"
+  },
+  {
+   "key": "S|31|20013|0",
+   "bundle": "table 31",
+   "cn": "远程抗性",
+   "text": "Ranged DMG RES"
+  },
+  {
+   "key": "S|31|20014|0",
+   "bundle": "table 31",
+   "cn": "移动速度",
+   "text": "Movement Speed"
+  },
+  {
+   "key": "S|31|20015|0",
+   "bundle": "table 31",
+   "cn": "最大体力值",
+   "text": "Max Stamina"
+  },
+  {
+   "key": "S|31|20016|0",
+   "bundle": "table 31",
+   "cn": "体力恢复速度",
+   "text": "Stamina Regen Speed"
+  },
+  {
+   "key": "S|31|20017|0",
+   "bundle": "table 31",
+   "cn": "最大Break值",
+   "text": "Max Break"
+  },
+  {
+   "key": "S|31|20018|0",
+   "bundle": "table 31",
+   "cn": "Break值加成",
+   "text": "Break Bonus"
+  },
+  {
+   "key": "S|31|20019|0",
+   "bundle": "table 31",
+   "cn": "Break回复速度",
+   "text": "Break Regen Speed"
+  },
+  {
+   "key": "S|31|20020|0",
+   "bundle": "table 31",
+   "cn": "Break回复延迟",
+   "text": "Break Regen Delay"
+  },
+  {
+   "key": "S|31|20021|0",
+   "bundle": "table 31",
+   "cn": "Break伤害",
+   "text": "Break DMG"
+  },
+  {
+   "key": "S|31|20022|0",
+   "bundle": "table 31",
+   "cn": "Break过程伤害",
+   "text": "Break Phase DMG"
+  },
+  {
+   "key": "S|31|20023|0",
+   "bundle": "table 31",
+   "cn": "暴击Break倍率",
+   "text": "CRIT Break Multiplier"
+  },
+  {
+   "key": "S|31|20024|0",
+   "bundle": "table 31",
+   "cn": "打康Break倍率",
+   "text": "Conter Break Multiplier"
+  },
+  {
+   "key": "S|31|20025|0",
+   "bundle": "table 31",
+   "cn": "Break伤害抵消",
+   "text": "Break DMG RED"
+  },
+  {
+   "key": "S|31|20026|0",
+   "bundle": "table 31",
+   "cn": "打康伤害",
+   "text": "Conter DMG"
+  },
+  {
+   "key": "S|31|20027|0",
+   "bundle": "table 31",
+   "cn": "打康伤害抵消",
+   "text": "Conter DMG RED"
+  },
+  {
+   "key": "S|31|20028|0",
+   "bundle": "table 31",
+   "cn": "风元素伤害加成",
+   "text": "Wind DMG Bonus"
+  },
+  {
+   "key": "S|31|20029|0",
+   "bundle": "table 31",
+   "cn": "火元素伤害加成",
+   "text": "Fire DMG Bonus"
+  },
+  {
+   "key": "S|31|20030|0",
+   "bundle": "table 31",
+   "cn": "水元素伤害加成",
+   "text": "Water DMG Bonus"
+  },
+  {
+   "key": "S|31|20031|0",
+   "bundle": "table 31",
+   "cn": "光元素伤害加成",
+   "text": "Light DMG Bonus"
+  },
+  {
+   "key": "S|31|20032|0",
+   "bundle": "table 31",
+   "cn": "暗元素伤害加成",
+   "text": "Dark DMG Bonus"
+  },
+  {
+   "key": "S|31|20033|0",
+   "bundle": "table 31",
+   "cn": "风元素抗性",
+   "text": "Wind RES"
+  },
+  {
+   "key": "S|31|20034|0",
+   "bundle": "table 31",
+   "cn": "火元素抗性",
+   "text": "Fire RES"
+  },
+  {
+   "key": "S|31|20035|0",
+   "bundle": "table 31",
+   "cn": "水元素抗性",
+   "text": "Water RES"
+  },
+  {
+   "key": "S|31|20036|0",
+   "bundle": "table 31",
+   "cn": "光元素抗性",
+   "text": "Light RES"
+  },
+  {
+   "key": "S|31|20037|0",
+   "bundle": "table 31",
+   "cn": "暗元素抗性",
+   "text": "Dark RES"
+  },
+  {
+   "key": "S|31|20038|0",
+   "bundle": "table 31",
+   "cn": "最大MP加成",
+   "text": "Max MP Bonus"
+  },
+  {
+   "key": "S|31|20039|0",
+   "bundle": "table 31",
+   "cn": "最大break加成",
+   "text": "Max Break Bonus"
+  },
+  {
+   "key": "S|31|20040|0",
+   "bundle": "table 31",
+   "cn": "雷元素伤害加成",
+   "text": "Thunder DMG Bonus"
+  },
+  {
+   "key": "S|31|20041|0",
+   "bundle": "table 31",
+   "cn": "雷元素抗性",
+   "text": "Thunder RES"
+  },
+  {
+   "key": "S|31|20042|0",
+   "bundle": "table 31",
+   "cn": "治疗加成",
+   "text": "Healing Bonus"
+  },
+  {
+   "key": "S|31|20043|0",
+   "bundle": "table 31",
+   "cn": "斩击系伤害加成",
+   "text": "Slash DMG Bonus"
+  },
+  {
+   "key": "S|31|20044|0",
+   "bundle": "table 31",
+   "cn": "打击系伤害加成",
+   "text": "Melee Strike DMG Bonus"
+  },
+  {
+   "key": "S|31|20045|0",
+   "bundle": "table 31",
+   "cn": "射击系伤害加成",
+   "text": "Ranged DMG Bonus"
+  },
+  {
+   "key": "S|31|20046|0",
+   "bundle": "table 31",
+   "cn": "力场系伤害加成",
+   "text": "Forcefield DMG Bonus"
+  },
+  {
+   "key": "S|31|20047|0",
+   "bundle": "table 31",
+   "cn": "翻滚AP消耗减免",
+   "text": "Dodge Roll AP Cost RED"
+  },
+  {
+   "key": "S|31|20048|0",
+   "bundle": "table 31",
+   "cn": "技能AP消耗减免",
+   "text": "Skill AP Cost RED"
+  },
+  {
+   "key": "S|31|20049|0",
+   "bundle": "table 31",
+   "cn": "暴击率上限",
+   "text": "CRIT Rate Cap"
+  },
+  {
+   "key": "S|31|20100|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|20101|0",
+   "bundle": "table 31",
+   "cn": "礼包",
+   "text": "Pack"
+  },
+  {
+   "key": "S|31|20102|0",
+   "bundle": "table 31",
+   "cn": "武器",
+   "text": "Weapon"
+  },
+  {
+   "key": "S|31|20103|0",
+   "bundle": "table 31",
+   "cn": "防具",
+   "text": "Armor"
+  },
+  {
+   "key": "S|31|20104|0",
+   "bundle": "table 31",
+   "cn": "升星凭证",
+   "text": "Star-Up Token"
+  },
+  {
+   "key": "S|31|20105|0",
+   "bundle": "table 31",
+   "cn": "映像",
+   "text": "Imprint"
+  },
+  {
+   "key": "S|31|20106|0",
+   "bundle": "table 31",
+   "cn": "收集道具",
+   "text": "Collect Items"
+  },
+  {
+   "key": "S|31|20107|0",
+   "bundle": "table 31",
+   "cn": "探索员",
+   "text": "Adventurer"
+  },
+  {
+   "key": "S|31|20108|0",
+   "bundle": "table 31",
+   "cn": "素材",
+   "text": "Material"
+  },
+  {
+   "key": "S|31|20109|0",
+   "bundle": "table 31",
+   "cn": "货币",
+   "text": "Currency"
+  },
+  {
+   "key": "S|31|20110|0",
+   "bundle": "table 31",
+   "cn": "料理",
+   "text": "Cuisine"
+  },
+  {
+   "key": "S|31|20111|0",
+   "bundle": "table 31",
+   "cn": "技能卡牌",
+   "text": "Skill Card"
+  },
+  {
+   "key": "S|31|20112|0",
+   "bundle": "table 31",
+   "cn": "道具",
+   "text": "Item"
+  },
+  {
+   "key": "S|31|20113|0",
+   "bundle": "table 31",
+   "cn": "钓鱼产物",
+   "text": "Fishing Catch"
+  },
+  {
+   "key": "S|31|20114|0",
+   "bundle": "table 31",
+   "cn": "配方",
+   "text": "Recipe"
+  },
+  {
+   "key": "S|31|20115|0",
+   "bundle": "table 31",
+   "cn": "鱼饵箱",
+   "text": "Bait Box"
+  },
+  {
+   "key": "S|31|20116|0",
+   "bundle": "table 31",
+   "cn": "任务",
+   "text": "Quest"
+  },
+  {
+   "key": "S|31|20117|0",
+   "bundle": "table 31",
+   "cn": "武器铭文",
+   "text": "Weapon Inscription"
+  },
+  {
+   "key": "S|31|20118|0",
+   "bundle": "table 31",
+   "cn": "装备强化石",
+   "text": "Gear Enhancement Stone"
+  },
+  {
+   "key": "S|31|20119|0",
+   "bundle": "table 31",
+   "cn": "经验药水",
+   "text": "EXP Potion"
+  },
+  {
+   "key": "S|31|20120|0",
+   "bundle": "table 31",
+   "cn": "头像",
+   "text": "Avatar"
+  },
+  {
+   "key": "S|31|20121|0",
+   "bundle": "table 31",
+   "cn": "时装",
+   "text": "Costume"
+  },
+  {
+   "key": "S|31|20122|0",
+   "bundle": "table 31",
+   "cn": "解锁道具",
+   "text": "Unlock Item"
+  },
+  {
+   "key": "S|31|20123|0",
+   "bundle": "table 31",
+   "cn": "能力道具",
+   "text": "Ability Item"
+  },
+  {
+   "key": "S|31|20124|0",
+   "bundle": "table 31",
+   "cn": "能力解锁道具",
+   "text": "Ability Unlock Item"
+  },
+  {
+   "key": "S|31|20125|0",
+   "bundle": "table 31",
+   "cn": "探索员徽章",
+   "text": "Adventurer Badge"
+  },
+  {
+   "key": "S|31|20126|0",
+   "bundle": "table 31",
+   "cn": "染色剂",
+   "text": "Dye"
+  },
+  {
+   "key": "S|31|20127|0",
+   "bundle": "table 31",
+   "cn": "队长经验",
+   "text": "Captain EXP"
+  },
+  {
+   "key": "S|31|20128|0",
+   "bundle": "table 31",
+   "cn": "世界等级",
+   "text": "World Level"
+  },
+  {
+   "key": "S|31|20129|0",
+   "bundle": "table 31",
+   "cn": "药剂",
+   "text": "Phial"
+  },
+  {
+   "key": "S|31|20130|0",
+   "bundle": "table 31",
+   "cn": "徽章",
+   "text": "Badge"
+  },
+  {
+   "key": "S|31|20131|0",
+   "bundle": "table 31",
+   "cn": "伞",
+   "text": "Umbrella"
+  },
+  {
+   "key": "S|31|20132|0",
+   "bundle": "table 31",
+   "cn": "体力药水",
+   "text": "Stamina Potion"
+  },
+  {
+   "key": "S|31|20133|0",
+   "bundle": "table 31",
+   "cn": "名字徽章",
+   "text": "Name Badge"
+  },
+  {
+   "key": "S|31|20134|0",
+   "bundle": "table 31",
+   "cn": "家具",
+   "text": "Furniture"
+  },
+  {
+   "key": "S|31|20135|0",
+   "bundle": "table 31",
+   "cn": "精力药水",
+   "text": "Energy Potion"
+  },
+  {
+   "key": "S|31|20136|0",
+   "bundle": "table 31",
+   "cn": "武器",
+   "text": "Weapon"
+  },
+  {
+   "key": "S|31|20137|0",
+   "bundle": "table 31",
+   "cn": "防具",
+   "text": "Armor"
+  },
+  {
+   "key": "S|31|20138|0",
+   "bundle": "table 31",
+   "cn": "传送钥匙",
+   "text": "Teleport Key"
+  },
+  {
+   "key": "S|31|20139|0",
+   "bundle": "table 31",
+   "cn": "手机壁纸",
+   "text": "Mobile Wallpaper"
+  },
+  {
+   "key": "S|31|20140|0",
+   "bundle": "table 31",
+   "cn": "聊天表情",
+   "text": "Chat Emotes"
+  },
+  {
+   "key": "S|31|20141|0",
+   "bundle": "table 31",
+   "cn": "月卡",
+   "text": "Monthly Pass"
+  },
+  {
+   "key": "S|31|20142|0",
+   "bundle": "table 31",
+   "cn": "手机壳",
+   "text": "Phone Case"
+  },
+  {
+   "key": "S|31|20143|0",
+   "bundle": "table 31",
+   "cn": "挂坠",
+   "text": "Pendant"
+  },
+  {
+   "key": "S|31|20144|0",
+   "bundle": "table 31",
+   "cn": "头像框",
+   "text": "Avatar Frame"
+  },
+  {
+   "key": "S|31|20145|0",
+   "bundle": "table 31",
+   "cn": "亲密度礼物",
+   "text": "Intimacy Gift-03"
+  },
+  {
+   "key": "S|31|20146|0",
+   "bundle": "table 31",
+   "cn": "乐谱",
+   "text": "Score"
+  },
+  {
+   "key": "S|31|20147|0",
+   "bundle": "table 31",
+   "cn": "月卡激活卡",
+   "text": "Moon Pass Activation Card"
+  },
+  {
+   "key": "S|31|20148|0",
+   "bundle": "table 31",
+   "cn": "通行证激活卡",
+   "text": "Pass Activation Card"
+  },
+  {
+   "key": "S|31|20149|0",
+   "bundle": "table 31",
+   "cn": "月卡赠送卡",
+   "text": "Moon Pass Card"
+  },
+  {
+   "key": "S|31|20150|0",
+   "bundle": "table 31",
+   "cn": "通行证赠送卡",
+   "text": "Pass Gift Card"
+  },
+  {
+   "key": "S|31|20151|0",
+   "bundle": "table 31",
+   "cn": "月抛游戏道具",
+   "text": "Monthly Disposable Game Item"
+  },
+  {
+   "key": "S|31|20152|0",
+   "bundle": "table 31",
+   "cn": "载具",
+   "text": "Vehicle"
+  },
+  {
+   "key": "S|31|20153|0",
+   "bundle": "table 31",
+   "cn": "藏宝图",
+   "text": "Treasure Map"
+  },
+  {
+   "key": "S|31|20154|0",
+   "bundle": "table 31",
+   "cn": "藏宝图碎片",
+   "text": "Treasure Map Fragment"
+  },
+  {
+   "key": "S|31|20155|0",
+   "bundle": "table 31",
+   "cn": "捕捉器",
+   "text": "Arrester"
+  },
+  {
+   "key": "S|31|20156|0",
+   "bundle": "table 31",
+   "cn": "宠物",
+   "text": "Pet"
+  },
+  {
+   "key": "S|31|20157|0",
+   "bundle": "table 31",
+   "cn": "宠物仓库格子",
+   "text": "Pet Storage Slot"
+  },
+  {
+   "key": "S|31|20158|0",
+   "bundle": "table 31",
+   "cn": "宠物材料",
+   "text": "Pet Material"
+  },
+  {
+   "key": "S|31|20200|0",
+   "bundle": "table 31",
+   "cn": "常规战",
+   "text": "Standard Battle"
+  },
+  {
+   "key": "S|31|20201|0",
+   "bundle": "table 31",
+   "cn": "美丽景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "S|31|20202|0",
+   "bundle": "table 31",
+   "cn": "防御战",
+   "text": "Defense Battle"
+  },
+  {
+   "key": "S|31|20203|0",
+   "bundle": "table 31",
+   "cn": "推进战",
+   "text": "Assault Battle"
+  },
+  {
+   "key": "S|31|20204|0",
+   "bundle": "table 31",
+   "cn": "武器战",
+   "text": "Weapon Battle"
+  },
+  {
+   "key": "S|31|20205|0",
+   "bundle": "table 31",
+   "cn": "空间入口",
+   "text": "Field Gateway"
+  },
+  {
+   "key": "S|31|20206|0",
+   "bundle": "table 31",
+   "cn": "采集战",
+   "text": "GatherRush"
+  },
+  {
+   "key": "S|31|20207|0",
+   "bundle": "table 31",
+   "cn": "资源副本",
+   "text": "Resource Dungeon"
+  },
+  {
+   "key": "S|31|20208|0",
+   "bundle": "table 31",
+   "cn": "深渊副本",
+   "text": "Abyss Dungeon"
+  },
+  {
+   "key": "S|31|20209|0",
+   "bundle": "table 31",
+   "cn": "试玩副本",
+   "text": "Demo Dungeon"
+  },
+  {
+   "key": "S|31|20210|0",
+   "bundle": "table 31",
+   "cn": "活动副本",
+   "text": "Event Dungeon"
+  },
+  {
+   "key": "S|31|20211|0",
+   "bundle": "table 31",
+   "cn": "世界突破副本",
+   "text": "World Ascension Dungeon"
+  },
+  {
+   "key": "S|31|20212|0",
+   "bundle": "table 31",
+   "cn": "采集副本",
+   "text": "Collection Dungeon"
+  },
+  {
+   "key": "S|31|20213|0",
+   "bundle": "table 31",
+   "cn": "BossRush",
+   "text": "BossRush"
+  },
+  {
+   "key": "S|31|20214|0",
+   "bundle": "table 31",
+   "cn": "搜打撤",
+   "text": "Search, strike, withdraw"
+  },
+  {
+   "key": "S|31|20300|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|20301|0",
+   "bundle": "table 31",
+   "cn": "文件",
+   "text": "Document"
+  },
+  {
+   "key": "S|31|20302|0",
+   "bundle": "table 31",
+   "cn": "收藏品",
+   "text": "Collectible"
+  },
+  {
+   "key": "S|31|20303|0",
+   "bundle": "table 31",
+   "cn": "书籍",
+   "text": "Book"
+  },
+  {
+   "key": "S|31|20304|0",
+   "bundle": "table 31",
+   "cn": "磁带",
+   "text": "Tape"
+  },
+  {
+   "key": "S|31|20305|0",
+   "bundle": "table 31",
+   "cn": "转移地标",
+   "text": "Fast-travel Landmark"
+  },
+  {
+   "key": "S|31|20306|0",
+   "bundle": "table 31",
+   "cn": "资料",
+   "text": "File"
+  },
+  {
+   "key": "S|31|20307|0",
+   "bundle": "table 31",
+   "cn": "照片",
+   "text": "Photo"
+  },
+  {
+   "key": "S|31|20308|0",
+   "bundle": "table 31",
+   "cn": "水晶",
+   "text": "Crystal"
+  },
+  {
+   "key": "S|31|20309|0",
+   "bundle": "table 31",
+   "cn": "摄影",
+   "text": "Photograph"
+  },
+  {
+   "key": "S|31|20400|0",
+   "bundle": "table 31",
+   "cn": "双手斧",
+   "text": "Two-Handed Axe"
+  },
+  {
+   "key": "S|31|20401|0",
+   "bundle": "table 31",
+   "cn": "双手剑",
+   "text": "Two-Handed Sword"
+  },
+  {
+   "key": "S|31|20402|0",
+   "bundle": "table 31",
+   "cn": "球",
+   "text": "Orb"
+  },
+  {
+   "key": "S|31|20403|0",
+   "bundle": "table 31",
+   "cn": "双持",
+   "text": "Dual Wield"
+  },
+  {
+   "key": "S|31|20404|0",
+   "bundle": "table 31",
+   "cn": "采集手套",
+   "text": "Harvest Gloves"
+  },
+  {
+   "key": "S|31|20405|0",
+   "bundle": "table 31",
+   "cn": "伐木斧头",
+   "text": "Lumber Axe"
+  },
+  {
+   "key": "S|31|20406|0",
+   "bundle": "table 31",
+   "cn": "挖矿锤",
+   "text": "Mining Hammer"
+  },
+  {
+   "key": "S|31|20407|0",
+   "bundle": "table 31",
+   "cn": "捕虫网",
+   "text": "Bug Net"
+  },
+  {
+   "key": "S|31|20408|0",
+   "bundle": "table 31",
+   "cn": "装水瓶",
+   "text": "Water Bottle"
+  },
+  {
+   "key": "S|31|20409|0",
+   "bundle": "table 31",
+   "cn": "弓",
+   "text": "Bow"
+  },
+  {
+   "key": "S|31|20410|0",
+   "bundle": "table 31",
+   "cn": "长矛",
+   "text": "Spear"
+  },
+  {
+   "key": "S|31|20411|0",
+   "bundle": "table 31",
+   "cn": "拳铳",
+   "text": "Gauntlets"
+  },
+  {
+   "key": "S|31|20412|0",
+   "bundle": "table 31",
+   "cn": "长弓",
+   "text": "Longbow"
+  },
+  {
+   "key": "S|31|20413|0",
+   "bundle": "table 31",
+   "cn": "单手剑",
+   "text": "Sword"
+  },
+  {
+   "key": "S|31|20414|0",
+   "bundle": "table 31",
+   "cn": "法杖",
+   "text": "Staff"
+  },
+  {
+   "key": "S|31|20415|0",
+   "bundle": "table 31",
+   "cn": "所有",
+   "text": "All"
+  },
+  {
+   "key": "S|31|20416|0",
+   "bundle": "table 31",
+   "cn": "步枪",
+   "text": "Rifle"
+  },
+  {
+   "key": "S|31|20417|0",
+   "bundle": "table 31",
+   "cn": "符卡",
+   "text": "Spell Card"
+  },
+  {
+   "key": "S|31|20418|0",
+   "bundle": "table 31",
+   "cn": "鱼竿",
+   "text": "Fishing Rod"
+  },
+  {
+   "key": "S|31|20419|0",
+   "bundle": "table 31",
+   "cn": "空手",
+   "text": "Bare Hands"
+  },
+  {
+   "key": "S|31|20420|0",
+   "bundle": "table 31",
+   "cn": "小游戏武器",
+   "text": "Minigame Weapon"
+  },
+  {
+   "key": "S|31|20421|0",
+   "bundle": "table 31",
+   "cn": "载具",
+   "text": "Vehicle"
+  },
+  {
+   "key": "S|31|20422|0",
+   "bundle": "table 31",
+   "cn": "铲子",
+   "text": "Shovel"
+  },
+  {
+   "key": "S|31|20500|0",
+   "bundle": "table 31",
+   "cn": "生命值提升",
+   "text": "HP Up"
+  },
+  {
+   "key": "S|31|20501|0",
+   "bundle": "table 31",
+   "cn": "生命值提升",
+   "text": "HP Up"
+  },
+  {
+   "key": "S|31|20502|0",
+   "bundle": "table 31",
+   "cn": "攻击力提升",
+   "text": "ATK Up"
+  },
+  {
+   "key": "S|31|20503|0",
+   "bundle": "table 31",
+   "cn": "攻击力提升",
+   "text": "ATK Up"
+  },
+  {
+   "key": "S|31|20504|0",
+   "bundle": "table 31",
+   "cn": "平衡值修正",
+   "text": "Balance Adjusted"
+  },
+  {
+   "key": "S|31|20505|0",
+   "bundle": "table 31",
+   "cn": "防御值提升",
+   "text": "DEF Up"
+  },
+  {
+   "key": "S|31|20506|0",
+   "bundle": "table 31",
+   "cn": "防御值提升",
+   "text": "DEF Up"
+  },
+  {
+   "key": "S|31|20507|0",
+   "bundle": "table 31",
+   "cn": "暴击率提升",
+   "text": "CRIT Rate Up"
+  },
+  {
+   "key": "S|31|20508|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害提升",
+   "text": "CRIT DMG Up"
+  },
+  {
+   "key": "S|31|20509|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害抵抗",
+   "text": "CRIT DMG RES"
+  },
+  {
+   "key": "S|31|20510|0",
+   "bundle": "table 31",
+   "cn": "Break倍率提升",
+   "text": "Break Multiplier Up"
+  },
+  {
+   "key": "S|31|20511|0",
+   "bundle": "table 31",
+   "cn": "Break暴击倍率提升",
+   "text": "Break CRIT Multiplier Up"
+  },
+  {
+   "key": "S|31|20512|0",
+   "bundle": "table 31",
+   "cn": "Break打康倍率提升",
+   "text": "Break Conter Multiplier Up"
+  },
+  {
+   "key": "S|31|20513|0",
+   "bundle": "table 31",
+   "cn": "Break伤害抵抗",
+   "text": "Break DMG RES"
+  },
+  {
+   "key": "S|31|20514|0",
+   "bundle": "table 31",
+   "cn": "打康倍率提升",
+   "text": "Conter Multiplier Up"
+  },
+  {
+   "key": "S|31|20515|0",
+   "bundle": "table 31",
+   "cn": "打康伤害抵消",
+   "text": "Conter DMG RED"
+  },
+  {
+   "key": "S|31|20516|0",
+   "bundle": "table 31",
+   "cn": "破甲增加",
+   "text": "Armor Break Up"
+  },
+  {
+   "key": "S|31|20517|0",
+   "bundle": "table 31",
+   "cn": "近战抗性提升",
+   "text": "Melee DMG RES Up"
+  },
+  {
+   "key": "S|31|20518|0",
+   "bundle": "table 31",
+   "cn": "远程抗性提升",
+   "text": "Ranged DMG RES Up"
+  },
+  {
+   "key": "S|31|20519|0",
+   "bundle": "table 31",
+   "cn": "风元素伤害提升",
+   "text": "Wind DMG Up"
+  },
+  {
+   "key": "S|31|20520|0",
+   "bundle": "table 31",
+   "cn": "火元素伤害提升",
+   "text": "Fire DMG Up"
+  },
+  {
+   "key": "S|31|20521|0",
+   "bundle": "table 31",
+   "cn": "水元素伤害提升",
+   "text": "Water DMG Up"
+  },
+  {
+   "key": "S|31|20522|0",
+   "bundle": "table 31",
+   "cn": "光元素伤害提升",
+   "text": "Light DMG Up"
+  },
+  {
+   "key": "S|31|20523|0",
+   "bundle": "table 31",
+   "cn": "暗元素伤害提升",
+   "text": "Dark DMG Up"
+  },
+  {
+   "key": "S|31|20524|0",
+   "bundle": "table 31",
+   "cn": "风元素抗性提升",
+   "text": "Wind RES Up"
+  },
+  {
+   "key": "S|31|20525|0",
+   "bundle": "table 31",
+   "cn": "火元素抗性提升",
+   "text": "Fire RES Up"
+  },
+  {
+   "key": "S|31|20526|0",
+   "bundle": "table 31",
+   "cn": "水元素抗性提升",
+   "text": "Water RES Up"
+  },
+  {
+   "key": "S|31|20527|0",
+   "bundle": "table 31",
+   "cn": "光元素抗性提升",
+   "text": "Light RES Up"
+  },
+  {
+   "key": "S|31|20528|0",
+   "bundle": "table 31",
+   "cn": "暗元素抗性提升",
+   "text": "Dark RES Up"
+  },
+  {
+   "key": "S|31|20529|0",
+   "bundle": "table 31",
+   "cn": "格挡率提升",
+   "text": "Block Rate Up"
+  },
+  {
+   "key": "S|31|20530|0",
+   "bundle": "table 31",
+   "cn": "格挡伤害提升",
+   "text": "Block Damage Boost"
+  },
+  {
+   "key": "S|31|20531|0",
+   "bundle": "table 31",
+   "cn": "Break状态伤害提升",
+   "text": "Block State DMG Up"
+  },
+  {
+   "key": "S|31|20532|0",
+   "bundle": "table 31",
+   "cn": "雷元素伤害提升",
+   "text": "Thunder DMG Up"
+  },
+  {
+   "key": "S|31|20533|0",
+   "bundle": "table 31",
+   "cn": "雷元素抗性提升",
+   "text": "Thunder RES Up"
+  },
+  {
+   "key": "S|31|20534|0",
+   "bundle": "table 31",
+   "cn": "治疗加成百分比",
+   "text": "Healing Bonus (%)"
+  },
+  {
+   "key": "S|31|20535|0",
+   "bundle": "table 31",
+   "cn": "斩击系伤害加成百分比",
+   "text": "Slash DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|20536|0",
+   "bundle": "table 31",
+   "cn": "打击系伤害加成百分比",
+   "text": "Melee Strike DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|20537|0",
+   "bundle": "table 31",
+   "cn": "射击系伤害加成百分比",
+   "text": "Ranged DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|20538|0",
+   "bundle": "table 31",
+   "cn": "力场系伤害加成百分比",
+   "text": "Forcefield DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|20539|0",
+   "bundle": "table 31",
+   "cn": "攻击力",
+   "text": "ATK"
+  },
+  {
+   "key": "S|31|20540|0",
+   "bundle": "table 31",
+   "cn": "防御值",
+   "text": "DEF"
+  },
+  {
+   "key": "S|31|20541|0",
+   "bundle": "table 31",
+   "cn": "生命值",
+   "text": "HP"
+  },
+  {
+   "key": "S|31|20542|0",
+   "bundle": "table 31",
+   "cn": "翻滚AP消耗减免",
+   "text": "Dodge Roll AP Cost RED"
+  },
+  {
+   "key": "S|31|20543|0",
+   "bundle": "table 31",
+   "cn": "技能AP消耗减免",
+   "text": "Skill AP Cost RED"
+  },
+  {
+   "key": "S|31|20544|0",
+   "bundle": "table 31",
+   "cn": "暴击率上限",
+   "text": "CRIT Rate Cap"
+  },
+  {
+   "key": "S|31|20600|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|20601|0",
+   "bundle": "table 31",
+   "cn": "砧板",
+   "text": "Chopping Board"
+  },
+  {
+   "key": "S|31|20602|0",
+   "bundle": "table 31",
+   "cn": "烧烤架",
+   "text": "Grill"
+  },
+  {
+   "key": "S|31|20603|0",
+   "bundle": "table 31",
+   "cn": "锅",
+   "text": "Pot"
+  },
+  {
+   "key": "S|31|20700|0",
+   "bundle": "table 31",
+   "cn": "附近",
+   "text": "Nearby"
+  },
+  {
+   "key": "S|31|20701|0",
+   "bundle": "table 31",
+   "cn": "世界",
+   "text": "World"
+  },
+  {
+   "key": "S|31|20702|0",
+   "bundle": "table 31",
+   "cn": "私聊",
+   "text": "Private Chat"
+  },
+  {
+   "key": "S|31|20703|0",
+   "bundle": "table 31",
+   "cn": "系统",
+   "text": "System"
+  },
+  {
+   "key": "S|31|20704|0",
+   "bundle": "table 31",
+   "cn": "公告",
+   "text": "Announcement"
+  },
+  {
+   "key": "S|31|20705|0",
+   "bundle": "table 31",
+   "cn": "组队",
+   "text": "Team Up"
+  },
+  {
+   "key": "S|31|20706|0",
+   "bundle": "table 31",
+   "cn": "公会",
+   "text": "Guild"
+  },
+  {
+   "key": "S|31|20707|0",
+   "bundle": "table 31",
+   "cn": "广播",
+   "text": "Broadcast"
+  },
+  {
+   "key": "S|31|20800|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|20801|0",
+   "bundle": "table 31",
+   "cn": "斩击系",
+   "text": "Slash"
+  },
+  {
+   "key": "S|31|20802|0",
+   "bundle": "table 31",
+   "cn": "打击系",
+   "text": "Strike"
+  },
+  {
+   "key": "S|31|20803|0",
+   "bundle": "table 31",
+   "cn": "射击系",
+   "text": "Ranged"
+  },
+  {
+   "key": "S|31|20804|0",
+   "bundle": "table 31",
+   "cn": "力场系",
+   "text": "Forcefield"
+  },
+  {
+   "key": "S|31|20805|0",
+   "bundle": "table 31",
+   "cn": "特殊系",
+   "text": "Special"
+  },
+  {
+   "key": "S|31|20806|0",
+   "bundle": "table 31",
+   "cn": "生活系",
+   "text": "Survival"
+  },
+  {
+   "key": "S|31|20807|0",
+   "bundle": "table 31",
+   "cn": "解谜系",
+   "text": "Puzzle Solving"
+  },
+  {
+   "key": "S|31|20900|0",
+   "bundle": "table 31",
+   "cn": "使用限制：",
+   "text": "Usage Restriction:"
+  },
+  {
+   "key": "S|31|20901|0",
+   "bundle": "table 31",
+   "cn": "可以使用探索员: ",
+   "text": "Available Adventurer:"
+  },
+  {
+   "key": "S|31|20902|0",
+   "bundle": "table 31",
+   "cn": "禁止限制：",
+   "text": "Ban:"
+  },
+  {
+   "key": "S|31|20903|0",
+   "bundle": "table 31",
+   "cn": "禁止使用探索员: ",
+   "text": "Banned Adventurer:"
+  },
+  {
+   "key": "S|31|21000|0",
+   "bundle": "table 31",
+   "cn": "生命值",
+   "text": "HP"
+  },
+  {
+   "key": "S|31|21001|0",
+   "bundle": "table 31",
+   "cn": "生命值",
+   "text": "HP"
+  },
+  {
+   "key": "S|31|21002|0",
+   "bundle": "table 31",
+   "cn": "攻击力",
+   "text": "ATK"
+  },
+  {
+   "key": "S|31|21003|0",
+   "bundle": "table 31",
+   "cn": "攻击力",
+   "text": "ATK"
+  },
+  {
+   "key": "S|31|21004|0",
+   "bundle": "table 31",
+   "cn": "平衡值修正",
+   "text": "Balance Adjusted"
+  },
+  {
+   "key": "S|31|21005|0",
+   "bundle": "table 31",
+   "cn": "防御值",
+   "text": "DEF"
+  },
+  {
+   "key": "S|31|21006|0",
+   "bundle": "table 31",
+   "cn": "防御值",
+   "text": "DEF"
+  },
+  {
+   "key": "S|31|21007|0",
+   "bundle": "table 31",
+   "cn": "暴击率",
+   "text": "CRIT Rate"
+  },
+  {
+   "key": "S|31|21008|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害",
+   "text": "CRIT DMG"
+  },
+  {
+   "key": "S|31|21009|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害抵抗",
+   "text": "CRIT DMG RES"
+  },
+  {
+   "key": "S|31|21010|0",
+   "bundle": "table 31",
+   "cn": "Break倍率",
+   "text": "Break Multiplier"
+  },
+  {
+   "key": "S|31|21011|0",
+   "bundle": "table 31",
+   "cn": "Break暴击倍率",
+   "text": "Break CRIT Multiplier"
+  },
+  {
+   "key": "S|31|21012|0",
+   "bundle": "table 31",
+   "cn": "Break打康倍率",
+   "text": "Break Conter Multiplier"
+  },
+  {
+   "key": "S|31|21013|0",
+   "bundle": "table 31",
+   "cn": "Break伤害抵抗",
+   "text": "Break DMG RES"
+  },
+  {
+   "key": "S|31|21014|0",
+   "bundle": "table 31",
+   "cn": "打康倍率",
+   "text": "Conter Multiplier"
+  },
+  {
+   "key": "S|31|21015|0",
+   "bundle": "table 31",
+   "cn": "打康伤害抵消",
+   "text": "Conter DMG RED"
+  },
+  {
+   "key": "S|31|21016|0",
+   "bundle": "table 31",
+   "cn": "破甲增加",
+   "text": "Armor Break Up"
+  },
+  {
+   "key": "S|31|21017|0",
+   "bundle": "table 31",
+   "cn": "近战抗性",
+   "text": "Melee DMG RES"
+  },
+  {
+   "key": "S|31|21018|0",
+   "bundle": "table 31",
+   "cn": "远程抗性",
+   "text": "Ranged DMG RES"
+  },
+  {
+   "key": "S|31|21019|0",
+   "bundle": "table 31",
+   "cn": "风元素伤害",
+   "text": "Wind DMG"
+  },
+  {
+   "key": "S|31|21020|0",
+   "bundle": "table 31",
+   "cn": "火元素伤害",
+   "text": "Fire DMG"
+  },
+  {
+   "key": "S|31|21021|0",
+   "bundle": "table 31",
+   "cn": "水元素伤害",
+   "text": "Water DMG"
+  },
+  {
+   "key": "S|31|21022|0",
+   "bundle": "table 31",
+   "cn": "光元素伤害",
+   "text": "Light DMG"
+  },
+  {
+   "key": "S|31|21023|0",
+   "bundle": "table 31",
+   "cn": "暗元素伤害",
+   "text": "Dark DMG"
+  },
+  {
+   "key": "S|31|21024|0",
+   "bundle": "table 31",
+   "cn": "风元素抗性",
+   "text": "Wind RES"
+  },
+  {
+   "key": "S|31|21025|0",
+   "bundle": "table 31",
+   "cn": "火元素抗性",
+   "text": "Fire RES"
+  },
+  {
+   "key": "S|31|21026|0",
+   "bundle": "table 31",
+   "cn": "水元素抗性",
+   "text": "Water RES"
+  },
+  {
+   "key": "S|31|21027|0",
+   "bundle": "table 31",
+   "cn": "光元素抗性",
+   "text": "Light RES"
+  },
+  {
+   "key": "S|31|21028|0",
+   "bundle": "table 31",
+   "cn": "暗元素抗性",
+   "text": "Dark RES"
+  },
+  {
+   "key": "S|31|21029|0",
+   "bundle": "table 31",
+   "cn": "格挡率",
+   "text": "Block Rate"
+  },
+  {
+   "key": "S|31|21030|0",
+   "bundle": "table 31",
+   "cn": "格挡伤害",
+   "text": "Block Damage"
+  },
+  {
+   "key": "S|31|21031|0",
+   "bundle": "table 31",
+   "cn": "Break状态伤害",
+   "text": "Block State DMG"
+  },
+  {
+   "key": "S|31|21032|0",
+   "bundle": "table 31",
+   "cn": "雷元素伤害",
+   "text": "Thunder DMG"
+  },
+  {
+   "key": "S|31|21033|0",
+   "bundle": "table 31",
+   "cn": "雷元素抗性",
+   "text": "Thunder RES"
+  },
+  {
+   "key": "S|31|21034|0",
+   "bundle": "table 31",
+   "cn": "治疗百分比",
+   "text": "Healing (%)"
+  },
+  {
+   "key": "S|31|21035|0",
+   "bundle": "table 31",
+   "cn": "斩击系伤害加成百分比",
+   "text": "Slash DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|21036|0",
+   "bundle": "table 31",
+   "cn": "打击系伤害加成百分比",
+   "text": "Melee Strike DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|21037|0",
+   "bundle": "table 31",
+   "cn": "射击系伤害加成百分比",
+   "text": "Ranged DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|21038|0",
+   "bundle": "table 31",
+   "cn": "力场系伤害加成百分比",
+   "text": "Forcefield DMG Bonus (%)"
+  },
+  {
+   "key": "S|31|21039|0",
+   "bundle": "table 31",
+   "cn": "攻击力",
+   "text": "ATK"
+  },
+  {
+   "key": "S|31|21040|0",
+   "bundle": "table 31",
+   "cn": "防御值",
+   "text": "DEF"
+  },
+  {
+   "key": "S|31|21041|0",
+   "bundle": "table 31",
+   "cn": "生命值",
+   "text": "HP"
+  },
+  {
+   "key": "S|31|21042|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|21043|0",
+   "bundle": "table 31",
+   "cn": "翻滚AP消耗减免百分比",
+   "text": "Dodge Roll AP Cost RED (%)"
+  },
+  {
+   "key": "S|31|21044|0",
+   "bundle": "table 31",
+   "cn": "技能AP消耗减免百分比",
+   "text": "Skill AP Cost RED (%)"
+  },
+  {
+   "key": "S|31|21045|0",
+   "bundle": "table 31",
+   "cn": "暴击率上限",
+   "text": "CRIT Rate Cap"
+  },
+  {
+   "key": "S|31|21100|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|21101|0",
+   "bundle": "table 31",
+   "cn": "鱼",
+   "text": "Fish"
+  },
+  {
+   "key": "S|31|21102|0",
+   "bundle": "table 31",
+   "cn": "其他",
+   "text": "Other"
+  },
+  {
+   "key": "S|31|21103|0",
+   "bundle": "table 31",
+   "cn": "垃圾",
+   "text": "Junk"
+  },
+  {
+   "key": "S|31|21104|0",
+   "bundle": "table 31",
+   "cn": "特殊",
+   "text": "Special"
+  },
+  {
+   "key": "S|31|21200|0",
+   "bundle": "table 31",
+   "cn": "手工艺",
+   "text": "Handicraft"
+  },
+  {
+   "key": "S|31|21300|0",
+   "bundle": "table 31",
+   "cn": "家具制造",
+   "text": "Produce Furniture"
+  },
+  {
+   "key": "S|31|21400|0",
+   "bundle": "table 31",
+   "cn": "织布",
+   "text": "Loom"
+  },
+  {
+   "key": "S|31|21401|0",
+   "bundle": "table 31",
+   "cn": "纺纱",
+   "text": "Weave"
+  },
+  {
+   "key": "S|31|21500|0",
+   "bundle": "table 31",
+   "cn": "普通",
+   "text": "Normal"
+  },
+  {
+   "key": "S|31|21600|0",
+   "bundle": "table 31",
+   "cn": "头衔",
+   "text": "Title"
+  },
+  {
+   "key": "S|31|21601|0",
+   "bundle": "table 31",
+   "cn": "伞",
+   "text": "Umbrella"
+  },
+  {
+   "key": "S|31|21602|0",
+   "bundle": "table 31",
+   "cn": "捕虫网",
+   "text": "Bug Net"
+  },
+  {
+   "key": "S|31|21603|0",
+   "bundle": "table 31",
+   "cn": "伐木斧",
+   "text": "Lumber Axe"
+  },
+  {
+   "key": "S|31|21604|0",
+   "bundle": "table 31",
+   "cn": "装水瓶",
+   "text": "Water Bottle"
+  },
+  {
+   "key": "S|31|21605|0",
+   "bundle": "table 31",
+   "cn": "挖矿锤",
+   "text": "Mining Hammer"
+  },
+  {
+   "key": "S|31|21606|0",
+   "bundle": "table 31",
+   "cn": "采集手套",
+   "text": "Harvest Gloves"
+  },
+  {
+   "key": "S|31|21607|0",
+   "bundle": "table 31",
+   "cn": "钓鱼竿",
+   "text": "Fishing Rod"
+  },
+  {
+   "key": "S|31|21608|0",
+   "bundle": "table 31",
+   "cn": "挂坠",
+   "text": "Pendant"
+  },
+  {
+   "key": "S|31|21609|0",
+   "bundle": "table 31",
+   "cn": "头像框",
+   "text": "Avatar Frame"
+  },
+  {
+   "key": "S|31|21610|0",
+   "bundle": "table 31",
+   "cn": "载具",
+   "text": "Vehicle"
+  },
+  {
+   "key": "S|31|21611|0",
+   "bundle": "table 31",
+   "cn": "铲子",
+   "text": "Shovel"
+  },
+  {
+   "key": "S|31|21700|0",
+   "bundle": "table 31",
+   "cn": "限时赛跑",
+   "text": "Race Against Time"
+  },
+  {
+   "key": "S|31|21701|0",
+   "bundle": "table 31",
+   "cn": "收集星星",
+   "text": "Collect Stars"
+  },
+  {
+   "key": "S|31|21702|0",
+   "bundle": "table 31",
+   "cn": "加速跑酷",
+   "text": "Speedrun Challenge"
+  },
+  {
+   "key": "S|31|21703|0",
+   "bundle": "table 31",
+   "cn": "破坏气球",
+   "text": "Attack Balloon"
+  },
+  {
+   "key": "S|31|21704|0",
+   "bundle": "table 31",
+   "cn": "浮空平台",
+   "text": "Floating Platform"
+  },
+  {
+   "key": "S|31|21705|0",
+   "bundle": "table 31",
+   "cn": "收集音符",
+   "text": "Collect Musical Notes"
+  },
+  {
+   "key": "S|31|21706|0",
+   "bundle": "table 31",
+   "cn": "闪避光环",
+   "text": "Dodge Light Rings"
+  },
+  {
+   "key": "S|31|21707|0",
+   "bundle": "table 31",
+   "cn": "追逐闪光",
+   "text": "Chase the Glimmer"
+  },
+  {
+   "key": "S|31|21708|0",
+   "bundle": "table 31",
+   "cn": "吸收食材",
+   "text": "Suck up Ingredients"
+  },
+  {
+   "key": "S|31|21709|0",
+   "bundle": "table 31",
+   "cn": "盘中时光",
+   "text": "Time on the Plates"
+  },
+  {
+   "key": "S|31|21710|0",
+   "bundle": "table 31",
+   "cn": "爆炸气球",
+   "text": "Explosive Balloon"
+  },
+  {
+   "key": "S|31|21711|0",
+   "bundle": "table 31",
+   "cn": "搬运松饼",
+   "text": "Moving Muffins"
+  },
+  {
+   "key": "S|31|21712|0",
+   "bundle": "table 31",
+   "cn": "连击雪熊",
+   "text": "Combo Snow Bear"
+  },
+  {
+   "key": "S|31|21800|0",
+   "bundle": "table 31",
+   "cn": "翻转鼓面",
+   "text": "Drum Flip"
+  },
+  {
+   "key": "S|31|21801|0",
+   "bundle": "table 31",
+   "cn": "音乐铃铛",
+   "text": "Musical Bells"
+  },
+  {
+   "key": "S|31|21802|0",
+   "bundle": "table 31",
+   "cn": "绣球转移",
+   "text": "Ball Launch"
+  },
+  {
+   "key": "S|31|21803|0",
+   "bundle": "table 31",
+   "cn": "寻找玩偶",
+   "text": "Find the Doll"
+  },
+  {
+   "key": "S|31|21804|0",
+   "bundle": "table 31",
+   "cn": "顺序浇花",
+   "text": "Water in Order"
+  },
+  {
+   "key": "S|31|21805|0",
+   "bundle": "table 31",
+   "cn": "射线连接",
+   "text": "Laser Connected"
+  },
+  {
+   "key": "S|31|21806|0",
+   "bundle": "table 31",
+   "cn": "投石穿环",
+   "text": "Stone Throwing Challenge"
+  },
+  {
+   "key": "S|31|21807|0",
+   "bundle": "table 31",
+   "cn": "寻找钥匙",
+   "text": "Find the Key"
+  },
+  {
+   "key": "S|31|21808|0",
+   "bundle": "table 31",
+   "cn": "星座投影",
+   "text": "Constellation Projection"
+  },
+  {
+   "key": "S|31|21809|0",
+   "bundle": "table 31",
+   "cn": "追踪光球",
+   "text": "Track the Orb"
+  },
+  {
+   "key": "S|31|21810|0",
+   "bundle": "table 31",
+   "cn": "点亮灯台",
+   "text": "Light Up the Platforms"
+  },
+  {
+   "key": "S|31|21811|0",
+   "bundle": "table 31",
+   "cn": "瞄准风铃",
+   "text": "Aim at the Wind Chime"
+  },
+  {
+   "key": "S|31|21812|0",
+   "bundle": "table 31",
+   "cn": "草坪生长",
+   "text": "Lawn Cultivation"
+  },
+  {
+   "key": "S|31|21813|0",
+   "bundle": "table 31",
+   "cn": "旋转圆盘",
+   "text": "Rotate the Disc"
+  },
+  {
+   "key": "S|31|21814|0",
+   "bundle": "table 31",
+   "cn": "堆叠礼物",
+   "text": "Stack Gifts"
+  },
+  {
+   "key": "S|31|21815|0",
+   "bundle": "table 31",
+   "cn": "烧烤肉串",
+   "text": "Grill Skewers"
+  },
+  {
+   "key": "S|31|21816|0",
+   "bundle": "table 31",
+   "cn": "平衡食材",
+   "text": "Balance the Ingredients"
+  },
+  {
+   "key": "S|31|21817|0",
+   "bundle": "table 31",
+   "cn": "串起食材",
+   "text": "Skewer Ingredients"
+  },
+  {
+   "key": "S|31|21818|0",
+   "bundle": "table 31",
+   "cn": "弹跳蘑菇",
+   "text": "Bouncy Mushrooms"
+  },
+  {
+   "key": "S|31|21819|0",
+   "bundle": "table 31",
+   "cn": "奶油画线",
+   "text": "Cream Artistry"
+  },
+  {
+   "key": "S|31|21820|0",
+   "bundle": "table 31",
+   "cn": "饼干跳台",
+   "text": "Biscuit Platform"
+  },
+  {
+   "key": "S|31|21821|0",
+   "bundle": "table 31",
+   "cn": "一笔砖块",
+   "text": "One-Stroke Bricks"
+  },
+  {
+   "key": "S|31|21900|0",
+   "bundle": "table 31",
+   "cn": "全部",
+   "text": "All"
+  },
+  {
+   "key": "S|31|21901|0",
+   "bundle": "table 31",
+   "cn": "食材",
+   "text": "Ingredients"
+  },
+  {
+   "key": "S|31|21902|0",
+   "bundle": "table 31",
+   "cn": "凉拌",
+   "text": "Cold Dish"
+  },
+  {
+   "key": "S|31|21903|0",
+   "bundle": "table 31",
+   "cn": "烧烤",
+   "text": "Grill"
+  },
+  {
+   "key": "S|31|21904|0",
+   "bundle": "table 31",
+   "cn": "烹煮",
+   "text": "Simmer"
+  },
+  {
+   "key": "S|31|21905|0",
+   "bundle": "table 31",
+   "cn": "煎炒",
+   "text": "Stir-fry"
+  },
+  {
+   "key": "S|31|22000|0",
+   "bundle": "table 31",
+   "cn": "全部",
+   "text": "All"
+  },
+  {
+   "key": "S|31|22001|0",
+   "bundle": "table 31",
+   "cn": "道具",
+   "text": "Item"
+  },
+  {
+   "key": "S|31|22002|0",
+   "bundle": "table 31",
+   "cn": "素材",
+   "text": "Material"
+  },
+  {
+   "key": "S|31|22003|0",
+   "bundle": "table 31",
+   "cn": "零件",
+   "text": "Parts"
+  },
+  {
+   "key": "S|31|22004|0",
+   "bundle": "table 31",
+   "cn": "饰品",
+   "text": "Ornament"
+  },
+  {
+   "key": "S|31|22005|0",
+   "bundle": "table 31",
+   "cn": "染色剂",
+   "text": "Dye"
+  },
+  {
+   "key": "S|31|22006|0",
+   "bundle": "table 31",
+   "cn": "材料",
+   "text": "Material"
+  },
+  {
+   "key": "S|31|22007|0",
+   "bundle": "table 31",
+   "cn": "武器",
+   "text": "Weapon"
+  },
+  {
+   "key": "S|31|22100|0",
+   "bundle": "table 31",
+   "cn": "全部",
+   "text": "All"
+  },
+  {
+   "key": "S|31|22101|0",
+   "bundle": "table 31",
+   "cn": "零件",
+   "text": "Parts"
+  },
+  {
+   "key": "S|31|22102|0",
+   "bundle": "table 31",
+   "cn": "家具",
+   "text": "Furniture"
+  },
+  {
+   "key": "S|31|22103|0",
+   "bundle": "table 31",
+   "cn": "绿植",
+   "text": "Plants"
+  },
+  {
+   "key": "S|31|22104|0",
+   "bundle": "table 31",
+   "cn": "装扮",
+   "text": "Decorate"
+  },
+  {
+   "key": "S|31|22105|0",
+   "bundle": "table 31",
+   "cn": "电器",
+   "text": "Appliance"
+  },
+  {
+   "key": "S|31|22200|0",
+   "bundle": "table 31",
+   "cn": "全部",
+   "text": "All"
+  },
+  {
+   "key": "S|31|22201|0",
+   "bundle": "table 31",
+   "cn": "加工品",
+   "text": "Product"
+  },
+  {
+   "key": "S|31|22202|0",
+   "bundle": "table 31",
+   "cn": "样本",
+   "text": "Sample"
+  },
+  {
+   "key": "S|31|22203|0",
+   "bundle": "table 31",
+   "cn": "发型",
+   "text": "Hairstyle"
+  },
+  {
+   "key": "S|31|22204|0",
+   "bundle": "table 31",
+   "cn": "服装",
+   "text": "Costume"
+  },
+  {
+   "key": "S|31|22205|0",
+   "bundle": "table 31",
+   "cn": "帽子",
+   "text": "Hat"
+  },
+  {
+   "key": "S|31|22206|0",
+   "bundle": "table 31",
+   "cn": "挂件",
+   "text": "Accessory"
+  },
+  {
+   "key": "S|31|22300|0",
+   "bundle": "table 31",
+   "cn": "春分",
+   "text": "Spring"
+  },
+  {
+   "key": "S|31|22301|0",
+   "bundle": "table 31",
+   "cn": "夏至",
+   "text": "Summer"
+  },
+  {
+   "key": "S|31|22302|0",
+   "bundle": "table 31",
+   "cn": "入秋",
+   "text": "Aut."
+  },
+  {
+   "key": "S|31|22303|0",
+   "bundle": "table 31",
+   "cn": "冬至",
+   "text": "Winter"
+  },
+  {
+   "key": "S|31|22400|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|22401|0",
+   "bundle": "table 31",
+   "cn": "秒",
+   "text": "s"
+  },
+  {
+   "key": "S|31|22402|0",
+   "bundle": "table 31",
+   "cn": "每天",
+   "text": "Daily"
+  },
+  {
+   "key": "S|31|22403|0",
+   "bundle": "table 31",
+   "cn": "每周",
+   "text": "Weekly"
+  },
+  {
+   "key": "S|31|22404|0",
+   "bundle": "table 31",
+   "cn": "每月",
+   "text": "Monthly"
+  },
+  {
+   "key": "S|31|22500|0",
+   "bundle": "table 31",
+   "cn": "采集",
+   "text": "Collect"
+  },
+  {
+   "key": "S|31|22501|0",
+   "bundle": "table 31",
+   "cn": "伐木",
+   "text": "Woodcutting"
+  },
+  {
+   "key": "S|31|22502|0",
+   "bundle": "table 31",
+   "cn": "挖矿",
+   "text": "Mining"
+  },
+  {
+   "key": "S|31|22503|0",
+   "bundle": "table 31",
+   "cn": "捕虫",
+   "text": "Bug Hunt"
+  },
+  {
+   "key": "S|31|22504|0",
+   "bundle": "table 31",
+   "cn": "装水",
+   "text": "Refill Water"
+  },
+  {
+   "key": "S|31|22505|0",
+   "bundle": "table 31",
+   "cn": "拾取",
+   "text": "Pick Up"
+  },
+  {
+   "key": "S|31|22600|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|22601|0",
+   "bundle": "table 31",
+   "cn": "攻击力",
+   "text": "ATK"
+  },
+  {
+   "key": "S|31|22602|0",
+   "bundle": "table 31",
+   "cn": "生命值",
+   "text": "HP"
+  },
+  {
+   "key": "S|31|22603|0",
+   "bundle": "table 31",
+   "cn": "治疗量",
+   "text": "Healing"
+  },
+  {
+   "key": "S|31|22604|0",
+   "bundle": "table 31",
+   "cn": "暴击率",
+   "text": "CRIT Rate"
+  },
+  {
+   "key": "S|31|22605|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害",
+   "text": "CRIT DMG"
+  },
+  {
+   "key": "S|31|22606|0",
+   "bundle": "table 31",
+   "cn": "斩击系",
+   "text": "Slash"
+  },
+  {
+   "key": "S|31|22607|0",
+   "bundle": "table 31",
+   "cn": "打击系",
+   "text": "Strike"
+  },
+  {
+   "key": "S|31|22608|0",
+   "bundle": "table 31",
+   "cn": "射击系",
+   "text": "Ranged"
+  },
+  {
+   "key": "S|31|22609|0",
+   "bundle": "table 31",
+   "cn": "力场系",
+   "text": "Forcefield"
+  },
+  {
+   "key": "S|31|22610|0",
+   "bundle": "table 31",
+   "cn": "伤害增加",
+   "text": "DMG Up"
+  },
+  {
+   "key": "S|31|22611|0",
+   "bundle": "table 31",
+   "cn": "减伤",
+   "text": "DMG RED"
+  },
+  {
+   "key": "S|31|22612|0",
+   "bundle": "table 31",
+   "cn": "生命回复",
+   "text": "HP Regen"
+  },
+  {
+   "key": "S|31|22613|0",
+   "bundle": "table 31",
+   "cn": "护盾",
+   "text": "Shield"
+  },
+  {
+   "key": "S|31|22614|0",
+   "bundle": "table 31",
+   "cn": "击飞",
+   "text": "Break"
+  },
+  {
+   "key": "S|31|22615|0",
+   "bundle": "table 31",
+   "cn": "派生攻击",
+   "text": "Derived Attack"
+  },
+  {
+   "key": "S|31|22616|0",
+   "bundle": "table 31",
+   "cn": "普攻",
+   "text": "Normal Attack"
+  },
+  {
+   "key": "S|31|22617|0",
+   "bundle": "table 31",
+   "cn": "爆发",
+   "text": "Burst"
+  },
+  {
+   "key": "S|31|22618|0",
+   "bundle": "table 31",
+   "cn": "蓄力技",
+   "text": "Charged Skill"
+  },
+  {
+   "key": "S|31|22619|0",
+   "bundle": "table 31",
+   "cn": "风属性",
+   "text": "Wind"
+  },
+  {
+   "key": "S|31|22620|0",
+   "bundle": "table 31",
+   "cn": "火属性",
+   "text": "Fire"
+  },
+  {
+   "key": "S|31|22621|0",
+   "bundle": "table 31",
+   "cn": "水属性",
+   "text": "Water"
+  },
+  {
+   "key": "S|31|22622|0",
+   "bundle": "table 31",
+   "cn": "光属性",
+   "text": "Light"
+  },
+  {
+   "key": "S|31|22623|0",
+   "bundle": "table 31",
+   "cn": "暗属性",
+   "text": "Dark"
+  },
+  {
+   "key": "S|31|22624|0",
+   "bundle": "table 31",
+   "cn": "额外伤害",
+   "text": "Extra DMG"
+  },
+  {
+   "key": "S|31|22625|0",
+   "bundle": "table 31",
+   "cn": "特殊角色",
+   "text": "Special Character"
+  },
+  {
+   "key": "S|31|22700|0",
+   "bundle": "table 31",
+   "cn": "帽子",
+   "text": "Hat"
+  },
+  {
+   "key": "S|31|22701|0",
+   "bundle": "table 31",
+   "cn": "头发",
+   "text": "Hair"
+  },
+  {
+   "key": "S|31|22702|0",
+   "bundle": "table 31",
+   "cn": "衣服",
+   "text": "Outfit"
+  },
+  {
+   "key": "S|31|22703|0",
+   "bundle": "table 31",
+   "cn": "饰品",
+   "text": "Ornament"
+  },
+  {
+   "key": "S|31|22704|0",
+   "bundle": "table 31",
+   "cn": "顶部",
+   "text": "Top"
+  },
+  {
+   "key": "S|31|22705|0",
+   "bundle": "table 31",
+   "cn": "胸部",
+   "text": "Chest"
+  },
+  {
+   "key": "S|31|22706|0",
+   "bundle": "table 31",
+   "cn": "胯部",
+   "text": "Hip"
+  },
+  {
+   "key": "S|31|22707|0",
+   "bundle": "table 31",
+   "cn": "上脸",
+   "text": "Upper face"
+  },
+  {
+   "key": "S|31|22708|0",
+   "bundle": "table 31",
+   "cn": "下脸",
+   "text": "Downface"
+  },
+  {
+   "key": "S|31|22709|0",
+   "bundle": "table 31",
+   "cn": "左手",
+   "text": "Left Hand"
+  },
+  {
+   "key": "S|31|22710|0",
+   "bundle": "table 31",
+   "cn": "右手",
+   "text": "Right Hand"
+  },
+  {
+   "key": "S|31|22711|0",
+   "bundle": "table 31",
+   "cn": "左脚",
+   "text": "Left Foot"
+  },
+  {
+   "key": "S|31|22712|0",
+   "bundle": "table 31",
+   "cn": "右脚",
+   "text": "Right Foot"
+  },
+  {
+   "key": "S|31|22800|0",
+   "bundle": "table 31",
+   "cn": "全部",
+   "text": "All"
+  },
+  {
+   "key": "S|31|22801|0",
+   "bundle": "table 31",
+   "cn": "生命值",
+   "text": "Health"
+  },
+  {
+   "key": "S|31|22802|0",
+   "bundle": "table 31",
+   "cn": "最大体力值",
+   "text": "Max Stamina"
+  },
+  {
+   "key": "S|31|22803|0",
+   "bundle": "table 31",
+   "cn": "防御值",
+   "text": "Defense"
+  },
+  {
+   "key": "S|31|22804|0",
+   "bundle": "table 31",
+   "cn": "防御值提升",
+   "text": "Defense increased"
+  },
+  {
+   "key": "S|31|22805|0",
+   "bundle": "table 31",
+   "cn": "攻击力",
+   "text": "Attack Power"
+  },
+  {
+   "key": "S|31|22806|0",
+   "bundle": "table 31",
+   "cn": "攻击力提升",
+   "text": "Attack Power Up"
+  },
+  {
+   "key": "S|31|22807|0",
+   "bundle": "table 31",
+   "cn": "暴击伤害",
+   "text": "Critical Damage"
+  },
+  {
+   "key": "S|31|22808|0",
+   "bundle": "table 31",
+   "cn": "暴击率",
+   "text": "Critical Rate"
+  },
+  {
+   "key": "S|31|22809|0",
+   "bundle": "table 31",
+   "cn": "生命回复",
+   "text": "Health Regeneration"
+  },
+  {
+   "key": "S|31|22900|0",
+   "bundle": "table 31",
+   "cn": "勤奋",
+   "text": "Diligent"
+  },
+  {
+   "key": "S|31|22901|0",
+   "bundle": "table 31",
+   "cn": "坦率",
+   "text": "Frank"
+  },
+  {
+   "key": "S|31|22902|0",
+   "bundle": "table 31",
+   "cn": "害羞",
+   "text": "Shy"
+  },
+  {
+   "key": "S|31|22903|0",
+   "bundle": "table 31",
+   "cn": "浮躁",
+   "text": "Flighty"
+  },
+  {
+   "key": "S|31|22904|0",
+   "bundle": "table 31",
+   "cn": "认真",
+   "text": "Serious"
+  },
+  {
+   "key": "S|31|22905|0",
+   "bundle": "table 31",
+   "cn": "怕寂寞",
+   "text": "Lonesome"
+  },
+  {
+   "key": "S|31|22906|0",
+   "bundle": "table 31",
+   "cn": "固执",
+   "text": "Stubborn"
+  },
+  {
+   "key": "S|31|22907|0",
+   "bundle": "table 31",
+   "cn": "顽皮",
+   "text": "Naughty"
+  },
+  {
+   "key": "S|31|22908|0",
+   "bundle": "table 31",
+   "cn": "勇敢",
+   "text": "Brave"
+  },
+  {
+   "key": "S|31|22909|0",
+   "bundle": "table 31",
+   "cn": "大胆",
+   "text": "Bold"
+  },
+  {
+   "key": "S|31|22910|0",
+   "bundle": "table 31",
+   "cn": "淘气",
+   "text": "Naughty"
+  },
+  {
+   "key": "S|31|22911|0",
+   "bundle": "table 31",
+   "cn": "乐天",
+   "text": "Optimistic"
+  },
+  {
+   "key": "S|31|22912|0",
+   "bundle": "table 31",
+   "cn": "悠闲",
+   "text": "Leisurely"
+  },
+  {
+   "key": "S|31|22913|0",
+   "bundle": "table 31",
+   "cn": "内敛",
+   "text": "Introverted"
+  },
+  {
+   "key": "S|31|22914|0",
+   "bundle": "table 31",
+   "cn": "慢吞吞",
+   "text": "Slowly"
+  },
+  {
+   "key": "S|31|22915|0",
+   "bundle": "table 31",
+   "cn": "马虎",
+   "text": "Careless"
+  },
+  {
+   "key": "S|31|22916|0",
+   "bundle": "table 31",
+   "cn": "冷静",
+   "text": "Calm"
+  },
+  {
+   "key": "S|31|22917|0",
+   "bundle": "table 31",
+   "cn": "温和",
+   "text": "Gentle"
+  },
+  {
+   "key": "S|31|22918|0",
+   "bundle": "table 31",
+   "cn": "温顺",
+   "text": "Docile"
+  },
+  {
+   "key": "S|31|22919|0",
+   "bundle": "table 31",
+   "cn": "慎重",
+   "text": "Caution"
+  },
+  {
+   "key": "S|31|22920|0",
+   "bundle": "table 31",
+   "cn": "自大",
+   "text": "Arrogance"
+  },
+  {
+   "key": "S|31|22921|0",
+   "bundle": "table 31",
+   "cn": "胆小",
+   "text": "Cowardly"
+  },
+  {
+   "key": "S|31|22922|0",
+   "bundle": "table 31",
+   "cn": "急躁",
+   "text": "Impatient"
+  },
+  {
+   "key": "S|31|22923|0",
+   "bundle": "table 31",
+   "cn": "爽朗",
+   "text": "Sunny"
+  },
+  {
+   "key": "S|31|22924|0",
+   "bundle": "table 31",
+   "cn": "天真",
+   "text": "Innocent"
+  },
+  {
+   "key": "S|31|23000|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|23001|0",
+   "bundle": "table 31",
+   "cn": "移动速度增加",
+   "text": "Movement Speed Increase"
+  },
+  {
+   "key": "S|31|23002|0",
+   "bundle": "table 31",
+   "cn": "翻滚后持续奔跑速度",
+   "text": "Sprint Speed After Roll"
+  },
+  {
+   "key": "S|31|23003|0",
+   "bundle": "table 31",
+   "cn": "翻滚后持续奔跑AP消耗",
+   "text": "AP consumption when Sprinting immediately after a Roll"
+  },
+  {
+   "key": "S|31|23004|0",
+   "bundle": "table 31",
+   "cn": "隐身",
+   "text": "Invisibility"
+  },
+  {
+   "key": "S|31|23005|0",
+   "bundle": "table 31",
+   "cn": "临时背包格子增加",
+   "text": "Temporary Backpack slots increased"
+  },
+  {
+   "key": "S|31|23006|0",
+   "bundle": "table 31",
+   "cn": "钓竿耐久度",
+   "text": "Fishing Pole Durability"
+  },
+  {
+   "key": "S|31|23007|0",
+   "bundle": "table 31",
+   "cn": "手工艺制作成功率",
+   "text": "Crafting Success Rate"
+  },
+  {
+   "key": "S|31|23008|0",
+   "bundle": "table 31",
+   "cn": "开箱获取金币增加",
+   "text": "Increased Gold from Opening Crates"
+  },
+  {
+   "key": "S|31|23009|0",
+   "bundle": "table 31",
+   "cn": "AP回复速度",
+   "text": "AP Recovery Speed"
+  },
+  {
+   "key": "S|31|23010|0",
+   "bundle": "table 31",
+   "cn": "特性11",
+   "text": "Trait 11"
+  },
+  {
+   "key": "S|31|23011|0",
+   "bundle": "table 31",
+   "cn": "特性12",
+   "text": "Trait 12"
+  },
+  {
+   "key": "S|31|23012|0",
+   "bundle": "table 31",
+   "cn": "特性13",
+   "text": "Trait 13"
+  },
+  {
+   "key": "S|31|23013|0",
+   "bundle": "table 31",
+   "cn": "特性14",
+   "text": "Trait 14"
+  },
+  {
+   "key": "S|31|23014|0",
+   "bundle": "table 31",
+   "cn": "特性15",
+   "text": "Trait 15"
+  },
+  {
+   "key": "S|31|23015|0",
+   "bundle": "table 31",
+   "cn": "特性16",
+   "text": "Trait 16"
+  },
+  {
+   "key": "S|31|23016|0",
+   "bundle": "table 31",
+   "cn": "特性17",
+   "text": "Trait 17"
+  },
+  {
+   "key": "S|31|23017|0",
+   "bundle": "table 31",
+   "cn": "特性18",
+   "text": "Trait 18"
+  },
+  {
+   "key": "S|31|23018|0",
+   "bundle": "table 31",
+   "cn": "特性19",
+   "text": "Trait 19"
+  },
+  {
+   "key": "S|31|23019|0",
+   "bundle": "table 31",
+   "cn": "特性20",
+   "text": "Trait 20"
+  },
+  {
+   "key": "S|31|23020|0",
+   "bundle": "table 31",
+   "cn": "特性21",
+   "text": "Trait 21"
+  },
+  {
+   "key": "S|31|23021|0",
+   "bundle": "table 31",
+   "cn": "特性22",
+   "text": "Trait 22"
+  },
+  {
+   "key": "S|31|23022|0",
+   "bundle": "table 31",
+   "cn": "特性23",
+   "text": "Trait 23"
+  },
+  {
+   "key": "S|31|23023|0",
+   "bundle": "table 31",
+   "cn": "特性24",
+   "text": "Trait 24"
+  },
+  {
+   "key": "S|31|23024|0",
+   "bundle": "table 31",
+   "cn": "特性25",
+   "text": "Trait 25"
+  },
+  {
+   "key": "S|31|23025|0",
+   "bundle": "table 31",
+   "cn": "特性26",
+   "text": "Trait 26"
+  },
+  {
+   "key": "S|31|23026|0",
+   "bundle": "table 31",
+   "cn": "特性27",
+   "text": "Trait 27"
+  },
+  {
+   "key": "S|31|23027|0",
+   "bundle": "table 31",
+   "cn": "特性28",
+   "text": "Trait 28"
+  },
+  {
+   "key": "S|31|23028|0",
+   "bundle": "table 31",
+   "cn": "特性29",
+   "text": "Trait 29"
+  },
+  {
+   "key": "S|31|23029|0",
+   "bundle": "table 31",
+   "cn": "特性30",
+   "text": "Trait 30"
+  },
+  {
+   "key": "S|31|23030|0",
+   "bundle": "table 31",
+   "cn": "特性31",
+   "text": "Trait 31"
+  },
+  {
+   "key": "S|31|23031|0",
+   "bundle": "table 31",
+   "cn": "特性32",
+   "text": "Trait 32"
+  },
+  {
+   "key": "S|31|23032|0",
+   "bundle": "table 31",
+   "cn": "特性33",
+   "text": "Trait 33"
+  },
+  {
+   "key": "S|31|23033|0",
+   "bundle": "table 31",
+   "cn": "特性34",
+   "text": "Trait 34"
+  },
+  {
+   "key": "S|31|23034|0",
+   "bundle": "table 31",
+   "cn": "特性35",
+   "text": "Trait 35"
+  },
+  {
+   "key": "S|31|23035|0",
+   "bundle": "table 31",
+   "cn": "特性36",
+   "text": "Feature 36"
+  },
+  {
+   "key": "S|31|23036|0",
+   "bundle": "table 31",
+   "cn": "特性37",
+   "text": "Characteristic 37"
+  },
+  {
+   "key": "S|31|23037|0",
+   "bundle": "table 31",
+   "cn": "特性38",
+   "text": "Trait 38"
+  },
+  {
+   "key": "S|31|23038|0",
+   "bundle": "table 31",
+   "cn": "特性39",
+   "text": "Trait 39"
+  },
+  {
+   "key": "S|31|23039|0",
+   "bundle": "table 31",
+   "cn": "特性40",
+   "text": "Trait 40"
+  },
+  {
+   "key": "S|31|23040|0",
+   "bundle": "table 31",
+   "cn": "特性41",
+   "text": "Trait 41"
+  },
+  {
+   "key": "S|31|23041|0",
+   "bundle": "table 31",
+   "cn": "特性42",
+   "text": "Trait 42"
+  },
+  {
+   "key": "S|31|23042|0",
+   "bundle": "table 31",
+   "cn": "特性43",
+   "text": "Feature 43"
+  },
+  {
+   "key": "S|31|23043|0",
+   "bundle": "table 31",
+   "cn": "特性44",
+   "text": "Trait 44"
+  },
+  {
+   "key": "S|31|23044|0",
+   "bundle": "table 31",
+   "cn": "特性45",
+   "text": "Trait 45"
+  },
+  {
+   "key": "S|31|23045|0",
+   "bundle": "table 31",
+   "cn": "特性46",
+   "text": "Trait 46"
+  },
+  {
+   "key": "S|31|23046|0",
+   "bundle": "table 31",
+   "cn": "特性47",
+   "text": "Feature 47"
+  },
+  {
+   "key": "S|31|23047|0",
+   "bundle": "table 31",
+   "cn": "特性48",
+   "text": "Trait 48"
+  },
+  {
+   "key": "S|31|23048|0",
+   "bundle": "table 31",
+   "cn": "特性49",
+   "text": "Feature 49"
+  },
+  {
+   "key": "S|31|23049|0",
+   "bundle": "table 31",
+   "cn": "特性50",
+   "text": "Trait 50"
+  },
+  {
+   "key": "S|31|23050|0",
+   "bundle": "table 31",
+   "cn": "特定种类采集暴击率增加",
+   "text": "Critical Rate for specific types of Gather increases"
+  },
+  {
+   "key": "S|31|23051|0",
+   "bundle": "table 31",
+   "cn": "特定图增加攻击",
+   "text": "Attack increase on specific maps"
+  },
+  {
+   "key": "S|31|23052|0",
+   "bundle": "table 31",
+   "cn": "特定图增加防御",
+   "text": "Boost Defense on specific stages"
+  },
+  {
+   "key": "S|31|23053|0",
+   "bundle": "table 31",
+   "cn": "特定图增加AP回复",
+   "text": "AP recovery increased in specific maps"
+  },
+  {
+   "key": "S|31|23054|0",
+   "bundle": "table 31",
+   "cn": "特定图增加暴击",
+   "text": "Critical Hit increased on specific maps"
+  },
+  {
+   "key": "S|31|23055|0",
+   "bundle": "table 31",
+   "cn": "特定图增加暴伤",
+   "text": "Specific Map increased Crit DMG"
+  },
+  {
+   "key": "S|31|23056|0",
+   "bundle": "table 31",
+   "cn": "特定图获取月亮石比率",
+   "text": "Moonstone Acquisition Rate for Specific Map"
+  },
+  {
+   "key": "S|31|23100|0",
+   "bundle": "table 31",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|31|23101|0",
+   "bundle": "table 31",
+   "cn": "力量",
+   "text": "Strength"
+  },
+  {
+   "key": "S|31|23102|0",
+   "bundle": "table 31",
+   "cn": "强壮",
+   "text": "Strength"
+  },
+  {
+   "key": "S|31|23103|0",
+   "bundle": "table 31",
+   "cn": "智力",
+   "text": "Intelligence"
+  },
+  {
+   "key": "S|31|23104|0",
+   "bundle": "table 31",
+   "cn": "幸运",
+   "text": "Lucky"
+  },
+  {
+   "key": "S|31|23105|0",
+   "bundle": "table 31",
+   "cn": "敏捷",
+   "text": "Agility"
+  },
+  {
+   "key": "S|31|80509101|0",
+   "bundle": "table 31",
+   "cn": "头戴铁箍",
+   "text": "Iron Hoop on Head"
+  },
+  {
+   "key": "S|31|80509102|0",
+   "bundle": "table 31",
+   "cn": "独眼撑伞",
+   "text": "One-Eyed Umbrella Holder"
+  },
+  {
+   "key": "S|31|80509103|0",
+   "bundle": "table 31",
+   "cn": "祈晴之使",
+   "text": "Envoy of Clear Skies"
+  },
+  {
+   "key": "S|31|80509105|0",
+   "bundle": "table 31",
+   "cn": "身穿橘色小背心，头顶插满黑钢针",
+   "text": "Wearing an orange tank top, with black steel needles stuck all over the head."
+  },
+  {
+   "key": "S|31|80509106|0",
+   "bundle": "table 31",
+   "cn": "暗夜之中黑翼展，礼帽高戴喙如剑",
+   "text": "In the dark of night, black wings spread, a tall hat worn high, a beak like a sword"
+  },
+  {
+   "key": "S|31|80509107|0",
+   "bundle": "table 31",
+   "cn": "头戴黄帽心藏蜜",
+   "text": "Yellow hat, honey heart"
+  },
+  {
+   "key": "S|31|80509108|0",
+   "bundle": "table 31",
+   "cn": "帽子戴得酷，身似棒棒糖",
+   "text": "Hat looks cool, body like a lollipop"
+  },
+  {
+   "key": "S|31|80509109|0",
+   "bundle": "table 31",
+   "cn": "头顶双角，脚踏银球",
+   "text": "Raising twin horns upon its head, treading upon a silver sphere"
+  },
+  {
+   "key": "S|31|80509110|0",
+   "bundle": "table 31",
+   "cn": "身披红袍头生角",
+   "text": "Clad in red robes, horns upon head"
+  },
+  {
+   "key": "S|31|80509111|0",
+   "bundle": "table 31",
+   "cn": "面如重枣发如霜，一声怒吼震八荒",
+   "text": "Face like heavy dates, hair like frost, a roar of fury shakes the eight wastelands."
+  },
+  {
+   "key": "S|31|80509112|0",
+   "bundle": "table 31",
+   "cn": "头戴螺旋桨，身穿紫糖衣",
+   "text": "Head with propeller, dressed in purple Sugar coat"
+  },
+  {
+   "key": "S|31|80509113|0",
+   "bundle": "table 31",
+   "cn": "方方又正正，骨头牵着走",
+   "text": "Square and upright, bones lead the way"
+  },
+  {
+   "key": "S|31|80509114|0",
+   "bundle": "table 31",
+   "cn": "竹制小屋藏白包，掀开盖子见利齿",
+   "text": "Bamboo hut hides a white bundle; lift the lid to reveal sharp teeth."
+  },
+  {
+   "key": "S|31|80509115|0",
+   "bundle": "table 31",
+   "cn": "双持猛兽，甜而不腻",
+   "text": "Dual Wield beast, sweet but not cloying"
+  },
+  {
+   "key": "S|31|80509116|0",
+   "bundle": "table 31",
+   "cn": "虽是冬日客，却有凶模样",
+   "text": "Though a winter guest, bears a fierce look"
+  }
+ ]
+}

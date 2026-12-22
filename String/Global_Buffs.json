@@ -1,0 +1,67 @@
+{
+ "tab": "Global_Buffs",
+ "language": "English",
+ "count": 10,
+ "rows": [
+  {
+   "key": "S|45|471|0",
+   "bundle": "table 45",
+   "cn": "隐匿",
+   "text": "Hide"
+  },
+  {
+   "key": "S|45|471|1",
+   "bundle": "table 45",
+   "cn": "隐藏角色名称和徽章显示",
+   "text": "Hide the character name and badge display."
+  },
+  {
+   "key": "S|45|481|0",
+   "bundle": "table 45",
+   "cn": "女装之魂",
+   "text": "Soul of Crossdress"
+  },
+  {
+   "key": "S|45|481|1",
+   "bundle": "table 45",
+   "cn": "让男性探索员可以穿女性时装",
+   "text": "Enables male adventurers to wear female costumes."
+  },
+  {
+   "key": "S|45|491|0",
+   "bundle": "table 45",
+   "cn": "蔷薇之心",
+   "text": "Roseheart"
+  },
+  {
+   "key": "S|45|491|1",
+   "bundle": "table 45",
+   "cn": "让女性探索员可以穿男性时装",
+   "text": "Enables female adventurers to wear male costumes."
+  },
+  {
+   "key": "S|45|1000|0",
+   "bundle": "table 45",
+   "cn": "欧皇BUFF",
+   "text": "Supreme Luck Buff"
+  },
+  {
+   "key": "S|45|1000|1",
+   "bundle": "table 45",
+   "cn": "招募概率小幅提升",
+   "text": "Slightly increases recruitment probability."
+  },
+  {
+   "key": "S|45|1001|0",
+   "bundle": "table 45",
+   "cn": "制作概率UP",
+   "text": "Crafting Success Rate Up"
+  },
+  {
+   "key": "S|45|1001|1",
+   "bundle": "table 45",
+   "cn": "略微提升所有生活系统制作和加工的成功率",
+   "text": "Slightly increases the success rate of all crafting and processing in the survival system."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "tab": "Minigames",
+ "language": "English",
+ "count": 18,
+ "rows": [
+  {
+   "key": "S|63|1001|1",
+   "bundle": "table 63",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|63|1001|2",
+   "bundle": "table 63",
+   "cn": "打破所有气球",
+   "text": "Pop all Balloons"
+  },
+  {
+   "key": "S|63|1001|3",
+   "bundle": "table 63",
+   "cn": "剩余气球",
+   "text": "Balloons left"
+  },
+  {
+   "key": "S|63|1001|4",
+   "bundle": "table 63",
+   "cn": "个",
+   "text": "piece"
+  },
+  {
+   "key": "S|63|1001|5",
+   "bundle": "table 63",
+   "cn": "破坏气球",
+   "text": "Attack Balloon"
+  },
+  {
+   "key": "S|63|1001|6",
+   "bundle": "table 63",
+   "cn": "剩余气球{0}个",
+   "text": "{0} balloons remaining"
+  },
+  {
+   "key": "S|63|1002|1",
+   "bundle": "table 63",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|63|1002|2",
+   "bundle": "table 63",
+   "cn": "进入终点法阵",
+   "text": "Enter End Magic Circle"
+  },
+  {
+   "key": "S|63|1002|3",
+   "bundle": "table 63",
+   "cn": "抵达终点已有",
+   "text": "Reach the End completed"
+  },
+  {
+   "key": "S|63|1002|4",
+   "bundle": "table 63",
+   "cn": "人",
+   "text": "person"
+  },
+  {
+   "key": "S|63|1002|5",
+   "bundle": "table 63",
+   "cn": "浮空平台",
+   "text": "Floating Platform"
+  },
+  {
+   "key": "S|63|1002|6",
+   "bundle": "table 63",
+   "cn": "抵达终点已有{0}/{1}人",
+   "text": "{0}/{1} people have arrived at the destination"
+  },
+  {
+   "key": "S|63|1003|1",
+   "bundle": "table 63",
+   "cn": "无",
+   "text": "None"
+  },
+  {
+   "key": "S|63|1003|2",
+   "bundle": "table 63",
+   "cn": "投掷鱼枪攻击对面的立柱",
+   "text": "Throw Harpoon to attack the Pillar opposite"
+  },
+  {
+   "key": "S|63|1003|3",
+   "bundle": "table 63",
+   "cn": "鱼叉已投出",
+   "text": "Harpoon deployed"
+  },
+  {
+   "key": "S|63|1003|4",
+   "bundle": "table 63",
+   "cn": "支",
+   "text": "piece"
+  },
+  {
+   "key": "S|63|1003|5",
+   "bundle": "table 63",
+   "cn": "鱼叉大战",
+   "text": "Harpoon Battle"
+  },
+  {
+   "key": "S|63|1003|6",
+   "bundle": "table 63",
+   "cn": "鱼叉已投出{0}支",
+   "text": "{0} harpoons have been thrown"
+  }
+ ]
+}

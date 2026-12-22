@@ -1,0 +1,1207 @@
+{
+ "tab": "Shop_and_Gacha",
+ "language": "English",
+ "count": 200,
+ "rows": [
+  {
+   "key": "S|29|1|0",
+   "bundle": "table 29",
+   "cn": "推荐商品",
+   "text": "Recommended Wares"
+  },
+  {
+   "key": "S|29|1|1",
+   "bundle": "table 29",
+   "cn": "featured",
+   "text": "featured"
+  },
+  {
+   "key": "S|29|2|0",
+   "bundle": "table 29",
+   "cn": "推荐月卡",
+   "text": "Monthly Pass"
+  },
+  {
+   "key": "S|29|3|0",
+   "bundle": "table 29",
+   "cn": "通行证",
+   "text": "Pass"
+  },
+  {
+   "key": "S|29|4|0",
+   "bundle": "table 29",
+   "cn": "超值礼包",
+   "text": "Best Deal Pack"
+  },
+  {
+   "key": "S|29|5|0",
+   "bundle": "table 29",
+   "cn": "新人推荐",
+   "text": "Recommended for Tyros"
+  },
+  {
+   "key": "S|29|6|0",
+   "bundle": "table 29",
+   "cn": "玩偶服",
+   "text": "Toy Costume"
+  },
+  {
+   "key": "S|29|7|0",
+   "bundle": "table 29",
+   "cn": "推荐5",
+   "text": "Recommended 5"
+  },
+  {
+   "key": "S|29|8|0",
+   "bundle": "table 29",
+   "cn": "推荐6",
+   "text": "Recommended 6"
+  },
+  {
+   "key": "S|29|9|0",
+   "bundle": "table 29",
+   "cn": "推荐7",
+   "text": "Recommended 7"
+  },
+  {
+   "key": "S|29|10|0",
+   "bundle": "table 29",
+   "cn": "推荐8",
+   "text": "Recommended 8"
+  },
+  {
+   "key": "S|29|11|0",
+   "bundle": "table 29",
+   "cn": "推荐9",
+   "text": "Recommended 9"
+  },
+  {
+   "key": "S|29|12|0",
+   "bundle": "table 29",
+   "cn": "推荐10",
+   "text": "Recommended 10"
+  },
+  {
+   "key": "S|29|100|0",
+   "bundle": "table 29",
+   "cn": "充值商店",
+   "text": "Top-Up Shop"
+  },
+  {
+   "key": "S|29|100|1",
+   "bundle": "table 29",
+   "cn": "recharge",
+   "text": "recharge"
+  },
+  {
+   "key": "S|29|200|0",
+   "bundle": "table 29",
+   "cn": "推荐月卡",
+   "text": "Monthly Pass"
+  },
+  {
+   "key": "S|29|200|1",
+   "bundle": "table 29",
+   "cn": "mooncard",
+   "text": "mooncard"
+  },
+  {
+   "key": "S|29|300|0",
+   "bundle": "table 29",
+   "cn": "打折优惠",
+   "text": "Discounted"
+  },
+  {
+   "key": "S|29|300|1",
+   "bundle": "table 29",
+   "cn": "onsale",
+   "text": "onsale"
+  },
+  {
+   "key": "S|29|400|0",
+   "bundle": "table 29",
+   "cn": "超值礼包",
+   "text": "Best Deal Pack"
+  },
+  {
+   "key": "S|29|400|1",
+   "bundle": "table 29",
+   "cn": "gift",
+   "text": "gift"
+  },
+  {
+   "key": "S|29|500|0",
+   "bundle": "table 29",
+   "cn": "星石兑换",
+   "text": "Redeem"
+  },
+  {
+   "key": "S|29|500|1",
+   "bundle": "table 29",
+   "cn": "starstone",
+   "text": "starstone"
+  },
+  {
+   "key": "S|29|600|0",
+   "bundle": "table 29",
+   "cn": "星尘星砂",
+   "text": "Stardust Stardust"
+  },
+  {
+   "key": "S|29|600|1",
+   "bundle": "table 29",
+   "cn": "stardust",
+   "text": "stardust"
+  },
+  {
+   "key": "S|29|700|0",
+   "bundle": "table 29",
+   "cn": "星砂兑换",
+   "text": "Redeem Stargrit"
+  },
+  {
+   "key": "S|29|700|1",
+   "bundle": "table 29",
+   "cn": "starrysand",
+   "text": "starrysand"
+  },
+  {
+   "key": "S|29|800|0",
+   "bundle": "table 29",
+   "cn": "玩偶服",
+   "text": "Toy Costume"
+  },
+  {
+   "key": "S|29|800|1",
+   "bundle": "table 29",
+   "cn": "Doll",
+   "text": "Doll"
+  },
+  {
+   "key": "S|29|900|0",
+   "bundle": "table 29",
+   "cn": "精品商店",
+   "text": "Boutique"
+  },
+  {
+   "key": "S|29|900|1",
+   "bundle": "table 29",
+   "cn": "boutique",
+   "text": "boutique"
+  },
+  {
+   "key": "S|29|1000|0",
+   "bundle": "table 29",
+   "cn": "ROTA积分",
+   "text": "ROTA Point"
+  },
+  {
+   "key": "S|29|1000|1",
+   "bundle": "table 29",
+   "cn": "Rota",
+   "text": "Rota"
+  },
+  {
+   "key": "S|29|11000|0",
+   "bundle": "table 29",
+   "cn": "料理商店",
+   "text": "Cuisine Shop"
+  },
+  {
+   "key": "S|29|11000|1",
+   "bundle": "table 29",
+   "cn": "Cuisine",
+   "text": "Cuisine"
+  },
+  {
+   "key": "S|29|11100|0",
+   "bundle": "table 29",
+   "cn": "采集商店",
+   "text": "Collection Shop"
+  },
+  {
+   "key": "S|29|11100|1",
+   "bundle": "table 29",
+   "cn": "Gather",
+   "text": "Gather"
+  },
+  {
+   "key": "S|29|12000|0",
+   "bundle": "table 29",
+   "cn": "纺织商店",
+   "text": "Textile Shop"
+  },
+  {
+   "key": "S|29|12000|1",
+   "bundle": "table 29",
+   "cn": "Textile",
+   "text": "Textile"
+  },
+  {
+   "key": "S|29|13000|0",
+   "bundle": "table 29",
+   "cn": "染色商店",
+   "text": "Dye Shop"
+  },
+  {
+   "key": "S|29|13000|1",
+   "bundle": "table 29",
+   "cn": "Dyeing",
+   "text": "Dyeing"
+  },
+  {
+   "key": "S|29|14000|0",
+   "bundle": "table 29",
+   "cn": "饰品商店",
+   "text": "Ornament Shop"
+  },
+  {
+   "key": "S|29|14000|1",
+   "bundle": "table 29",
+   "cn": "Material",
+   "text": "Material"
+  },
+  {
+   "key": "S|29|15000|0",
+   "bundle": "table 29",
+   "cn": "杂货商店",
+   "text": "Variety Store"
+  },
+  {
+   "key": "S|29|15000|1",
+   "bundle": "table 29",
+   "cn": "Grocery",
+   "text": "Grocery"
+  },
+  {
+   "key": "S|29|16000|0",
+   "bundle": "table 29",
+   "cn": "生活商店",
+   "text": "Necessity Shop"
+  },
+  {
+   "key": "S|29|16000|1",
+   "bundle": "table 29",
+   "cn": "Lifestyle",
+   "text": "Lifestyle"
+  },
+  {
+   "key": "S|29|17000|0",
+   "bundle": "table 29",
+   "cn": "素材商店",
+   "text": "Material Shop"
+  },
+  {
+   "key": "S|29|17000|1",
+   "bundle": "table 29",
+   "cn": "Enhancement",
+   "text": "Enhancement"
+  },
+  {
+   "key": "S|29|17200|0",
+   "bundle": "table 29",
+   "cn": "特殊招募",
+   "text": "Special Recruitment"
+  },
+  {
+   "key": "S|29|17200|1",
+   "bundle": "table 29",
+   "cn": "Special",
+   "text": "Special"
+  },
+  {
+   "key": "S|29|18000|0",
+   "bundle": "table 29",
+   "cn": "装扮商店",
+   "text": "Decoration Shop"
+  },
+  {
+   "key": "S|29|18000|1",
+   "bundle": "table 29",
+   "cn": "Home",
+   "text": "Home"
+  },
+  {
+   "key": "S|29|18100|0",
+   "bundle": "table 29",
+   "cn": "游戏厅商店",
+   "text": "Game Room Shop"
+  },
+  {
+   "key": "S|29|18100|1",
+   "bundle": "table 29",
+   "cn": "Memory",
+   "text": "Game"
+  },
+  {
+   "key": "S|29|18200|0",
+   "bundle": "table 29",
+   "cn": "椿月回忆商店",
+   "text": "Chunyue Memories Store"
+  },
+  {
+   "key": "S|29|18200|1",
+   "bundle": "table 29",
+   "cn": "Game",
+   "text": "Game"
+  },
+  {
+   "key": "S|29|18300|0",
+   "bundle": "table 29",
+   "cn": "素材商店",
+   "text": "Material Shop"
+  },
+  {
+   "key": "S|29|18300|1",
+   "bundle": "table 29",
+   "cn": "Material",
+   "text": "Material"
+  },
+  {
+   "key": "S|29|19000|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Shop"
+  },
+  {
+   "key": "S|29|19000|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|19200|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Shop"
+  },
+  {
+   "key": "S|29|19200|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|19300|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Shop"
+  },
+  {
+   "key": "S|29|19300|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|19800|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Store"
+  },
+  {
+   "key": "S|29|19800|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|19900|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Store"
+  },
+  {
+   "key": "S|29|19900|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20100|0",
+   "bundle": "table 29",
+   "cn": "周年庆商城",
+   "text": "Anniversary Mall"
+  },
+  {
+   "key": "S|29|20100|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20200|0",
+   "bundle": "table 29",
+   "cn": "周年庆礼包商店",
+   "text": "Anniversary Gift Package Shop"
+  },
+  {
+   "key": "S|29|20200|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20300|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Shop"
+  },
+  {
+   "key": "S|29|20300|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20400|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Store"
+  },
+  {
+   "key": "S|29|20400|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20500|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Store"
+  },
+  {
+   "key": "S|29|20500|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20600|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Store"
+  },
+  {
+   "key": "S|29|20600|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20700|0",
+   "bundle": "table 29",
+   "cn": "素材商店",
+   "text": "Material Store"
+  },
+  {
+   "key": "S|29|20700|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20800|0",
+   "bundle": "table 29",
+   "cn": "兑换商店",
+   "text": "Event Store"
+  },
+  {
+   "key": "S|29|20800|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|20900|0",
+   "bundle": "table 29",
+   "cn": "活动商店",
+   "text": "Event Store"
+  },
+  {
+   "key": "S|29|20900|1",
+   "bundle": "table 29",
+   "cn": "Active",
+   "text": "Active"
+  },
+  {
+   "key": "S|29|10000|0",
+   "bundle": "table 29",
+   "cn": "新手礼包",
+   "text": "Beginner Pack"
+  },
+  {
+   "key": "S|29|10000|1",
+   "bundle": "table 29",
+   "cn": "新手礼包",
+   "text": "Beginner Pack"
+  },
+  {
+   "key": "S|29|10001|0",
+   "bundle": "table 29",
+   "cn": "星愿特典",
+   "text": "Star Wish Exclusive"
+  },
+  {
+   "key": "S|29|10001|1",
+   "bundle": "table 29",
+   "cn": "星愿特典",
+   "text": "Star Wish Exclusive"
+  },
+  {
+   "key": "S|29|10002|0",
+   "bundle": "table 29",
+   "cn": "暖冬特典",
+   "text": "Warm Winter Special"
+  },
+  {
+   "key": "S|29|10002|1",
+   "bundle": "table 29",
+   "cn": "暖冬特典",
+   "text": "Winter Special"
+  },
+  {
+   "key": "S|29|10003|0",
+   "bundle": "table 29",
+   "cn": "跨年秒杀",
+   "text": "New Year Special"
+  },
+  {
+   "key": "S|29|10003|1",
+   "bundle": "table 29",
+   "cn": "跨年秒杀",
+   "text": "New Year Special"
+  },
+  {
+   "key": "S|29|10004|0",
+   "bundle": "table 29",
+   "cn": "新春秒杀",
+   "text": "Lunar New Year Flash Sale"
+  },
+  {
+   "key": "S|29|10004|1",
+   "bundle": "table 29",
+   "cn": "新春秒杀",
+   "text": "New Year Flash Sale"
+  },
+  {
+   "key": "S|29|10005|0",
+   "bundle": "table 29",
+   "cn": "新春特典",
+   "text": "New Year Special"
+  },
+  {
+   "key": "S|29|10005|1",
+   "bundle": "table 29",
+   "cn": "新春特典",
+   "text": "Spring Festival Special"
+  },
+  {
+   "key": "S|29|100000|0",
+   "bundle": "table 29",
+   "cn": "通行证",
+   "text": "Pass"
+  },
+  {
+   "key": "S|29|100000|1",
+   "bundle": "table 29",
+   "cn": "通行证",
+   "text": "Pass"
+  },
+  {
+   "key": "S|29|1101001|0",
+   "bundle": "table 29",
+   "cn": "菲",
+   "text": "Fei"
+  },
+  {
+   "key": "S|29|1101001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1101002|0",
+   "bundle": "table 29",
+   "cn": "芙",
+   "text": "Flavoure"
+  },
+  {
+   "key": "S|29|1101002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1101003|0",
+   "bundle": "table 29",
+   "cn": "光",
+   "text": "Hikari"
+  },
+  {
+   "key": "S|29|1101003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1101004|0",
+   "bundle": "table 29",
+   "cn": "格",
+   "text": "Gazetter"
+  },
+  {
+   "key": "S|29|1101004|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1102001|0",
+   "bundle": "table 29",
+   "cn": "诗",
+   "text": "Shiika"
+  },
+  {
+   "key": "S|29|1102001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1102002|0",
+   "bundle": "table 29",
+   "cn": "可",
+   "text": "Cacao"
+  },
+  {
+   "key": "S|29|1102002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1102003|0",
+   "bundle": "table 29",
+   "cn": "威",
+   "text": "Will"
+  },
+  {
+   "key": "S|29|1102003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1102004|0",
+   "bundle": "table 29",
+   "cn": "潘",
+   "text": "Pan"
+  },
+  {
+   "key": "S|29|1102004|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1103001|0",
+   "bundle": "table 29",
+   "cn": "帕",
+   "text": "Par"
+  },
+  {
+   "key": "S|29|1103001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1103002|0",
+   "bundle": "table 29",
+   "cn": "鸽",
+   "text": "Dove"
+  },
+  {
+   "key": "S|29|1103002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1201001|0",
+   "bundle": "table 29",
+   "cn": "伏",
+   "text": "Musubi"
+  },
+  {
+   "key": "S|29|1201001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1201002|0",
+   "bundle": "table 29",
+   "cn": "虎",
+   "text": "Tiger"
+  },
+  {
+   "key": "S|29|1201002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1201003|0",
+   "bundle": "table 29",
+   "cn": "橙",
+   "text": "Tangerine"
+  },
+  {
+   "key": "S|29|1201003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1202001|0",
+   "bundle": "table 29",
+   "cn": "珂",
+   "text": "Coco"
+  },
+  {
+   "key": "S|29|1202001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1202002|0",
+   "bundle": "table 29",
+   "cn": "莫",
+   "text": "Mo"
+  },
+  {
+   "key": "S|29|1202002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1202003|0",
+   "bundle": "table 29",
+   "cn": "芥",
+   "text": "Sage"
+  },
+  {
+   "key": "S|29|1202003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1202004|0",
+   "bundle": "table 29",
+   "cn": "乌",
+   "text": "Unna"
+  },
+  {
+   "key": "S|29|1202004|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1301001|0",
+   "bundle": "table 29",
+   "cn": "爱",
+   "text": "Auraleela"
+  },
+  {
+   "key": "S|29|1301001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1301002|0",
+   "bundle": "table 29",
+   "cn": "琳",
+   "text": "Lynn"
+  },
+  {
+   "key": "S|29|1301002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1301003|0",
+   "bundle": "table 29",
+   "cn": "丹",
+   "text": "Dan"
+  },
+  {
+   "key": "S|29|1301003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1301004|0",
+   "bundle": "table 29",
+   "cn": "辉",
+   "text": "Joray"
+  },
+  {
+   "key": "S|29|1301004|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1302001|0",
+   "bundle": "table 29",
+   "cn": "卡",
+   "text": "Catherine"
+  },
+  {
+   "key": "S|29|1302001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1302002|0",
+   "bundle": "table 29",
+   "cn": "莱",
+   "text": "Lexy"
+  },
+  {
+   "key": "S|29|1302002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1302003|0",
+   "bundle": "table 29",
+   "cn": "莉",
+   "text": "Millia"
+  },
+  {
+   "key": "S|29|1302003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1302004|0",
+   "bundle": "table 29",
+   "cn": "蕾",
+   "text": "Lei"
+  },
+  {
+   "key": "S|29|1302004|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1401001|0",
+   "bundle": "table 29",
+   "cn": "妙",
+   "text": "Moon"
+  },
+  {
+   "key": "S|29|1401001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1401002|0",
+   "bundle": "table 29",
+   "cn": "梦",
+   "text": "Lacy"
+  },
+  {
+   "key": "S|29|1401002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1401003|0",
+   "bundle": "table 29",
+   "cn": "蓝",
+   "text": "Aurele"
+  },
+  {
+   "key": "S|29|1401003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1401004|0",
+   "bundle": "table 29",
+   "cn": "爱",
+   "text": "Bo"
+  },
+  {
+   "key": "S|29|1401004|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1401005|0",
+   "bundle": "table 29",
+   "cn": "喜",
+   "text": "Xi"
+  },
+  {
+   "key": "S|29|1401005|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1402001|0",
+   "bundle": "table 29",
+   "cn": "良",
+   "text": "Lolomay"
+  },
+  {
+   "key": "S|29|1402001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1402002|0",
+   "bundle": "table 29",
+   "cn": "洛",
+   "text": "Nicy"
+  },
+  {
+   "key": "S|29|1402002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1402003|0",
+   "bundle": "table 29",
+   "cn": "奈",
+   "text": "Momo"
+  },
+  {
+   "key": "S|29|1402003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1403001|0",
+   "bundle": "table 29",
+   "cn": "桃",
+   "text": "Tutu"
+  },
+  {
+   "key": "S|29|1403001|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1403002|0",
+   "bundle": "table 29",
+   "cn": "兔",
+   "text": "Qi"
+  },
+  {
+   "key": "S|29|1403002|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1403003|0",
+   "bundle": "table 29",
+   "cn": "琪",
+   "text": "Ning"
+  },
+  {
+   "key": "S|29|1403003|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|1403004|0",
+   "bundle": "table 29",
+   "cn": "宁",
+   "text": "Ning"
+  },
+  {
+   "key": "S|29|1403004|1",
+   "bundle": "table 29",
+   "cn": "角色BP",
+   "text": "Character BP"
+  },
+  {
+   "key": "S|29|2000000|0",
+   "bundle": "table 29",
+   "cn": "每日兼职",
+   "text": "Daily Sidelines"
+  },
+  {
+   "key": "S|29|2000000|1",
+   "bundle": "table 29",
+   "cn": "Part-time job",
+   "text": "Part-time job"
+  },
+  {
+   "key": "S|30|1000|0",
+   "bundle": "table 30",
+   "cn": "新人应援",
+   "text": "Beginners' Backup"
+  },
+  {
+   "key": "S|30|2000|0",
+   "bundle": "table 30",
+   "cn": "常驻招募",
+   "text": "Regular Recruitment"
+  },
+  {
+   "key": "S|30|2001|0",
+   "bundle": "table 30",
+   "cn": "常驻招募-粉红偶像UP",
+   "text": "Resident Recruitment-Pink Idol UP"
+  },
+  {
+   "key": "S|30|3000|0",
+   "bundle": "table 30",
+   "cn": "幻想同人女",
+   "text": "Fantasy Fangirl"
+  },
+  {
+   "key": "S|30|3001|0",
+   "bundle": "table 30",
+   "cn": "夜中山茶",
+   "text": "Midnight Camellia"
+  },
+  {
+   "key": "S|30|3002|0",
+   "bundle": "table 30",
+   "cn": "虎虎狮妹",
+   "text": "Little Magician"
+  },
+  {
+   "key": "S|30|3003|0",
+   "bundle": "table 30",
+   "cn": "命运占卜师",
+   "text": "Weather Child"
+  },
+  {
+   "key": "S|30|3004|0",
+   "bundle": "table 30",
+   "cn": "登山少年",
+   "text": "Lion Dancing Girl"
+  },
+  {
+   "key": "S|30|3006|0",
+   "bundle": "table 30",
+   "cn": "牛仔魔女",
+   "text": "Cowgirl Witch"
+  },
+  {
+   "key": "S|30|3007|0",
+   "bundle": "table 30",
+   "cn": "说谎的小孩",
+   "text": "Divine Calculator"
+  },
+  {
+   "key": "S|30|3008|0",
+   "bundle": "table 30",
+   "cn": "小魔术师",
+   "text": "Liar Girl"
+  },
+  {
+   "key": "S|30|3010|0",
+   "bundle": "table 30",
+   "cn": "灰蓝偶像",
+   "text": "Cool Idol"
+  },
+  {
+   "key": "S|30|3011|0",
+   "bundle": "table 30",
+   "cn": "梦中蝶",
+   "text": "Moon Butterfly"
+  },
+  {
+   "key": "S|30|3013|0",
+   "bundle": "table 30",
+   "cn": "苍白女孩",
+   "text": "Vampire Girl"
+  },
+  {
+   "key": "S|30|3016|0",
+   "bundle": "table 30",
+   "cn": "天气之子",
+   "text": "Patchwork Tailor"
+  },
+  {
+   "key": "S|30|3018|0",
+   "bundle": "table 30",
+   "cn": "说谎的小孩",
+   "text": "Divine Calculator"
+  },
+  {
+   "key": "S|30|3019|0",
+   "bundle": "table 30",
+   "cn": "神机妙算",
+   "text": "Divine Calculator"
+  },
+  {
+   "key": "S|30|3020|0",
+   "bundle": "table 30",
+   "cn": "幻想同人女",
+   "text": "Fantasy Fangirl"
+  },
+  {
+   "key": "S|30|3021|0",
+   "bundle": "table 30",
+   "cn": "神秘记者",
+   "text": "Mysterious Reporter"
+  },
+  {
+   "key": "S|30|3022|0",
+   "bundle": "table 30",
+   "cn": "拼布裁缝",
+   "text": "Patchwork Tailor"
+  },
+  {
+   "key": "S|30|3023|0",
+   "bundle": "table 30",
+   "cn": "雾都侦探",
+   "text": "Fog City Detective"
+  },
+  {
+   "key": "S|30|4000|0",
+   "bundle": "table 30",
+   "cn": "罗塔优选",
+   "text": "Rota Featured"
+  },
+  {
+   "key": "S|30|9000|0",
+   "bundle": "table 30",
+   "cn": "新手自选",
+   "text": "Novice choice"
+  }
+ ]
+}

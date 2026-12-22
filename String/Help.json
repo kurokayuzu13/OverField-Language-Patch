@@ -1,0 +1,61 @@
+{
+ "tab": "Help",
+ "language": "English",
+ "count": 9,
+ "rows": [
+  {
+   "key": "S|61|1001|0",
+   "bundle": "table 61",
+   "cn": "活动指南",
+   "text": "Event Guide"
+  },
+  {
+   "key": "S|61|1002|0",
+   "bundle": "table 61",
+   "cn": "扫荡指南",
+   "text": "Raid Guide"
+  },
+  {
+   "key": "S|61|1003|0",
+   "bundle": "table 61",
+   "cn": "商品赠送指南",
+   "text": "Gifting Guide"
+  },
+  {
+   "key": "S|61|1004|0",
+   "bundle": "table 61",
+   "cn": "深渊排名指南",
+   "text": "Abyss Ranking Guide"
+  },
+  {
+   "key": "S|61|1005|0",
+   "bundle": "table 61",
+   "cn": "联合演算指南",
+   "text": "United Calculation Guide"
+  },
+  {
+   "key": "S|61|1006|0",
+   "bundle": "table 61",
+   "cn": "小游戏指南",
+   "text": "Mini-Game Guide"
+  },
+  {
+   "key": "S|61|1007|0",
+   "bundle": "table 61",
+   "cn": "活动指南",
+   "text": "Event Guide"
+  },
+  {
+   "key": "S|61|1008|0",
+   "bundle": "table 61",
+   "cn": "活动指南",
+   "text": "Event Guide"
+  },
+  {
+   "key": "S|61|1009|0",
+   "bundle": "table 61",
+   "cn": "活动指南",
+   "text": "Event Guide"
+  }
+ ]
+}

@@ -1,0 +1,5443 @@
+{
+ "tab": "Character",
+ "language": "English",
+ "count": 906,
+ "rows": [
+  {
+   "key": "S|6|101001|0",
+   "bundle": "table 6",
+   "cn": "菲",
+   "text": "Fei"
+  },
+  {
+   "key": "S|6|101001|1",
+   "bundle": "table 6",
+   "cn": "引导员",
+   "text": "Guide"
+  },
+  {
+   "key": "S|6|101001|2",
+   "bundle": "table 6",
+   "cn": "FEI",
+   "text": "FEI"
+  },
+  {
+   "key": "S|6|101001|4",
+   "bundle": "table 6",
+   "cn": "摩羯座",
+   "text": "Capricorn"
+  },
+  {
+   "key": "S|6|101001|5",
+   "bundle": "table 6",
+   "cn": "生日：1月1日",
+   "text": "Birthday: January 1"
+  },
+  {
+   "key": "S|6|101001|6",
+   "bundle": "table 6",
+   "cn": "160cm",
+   "text": "160cm"
+  },
+  {
+   "key": "S|6|101001|7",
+   "bundle": "table 6",
+   "cn": "银色挂饰",
+   "text": "Silver Pendant"
+  },
+  {
+   "key": "S|6|101001|8",
+   "bundle": "table 6",
+   "cn": "整理报告，学习",
+   "text": "Organize Reports, Study"
+  },
+  {
+   "key": "S|6|101001|9",
+   "bundle": "table 6",
+   "cn": "尝试新事物，画涂鸦，命名",
+   "text": "Try new things, draw doodles, name them"
+  },
+  {
+   "key": "S|6|101001|10",
+   "bundle": "table 6",
+   "cn": "天然;认真;脾气好",
+   "text": "Naive; Serious; Good-tempered"
+  },
+  {
+   "key": "S|6|101001|11",
+   "bundle": "table 6",
+   "cn": "不要过问她的来历。",
+   "text": "Do not inquire about her origins."
+  },
+  {
+   "key": "S|6|101001|16",
+   "bundle": "table 6",
+   "cn": "·2012年，在新型稳定器的测试期间，菲就通过了稳定测试，成为新设备的主要测试员。她对新系统十分熟悉，这也是之后被选为引导员的原因之一。菲的测试期的编号是A，但很少有人知道。菲最早记住的工号也是博士的4号，她对博士十分信赖。",
+   "text": "·In 2012, during the testing of the New Helen Stabilizer, Fei passed the Stability Test and became the primary tester for the new equipment. She was highly familiar with the System, which was one of the reasons she was later selected as Guide. Fei's test period number was A, though few knew this. The earliest work number she remembered was Doctor's number 4, and she trusted Doctor completely."
+  },
+  {
+   "key": "S|6|101002|0",
+   "bundle": "table 6",
+   "cn": "芙蕾芙尔·德维莱",
+   "text": "Flavoure Deviller"
+  },
+  {
+   "key": "S|6|101002|1",
+   "bundle": "table 6",
+   "cn": "蓝色玫瑰",
+   "text": "Blue Rose"
+  },
+  {
+   "key": "S|6|101002|2",
+   "bundle": "table 6",
+   "cn": "FLAVOURE",
+   "text": "FLAVOURE"
+  },
+  {
+   "key": "S|6|101002|3",
+   "bundle": "table 6",
+   "cn": "DEVILLER",
+   "text": "DEVILLER"
+  },
+  {
+   "key": "S|6|101002|4",
+   "bundle": "table 6",
+   "cn": "巨蟹座",
+   "text": "Cancer"
+  },
+  {
+   "key": "S|6|101002|5",
+   "bundle": "table 6",
+   "cn": "生日：7月9日",
+   "text": "Birthday: July 9"
+  },
+  {
+   "key": "S|6|101002|6",
+   "bundle": "table 6",
+   "cn": "182cm",
+   "text": "182cm"
+  },
+  {
+   "key": "S|6|101002|7",
+   "bundle": "table 6",
+   "cn": "玫瑰",
+   "text": "Rose"
+  },
+  {
+   "key": "S|6|101002|8",
+   "bundle": "table 6",
+   "cn": "都稍微学过一点",
+   "text": "Learned a little bit of everything"
+  },
+  {
+   "key": "S|6|101002|9",
+   "bundle": "table 6",
+   "cn": "下午茶，读书，欣赏玫瑰",
+   "text": "Afternoon Tea, reading, admiring Roses"
+  },
+  {
+   "key": "S|6|101002|10",
+   "bundle": "table 6",
+   "cn": "优雅;仪式感;博爱",
+   "text": "Elegance; Sense of ritual; Philanthropy"
+  },
+  {
+   "key": "S|6|101002|11",
+   "bundle": "table 6",
+   "cn": "在办公室可能会看到她带来的玫瑰，花粉过敏者请小心。",
+   "text": "You might see roses she brought in the office, those with pollen allergies should be careful."
+  },
+  {
+   "key": "S|6|101003|0",
+   "bundle": "table 6",
+   "cn": "光海石榴",
+   "text": "Hikari Tsubaki"
+  },
+  {
+   "key": "S|6|101003|1",
+   "bundle": "table 6",
+   "cn": "夜中山茶",
+   "text": "Midnight Camellia"
+  },
+  {
+   "key": "S|6|101003|2",
+   "bundle": "table 6",
+   "cn": "HIKARINO",
+   "text": "HIKARINO"
+  },
+  {
+   "key": "S|6|101003|3",
+   "bundle": "table 6",
+   "cn": "TSUBAKI",
+   "text": "TSUBAKI"
+  },
+  {
+   "key": "S|6|101003|4",
+   "bundle": "table 6",
+   "cn": "双鱼座",
+   "text": "Pisces"
+  },
+  {
+   "key": "S|6|101003|5",
+   "bundle": "table 6",
+   "cn": "生日：3月3日",
+   "text": "Birthday: March 3"
+  },
+  {
+   "key": "S|6|101003|6",
+   "bundle": "table 6",
+   "cn": "160cm",
+   "text": "160cm"
+  },
+  {
+   "key": "S|6|101003|7",
+   "bundle": "table 6",
+   "cn": "山茶花",
+   "text": "Camellia"
+  },
+  {
+   "key": "S|6|101003|8",
+   "bundle": "table 6",
+   "cn": "努力，忍耐",
+   "text": "Effort, Endurance"
+  },
+  {
+   "key": "S|6|101003|9",
+   "bundle": "table 6",
+   "cn": "练习剑术，学习不知道的东西",
+   "text": "Practicing swordsmanship, learning new things"
+  },
+  {
+   "key": "S|6|101003|10",
+   "bundle": "table 6",
+   "cn": "神经质;失眠;自我厌恶",
+   "text": "Neuroticism; Insomnia; Self-loathing"
+  },
+  {
+   "key": "S|6|101003|11",
+   "bundle": "table 6",
+   "cn": "小心别伤到她的身体。",
+   "text": "Be careful not to hurt her body."
+  },
+  {
+   "key": "S|6|101003|13",
+   "bundle": "table 6",
+   "cn": "光因某种疾病在公司接受治疗，由于稳定测试中发现她的身体极度适合探索，便加入了探索部。",
+   "text": "Hikari received treatment at the Corporation due to an illness. After the Stability Test revealed her body was exceptionally suited for exploration, she joined the Exploration Department."
+  },
+  {
+   "key": "S|6|101004|0",
+   "bundle": "table 6",
+   "cn": "格洁塔",
+   "text": "Gazetter"
+  },
+  {
+   "key": "S|6|101004|1",
+   "bundle": "table 6",
+   "cn": "说谎的小孩",
+   "text": "Liar Girl"
+  },
+  {
+   "key": "S|6|101004|2",
+   "bundle": "table 6",
+   "cn": "GAZETTER",
+   "text": "GAZETTER"
+  },
+  {
+   "key": "S|6|101004|4",
+   "bundle": "table 6",
+   "cn": "摩羯座",
+   "text": "Capricorn"
+  },
+  {
+   "key": "S|6|101004|5",
+   "bundle": "table 6",
+   "cn": "生日：1月7日",
+   "text": "Birthday: January 7"
+  },
+  {
+   "key": "S|6|101004|6",
+   "bundle": "table 6",
+   "cn": "157cm",
+   "text": "157cm"
+  },
+  {
+   "key": "S|6|101004|7",
+   "bundle": "table 6",
+   "cn": "剪报拼贴",
+   "text": "Newspaper Clipping Collage"
+  },
+  {
+   "key": "S|6|101004|8",
+   "bundle": "table 6",
+   "cn": "感知文字，分辨谎言",
+   "text": "Perceive words, discern lies"
+  },
+  {
+   "key": "S|6|101004|9",
+   "bundle": "table 6",
+   "cn": "怪笑，骗人，拆穿别人的谎言",
+   "text": "Creepy laughter, deceiving others, exposing lies"
+  },
+  {
+   "key": "S|6|101004|10",
+   "bundle": "table 6",
+   "cn": "古怪;顽皮;博学的小大人",
+   "text": "quirky; mischievous; a precocious little adult"
+  },
+  {
+   "key": "S|6|101004|11",
+   "bundle": "table 6",
+   "cn": "最好不要在她面前说谎。",
+   "text": "You'd better not lie in front of her."
+  },
+  {
+   "key": "S|6|102001|0",
+   "bundle": "table 6",
+   "cn": "诗歌爱瑠",
+   "text": "Shiika El"
+  },
+  {
+   "key": "S|6|102001|1",
+   "bundle": "table 6",
+   "cn": "时间少女",
+   "text": "Lady of Time"
+  },
+  {
+   "key": "S|6|102001|2",
+   "bundle": "table 6",
+   "cn": "EL",
+   "text": "EL"
+  },
+  {
+   "key": "S|6|102001|3",
+   "bundle": "table 6",
+   "cn": "SHIIKA",
+   "text": "SHIIKA"
+  },
+  {
+   "key": "S|6|102001|4",
+   "bundle": "table 6",
+   "cn": "水瓶座",
+   "text": "Aquarius"
+  },
+  {
+   "key": "S|6|102001|5",
+   "bundle": "table 6",
+   "cn": "生日：2月6日",
+   "text": "Birthday: February 6"
+  },
+  {
+   "key": "S|6|102001|6",
+   "bundle": "table 6",
+   "cn": "162cm",
+   "text": "162cm"
+  },
+  {
+   "key": "S|6|102001|7",
+   "bundle": "table 6",
+   "cn": "时钟",
+   "text": "Behaim"
+  },
+  {
+   "key": "S|6|102001|8",
+   "bundle": "table 6",
+   "cn": "维修机械，缝纫针线，急救",
+   "text": "Repair machinery, sew stitches, provide first aid"
+  },
+  {
+   "key": "S|6|102001|9",
+   "bundle": "table 6",
+   "cn": "旅行，和猫玩耍",
+   "text": "Traveling, playing with cats"
+  },
+  {
+   "key": "S|6|102001|10",
+   "bundle": "table 6",
+   "cn": "热爱世界;善良;热心",
+   "text": "Loves the World; kind; warmhearted"
+  },
+  {
+   "key": "S|6|102001|11",
+   "bundle": "table 6",
+   "cn": "留意她最重要的怀表，别弄丢了。",
+   "text": "Keep an eye on her most important Pocket Watch, don't lose it."
+  },
+  {
+   "key": "S|6|102002|0",
+   "bundle": "table 6",
+   "cn": "艾美·可可",
+   "text": "Emer Cacao"
+  },
+  {
+   "key": "S|6|102002|1",
+   "bundle": "table 6",
+   "cn": "咖啡姐姐",
+   "text": "Aroma Barista"
+  },
+  {
+   "key": "S|6|102002|2",
+   "bundle": "table 6",
+   "cn": "EMER",
+   "text": "EMER"
+  },
+  {
+   "key": "S|6|102002|3",
+   "bundle": "table 6",
+   "cn": "CACAO",
+   "text": "CACAO"
+  },
+  {
+   "key": "S|6|102002|4",
+   "bundle": "table 6",
+   "cn": "双鱼座",
+   "text": "Pisces"
+  },
+  {
+   "key": "S|6|102002|5",
+   "bundle": "table 6",
+   "cn": "生日：3月8日",
+   "text": "Birthday: March 8"
+  },
+  {
+   "key": "S|6|102002|6",
+   "bundle": "table 6",
+   "cn": "170cm",
+   "text": "170cm"
+  },
+  {
+   "key": "S|6|102002|7",
+   "bundle": "table 6",
+   "cn": "可可",
+   "text": "Cacao"
+  },
+  {
+   "key": "S|6|102002|8",
+   "bundle": "table 6",
+   "cn": "制作热可可和点心，记忆力强",
+   "text": "Making hot cocoa and snacks, with excellent memory"
+  },
+  {
+   "key": "S|6|102002|9",
+   "bundle": "table 6",
+   "cn": "聊天，逛餐饮店",
+   "text": "Chatting, visiting eateries"
+  },
+  {
+   "key": "S|6|102002|10",
+   "bundle": "table 6",
+   "cn": "健谈;距离感;记忆力强",
+   "text": "Talkative;Sense of distance;Strong memory"
+  },
+  {
+   "key": "S|6|102002|11",
+   "bundle": "table 6",
+   "cn": "蹭喝一杯就够了，多了就是馋人家手艺了。",
+   "text": "One free drink is enough—any more would just be craving their craftsmanship."
+  },
+  {
+   "key": "S|6|102002|13",
+   "bundle": "table 6",
+   "cn": "曾在多家咖啡店任职，有咖啡师和糕点师的执照。在公司附近咖啡店做兼职的时候，出于好奇参加了公司的一场模拟面试，不小心就应聘成功了。美在后勤部的餐饮区工作，之后看到了探索部的招募便主动报名加入。",
+   "text": "Worked at multiple Cafés with barista and pastry chef licenses. While doing Part-time at a Café near the Corporation, out of curiosity attended a mock interview and accidentally got hired. Worked in the Logistics Department's dining area, then proactively joined after seeing the Exploration Department's Recruit notice."
+  },
+  {
+   "key": "S|6|102003|0",
+   "bundle": "table 6",
+   "cn": "威尔沃·拉尼阿基亚",
+   "text": "Velvel Lanlakea"
+  },
+  {
+   "key": "S|6|102003|1",
+   "bundle": "table 6",
+   "cn": "中间人",
+   "text": "Intermediary"
+  },
+  {
+   "key": "S|6|102003|2",
+   "bundle": "table 6",
+   "cn": "VELVEL",
+   "text": "VELVEL"
+  },
+  {
+   "key": "S|6|102003|3",
+   "bundle": "table 6",
+   "cn": "LANIAKEA",
+   "text": "LANIAKEA"
+  },
+  {
+   "key": "S|6|102003|4",
+   "bundle": "table 6",
+   "cn": "水瓶座",
+   "text": "Aquarius"
+  },
+  {
+   "key": "S|6|102003|5",
+   "bundle": "table 6",
+   "cn": "生日：1月22日",
+   "text": "Birthday: January 22"
+  },
+  {
+   "key": "S|6|102003|6",
+   "bundle": "table 6",
+   "cn": "190cm",
+   "text": "190cm"
+  },
+  {
+   "key": "S|6|102003|7",
+   "bundle": "table 6",
+   "cn": "墨镜",
+   "text": "Sunglasses"
+  },
+  {
+   "key": "S|6|102003|8",
+   "bundle": "table 6",
+   "cn": "话术，情报收集",
+   "text": "Persuasion, Intelligence collection"
+  },
+  {
+   "key": "S|6|102003|9",
+   "bundle": "table 6",
+   "cn": "？",
+   "text": "?"
+  },
+  {
+   "key": "S|6|102003|10",
+   "bundle": "table 6",
+   "cn": "危险分子的气息;充满秘密",
+   "text": "Aura of a Dangerous Element; brimming with secrets"
+  },
+  {
+   "key": "S|6|102003|11",
+   "bundle": "table 6",
+   "cn": "要小心他说的每一句话。",
+   "text": "Be careful with every word he says."
+  },
+  {
+   "key": "S|6|102003|13",
+   "bundle": "table 6",
+   "cn": "背景调查找不到确切的工作经历，据其自述，自己从小在各个城市里流浪，因此社会阅历丰富，人脉很广，由于工作性质与各个阶层的人都有往来。",
+   "text": "Background checks revealed no definitive work history. According to their own account, they've been wandering between cities since childhood, accumulating rich social experience and extensive connections. Due to the nature of their work, they've interacted with people from all walks of life."
+  },
+  {
+   "key": "S|6|102003|15",
+   "bundle": "table 6",
+   "cn": "·入职时威尔提交了几十分证明其工作经历的文件：服务员，导游，中介，司机，家庭教师，临时演员……可以说是应有尽有。为了核实这些材料，公司曾经委托过警探先生调查威尔的背景，最后却不了了之。“无所谓，反正威尔从来都没有做过什么坏事。”这样一笑置之的威尔似乎完全不把警探先生放在眼里。",
+   "text": "·Upon joining, Vel submitted dozens of Documents certifying his work experience: waiter, tour guide, agent, driver, tutor, extra... you name it. To verify these Materials, the Corporation once commissioned the Detective to investigate Vel's background, but it came to nothing in the end. \"Doesn't matter, Vel's never done anything wrong anyway.\" With such a dismissive laugh, Vel seemed to completely disregard the Detective."
+  },
+  {
+   "key": "S|6|102003|16",
+   "bundle": "table 6",
+   "cn": "·威尔总是面带微笑，漫不经心地说着骇人听闻的话，令听者脊背发凉。在空间里，他总会笑着提起某某探索员再也没能回老家结婚的可怕事故，队员们于是变得更加小心谨慎。不知道是不是威尔有意“提醒”他们的缘故，只要有他在，就几乎没有伤员和探索事故。",
+   "text": "·Vel always wears a smile while casually dropping bone-chilling remarks that send shivers down listeners' spines. In the field, he'd cheerfully mention terrifying incidents like how certain Salvager never made it back home for marriage, making teammates extra cautious. Whether intentionally or not, his 'reminders' seemed effective—with him around, injuries and exploration accidents became almost nonexistent."
+  },
+  {
+   "key": "S|6|102003|18",
+   "bundle": "table 6",
+   "cn": "·威尔偶尔会不自觉地说出某种土著语，发出类似低吼的声音，第一次听起来还以为他在骂人。他似乎来自某个古老部落，但是自己也不记得部落名称的含义和翻译后的名称。好像没有人知道他来自哪里，包括他自己。",
+   "text": "·Vel occasionally utters some indigenous language unconsciously, making growl-like sounds. At first listen, one might think he's cursing. He seems to hail from some ancient tribe, but even he doesn't remember the meaning or translated name of his tribe. It appears no one knows where he comes from - not even himself."
+  },
+  {
+   "key": "S|6|102004|0",
+   "bundle": "table 6",
+   "cn": "潘恩",
+   "text": "Panen"
+  },
+  {
+   "key": "S|6|102004|1",
+   "bundle": "table 6",
+   "cn": "复活的警官",
+   "text": "Shadow Police"
+  },
+  {
+   "key": "S|6|102004|2",
+   "bundle": "table 6",
+   "cn": "PANEN",
+   "text": "PANEN"
+  },
+  {
+   "key": "S|6|102004|4",
+   "bundle": "table 6",
+   "cn": "双鱼座",
+   "text": "Pisces"
+  },
+  {
+   "key": "S|6|102004|5",
+   "bundle": "table 6",
+   "cn": "生日：2月22日",
+   "text": "Birthday: February 22"
+  },
+  {
+   "key": "S|6|102004|6",
+   "bundle": "table 6",
+   "cn": "187cm",
+   "text": "187cm"
+  },
+  {
+   "key": "S|6|102004|7",
+   "bundle": "table 6",
+   "cn": "手套，笔记本，对讲机",
+   "text": "Gloves, Notebook, Walkie-talkie"
+  },
+  {
+   "key": "S|6|102004|8",
+   "bundle": "table 6",
+   "cn": "使用灰物的部分能力，整理线索，降低存在感",
+   "text": "Use part of the Ashen Creatures' Ability to organize clues and lower presence"
+  },
+  {
+   "key": "S|6|102004|9",
+   "bundle": "table 6",
+   "cn": "写作，整理收纳，打扫卫生",
+   "text": "Writing, organizing, cleaning"
+  },
+  {
+   "key": "S|6|102004|10",
+   "bundle": "table 6",
+   "cn": "老实，认真，木讷",
+   "text": "Honest, serious, awkward"
+  },
+  {
+   "key": "S|6|102004|11",
+   "bundle": "table 6",
+   "cn": "任何要求都会面无表情地答应下来，好像是一种习惯？",
+   "text": "Agrees to any request with an expressionless face, as if it's a habit?"
+  },
+  {
+   "key": "S|6|102004|18",
+   "bundle": "table 6",
+   "cn": "·今天又看到警队二人组出警罗塔公司了，先是在海边捡垃圾，然后去了咖啡店做黑暗料理，最后在空间里帮探索小队的队长打下手。警方的兼职工作就这么结束了，今天又是和平的一天~",
+   "text": "·Today I saw the police duo on duty at Rota Corporation again—first scavenging by the seaside, then making Dark Cuisine at the Café, and finally assisting the Unit Captain in the field. Another peaceful day concludes the police's Part-time work~"
+  },
+  {
+   "key": "S|6|103001|0",
+   "bundle": "table 6",
+   "cn": "帕西法尔",
+   "text": "Parsifal"
+  },
+  {
+   "key": "S|6|103001|1",
+   "bundle": "table 6",
+   "cn": "孤独画家",
+   "text": "Lonely Painter"
+  },
+  {
+   "key": "S|6|103001|2",
+   "bundle": "table 6",
+   "cn": "PARSIFAL",
+   "text": "PARSIFAL"
+  },
+  {
+   "key": "S|6|103001|4",
+   "bundle": "table 6",
+   "cn": "巨蟹座",
+   "text": "Cancer"
+  },
+  {
+   "key": "S|6|103001|5",
+   "bundle": "table 6",
+   "cn": "生日：7月12日",
+   "text": "Birthday: July 12"
+  },
+  {
+   "key": "S|6|103001|6",
+   "bundle": "table 6",
+   "cn": "172cm",
+   "text": "172cm"
+  },
+  {
+   "key": "S|6|103001|7",
+   "bundle": "table 6",
+   "cn": "调色盘，画笔",
+   "text": "Palette, brush"
+  },
+  {
+   "key": "S|6|103001|8",
+   "bundle": "table 6",
+   "cn": "绘画",
+   "text": "Painting"
+  },
+  {
+   "key": "S|6|103001|9",
+   "bundle": "table 6",
+   "cn": "绘画",
+   "text": "Painting"
+  },
+  {
+   "key": "S|6|103001|10",
+   "bundle": "table 6",
+   "cn": "内向;自卑;自言自语",
+   "text": "Introverted; Insecure; Talks to self"
+  },
+  {
+   "key": "S|6|103001|11",
+   "bundle": "table 6",
+   "cn": "打扰他画画会被怨恨的……比如被画成抽象画什么的。",
+   "text": "Disturbing his painting will earn you resentment... like being turned into an abstract portrait or something."
+  },
+  {
+   "key": "S|6|103001|15",
+   "bundle": "table 6",
+   "cn": "·刚进入公司时，帕西法尔严重营养不良，却还是天天画画想不起来吃饭，每次都需要有人提醒。经过索的建议，医护人员为他设置了一个闹铃，专门提醒他吃饭睡觉，帕西法尔对于这些安排很顺从，只是在画画被打断的时候会很不开心。",
+   "text": "·When Parsifal first joined the Corporation, he suffered from severe malnutrition yet kept painting day after day, forgetting to eat. Someone always had to remind him. Following So's suggestion, medical staff set up alarms specifically to remind him to eat and sleep. Parsifal complied with these arrangements obediently, though he'd get quite upset whenever his painting was interrupted."
+  },
+  {
+   "key": "S|6|103001|16",
+   "bundle": "table 6",
+   "cn": "·帕在工作的时候总会避开怪物较多的区域，用相机和速写本捕捉空间的美景。如果能放慢探索的节奏，为他多留一些时间和空间来画画，说不定就能看到他最放松的样子。",
+   "text": "·Parsifal always avoids Areas with many Monsters when working, capturing the beauty of field with his Camera and sketchbook. If you slow down the pace of Explore and leave him more time and space to paint, you might see him at his most relaxed."
+  },
+  {
+   "key": "S|6|103001|17",
+   "bundle": "table 6",
+   "cn": "·索在闲聊时提起，帕西法尔曾经被光吓到过。他说：“因为光身上有一种死亡的颜色。”不仅是光，帕很容易对遭遇过不幸的孩子产生同情，也因此经常被格捉弄。刚开始的时候帕招架不住格肆无忌惮的谎言，经常躲在房间里生闷气。在听说了格的情况后，他就不再那么生气了。",
+   "text": "·Cipher mentioned in a chat that Parsifal was once scared by Hikari. He said: 'Because Hikari has a color of death.' Not just Hikari—Parsifal easily sympathizes with children who have met with misfortune, and so is often teased by Gazetter. At first, Parsifal couldn't handle Gazetter's brazen lies and often sulked in his room. After hearing about Gazetter's circumstances, he stopped getting so angry."
+  },
+  {
+   "key": "S|6|103001|18",
+   "bundle": "table 6",
+   "cn": "·帕的画最近在网上买到了高价，不过好像是因为一起发生在画廊的灵异事件。在此之前，帕一直默默无闻，没有人能看懂他的画作。突然出名并没有让帕高兴起来，反而伤害了他的自尊心。他的画虽然很难看懂，那些流动的色彩确实能给人一种说不出的感动。其实他的出名并不全是因为灵异事件，希望他有一天能明白吧。",
+   "text": "·Parsifal's paintings recently fetched high prices online, but apparently due to a supernatural incident at the gallery. Before this, Parsifal had remained obscure, with no one understanding his artworks. The sudden fame didn't make him happy—instead, it wounded his pride. Though his paintings are hard to comprehend, those flowing colors truly evoke indescribable emotions. His fame wasn't entirely due to the supernatural incident; hopefully he'll realize that someday."
+  },
+  {
+   "key": "S|6|103002|0",
+   "bundle": "table 6",
+   "cn": "白鸽",
+   "text": "Dove"
+  },
+  {
+   "key": "S|6|103002|1",
+   "bundle": "table 6",
+   "cn": "伪书作家",
+   "text": "Pseudepigrapha Writer"
+  },
+  {
+   "key": "S|6|103002|2",
+   "bundle": "table 6",
+   "cn": "DOVE",
+   "text": "DOVE"
+  },
+  {
+   "key": "S|6|103002|4",
+   "bundle": "table 6",
+   "cn": "巨蟹座",
+   "text": "Cancer"
+  },
+  {
+   "key": "S|6|103002|5",
+   "bundle": "table 6",
+   "cn": "生日：7月4日",
+   "text": "Birthday: July 4"
+  },
+  {
+   "key": "S|6|103002|6",
+   "bundle": "table 6",
+   "cn": "172cm",
+   "text": "172cm"
+  },
+  {
+   "key": "S|6|103002|7",
+   "bundle": "table 6",
+   "cn": "蘸水笔，文稿纸",
+   "text": "Dip pen, Manuscript paper"
+  },
+  {
+   "key": "S|6|103002|8",
+   "bundle": "table 6",
+   "cn": "写作，对文字的记忆力",
+   "text": "Writing, memory for words"
+  },
+  {
+   "key": "S|6|103002|9",
+   "bundle": "table 6",
+   "cn": "看书，闻纸张和墨水的味道，手写字",
+   "text": "Reading books, smelling paper and ink, handwriting"
+  },
+  {
+   "key": "S|6|103002|10",
+   "bundle": "table 6",
+   "cn": "温和;脱线;隐瞒自身的事",
+   "text": "gentle; eccentric; secretive"
+  },
+  {
+   "key": "S|6|103002|11",
+   "bundle": "table 6",
+   "cn": "他的文章有着超越他年龄的阅历，让人怀疑是不是他写的。",
+   "text": "His writings display a worldly wisdom beyond his years, making one doubt if he truly penned them."
+  },
+  {
+   "key": "S|6|201001|0",
+   "bundle": "table 6",
+   "cn": "结小伏",
+   "text": "Musubi Kobushi"
+  },
+  {
+   "key": "S|6|201001|1",
+   "bundle": "table 6",
+   "cn": "怪力女孩",
+   "text": "Supergirl"
+  },
+  {
+   "key": "S|6|201001|2",
+   "bundle": "table 6",
+   "cn": "KOBUSHI",
+   "text": "KOBUSHI"
+  },
+  {
+   "key": "S|6|201001|3",
+   "bundle": "table 6",
+   "cn": "MUSUBI",
+   "text": "MUSUBI"
+  },
+  {
+   "key": "S|6|201001|4",
+   "bundle": "table 6",
+   "cn": "天秤座",
+   "text": "Libra"
+  },
+  {
+   "key": "S|6|201001|5",
+   "bundle": "table 6",
+   "cn": "生日：9月30日",
+   "text": "Birthday: Sep. 30"
+  },
+  {
+   "key": "S|6|201001|6",
+   "bundle": "table 6",
+   "cn": "156cm",
+   "text": "156cm"
+  },
+  {
+   "key": "S|6|201001|7",
+   "bundle": "table 6",
+   "cn": "饭团",
+   "text": "Onigiri"
+  },
+  {
+   "key": "S|6|201001|8",
+   "bundle": "table 6",
+   "cn": "能吃，力气很大，会打架，会扔东西",
+   "text": "Big eater, super strong, good at fighting, expert thrower"
+  },
+  {
+   "key": "S|6|201001|9",
+   "bundle": "table 6",
+   "cn": "吃东西，筋肉锻炼",
+   "text": "Eating, muscle training"
+  },
+  {
+   "key": "S|6|201001|10",
+   "bundle": "table 6",
+   "cn": "大胃王;怪力;蝴蝶结",
+   "text": "Big Eater;Super Strength;Bow"
+  },
+  {
+   "key": "S|6|201001|11",
+   "bundle": "table 6",
+   "cn": "如果希望小伏发挥全力，最好让她吃饱。",
+   "text": "If you want Kobushi to go all out, better keep her well-fed."
+  },
+  {
+   "key": "S|6|201002|0",
+   "bundle": "table 6",
+   "cn": "朱寅",
+   "text": "Zhu Yin"
+  },
+  {
+   "key": "S|6|201002|1",
+   "bundle": "table 6",
+   "cn": "虎虎狮妹",
+   "text": "Lion Dancing Girl"
+  },
+  {
+   "key": "S|6|201002|2",
+   "bundle": "table 6",
+   "cn": "YIN",
+   "text": "YIN"
+  },
+  {
+   "key": "S|6|201002|3",
+   "bundle": "table 6",
+   "cn": "ZHU",
+   "text": "ZHU"
+  },
+  {
+   "key": "S|6|201002|4",
+   "bundle": "table 6",
+   "cn": "水瓶座",
+   "text": "Aquarius"
+  },
+  {
+   "key": "S|6|201002|5",
+   "bundle": "table 6",
+   "cn": "生日：2月15日",
+   "text": "Birthday: February 15"
+  },
+  {
+   "key": "S|6|201002|6",
+   "bundle": "table 6",
+   "cn": "154cm",
+   "text": "154cm"
+  },
+  {
+   "key": "S|6|201002|7",
+   "bundle": "table 6",
+   "cn": "醒狮帽",
+   "text": "Lion Dance Headwear"
+  },
+  {
+   "key": "S|6|201002|8",
+   "bundle": "table 6",
+   "cn": "舞狮，杂技，飞檐走壁",
+   "text": "Lion Dance, Acrobatics, scaling walls and leaping rooftops"
+  },
+  {
+   "key": "S|6|201002|9",
+   "bundle": "table 6",
+   "cn": "甜食，凑热闹，过节搞大型活动",
+   "text": "Sweets, joining the fun, celebrating festivals with grand festivities"
+  },
+  {
+   "key": "S|6|201002|10",
+   "bundle": "table 6",
+   "cn": "调皮;逗人;凑热闹",
+   "text": "Mischievous;Tease;Join in the fun"
+  },
+  {
+   "key": "S|6|201002|11",
+   "bundle": "table 6",
+   "cn": "甜食吃太多了有蛀牙，要多提醒阿寅啊。",
+   "text": "Eating too many sweets causes cavities, we should remind Yin more often."
+  },
+  {
+   "key": "S|6|201003|0",
+   "bundle": "table 6",
+   "cn": "程橙橙",
+   "text": "Cheng CC"
+  },
+  {
+   "key": "S|6|201003|1",
+   "bundle": "table 6",
+   "cn": "天气之子",
+   "text": "Weather Child"
+  },
+  {
+   "key": "S|6|201003|2",
+   "bundle": "table 6",
+   "cn": "CHENG",
+   "text": "CHENG"
+  },
+  {
+   "key": "S|6|201003|3",
+   "bundle": "table 6",
+   "cn": "CHENGCHENG",
+   "text": "CHENGCHENG"
+  },
+  {
+   "key": "S|6|201003|4",
+   "bundle": "table 6",
+   "cn": "狮子座",
+   "text": "Leo"
+  },
+  {
+   "key": "S|6|201003|5",
+   "bundle": "table 6",
+   "cn": "生日：8月4日",
+   "text": "Birthday: August 4"
+  },
+  {
+   "key": "S|6|201003|6",
+   "bundle": "table 6",
+   "cn": "146cm",
+   "text": "146cm"
+  },
+  {
+   "key": "S|6|201003|7",
+   "bundle": "table 6",
+   "cn": "轮滑鞋，天气图标",
+   "text": "Roller skates, weather icons"
+  },
+  {
+   "key": "S|6|201003|8",
+   "bundle": "table 6",
+   "cn": "轮滑，能够通过风和空气感知气候",
+   "text": "Roller skating, able to perceive weather through wind and air"
+  },
+  {
+   "key": "S|6|201003|9",
+   "bundle": "table 6",
+   "cn": "轮滑，街头运动，玩电子游戏掌机",
+   "text": "Roller skating, street sports, playing handheld video games"
+  },
+  {
+   "key": "S|6|201003|10",
+   "bundle": "table 6",
+   "cn": "精力十足;生活娱乐丰富;天气预报",
+   "text": "Full of energy; Rich in life and entertainment; Weather forecast"
+  },
+  {
+   "key": "S|6|201003|11",
+   "bundle": "table 6",
+   "cn": "橙橙这孩子就知道玩！不过孩子嘛就该多出去玩！",
+   "text": "That CC girl only knows how to play! But kids should go out and have fun!"
+  },
+  {
+   "key": "S|6|201003|13",
+   "bundle": "table 6",
+   "cn": "橙从小擅长各种运动，是绝对的户外爱好者。她总是穿着一双轮滑鞋飞驰而过，和街上的孩子打成一片，几乎成了街头的孩子王。她通过网络参加了“瞅瞅的奇妙冒险团”中的许多活动，是其中最年轻也是最有活力的成员之一。",
+   "text": "CC has been good at all kinds of sports since childhood and is an absolute outdoor enthusiast. She always zooms by wearing roller skates, getting along with kids on the street and almost becoming their leader. She participated in many Events of Chouchou's Wonderful Adventure Group online, being one of the youngest and most energetic members."
+  },
+  {
+   "key": "S|6|201003|17",
+   "bundle": "table 6",
+   "cn": "·橙热爱户外活动，但这不妨碍她喜欢电子游戏。在公司里，有时能看见她拿着掌机一边玩一边慢慢地向前滑行。午休的时候，也能看见她和莹莹一起打游戏的身影。",
+   "text": "·CC loves outdoor activities, but that doesn't stop her from enjoying Video Games. At the Corporation, sometimes you can see her holding a handheld console, playing while slowly gliding forward. During lunch breaks, you can also see her and Yingying playing games together."
+  },
+  {
+   "key": "S|6|201003|18",
+   "bundle": "table 6",
+   "cn": "·橙有一种奇妙的能力，她总能感觉到周围的天气变化。研究员说，这是受过空间现象影响的结果。橙总是能敏锐地感觉到什么时候会下雨，比起看天气预报，相信橙就对了。",
+   "text": "·CC has a peculiar Ability—she can always sense changes in the weather around her. Researchers say it's the result of being affected by field Phenomenon. CC can keenly sense when it's going to rain, so trust her over checking the weather forecast."
+  },
+  {
+   "key": "S|6|202001|0",
+   "bundle": "table 6",
+   "cn": "珂珂玛",
+   "text": "Chokma"
+  },
+  {
+   "key": "S|6|202001|1",
+   "bundle": "table 6",
+   "cn": "旅行者",
+   "text": "Traveler"
+  },
+  {
+   "key": "S|6|202001|2",
+   "bundle": "table 6",
+   "cn": "CHOKMA",
+   "text": "CHOKMA"
+  },
+  {
+   "key": "S|6|202001|4",
+   "bundle": "table 6",
+   "cn": "水瓶座",
+   "text": "Aquarius"
+  },
+  {
+   "key": "S|6|202001|5",
+   "bundle": "table 6",
+   "cn": "生日：2月6日",
+   "text": "Birthday: February 6"
+  },
+  {
+   "key": "S|6|202001|6",
+   "bundle": "table 6",
+   "cn": "162cm",
+   "text": "162cm"
+  },
+  {
+   "key": "S|6|202001|7",
+   "bundle": "table 6",
+   "cn": "地图与书",
+   "text": "Map and Book"
+  },
+  {
+   "key": "S|6|202001|8",
+   "bundle": "table 6",
+   "cn": "博学，琴棋书画",
+   "text": "Erudite, skilled in music, chess, calligraphy and painting"
+  },
+  {
+   "key": "S|6|202001|9",
+   "bundle": "table 6",
+   "cn": "阅读，旅行，戏曲",
+   "text": "Reading, traveling, Chinese opera"
+  },
+  {
+   "key": "S|6|202001|10",
+   "bundle": "table 6",
+   "cn": "智慧;好学;理性",
+   "text": "Wisdom;Studious;Rational"
+  },
+  {
+   "key": "S|6|202001|11",
+   "bundle": "table 6",
+   "cn": "听她一席话胜读十本书。",
+   "text": "A word from her is worth ten books."
+  },
+  {
+   "key": "S|6|202001|15",
+   "bundle": "table 6",
+   "cn": "·珂掌握了几乎全部的空间理论知识，她甚至能背出托尔纳博士与丘康博教授的大部分论文，这一点即使在研究部门也无人能及。也因此总是有研究员跑来想拉她调职过去，可这些都被她本人拒绝了。“研究的前线在这里。”她说出了了不得的话。",
+   "text": "·Cho mastered almost all theoretical knowledge of the field. She could even recite most papers by Dr. Torna and Professor Qiu Cumber—a feat unmatched even in the Research Department. Hence, Researchers often came trying to recruit her, but she refused them all. \"The frontline of research is Here,\" she declared boldly."
+  },
+  {
+   "key": "S|6|202002|0",
+   "bundle": "table 6",
+   "cn": "莫莉",
+   "text": "Molly"
+  },
+  {
+   "key": "S|6|202002|1",
+   "bundle": "table 6",
+   "cn": "雾都侦探",
+   "text": "Fog City Detective"
+  },
+  {
+   "key": "S|6|202002|2",
+   "bundle": "table 6",
+   "cn": "MOLLY",
+   "text": "MOLLY"
+  },
+  {
+   "key": "S|6|202002|4",
+   "bundle": "table 6",
+   "cn": "水瓶座",
+   "text": "Scorpio"
+  },
+  {
+   "key": "S|6|202002|5",
+   "bundle": "table 6",
+   "cn": "生日：1月28日",
+   "text": "Birthday: November 1st"
+  },
+  {
+   "key": "S|6|202002|6",
+   "bundle": "table 6",
+   "cn": "152cm",
+   "text": "152cm"
+  },
+  {
+   "key": "S|6|202002|7",
+   "bundle": "table 6",
+   "cn": "放大镜，侦探小说",
+   "text": "Magnifying Glass, detective novel"
+  },
+  {
+   "key": "S|6|202002|8",
+   "bundle": "table 6",
+   "cn": "观察，逻辑推理",
+   "text": "Observation, Logical Reasoning"
+  },
+  {
+   "key": "S|6|202002|9",
+   "bundle": "table 6",
+   "cn": "看推理小说，破解谜团，红茶",
+   "text": "Reading detective novels, solving mysteries, black tea"
+  },
+  {
+   "key": "S|6|202002|10",
+   "bundle": "table 6",
+   "cn": "机灵；探索欲强;狡黠;喜欢推理",
+   "text": "Smart; keen to explore; crafty; likes deduction."
+  },
+  {
+   "key": "S|6|202002|11",
+   "bundle": "table 6",
+   "cn": "稍微有些腹黑。小心被她找到你的小秘密！",
+   "text": "She's a bit scheming. Be careful or she'll uncover your little secrets!"
+  },
+  {
+   "key": "S|6|202002|12",
+   "bundle": "table 6",
+   "cn": "不客气地说，她有着非凡的洞察力和推理能力。但比起侦破各种复杂的疑难案件，她对一些奇奇怪怪的调查更感兴趣一些，比如说用推理和观察来寻找周围人身上可能存在的小秘密……小心被她抓到哦。",
+   "text": "To put it bluntly, she possesses extraordinary insight and deductive abilities. But compared to solving complex cases, she's more interested in peculiar investigations—like using reasoning and observation to uncover little secrets people might be hiding... Better watch out or she'll catch you."
+  },
+  {
+   "key": "S|6|202002|13",
+   "bundle": "table 6",
+   "cn": "看起来有些吊儿郎当的小侦探，喜欢侦探小说、推理以及加糖的红茶。据她自己所说，她在不久之前接到了一项调查罗塔公司的侦探委托，结果不小心落入了空间之中。莫莉被公司解救之后便成为了探索员。",
+   "text": "She appears to be a somewhat carefree little detective who loves detective novels, reasoning, and sweetened black tea. According to her own account, she not long ago received a detective commission to investigate Rota Corporation, but accidentally fell into the field. After being rescued by the Corporation, Molly became a Salvager."
+  },
+  {
+   "key": "S|6|202002|15",
+   "bundle": "table 6",
+   "cn": "·与她活泼热情到有些大大咧咧的性格截然不同的是，莫的观察和推理能力敏锐到令人匪夷所思的地步，这也许是她自称“天才美少女侦探”的底气之一。她常常仅根据同事们每天的穿搭就能推断出最近她们的兴趣点，据她自己所说，这项技能也是从侦探小说中学到的。",
+   "text": "·In stark contrast to her Lively, enthusiastic, and somewhat scatterbrained personality, Molly's powers of observation and deduction are uncannily sharp—perhaps one of the reasons she calls herself a \"Genius Girl Detective.\" She can often deduce her colleagues' recent interests just from their daily outfits, a Skill she claims to have learned from detective novels."
+  },
+  {
+   "key": "S|6|202002|16",
+   "bundle": "table 6",
+   "cn": "·莫喜欢寻找生活中不起眼的小细节，她时常挂在嘴上的口头禅是“剧情的发展总是有迹可循的”。有不少人会去找她办一些侦探委托，但也经常有人反馈表示在提委托的时候被她拉着连续讲了几个小时的侦探故事……",
+   "text": "·Molly enjoys finding the unnoticed little details in life. Her often-repeated mantra is, \"There's always a trail to follow in the plot's development.\" Many people come to her with detective commissions, but it's also often reported that when submitting commissions, they get pulled into hearing her tell detective stories for hours on end..."
+  },
+  {
+   "key": "S|6|202002|17",
+   "bundle": "table 6",
+   "cn": "·莫在疯咖上有着自己的侦探故事专栏。她会在疯咖上写很多非常有意思的侦探故事，而且也从来不隐藏自己的身份。那些故事大多情节曲折离奇又峰回路转，难得的是读起来又让人感觉异常真实，令人拍案叫绝，很难想象她是怎么想出来这么多奇妙的侦探故事的。",
+   "text": "·Molly runs her own detective story column on FormCup. She writes many fascinating detective tales there, never hiding her identity. Most of these stories feature intricate plots with unexpected twists, yet feel remarkably authentic—so brilliant it's hard to imagine how she conjures up such marvelous detective stories."
+  },
+  {
+   "key": "S|6|202002|18",
+   "bundle": "table 6",
+   "cn": "·莫最感兴趣的同事是珂。她不止一次地向公司申请过想转到珂所在的研究部工作，“因为珂身上一看就有很多不为人知的故事”，她是这么说的。不过她的所有申请都给拒绝了……也许是她和人交流的方式太过热情了些吧。",
+   "text": "·Molly's most interested colleague is Cho. She has applied to the Corporation more than once to transfer to Cho's Research Department, \"because Cho clearly has many untold stories,\" as she puts it. However, all her applications were rejected... Perhaps her way of interacting with people is a bit too enthusiastic."
+  },
+  {
+   "key": "S|6|202003|0",
+   "bundle": "table 6",
+   "cn": "草芥",
+   "text": "Sagel"
+  },
+  {
+   "key": "S|6|202003|1",
+   "bundle": "table 6",
+   "cn": "花草心",
+   "text": "Heart of Astrophytum"
+  },
+  {
+   "key": "S|6|202003|2",
+   "bundle": "table 6",
+   "cn": "SAGEL",
+   "text": "SAGEL"
+  },
+  {
+   "key": "S|6|202003|4",
+   "bundle": "table 6",
+   "cn": "？",
+   "text": "?"
+  },
+  {
+   "key": "S|6|202003|5",
+   "bundle": "table 6",
+   "cn": "生日：？",
+   "text": "Birthday: ?"
+  },
+  {
+   "key": "S|6|202003|6",
+   "bundle": "table 6",
+   "cn": "165cm",
+   "text": "165cm"
+  },
+  {
+   "key": "S|6|202003|7",
+   "bundle": "table 6",
+   "cn": "越桔与鼠尾草",
+   "text": "Bilberry and Sage"
+  },
+  {
+   "key": "S|6|202003|8",
+   "bundle": "table 6",
+   "cn": "存在感低，植物养护",
+   "text": "Low presence, plant care"
+  },
+  {
+   "key": "S|6|202003|9",
+   "bundle": "table 6",
+   "cn": "植物有关的活动",
+   "text": "Plant-related Event"
+  },
+  {
+   "key": "S|6|202003|10",
+   "bundle": "table 6",
+   "cn": "安静;无欲无求;看淡生死",
+   "text": "Serene; free from desires; detached from life and death"
+  },
+  {
+   "key": "S|6|202003|11",
+   "bundle": "table 6",
+   "cn": "被她忽视不用在意，她对谁都这样。",
+   "text": "Don't take it to heart if she ignores you, she treats everyone like that."
+  },
+  {
+   "key": "S|6|202003|13",
+   "bundle": "table 6",
+   "cn": "在公司的某次测试中发生意外被卷入的社外人员，救治后数月才痊愈。由于测试时的技术造成的影响，芥失去了部分记忆与情感机制，必须留在这里继续接受后续治疗。经协商后本人同意在公司后勤部就职，同时成为了探索员。",
+   "text": "An outsider accidentally involved in a Corporation Test incident, who took months to recover after being Healed. Due to effects from the Test technology, Sagel lost partial memories and emotional functions, requiring continued treatment Here. After negotiations, she agreed to work in the Logistics Department while also becoming a Salvager."
+  },
+  {
+   "key": "S|6|202004|0",
+   "bundle": "table 6",
+   "cn": "乌娜",
+   "text": "Unna"
+  },
+  {
+   "key": "S|6|202004|1",
+   "bundle": "table 6",
+   "cn": "苍白女孩",
+   "text": "Vampire Girl"
+  },
+  {
+   "key": "S|6|202004|2",
+   "bundle": "table 6",
+   "cn": "UNNA",
+   "text": "UNNA"
+  },
+  {
+   "key": "S|6|202004|4",
+   "bundle": "table 6",
+   "cn": "狮子座",
+   "text": "Leo"
+  },
+  {
+   "key": "S|6|202004|5",
+   "bundle": "table 6",
+   "cn": "生日：8月9日",
+   "text": "Birthday: August 9"
+  },
+  {
+   "key": "S|6|202004|6",
+   "bundle": "table 6",
+   "cn": "123cm",
+   "text": "123cm"
+  },
+  {
+   "key": "S|6|202004|7",
+   "bundle": "table 6",
+   "cn": "番茄",
+   "text": "Tomato"
+  },
+  {
+   "key": "S|6|202004|8",
+   "bundle": "table 6",
+   "cn": "操纵一定范围的水晶",
+   "text": "Manipulate crystals within a certain range"
+  },
+  {
+   "key": "S|6|202004|9",
+   "bundle": "table 6",
+   "cn": "恶作剧，吓唬人，喝番茄汁",
+   "text": "Pranks, scaring people, drinking tomato juice"
+  },
+  {
+   "key": "S|6|202004|10",
+   "bundle": "table 6",
+   "cn": "古灵精怪;中二;偶尔性格突变",
+   "text": "Eccentric, chuunibyou, occasional personality shifts."
+  },
+  {
+   "key": "S|6|202004|11",
+   "bundle": "table 6",
+   "cn": "她一直相信杯子里的药剂是特质番茄汁，也许这是件好事。",
+   "text": "She always believed the Potion in the cup was special Tomato juice, perhaps that was a good thing."
+  },
+  {
+   "key": "S|6|301002|0",
+   "bundle": "table 6",
+   "cn": "琳·泽西",
+   "text": "Lynn Jersey"
+  },
+  {
+   "key": "S|6|301002|1",
+   "bundle": "table 6",
+   "cn": "派对甜心",
+   "text": "Party Girl"
+  },
+  {
+   "key": "S|6|301002|2",
+   "bundle": "table 6",
+   "cn": "LYNN",
+   "text": "LYNN"
+  },
+  {
+   "key": "S|6|301002|3",
+   "bundle": "table 6",
+   "cn": "JERSEY",
+   "text": "JERSEY"
+  },
+  {
+   "key": "S|6|301002|4",
+   "bundle": "table 6",
+   "cn": "白羊座",
+   "text": "Aries"
+  },
+  {
+   "key": "S|6|301002|5",
+   "bundle": "table 6",
+   "cn": "生日：4月4日",
+   "text": "Birthday: April 4"
+  },
+  {
+   "key": "S|6|301002|6",
+   "bundle": "table 6",
+   "cn": "174cm",
+   "text": "174cm"
+  },
+  {
+   "key": "S|6|301002|7",
+   "bundle": "table 6",
+   "cn": "甜甜圈",
+   "text": "Doughnut"
+  },
+  {
+   "key": "S|6|301002|8",
+   "bundle": "table 6",
+   "cn": "无论和谁都能聊天，随着音乐起舞，笑声很大",
+   "text": "Chats with anyone, dances to music, laughs loudly"
+  },
+  {
+   "key": "S|6|301002|9",
+   "bundle": "table 6",
+   "cn": "音乐，快餐，派对活动",
+   "text": "Music, fast food, Party event"
+  },
+  {
+   "key": "S|6|301002|10",
+   "bundle": "table 6",
+   "cn": "开朗;爱热闹;大大咧咧",
+   "text": "Cheerful; Sociable; Carefree"
+  },
+  {
+   "key": "S|6|301002|11",
+   "bundle": "table 6",
+   "cn": "琳总是说：开心就好！她是对的。",
+   "text": "Lynn always says: Happy is all that matters! She's right."
+  },
+  {
+   "key": "S|6|301002|12",
+   "bundle": "table 6",
+   "cn": "性格非常积极乐观，喜欢热闹的活动。无论对谁都很热情，是第一次见面就能和别人聊上几个小时的人才。不过，有时候因为语速过快或口语化过多导致其他人没能明白她在表达什么，这种时候她会用大笑掩盖过去。",
+   "text": "Very positive and optimistic, loves lively Events. Warm and enthusiastic towards everyone, a true talent who can chat for hours with someone they've just met. However, sometimes her fast speech or colloquialisms leave others confused, in which case she covers it up with loud laughter."
+  },
+  {
+   "key": "S|6|301002|13",
+   "bundle": "table 6",
+   "cn": "琳是附近大学的留学生，偶然间看到了工作的招聘广告，想体验一下探索员的职业。结果很快通过了各项测试，顺利地成为了一名探索员。她本人也热爱着探索员的工作。",
+   "text": "Lynn is an international student at a nearby university who happened to see the job posting and wanted to experience the Salvager's work. She quickly passed all the Tests and smoothly became a Salvager. She herself also loves the Salvager's work."
+  },
+  {
+   "key": "S|6|301003|0",
+   "bundle": "table 6",
+   "cn": "丹宁雅",
+   "text": "Deningha"
+  },
+  {
+   "key": "S|6|301003|1",
+   "bundle": "table 6",
+   "cn": "拼布裁缝",
+   "text": "Patchwork Tailor"
+  },
+  {
+   "key": "S|6|301003|2",
+   "bundle": "table 6",
+   "cn": "DENINGHA",
+   "text": "DENINGHA"
+  },
+  {
+   "key": "S|6|301003|4",
+   "bundle": "table 6",
+   "cn": "处女座",
+   "text": "Virgo"
+  },
+  {
+   "key": "S|6|301003|5",
+   "bundle": "table 6",
+   "cn": "生日：9月5日",
+   "text": "Birthday: September 5"
+  },
+  {
+   "key": "S|6|301003|6",
+   "bundle": "table 6",
+   "cn": "174cm",
+   "text": "174cm"
+  },
+  {
+   "key": "S|6|301003|7",
+   "bundle": "table 6",
+   "cn": "拼布与卷尺",
+   "text": "Patchwork & Tape Measure"
+  },
+  {
+   "key": "S|6|301003|8",
+   "bundle": "table 6",
+   "cn": "剪裁制衣，制作饰品",
+   "text": "Tailoring, accessory making"
+  },
+  {
+   "key": "S|6|301003|9",
+   "bundle": "table 6",
+   "cn": "收集拼布，做布艺和玩偶（但是对布偶的审美很奇怪）",
+   "text": "Collecting fabric scraps, making fabric crafts and plushies (though her taste in plushies is a bit... unique)"
+  },
+  {
+   "key": "S|6|301003|10",
+   "bundle": "table 6",
+   "cn": "擅长手工;谦虚;好说话",
+   "text": "Nimble-fingered; modest; easygoing"
+  },
+  {
+   "key": "S|6|301003|11",
+   "bundle": "table 6",
+   "cn": "她可会做衣服了，有空可以去看看她的店。",
+   "text": "She's a real whiz at making clothes. Stop by her shop when you get a chance."
+  },
+  {
+   "key": "S|6|301004|0",
+   "bundle": "table 6",
+   "cn": "小野寺直辉",
+   "text": "Onotera Naoki"
+  },
+  {
+   "key": "S|6|301004|1",
+   "bundle": "table 6",
+   "cn": "登山少年",
+   "text": "Mountain Boy"
+  },
+  {
+   "key": "S|6|301004|2",
+   "bundle": "table 6",
+   "cn": "NAOKI",
+   "text": "NAOKI"
+  },
+  {
+   "key": "S|6|301004|3",
+   "bundle": "table 6",
+   "cn": "ONOTERA",
+   "text": "ONOTERA"
+  },
+  {
+   "key": "S|6|301004|4",
+   "bundle": "table 6",
+   "cn": "天秤座",
+   "text": "Libra"
+  },
+  {
+   "key": "S|6|301004|5",
+   "bundle": "table 6",
+   "cn": "生日：9月23日",
+   "text": "Birthday: September 23"
+  },
+  {
+   "key": "S|6|301004|6",
+   "bundle": "table 6",
+   "cn": "169cm",
+   "text": "169cm"
+  },
+  {
+   "key": "S|6|301004|7",
+   "bundle": "table 6",
+   "cn": "护目镜",
+   "text": "Goggles"
+  },
+  {
+   "key": "S|6|301004|8",
+   "bundle": "table 6",
+   "cn": "射击，运动，社交",
+   "text": "Shooting, Sports, Social"
+  },
+  {
+   "key": "S|6|301004|9",
+   "bundle": "table 6",
+   "cn": "玩机械弓，远足",
+   "text": "Playing with Machina Bow, hiking"
+  },
+  {
+   "key": "S|6|301004|10",
+   "bundle": "table 6",
+   "cn": "爱笑;视力好;社牛",
+   "text": "Loves to laugh; Good eyesight; Social butterfly"
+  },
+  {
+   "key": "S|6|301004|11",
+   "bundle": "table 6",
+   "cn": "跟谁都很自来熟，他喜欢主动找人聊天。",
+   "text": "He gets along with everyone instantly and enjoys initiating conversations."
+  },
+  {
+   "key": "S|6|302001|0",
+   "bundle": "table 6",
+   "cn": "卡特里娜",
+   "text": "Catherine"
+  },
+  {
+   "key": "S|6|302001|1",
+   "bundle": "table 6",
+   "cn": "轮盘之主",
+   "text": "Master of the Roulette"
+  },
+  {
+   "key": "S|6|302001|2",
+   "bundle": "table 6",
+   "cn": "CATHERINE",
+   "text": "CATHERINE"
+  },
+  {
+   "key": "S|6|302001|4",
+   "bundle": "table 6",
+   "cn": "天蝎座",
+   "text": "Scorpio"
+  },
+  {
+   "key": "S|6|302001|5",
+   "bundle": "table 6",
+   "cn": "生日：10月31日",
+   "text": "Birthday: October 31"
+  },
+  {
+   "key": "S|6|302001|6",
+   "bundle": "table 6",
+   "cn": "179cm",
+   "text": "179cm"
+  },
+  {
+   "key": "S|6|302001|7",
+   "bundle": "table 6",
+   "cn": "金属蛇骨",
+   "text": "Metal Serpent Bone"
+  },
+  {
+   "key": "S|6|302001|8",
+   "bundle": "table 6",
+   "cn": "稳赢一切有概率的游戏，数独",
+   "text": "Always wins probability-based games, Sudoku"
+  },
+  {
+   "key": "S|6|302001|9",
+   "bundle": "table 6",
+   "cn": "给宠物狗梳毛，桌上游戏，打赌",
+   "text": "Grooming your Pet dog, board games, betting"
+  },
+  {
+   "key": "S|6|302001|10",
+   "bundle": "table 6",
+   "cn": "自信;果决;重视身边的伙伴",
+   "text": "Confident; Decisive; Values companions"
+  },
+  {
+   "key": "S|6|302001|11",
+   "bundle": "table 6",
+   "cn": "她不介意你的冒犯，但介意你对她朋友的冒犯。",
+   "text": "She doesn't mind your offense, but she does mind offenses against her friends."
+  },
+  {
+   "key": "S|6|302001|13",
+   "bundle": "table 6",
+   "cn": "船运大亨之女，为调查一起诡异的船运事故代表家族与公司合作。听说那艘遇难的船另有别的用途，而她本人对传言态度不明。",
+   "text": "Daughter of a shipping tycoon, representing the Clan in cooperation with the Corporation to investigate a bizarre maritime accident. Rumors say the ill-fated ship had other purposes, but her stance on these claims remains ambiguous."
+  },
+  {
+   "key": "S|6|302001|15",
+   "bundle": "table 6",
+   "cn": "·入职当天，卡特里娜披着昂贵的西装外套，和一只巨大的狗气势汹汹地出现在公司大厅，吓得前台差点按下警铃。虽然卡特里娜外表看上去有点像动画片里邪恶的女反派，但她其实不是这样的人。她的习惯和谈吐很容易给人造成这种印象，刚开始也引起了不少误会和摩擦。",
+   "text": "·On her first day at work, Catherine strode into the Corporation's lobby draped in an expensive suit jacket with a massive dog in tow, nearly scaring the receptionist into hitting the panic button. Though Catherine's appearance somewhat resembled a cartoonish female villain, she was nothing of the sort. Her mannerisms and speech naturally gave off that impression, causing quite a few misunderstandings and conflicts initially."
+  },
+  {
+   "key": "S|6|302001|16",
+   "bundle": "table 6",
+   "cn": "·卡特里娜小姐作为航运大亨的独生女，从未想要刻意隐瞒自己的身份，也绝没有炫耀的意思。但每当她说出：“我让手下人把整栋楼都包下来吧，这样方便一点。”“游艇只是交通工具而已。”这类的话，也会在不经意间引起别人的不适。",
+   "text": "·As the only daughter of a shipping tycoon, Miss Catherine never intended to deliberately conceal her identity, nor did she mean to show off. But whenever she said things like, 'I'll have my people rent out the entire building—it'll be more convenient that way,' or 'A yacht is just a means of transportation,' she would inadvertently make others uncomfortable."
+  },
+  {
+   "key": "S|6|302001|18",
+   "bundle": "table 6",
+   "cn": "·听说卡特里娜和她的爱犬吉奥形影不离，探索员们都很喜欢它，经常给它带一些小零食，甚至有人还专门买了狗狗飞盘——一天的工作结束了，大家换上清凉的夏装，在沙滩上丢飞盘玩，吉奥快活地在他们之间跑来跑去，令人意外的是，卡特里娜小姐也常常参与到游戏中来。",
+   "text": "· It's said that Catherine and her beloved dog Giordi are inseparable. The Salvagers all like him very much, often bringing him Small Snacks, and some even specially bought a dog frisbee. After a day's work, everyone changes into cool summer clothes and plays frisbee on the beach, with Giordi happily running around among them. Surprisingly, Miss Catherine often joins in the Game."
+  },
+  {
+   "key": "S|6|302002|0",
+   "bundle": "table 6",
+   "cn": "莱克西·布朗温",
+   "text": "Lexy Bronwen"
+  },
+  {
+   "key": "S|6|302002|1",
+   "bundle": "table 6",
+   "cn": "明星警探",
+   "text": "Star Police"
+  },
+  {
+   "key": "S|6|302002|2",
+   "bundle": "table 6",
+   "cn": "LEXY",
+   "text": "LEXY"
+  },
+  {
+   "key": "S|6|302002|3",
+   "bundle": "table 6",
+   "cn": "BRONWEN",
+   "text": "BRONWEN"
+  },
+  {
+   "key": "S|6|302002|4",
+   "bundle": "table 6",
+   "cn": "水瓶座",
+   "text": "Aquarius"
+  },
+  {
+   "key": "S|6|302002|5",
+   "bundle": "table 6",
+   "cn": "生日：2月16日",
+   "text": "Birthday: February 16"
+  },
+  {
+   "key": "S|6|302002|6",
+   "bundle": "table 6",
+   "cn": "178cm",
+   "text": "178cm"
+  },
+  {
+   "key": "S|6|302002|7",
+   "bundle": "table 6",
+   "cn": "徽章，肩章，手铐",
+   "text": "Badge, Epaulette, Handcuffs"
+  },
+  {
+   "key": "S|6|302002|8",
+   "bundle": "table 6",
+   "cn": "观察力，逻辑思维，射击",
+   "text": "Observation, Logical Thinking, Shooting"
+  },
+  {
+   "key": "S|6|302002|9",
+   "bundle": "table 6",
+   "cn": "看刑侦类书籍刊物，整理发型",
+   "text": "Reading crime investigation books and publications, styling hair"
+  },
+  {
+   "key": "S|6|302002|10",
+   "bundle": "table 6",
+   "cn": "自恋;说话轻佻;隐藏的行动力",
+   "text": "Narcissism;flippant speech;Hidden Energy"
+  },
+  {
+   "key": "S|6|302002|11",
+   "bundle": "table 6",
+   "cn": "别看他长着那张脸说那种话，真做起事来意外的靠谱。",
+   "text": "Don't judge him by that face and what he says—when it comes to action, he's surprisingly reliable."
+  },
+  {
+   "key": "S|6|302002|13",
+   "bundle": "table 6",
+   "cn": "来自本市警局的明星警探，同时也是戴德蒙集团董事之一的独生子，轻松考上了警校并以高分毕业，由于调配的警局人手紧缺，意外捞到了一个警探队长的职位。",
+   "text": "Star Police from the city police department, also the only son of one of Diamond Group's directors, easily passed the police academy with top grades and unexpectedly landed the position of Captain due to staffing shortages at the assigned precinct."
+  },
+  {
+   "key": "S|6|302002|16",
+   "bundle": "table 6",
+   "cn": "·“喂喂，难道我就不值得你们开一期专访吗？”这样被追着问了好几次的笔者终于向《星物质》申请了一期专访，采访的时候警探先生做了个噤声的手势，只说了一句英文转身就走，好像还觉得自己很酷。具体他说了什么我没记下来，因为笔和纸当时都扔出去砸他了。",
+   "text": "·\"Hey hey, am I not worthy of a feature interview?\" After being pestered with this question several times, the author finally applied to Pentacle Materia for an exclusive interview. During the session, Detective made a shushing gesture, uttered a single English phrase before walking away, apparently thinking himself quite cool. What exactly he said wasn't recorded, as both pen and notepad had been hurled at him by then."
+  },
+  {
+   "key": "S|6|302002|17",
+   "bundle": "table 6",
+   "cn": "·警探先生虽然在一开始给笔者留下了一无是处的印象，但除了性格问题，他作为探索员的能力还是无可挑剔的。不论是战斗还是现场勘查，警探先生都表现出了一个警探该有的水平。",
+   "text": "·Although the Detective initially left the impression of being useless, aside from personality issues, his ability as a Salvager is impeccable. Whether in Combat or at the crime scene, the Detective has demonstrated the level expected of a detective."
+  },
+  {
+   "key": "S|6|302003|0",
+   "bundle": "table 6",
+   "cn": "米莉亚·崴凡利",
+   "text": "Millia Whitevalley"
+  },
+  {
+   "key": "S|6|302003|1",
+   "bundle": "table 6",
+   "cn": "牛仔魔女",
+   "text": "Cowgirl Witch"
+  },
+  {
+   "key": "S|6|302003|2",
+   "bundle": "table 6",
+   "cn": "MILLIA",
+   "text": "MILLIA"
+  },
+  {
+   "key": "S|6|302003|3",
+   "bundle": "table 6",
+   "cn": "WHITEVALLEY",
+   "text": "WHITEVALLEY"
+  },
+  {
+   "key": "S|6|302003|4",
+   "bundle": "table 6",
+   "cn": "白羊座",
+   "text": "Aries"
+  },
+  {
+   "key": "S|6|302003|5",
+   "bundle": "table 6",
+   "cn": "生日：4月1日",
+   "text": "Birthday: April 1st"
+  },
+  {
+   "key": "S|6|302003|6",
+   "bundle": "table 6",
+   "cn": "148cm",
+   "text": "148cm"
+  },
+  {
+   "key": "S|6|302003|7",
+   "bundle": "table 6",
+   "cn": "左轮手枪",
+   "text": "Revolver"
+  },
+  {
+   "key": "S|6|302003|8",
+   "bundle": "table 6",
+   "cn": "动态视力强，射击，记动画台词",
+   "text": "Strong dynamic vision, Shooting, memorizing anime lines"
+  },
+  {
+   "key": "S|6|302003|9",
+   "bundle": "table 6",
+   "cn": "看动画片，模仿动画角色，画魔法阵",
+   "text": "Watching cartoons, imitating cartoon characters, drawing Magic Circles"
+  },
+  {
+   "key": "S|6|302003|10",
+   "bundle": "table 6",
+   "cn": "魔女;天才射手;模仿角色",
+   "text": "Witch;Shooting Prodigy;Mimic Character"
+  },
+  {
+   "key": "S|6|302003|11",
+   "bundle": "table 6",
+   "cn": "最好不要当面否认魔女的存在，毕竟她还是个孩子。",
+   "text": "It's best not to deny the existence of the Witch to her face, after all she's still a child."
+  },
+  {
+   "key": "S|6|302004|0",
+   "bundle": "table 6",
+   "cn": "康妮·艾蕾塔",
+   "text": "Connie Aletta"
+  },
+  {
+   "key": "S|6|302004|1",
+   "bundle": "table 6",
+   "cn": "神秘记者",
+   "text": "Mysterious Reporter"
+  },
+  {
+   "key": "S|6|302004|2",
+   "bundle": "table 6",
+   "cn": "CONNIE",
+   "text": "CONNIE"
+  },
+  {
+   "key": "S|6|302004|3",
+   "bundle": "table 6",
+   "cn": "ALETA",
+   "text": "ALETA"
+  },
+  {
+   "key": "S|6|302004|4",
+   "bundle": "table 6",
+   "cn": "射手座",
+   "text": "Sagittarius"
+  },
+  {
+   "key": "S|6|302004|5",
+   "bundle": "table 6",
+   "cn": "生日：11月29日",
+   "text": "Birthday: November 29"
+  },
+  {
+   "key": "S|6|302004|6",
+   "bundle": "table 6",
+   "cn": "175cm",
+   "text": "175cm"
+  },
+  {
+   "key": "S|6|302004|7",
+   "bundle": "table 6",
+   "cn": "黑桃，枪械，相机",
+   "text": "Spade, firearms, Camera"
+  },
+  {
+   "key": "S|6|302004|8",
+   "bundle": "table 6",
+   "cn": "射击，话术，整理情报",
+   "text": "Shooting, Persuasion, Organize Intelligence"
+  },
+  {
+   "key": "S|6|302004|9",
+   "bundle": "table 6",
+   "cn": "写文章，想笔名，摆弄头发",
+   "text": "Writing articles, coming up with pen names, fiddling with hair"
+  },
+  {
+   "key": "S|6|302004|10",
+   "bundle": "table 6",
+   "cn": "健谈;优雅;干练",
+   "text": "Talkative;Elegant;Capable"
+  },
+  {
+   "key": "S|6|302004|11",
+   "bundle": "table 6",
+   "cn": "什么秘密都瞒不住她。",
+   "text": "No secret can be kept from her."
+  },
+  {
+   "key": "S|6|302004|13",
+   "bundle": "table 6",
+   "cn": "自由记者，曾有过战地调查的经验，似乎知道很多常人不知道的秘密。她依靠自己的情报联系上麦塔研究中心的熟人，与公司进行接触，并轻松通过了测试。据她所说应聘探索员只是出于好奇。",
+   "text": "A freelance journalist with field investigation experience in war zones, she seems to know many secrets unknown to ordinary people. Leveraging her Intelligence, she contacted an acquaintance at the Matter Research Center, engaged with the Corporation, and easily passed the Test. According to her, she applied to be a Salvager purely out of curiosity."
+  },
+  {
+   "key": "S|6|401001|0",
+   "bundle": "table 6",
+   "cn": "妙芬",
+   "text": "Miao Fen"
+  },
+  {
+   "key": "S|6|401001|1",
+   "bundle": "table 6",
+   "cn": "摇滚女仆",
+   "text": "Rock Maid"
+  },
+  {
+   "key": "S|6|401001|2",
+   "bundle": "table 6",
+   "cn": "FEN",
+   "text": "FEN"
+  },
+  {
+   "key": "S|6|401001|3",
+   "bundle": "table 6",
+   "cn": "MIAO",
+   "text": "MIAO"
+  },
+  {
+   "key": "S|6|401001|4",
+   "bundle": "table 6",
+   "cn": "处女座",
+   "text": "Virgo"
+  },
+  {
+   "key": "S|6|401001|5",
+   "bundle": "table 6",
+   "cn": "生日：9月7日",
+   "text": "Birthday: September 7"
+  },
+  {
+   "key": "S|6|401001|6",
+   "bundle": "table 6",
+   "cn": "169cm",
+   "text": "169cm"
+  },
+  {
+   "key": "S|6|401001|7",
+   "bundle": "table 6",
+   "cn": "茶壶套装",
+   "text": "Teapot set"
+  },
+  {
+   "key": "S|6|401001|8",
+   "bundle": "table 6",
+   "cn": "泡红茶，打扫，打扮，还会一点乐器",
+   "text": "Brewing tea, cleaning, dressing up, and playing instruments a little"
+  },
+  {
+   "key": "S|6|401001|9",
+   "bundle": "table 6",
+   "cn": "看时尚杂志，打扮，购物，听流行音乐",
+   "text": "Reading fashion magazines, dressing up, shopping, listening to pop music"
+  },
+  {
+   "key": "S|6|401001|10",
+   "bundle": "table 6",
+   "cn": "时尚;小恶魔;能干",
+   "text": "Fashionable;Little Devil;Capable"
+  },
+  {
+   "key": "S|6|401001|11",
+   "bundle": "table 6",
+   "cn": "别把女仆当保姆，妙会生气的。",
+   "text": "Don't treat maids as nannies, Miao will get angry."
+  },
+  {
+   "key": "S|6|401002|0",
+   "bundle": "table 6",
+   "cn": "梦纱",
+   "text": "Moonshine"
+  },
+  {
+   "key": "S|6|401002|1",
+   "bundle": "table 6",
+   "cn": "梦中蝶",
+   "text": "Moon Butterfly"
+  },
+  {
+   "key": "S|6|401002|2",
+   "bundle": "table 6",
+   "cn": "MOONSHINE",
+   "text": "MOONSHINE"
+  },
+  {
+   "key": "S|6|401002|4",
+   "bundle": "table 6",
+   "cn": "白羊座",
+   "text": "Aries"
+  },
+  {
+   "key": "S|6|401002|5",
+   "bundle": "table 6",
+   "cn": "生日：3月21日",
+   "text": "Birthday: March 21"
+  },
+  {
+   "key": "S|6|401002|6",
+   "bundle": "table 6",
+   "cn": "159cm",
+   "text": "159cm"
+  },
+  {
+   "key": "S|6|401002|7",
+   "bundle": "table 6",
+   "cn": "蝴蝶",
+   "text": "Butterfly"
+  },
+  {
+   "key": "S|6|401002|8",
+   "bundle": "table 6",
+   "cn": "倒头就睡，做预知梦",
+   "text": "Fall asleep instantly, have Premonitory Dreams"
+  },
+  {
+   "key": "S|6|401002|9",
+   "bundle": "table 6",
+   "cn": "睡觉，收集枕头和睡帽",
+   "text": "Sleeping, collecting pillows and nightcaps"
+  },
+  {
+   "key": "S|6|401002|10",
+   "bundle": "table 6",
+   "cn": "嗜睡;预言;懒散",
+   "text": "Somnolence;Prophecy;Languor"
+  },
+  {
+   "key": "S|6|401002|11",
+   "bundle": "table 6",
+   "cn": "不要靠近梦，会变得想……睡jia……",
+   "text": "Don't get close to Moon, or you'll feel...sleepy..."
+  },
+  {
+   "key": "S|6|401003|0",
+   "bundle": "table 6",
+   "cn": "蓝希·拉古纳",
+   "text": "Lacy Laguna"
+  },
+  {
+   "key": "S|6|401003|1",
+   "bundle": "table 6",
+   "cn": "小魔术师",
+   "text": "Little Magician"
+  },
+  {
+   "key": "S|6|401003|2",
+   "bundle": "table 6",
+   "cn": "LACY",
+   "text": "LACY"
+  },
+  {
+   "key": "S|6|401003|3",
+   "bundle": "table 6",
+   "cn": "LAGUNA",
+   "text": "LAGUNA"
+  },
+  {
+   "key": "S|6|401003|4",
+   "bundle": "table 6",
+   "cn": "摩羯座",
+   "text": "Capricorn"
+  },
+  {
+   "key": "S|6|401003|5",
+   "bundle": "table 6",
+   "cn": "生日：1月9日",
+   "text": "Birthday: January 9"
+  },
+  {
+   "key": "S|6|401003|6",
+   "bundle": "table 6",
+   "cn": "113cm",
+   "text": "113cm"
+  },
+  {
+   "key": "S|6|401003|7",
+   "bundle": "table 6",
+   "cn": "小丑帽，蛤蟆蛙玩偶",
+   "text": "Jester Hat, Toad Frog Doll"
+  },
+  {
+   "key": "S|6|401003|8",
+   "bundle": "table 6",
+   "cn": "变魔术",
+   "text": "perform magic"
+  },
+  {
+   "key": "S|6|401003|9",
+   "bundle": "table 6",
+   "cn": "收集小玩具变出来，看别人开心的样子",
+   "text": "Collect little toys to bring forth joy, watching others beam with delight"
+  },
+  {
+   "key": "S|6|401003|10",
+   "bundle": "table 6",
+   "cn": "怕孤单;无口;变魔术",
+   "text": "Fear of loneliness; Taciturn; Magic"
+  },
+  {
+   "key": "S|6|401003|11",
+   "bundle": "table 6",
+   "cn": "她好像很怕自己一个人，多陪陪她。",
+   "text": "She seems afraid of being alone. Stay with her more."
+  },
+  {
+   "key": "S|6|401003|13",
+   "bundle": "table 6",
+   "cn": "在游乐园里迷路的孩子，当时受到了惊吓，年纪太小，无法提供有效信息，警方也无法找到她的家人。日后被罗格斯医疗机构收留，慢慢长大。她似乎患有空间接触后遗症，正在罗塔和罗格斯接受治疗。",
+   "text": "A child who got lost in the amusement park was frightened at the time and too young to provide useful information, so the police couldn't find her family. She was later taken in by Logos Clinic and grew up slowly. She seems to suffer from Field Contact Sequela and is currently receiving treatment at Rota and Logos."
+  },
+  {
+   "key": "S|6|401003|16",
+   "bundle": "table 6",
+   "cn": "·作为罗格斯最小的孩子，蓝受到周围许多人的照顾，兔和格会讲有趣的故事给她听，莉将她的魔术也当成了一种魔法，把她当做新来的小魔女。就这样，来罗塔体检的孩子们又多了一个，变得更热闹了。",
+   "text": "·As the youngest at Logos, Lacy is doted on by many around her; Tutu and Gazetter tell her amusing stories, while Millia treats her Magic as a form of Magic, regarding her as a new little Witch. And so, among the children coming to Rota for check-ups, there is one more, making things livelier."
+  },
+  {
+   "key": "S|6|401004|0",
+   "bundle": "table 6",
+   "cn": "爱奥丽菈",
+   "text": "Aurele"
+  },
+  {
+   "key": "S|6|401004|1",
+   "bundle": "table 6",
+   "cn": "幻想同人女",
+   "text": "Fantasy Fangirl"
+  },
+  {
+   "key": "S|6|401004|2",
+   "bundle": "table 6",
+   "cn": "AURELE",
+   "text": "AURELE"
+  },
+  {
+   "key": "S|6|401004|4",
+   "bundle": "table 6",
+   "cn": "摩羯座",
+   "text": "Capricorn"
+  },
+  {
+   "key": "S|6|401004|5",
+   "bundle": "table 6",
+   "cn": "生日：1月6日",
+   "text": "Birthday: January 6"
+  },
+  {
+   "key": "S|6|401004|6",
+   "bundle": "table 6",
+   "cn": "161cm",
+   "text": "161cm"
+  },
+  {
+   "key": "S|6|401004|7",
+   "bundle": "table 6",
+   "cn": "粉色海月水母",
+   "text": "Pink Moon Jellyfish"
+  },
+  {
+   "key": "S|6|401004|8",
+   "bundle": "table 6",
+   "cn": "安静地发呆，幻想，隐藏的同人女",
+   "text": "Quietly spacing out, fantasizing, a hidden fangirl"
+  },
+  {
+   "key": "S|6|401004|9",
+   "bundle": "table 6",
+   "cn": "看漫画和小说，创作二次元同人作品",
+   "text": "Reading manga and novels, creating 2D anime fan works"
+  },
+  {
+   "key": "S|6|401004|10",
+   "bundle": "table 6",
+   "cn": "文静;二次元爱好者;幻想少女",
+   "text": "Quiet;2D anime enthusiast;Fantasy girl"
+  },
+  {
+   "key": "S|6|401004|11",
+   "bundle": "table 6",
+   "cn": "她没睡着，只是在发呆而已，呃……也可能是幻想时间？",
+   "text": "She's not asleep, just spacing out... or maybe it's imagination time?"
+  },
+  {
+   "key": "S|6|401004|13",
+   "bundle": "table 6",
+   "cn": "大学生，总是沉浸在自己的世界里，比起三次元更喜欢漫画、小说中的人物，会把现实里的人和事都当作小说漫画似的故事。是个幻想少女，会幻想自己在漫画小说里的冒险和恋爱，甚至创作同人作品。她的穿着也是为了表现自己是故事的主人公。",
+   "text": "A college student who's always lost in her own world, preferring characters from manga and novels over real life. She views people and events around her as if they were stories from comics. A dreamy girl who fantasizes about adventures and romances from fiction, even creating fan works. Her outfits are meant to portray herself as the protagonist of a story."
+  },
+  {
+   "key": "S|6|401004|15",
+   "bundle": "table 6",
+   "cn": "·丽菈是一个很安静的女孩。平时总是静静坐在桌边，拿着粉色的本子和粉色的笔，一边在纸上写写画画，一边像在思考着什么。如果她注意到你走过去，就会藏起自己的小本子，有点害羞地走掉。所以如果碰到她在发呆，还是不要打扰她比较好。",
+   "text": "·Rele is a very quiet girl. She usually sits quietly by the table, holding her pink notebook and pink pen, scribbling on paper while seemingly deep in thought. If she notices you approaching, she'll hide her little notebook and walk away somewhat shyly. So if you see her spacing out, it's better not to disturb her."
+  },
+  {
+   "key": "S|6|401004|18",
+   "bundle": "table 6",
+   "cn": "·别看丽菈平时说话软绵绵的，性格也安安静静的，在探索时从来没有退缩过，遇到再危险的情况，她也会笑着念出一句不知道哪来的台词，坦然面对一切，就像热血漫画里的主人公那样冲在前面，独自挑战强大的灰物。白鸽老师说，这可能也是她激发创作灵感的一种方式，通过“体验”来获得素材。怪不得每次看丽菈的漫画都有一种身临其境的感觉。",
+   "text": "Don't be fooled by Rele's soft, gentle way of speaking and her quiet nature—she never backs down while Exploring. No matter how dangerous things get, she smiles, quotes some mysterious line, and faces it all calmly, charging ahead just like the protagonist of a shonen manga, single-handedly taking on powerful Ashen Creatures. Instructor Dove says this might be how she sparks creativity, gathering Material through \"experience.\" No wonder reading Rele's manga always feels so immersive."
+  },
+  {
+   "key": "S|6|401005|0",
+   "bundle": "table 6",
+   "cn": "四喜",
+   "text": "Sixi"
+  },
+  {
+   "key": "S|6|401005|1",
+   "bundle": "table 6",
+   "cn": "神机妙算",
+   "text": "Divine Calculator"
+  },
+  {
+   "key": "S|6|401005|2",
+   "bundle": "table 6",
+   "cn": "SIXI",
+   "text": "SIXI"
+  },
+  {
+   "key": "S|6|401005|4",
+   "bundle": "table 6",
+   "cn": "水瓶座",
+   "text": "Aquarius"
+  },
+  {
+   "key": "S|6|401005|5",
+   "bundle": "table 6",
+   "cn": "生日：2月1日",
+   "text": "Birthday: February 1st"
+  },
+  {
+   "key": "S|6|401005|6",
+   "bundle": "table 6",
+   "cn": "173cm",
+   "text": "173cm"
+  },
+  {
+   "key": "S|6|401005|7",
+   "bundle": "table 6",
+   "cn": "鹊鸲，麻将",
+   "text": "Magpie Robin, Mahjong"
+  },
+  {
+   "key": "S|6|401005|8",
+   "bundle": "table 6",
+   "cn": "计算，卜卦，忽悠人",
+   "text": "Calculation, divination, trickery."
+  },
+  {
+   "key": "S|6|401005|9",
+   "bundle": "table 6",
+   "cn": "打麻将，棋牌游戏，以小博大",
+   "text": "Playing Mahjong, Board Games, Profiting from Small Bets"
+  },
+  {
+   "key": "S|6|401005|10",
+   "bundle": "table 6",
+   "cn": "精明;松弛;难以捉摸",
+   "text": "Astute;Relaxed;Elusive"
+  },
+  {
+   "key": "S|6|401005|11",
+   "bundle": "table 6",
+   "cn": "她似乎能看见命运的形状。",
+   "text": "She seems to be able to see the shape of Fate."
+  },
+  {
+   "key": "S|6|401005|16",
+   "bundle": "table 6",
+   "cn": "·沉迷于打麻将的四喜，另一方面又是个潮流时尚爱好者。她的好友妙告诉我们，她和四喜两人有着类似的时尚偏好，常常在一番逛街购物后，再去改造新购的服装和饰品。不过两人的风格倒是不太一样，妙总想让四喜也试试她喜欢的风格。有些人觉得很奇怪，四喜平时看起来懒懒散散，很悠闲的样子，在穿着打扮上看起来却好像很花时间。但据说她换装与化妆的速度极快，是连急性子的妙都会惊讶的程度。",
+   "text": "·SiXi is addicted to Mahjong, yet she's also a fashion enthusiast. Her friend Miao told us that they share similar tastes in fashion, often going shopping together before customizing their newly bought outfits and accessories. However, their styles are quite different; Miao always wants SiXi to try out the styles she likes. Some find it strange that SiXi usually looks so languid and laid-back, yet seems to spend a lot of time on her appearance. But rumor has it that she dresses up and applies makeup with incredible speed—enough to surprise even the impatient Miao."
+  },
+  {
+   "key": "S|6|401005|17",
+   "bundle": "table 6",
+   "cn": "·四喜的老家江中洲因为一部电视剧出了名，涌进了不少游客。他们都为了打卡剧中的地点前往江中洲算命求签——这部作品笔者也知道，是古装剧《祈君青云》。据说当地有一群算命先生，其中还有个特别有名的神算子家族，当笔者好奇地问四喜知不知道这个神算子家族的时候，四喜却一反平时大大咧咧的形象，奉劝我们要相信科学，不要迷信。不过，她有时候会给关系好的探索员算个卦，据说还挺灵验的。",
+   "text": "· Sixi's hometown, Jiangzhongzhou, became famous due to a TV drama, drawing in many tourists. They all head to Jiangzhongzhou to check-in at the drama's locations for fortune-telling and drawing lots—this work, as the author knows, is the costume drama \"Prayer for Azure Skies\". It's said there's a group of fortune-tellers there, including a particularly famous master fortune-teller Clan. When the author curiously asked Sixi if she knew about this master fortune-teller Clan, Sixi, breaking from her usual carefree demeanor, advised us to believe in science and not in superstition. However, she sometimes tells fortunes for close Salvagers, which is said to be quite accurate."
+  },
+  {
+   "key": "S|6|401005|18",
+   "bundle": "table 6",
+   "cn": "·四喜来到罗塔后，老家的古董店还开着，她说她每个月会回去一次，平时也开着网店，似乎对古物有着很特别的情感。她同队的探索员发现，她格外留意散落在空间的书籍和老旧物件。“老物件虽然开不了口，但它们每时每刻都在讲着它们的故事。”四喜这么说的时候，眼睛罕见地亮了起来。——“我能看见那样的故事哦~是个好故事哎。”",
+   "text": "·SiXi came to Rota, yet her family's antique shop back home is still open. She says she returns once a month, and runs an online shop the rest of the time, seeming to harbor a particular affection for antiques. Her fellow Salvagers have noticed that she pays special attention to Books and old objects Scattered across the field. \"Though old objects cannot speak, they tell their stories every single moment.\" When SiXi said this, her eyes lit up rarely. —\"I can see such stories~ It's a good story.\""
+  },
+  {
+   "key": "S|6|402001|0",
+   "bundle": "table 6",
+   "cn": "良泊",
+   "text": "Bo Liang"
+  },
+  {
+   "key": "S|6|402001|1",
+   "bundle": "table 6",
+   "cn": "茶楼老板",
+   "text": "Teahouse Owner"
+  },
+  {
+   "key": "S|6|402001|2",
+   "bundle": "table 6",
+   "cn": "BO",
+   "text": "BO"
+  },
+  {
+   "key": "S|6|402001|3",
+   "bundle": "table 6",
+   "cn": "LIANG",
+   "text": "LIANG"
+  },
+  {
+   "key": "S|6|402001|4",
+   "bundle": "table 6",
+   "cn": "金牛座",
+   "text": "Taurus"
+  },
+  {
+   "key": "S|6|402001|5",
+   "bundle": "table 6",
+   "cn": "生日：5月9日",
+   "text": "Birthday: May 9"
+  },
+  {
+   "key": "S|6|402001|6",
+   "bundle": "table 6",
+   "cn": "186cm",
+   "text": "186cm"
+  },
+  {
+   "key": "S|6|402001|7",
+   "bundle": "table 6",
+   "cn": "玉佩，茶器",
+   "text": "Jade Pendant, Tea Set"
+  },
+  {
+   "key": "S|6|402001|8",
+   "bundle": "table 6",
+   "cn": "茶艺，武术",
+   "text": "Tea Ceremony, Martial Arts"
+  },
+  {
+   "key": "S|6|402001|9",
+   "bundle": "table 6",
+   "cn": "品茗，收集茶器玉器",
+   "text": "Tea Appreciation, collecting Tea Sets and Jade Wares"
+  },
+  {
+   "key": "S|6|402001|10",
+   "bundle": "table 6",
+   "cn": "慢性子;沉稳;守旧",
+   "text": "Slow-paced; Steady; Conservative"
+  },
+  {
+   "key": "S|6|402001|11",
+   "bundle": "table 6",
+   "cn": "守旧不等于古板，其实他也有些冷幽默在的。",
+   "text": "Being old-fashioned doesn't mean being rigid—he actually has some dry humor."
+  },
+  {
+   "key": "S|6|402001|13",
+   "bundle": "table 6",
+   "cn": "出生在大城市，家里一直在经营茶叶生意。少年时期为强身健体学过武术。成年后继承了家里的一栋古老茶楼尝试经营。",
+   "text": "Born in a big city, his family had been running a tea business. In his youth, he studied Martial Arts to strengthen his body. As an adult, he inherited an ancient teahouse from his family and attempted to run it."
+  },
+  {
+   "key": "S|6|402001|16",
+   "bundle": "table 6",
+   "cn": "·良泊曾经对妙的倒茶技术赞叹有加，甚至说过像雇她去茶楼表演之类的话，听说被妙果断拒绝了。“虽求贤若渴，但也不能强求。”良泊先生看着妙表演倒茶，发出惋惜的感叹，看来他真的很想把妙挖走啊！",
+   "text": "·Bo Liang once praised Miao's tea-pouring skills highly, even mentioning ideas like hiring her for performances at the teahouse, though it's said Miao firmly refused. 'Though talent is hard to come by, one shouldn't force matters.' Watching Miao perform the tea-pouring, Mr. Bo Liang sighed regretfully—it seems he really wanted to poach her!"
+  },
+  {
+   "key": "S|6|402001|17",
+   "bundle": "table 6",
+   "cn": "·身为茶楼老板的良泊，从小就看着父母开茶楼，经营茶叶生意，从而学了不少生意人的谈话技巧，他善于观察来往客人的言行举止，也乐于观看世间百态，但好像从来没有哪件事能让他表露出强烈的情绪。",
+   "text": "·As the Teahouse Owner, Bo Liang grew up watching his parents run the teahouse and tea business, learning many merchants' conversational skills. He excels at observing the words and deeds of customers and enjoys watching worldly affairs, yet nothing seems to evoke strong emotions from him."
+  },
+  {
+   "key": "S|6|402001|18",
+   "bundle": "table 6",
+   "cn": "·良泊先生行事稳重，从小学习古老的东方武术，在空间探索时常常显得游刃有余。遇到灰物时，他总能注意到身边每个人的状态，如果看出有人力不从心，他就会主动挺身而出，保护身边的队员。",
+   "text": "·Bo Liang conducts himself with steady composure. Having studied ancient Eastern Martial Arts since childhood, he often appears effortlessly capable when Exploring fields. When encountering Ashen Creatures, he always remains aware of each teammate's condition. Should he notice anyone struggling, he readily steps forward to protect his fellow squad members."
+  },
+  {
+   "key": "S|6|402002|0",
+   "bundle": "table 6",
+   "cn": "洛洛莓",
+   "text": "Lolomay"
+  },
+  {
+   "key": "S|6|402002|1",
+   "bundle": "table 6",
+   "cn": "命运占卜师",
+   "text": "Fortune Teller"
+  },
+  {
+   "key": "S|6|402002|2",
+   "bundle": "table 6",
+   "cn": "LOLOMAY",
+   "text": "LOLOMAY"
+  },
+  {
+   "key": "S|6|402002|4",
+   "bundle": "table 6",
+   "cn": "双子座",
+   "text": "Gemini"
+  },
+  {
+   "key": "S|6|402002|5",
+   "bundle": "table 6",
+   "cn": "生日：5月22日",
+   "text": "Birthday: May 22"
+  },
+  {
+   "key": "S|6|402002|6",
+   "bundle": "table 6",
+   "cn": "159cm",
+   "text": "159cm"
+  },
+  {
+   "key": "S|6|402002|7",
+   "bundle": "table 6",
+   "cn": "沙漏，钥匙和锁",
+   "text": "Hourglass, Key and lock"
+  },
+  {
+   "key": "S|6|402002|8",
+   "bundle": "table 6",
+   "cn": "做手工配饰，改造衣服，占卜",
+   "text": "Making handmade accessories, altering clothes, Divination"
+  },
+  {
+   "key": "S|6|402002|9",
+   "bundle": "table 6",
+   "cn": "上网，神秘学，占卜，哥特风改造",
+   "text": "Surfing the internet, Mysticism, Divination, Gothic-style remodeling"
+  },
+  {
+   "key": "S|6|402002|10",
+   "bundle": "table 6",
+   "cn": "内向;害羞;电波",
+   "text": "Introverted; Shy; Denpa"
+  },
+  {
+   "key": "S|6|402002|11",
+   "bundle": "table 6",
+   "cn": "她在网上和现实里完全不像同一个人，还是当网友吧。",
+   "text": "She's like a totally different person online versus in real life. Better keep her as an internet friend."
+  },
+  {
+   "key": "S|6|402002|13",
+   "bundle": "table 6",
+   "cn": "疯咖网站上的资深用户，不知道从哪里听说了公司的研究内容，自己找来了公司并顺利通过稳定性测试。在网上是个每天坚持更新占卜内容的网络占卜师。",
+   "text": "A senior user on FormCup who somehow heard about the Corporation's research and came on their own, passing the stability test with ease. Online, they're a Cyber Diviner who updates Divination content daily."
+  },
+  {
+   "key": "S|6|402002|18",
+   "bundle": "table 6",
+   "cn": "·“借助异世界的力量”，其实一直以来都是通过空间进行的一种观测——据说洛洛莓似乎能窥见未知世界的景象，这成了她占卜的依据。但在多次尝试后，洛洛莓发现自己窥见“异世界”的时间是有限的，现在她常用沙漏来估算自己观测空间的时间。",
+   "text": "·\"By borrowing the power of the Otherworld\"—it was actually a form of observation conducted through the field all along. It's said that Lolomay seems able to glimpse visions of the Unknown, which became the basis for her Divination. But after numerous attempts, Lolomay discovered her glimpses into the \"Otherworld\" were time-limited. Now she often uses Hourglasses to estimate her observation time within the field."
+  },
+  {
+   "key": "S|6|402003|0",
+   "bundle": "table 6",
+   "cn": "奈茜",
+   "text": "Nicy"
+  },
+  {
+   "key": "S|6|402003|1",
+   "bundle": "table 6",
+   "cn": "守财千金",
+   "text": "The Heiress"
+  },
+  {
+   "key": "S|6|402003|2",
+   "bundle": "table 6",
+   "cn": "NICY",
+   "text": "NICY"
+  },
+  {
+   "key": "S|6|402003|4",
+   "bundle": "table 6",
+   "cn": "金牛座",
+   "text": "Taurus"
+  },
+  {
+   "key": "S|6|402003|5",
+   "bundle": "table 6",
+   "cn": "生日：5月13日",
+   "text": "Birthday: May 13"
+  },
+  {
+   "key": "S|6|402003|6",
+   "bundle": "table 6",
+   "cn": "168cm",
+   "text": "168cm"
+  },
+  {
+   "key": "S|6|402003|7",
+   "bundle": "table 6",
+   "cn": "珍珠",
+   "text": "Pearl"
+  },
+  {
+   "key": "S|6|402003|8",
+   "bundle": "table 6",
+   "cn": "赚钱，购物",
+   "text": "Making money, Shopping"
+  },
+  {
+   "key": "S|6|402003|9",
+   "bundle": "table 6",
+   "cn": "钱，大额的数字，浏览新品目录",
+   "text": "Money, large sums, browsing new catalogs"
+  },
+  {
+   "key": "S|6|402003|10",
+   "bundle": "table 6",
+   "cn": "精明;贪财;独立;冒险",
+   "text": "Shrewd;Greedy;Independent;Adventurous"
+  },
+  {
+   "key": "S|6|402003|11",
+   "bundle": "table 6",
+   "cn": "向她借钱的话要小心，利息……呜呜，利息……",
+   "text": "Be careful when borrowing from her, the interest... sob, the interest..."
+  },
+  {
+   "key": "S|6|402003|13",
+   "bundle": "table 6",
+   "cn": "某集团财阀的富家子女，通过招聘网站提交了入职申请，经过测试后顺利成为了一名探索员。除了公司里的工作，还在自己做生意投资，从而积累了不少储蓄，保持着现在的生活品质。",
+   "text": "A wealthy scion of a conglomerate family submitted an employment application through a recruitment website. After passing the Test, they successfully became a Salvager. In addition to their work at the Corporation, they also run their own business investments, accumulating substantial savings to maintain their current standard of living."
+  },
+  {
+   "key": "S|6|402003|15",
+   "bundle": "table 6",
+   "cn": "·三句话不离钱，这就是奈茜。用她的话来说：“委屈了什么都不能委屈了自己。”“这可是一种精致的利己主义。”每天的消费额度和时间安排都被奈茜记在随身携带的小本子里。身边的同事求她帮忙常常会被要求付费，因此受到冒犯的人都会对她敬而远之。",
+   "text": "·Never three sentences without mentioning money—that's Nicy for you. As she puts it: \"Sacrifice anything but your own comfort.\" \"This is refined egoism.\" Her daily spending limits and schedules are all meticulously recorded in a little notebook she carries around. Colleagues asking for her help often get charged, leaving many offended and keeping their distance."
+  },
+  {
+   "key": "S|6|402003|16",
+   "bundle": "table 6",
+   "cn": "·和奈茜她聊一会天，就能了解到许多平时注意不到的理财小技巧。只要在“当日额度”的范围内，奈茜也会大大方方地向身边的人伸出援手，当然，也要在本子上记下一笔。“任何一件小事都有它的价值。”这就是奈茜的想法。",
+   "text": "·Chatting with Nicy for a while reveals many overlooked money management tips. As long as it's within the Daily Limit, she'll generously lend a hand to those around her—though she'll be sure to jot it down in her notebook. \"Every little thing has its value.\" That's Nicy's philosophy."
+  },
+  {
+   "key": "S|6|402003|18",
+   "bundle": "table 6",
+   "cn": "·精致利己主义的奈茜小姐也会有烦恼的时候。一看到某人不求回报地付出太多，她就会变得难以忍受。“这样是坚持不下去的……真没办法，就让我来卖你个人情吧。”这样说着，实在看不下去的奈茜小姐即便在毫不退让的金钱问题上也会做出让步。这样看来，奈茜小姐好像还挺乐于助人的？",
+   "text": "·Even the meticulously self-interested Miss Nicy has her moments of distress. Seeing someone give too much without expecting anything in return becomes unbearable for her. \"This isn't sustainable... Fine then, I'll owe you a favor.\" With these words, Miss Nicy—who simply couldn't stand by—would even compromise on her usually unyielding stance regarding money. Come to think of it, doesn't Miss Nicy seem quite helpful?"
+  },
+  {
+   "key": "S|6|403001|0",
+   "bundle": "table 6",
+   "cn": "白桃桃子",
+   "text": "Hakuto Momoko"
+  },
+  {
+   "key": "S|6|403001|1",
+   "bundle": "table 6",
+   "cn": "粉红偶像",
+   "text": "Pretty Idol"
+  },
+  {
+   "key": "S|6|403001|2",
+   "bundle": "table 6",
+   "cn": "MOMOKO",
+   "text": "MOMOKO"
+  },
+  {
+   "key": "S|6|403001|3",
+   "bundle": "table 6",
+   "cn": "HAKUTO",
+   "text": "HAKUTO"
+  },
+  {
+   "key": "S|6|403001|4",
+   "bundle": "table 6",
+   "cn": "狮子座",
+   "text": "Leo"
+  },
+  {
+   "key": "S|6|403001|5",
+   "bundle": "table 6",
+   "cn": "生日：8月9日",
+   "text": "Birthday: August 9"
+  },
+  {
+   "key": "S|6|403001|6",
+   "bundle": "table 6",
+   "cn": "159cm",
+   "text": "159cm"
+  },
+  {
+   "key": "S|6|403001|7",
+   "bundle": "table 6",
+   "cn": "桃子",
+   "text": "Momo"
+  },
+  {
+   "key": "S|6|403001|8",
+   "bundle": "table 6",
+   "cn": "唱歌，跳舞，吹泡泡（肺活量大）",
+   "text": "Singing, dancing, bubble-blowing (great lung capacity)"
+  },
+  {
+   "key": "S|6|403001|9",
+   "bundle": "table 6",
+   "cn": "听音乐，聊天，活跃气氛",
+   "text": "Listen to music, chat, liven up the atmosphere"
+  },
+  {
+   "key": "S|6|403001|10",
+   "bundle": "table 6",
+   "cn": "偶像;活泼;正能量",
+   "text": "Idol;Lively;Positive Energy"
+  },
+  {
+   "key": "S|6|403001|11",
+   "bundle": "table 6",
+   "cn": "有时候让她休息一下吧。",
+   "text": "Sometimes just let her take a break."
+  },
+  {
+   "key": "S|6|403002|0",
+   "bundle": "table 6",
+   "cn": "安兔兔",
+   "text": "An Tutu"
+  },
+  {
+   "key": "S|6|403002|1",
+   "bundle": "table 6",
+   "cn": "月宫小兔",
+   "text": "The Moon Rabbit"
+  },
+  {
+   "key": "S|6|403002|2",
+   "bundle": "table 6",
+   "cn": "TUTU",
+   "text": "TUTU"
+  },
+  {
+   "key": "S|6|403002|3",
+   "bundle": "table 6",
+   "cn": "AN",
+   "text": "AN"
+  },
+  {
+   "key": "S|6|403002|4",
+   "bundle": "table 6",
+   "cn": "双子座",
+   "text": "Gemini"
+  },
+  {
+   "key": "S|6|403002|5",
+   "bundle": "table 6",
+   "cn": "生日：6月1日",
+   "text": "Birthday: June 1st"
+  },
+  {
+   "key": "S|6|403002|6",
+   "bundle": "table 6",
+   "cn": "143cm",
+   "text": "143cm"
+  },
+  {
+   "key": "S|6|403002|7",
+   "bundle": "table 6",
+   "cn": "兔子",
+   "text": "rabbit"
+  },
+  {
+   "key": "S|6|403002|8",
+   "bundle": "table 6",
+   "cn": "讲故事，倾听",
+   "text": "Storytelling, Listening"
+  },
+  {
+   "key": "S|6|403002|9",
+   "bundle": "table 6",
+   "cn": "听故事，照顾小兔子",
+   "text": "Listening to stories, taking care of little bunnies"
+  },
+  {
+   "key": "S|6|403002|10",
+   "bundle": "table 6",
+   "cn": "善良;贴心;小路痴",
+   "text": "Kind;Considerate;Directionally challenged"
+  },
+  {
+   "key": "S|6|403002|11",
+   "bundle": "table 6",
+   "cn": "兔要是迟到的话多半是因为迷路了，快去找她吧。",
+   "text": "If Tutu is late, she's probably lost. Go find her quickly."
+  },
+  {
+   "key": "S|6|403003|0",
+   "bundle": "table 6",
+   "cn": "明琪慧",
+   "text": "Ming Qihui"
+  },
+  {
+   "key": "S|6|403003|1",
+   "bundle": "table 6",
+   "cn": "网红博主",
+   "text": "Influencer Girl"
+  },
+  {
+   "key": "S|6|403003|2",
+   "bundle": "table 6",
+   "cn": "QIHUI",
+   "text": "QIHUI"
+  },
+  {
+   "key": "S|6|403003|3",
+   "bundle": "table 6",
+   "cn": "MING",
+   "text": "MING"
+  },
+  {
+   "key": "S|6|403003|4",
+   "bundle": "table 6",
+   "cn": "金牛座",
+   "text": "Taurus"
+  },
+  {
+   "key": "S|6|403003|5",
+   "bundle": "table 6",
+   "cn": "生日：5月7日",
+   "text": "Birthday: May 7"
+  },
+  {
+   "key": "S|6|403003|6",
+   "bundle": "table 6",
+   "cn": "157cm",
+   "text": "157cm"
+  },
+  {
+   "key": "S|6|403003|7",
+   "bundle": "table 6",
+   "cn": "爱心和蝴蝶结",
+   "text": "Heart and Bow"
+  },
+  {
+   "key": "S|6|403003|8",
+   "bundle": "table 6",
+   "cn": "WINK眨眼，对自拍很自信",
+   "text": "WINK, confident in selfies"
+  },
+  {
+   "key": "S|6|403003|9",
+   "bundle": "table 6",
+   "cn": "买买买，吃甜品",
+   "text": "Shop till you drop, indulge in desserts"
+  },
+  {
+   "key": "S|6|403003|10",
+   "bundle": "table 6",
+   "cn": "活泼;购物狂;自说自话",
+   "text": "Lively;Shopaholic;Monologue"
+  },
+  {
+   "key": "S|6|403003|11",
+   "bundle": "table 6",
+   "cn": "琪一个人就能聊天，你甚至说不上一句话，天哪！",
+   "text": "Qiqi can carry a conversation all by herself—you can't even get a word in, oh my!"
+  },
+  {
+   "key": "S|6|403003|13",
+   "bundle": "table 6",
+   "cn": "是在网上有一定粉丝量的生活类小网红博主“琪琪买买买”，平时会在疯咖网上发一些购物分享、生活记录，时尚和流行的意见表达者。总是网购过多的东西，收集了很多盲盒，走到哪里都吵吵闹闹的，什么情绪都写在脸上。似乎很有钱。",
+   "text": "She's Qiqi's Shopping Spree, a lifestyle micro-influencer with a decent online following. Usually posting shopping hauls and life logs on FormCup, she's a trendsetter expressing views on fashion and pop culture. Always ordering way too much online, collecting tons of Blind Boxes, making noise wherever she goes with every emotion written on her face. Seems to be loaded."
+  },
+  {
+   "key": "S|6|403003|18",
+   "bundle": "table 6",
+   "cn": "·笔者在琪琪的强烈要求下进行了采访，采访结束后，却也对她改观了不少。琪琪在做探索员的同时也在做网红博主，也许就是因为这份第二职业，让她成为了“时间管理大师”，探索直播两不误。虽然有时候还是有点小冒失，但总体来说，她确实做到了没有让任何一位朋友失望。",
+   "text": "·At Qiqi's strong request, the author conducted an interview, but came away with a changed impression of her. While working as a Salvager, Qiqi also maintains her career as an Influencer Girl - perhaps this second profession is what earned her the title of 'Time Management Master', excelling at both Exploring and livestreaming. Though occasionally a bit careless, overall she hasn't disappointed any of her friends."
+  },
+  {
+   "key": "S|6|403004|0",
+   "bundle": "table 6",
+   "cn": "宁蒙",
+   "text": "Ning Meng"
+  },
+  {
+   "key": "S|6|403004|1",
+   "bundle": "table 6",
+   "cn": "灰蓝偶像",
+   "text": "Cool Idol"
+  },
+  {
+   "key": "S|6|403004|2",
+   "bundle": "table 6",
+   "cn": "MENG",
+   "text": "MENG"
+  },
+  {
+   "key": "S|6|403004|3",
+   "bundle": "table 6",
+   "cn": "NING",
+   "text": "NING"
+  },
+  {
+   "key": "S|6|403004|4",
+   "bundle": "table 6",
+   "cn": "双子座",
+   "text": "Gemini"
+  },
+  {
+   "key": "S|6|403004|5",
+   "bundle": "table 6",
+   "cn": "生日：6月6日",
+   "text": "Birthday: June 6"
+  },
+  {
+   "key": "S|6|403004|6",
+   "bundle": "table 6",
+   "cn": "160cm",
+   "text": "160cm"
+  },
+  {
+   "key": "S|6|403004|7",
+   "bundle": "table 6",
+   "cn": "柠檬",
+   "text": "Lemon"
+  },
+  {
+   "key": "S|6|403004|8",
+   "bundle": "table 6",
+   "cn": "唱歌，跳舞",
+   "text": "Singing, dancing"
+  },
+  {
+   "key": "S|6|403004|9",
+   "bundle": "table 6",
+   "cn": "唱歌",
+   "text": "singing"
+  },
+  {
+   "key": "S|6|403004|10",
+   "bundle": "table 6",
+   "cn": "唱歌是生命",
+   "text": "Singing is life"
+  },
+  {
+   "key": "S|6|403004|11",
+   "bundle": "table 6",
+   "cn": "要注意时常提醒她休息与放松",
+   "text": "Remember to remind her to take breaks and relax regularly"
+  },
+  {
+   "key": "S|54|41101|0",
+   "bundle": "table 54",
+   "cn": "菲",
+   "text": "Fei"
+  },
+  {
+   "key": "S|54|41101|1",
+   "bundle": "table 54",
+   "cn": "菲的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Fei avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|41102|0",
+   "bundle": "table 54",
+   "cn": "芙",
+   "text": "Flavoure"
+  },
+  {
+   "key": "S|54|41102|1",
+   "bundle": "table 54",
+   "cn": "芙的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Flavoure avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|41103|0",
+   "bundle": "table 54",
+   "cn": "光",
+   "text": "Hikari"
+  },
+  {
+   "key": "S|54|41103|1",
+   "bundle": "table 54",
+   "cn": "光的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Hikari avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|41104|0",
+   "bundle": "table 54",
+   "cn": "格",
+   "text": "Gazetter"
+  },
+  {
+   "key": "S|54|41104|1",
+   "bundle": "table 54",
+   "cn": "格的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Gazetter's avatar sticker， which can be changed in the phone's personal avatar settings。"
+  },
+  {
+   "key": "S|54|41201|0",
+   "bundle": "table 54",
+   "cn": "诗",
+   "text": "Shiika"
+  },
+  {
+   "key": "S|54|41201|1",
+   "bundle": "table 54",
+   "cn": "诗的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Shiika avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|41202|0",
+   "bundle": "table 54",
+   "cn": "可",
+   "text": "Cacao"
+  },
+  {
+   "key": "S|54|41202|1",
+   "bundle": "table 54",
+   "cn": "可的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Cacao avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|41203|0",
+   "bundle": "table 54",
+   "cn": "威",
+   "text": "Will"
+  },
+  {
+   "key": "S|54|41203|1",
+   "bundle": "table 54",
+   "cn": "威的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Will avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|41301|0",
+   "bundle": "table 54",
+   "cn": "帕",
+   "text": "Par"
+  },
+  {
+   "key": "S|54|41301|1",
+   "bundle": "table 54",
+   "cn": "帕的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Par avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|41302|0",
+   "bundle": "table 54",
+   "cn": "鸽",
+   "text": "Dove"
+  },
+  {
+   "key": "S|54|41302|1",
+   "bundle": "table 54",
+   "cn": "鸽的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Dove avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|42101|0",
+   "bundle": "table 54",
+   "cn": "伏",
+   "text": "Musubi"
+  },
+  {
+   "key": "S|54|42101|1",
+   "bundle": "table 54",
+   "cn": "伏的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Musubi avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|42102|0",
+   "bundle": "table 54",
+   "cn": "虎",
+   "text": "Tiger"
+  },
+  {
+   "key": "S|54|42102|1",
+   "bundle": "table 54",
+   "cn": "虎的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Tiger avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|42103|0",
+   "bundle": "table 54",
+   "cn": "橙",
+   "text": "Tangerine"
+  },
+  {
+   "key": "S|54|42103|1",
+   "bundle": "table 54",
+   "cn": "橙的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Tangerine avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|42201|0",
+   "bundle": "table 54",
+   "cn": "珂",
+   "text": "Coco"
+  },
+  {
+   "key": "S|54|42201|1",
+   "bundle": "table 54",
+   "cn": "珂的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Coco avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|42202|0",
+   "bundle": "table 54",
+   "cn": "莫",
+   "text": "Mo"
+  },
+  {
+   "key": "S|54|42202|1",
+   "bundle": "table 54",
+   "cn": "莫的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mo avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|42203|0",
+   "bundle": "table 54",
+   "cn": "芥",
+   "text": "Sage"
+  },
+  {
+   "key": "S|54|42203|1",
+   "bundle": "table 54",
+   "cn": "芥的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Sage avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|42204|0",
+   "bundle": "table 54",
+   "cn": "乌",
+   "text": "Unna"
+  },
+  {
+   "key": "S|54|42204|1",
+   "bundle": "table 54",
+   "cn": "乌的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Unna's Avatar Sticker, which can be changed in the phone's personal avatar."
+  },
+  {
+   "key": "S|54|43102|0",
+   "bundle": "table 54",
+   "cn": "琳",
+   "text": "Lynn"
+  },
+  {
+   "key": "S|54|43102|1",
+   "bundle": "table 54",
+   "cn": "琳的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lynn avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|43103|0",
+   "bundle": "table 54",
+   "cn": "丹",
+   "text": "Dan"
+  },
+  {
+   "key": "S|54|43103|1",
+   "bundle": "table 54",
+   "cn": "丹的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Dan avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|43104|0",
+   "bundle": "table 54",
+   "cn": "辉",
+   "text": "Naoki"
+  },
+  {
+   "key": "S|54|43104|1",
+   "bundle": "table 54",
+   "cn": "辉的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Naoki's avatar sticker. Can be changed in the phone's profile picture settings."
+  },
+  {
+   "key": "S|54|43201|0",
+   "bundle": "table 54",
+   "cn": "卡",
+   "text": "Catherine"
+  },
+  {
+   "key": "S|54|43201|1",
+   "bundle": "table 54",
+   "cn": "卡的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Catherine avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|43202|0",
+   "bundle": "table 54",
+   "cn": "莱",
+   "text": "Lexy"
+  },
+  {
+   "key": "S|54|43202|1",
+   "bundle": "table 54",
+   "cn": "莱的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lexy avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|43203|0",
+   "bundle": "table 54",
+   "cn": "莉",
+   "text": "Millia"
+  },
+  {
+   "key": "S|54|43203|1",
+   "bundle": "table 54",
+   "cn": "莉的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Millia avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|43204|0",
+   "bundle": "table 54",
+   "cn": "蕾",
+   "text": "Lei"
+  },
+  {
+   "key": "S|54|43204|1",
+   "bundle": "table 54",
+   "cn": "蕾的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Lei's Avatar Sticker, which can be replaced in the phone's personal avatar."
+  },
+  {
+   "key": "S|54|44101|0",
+   "bundle": "table 54",
+   "cn": "妙",
+   "text": "Miao"
+  },
+  {
+   "key": "S|54|44101|1",
+   "bundle": "table 54",
+   "cn": "妙的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Miao avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44102|0",
+   "bundle": "table 54",
+   "cn": "梦",
+   "text": "Luna"
+  },
+  {
+   "key": "S|54|44102|1",
+   "bundle": "table 54",
+   "cn": "梦的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Luna avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44103|0",
+   "bundle": "table 54",
+   "cn": "蓝",
+   "text": "Lacy"
+  },
+  {
+   "key": "S|54|44103|1",
+   "bundle": "table 54",
+   "cn": "蓝的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lacy avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44104|0",
+   "bundle": "table 54",
+   "cn": "爱",
+   "text": "Auraleela"
+  },
+  {
+   "key": "S|54|44104|1",
+   "bundle": "table 54",
+   "cn": "爱的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Auraleela avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44105|0",
+   "bundle": "table 54",
+   "cn": "喜",
+   "text": "Xi"
+  },
+  {
+   "key": "S|54|44105|1",
+   "bundle": "table 54",
+   "cn": "喜的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Xi avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44201|0",
+   "bundle": "table 54",
+   "cn": "良",
+   "text": "Ryo"
+  },
+  {
+   "key": "S|54|44201|1",
+   "bundle": "table 54",
+   "cn": "良的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Ryo avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44202|0",
+   "bundle": "table 54",
+   "cn": "洛",
+   "text": "Lolomay"
+  },
+  {
+   "key": "S|54|44202|1",
+   "bundle": "table 54",
+   "cn": "洛的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lolomay avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44203|0",
+   "bundle": "table 54",
+   "cn": "奈",
+   "text": "Nicy"
+  },
+  {
+   "key": "S|54|44203|1",
+   "bundle": "table 54",
+   "cn": "奈的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Nicy avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44301|0",
+   "bundle": "table 54",
+   "cn": "桃",
+   "text": "Momoko"
+  },
+  {
+   "key": "S|54|44301|1",
+   "bundle": "table 54",
+   "cn": "桃的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Momoko avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44302|0",
+   "bundle": "table 54",
+   "cn": "兔",
+   "text": "Bunnie"
+  },
+  {
+   "key": "S|54|44302|1",
+   "bundle": "table 54",
+   "cn": "兔的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Bunnie avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44303|0",
+   "bundle": "table 54",
+   "cn": "琪",
+   "text": "Cheryl"
+  },
+  {
+   "key": "S|54|44303|1",
+   "bundle": "table 54",
+   "cn": "琪的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Cheryl avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|44304|0",
+   "bundle": "table 54",
+   "cn": "宁",
+   "text": "Ning"
+  },
+  {
+   "key": "S|54|44304|1",
+   "bundle": "table 54",
+   "cn": "宁的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Ning's avatar sticker, can be changed in the phone's profile picture settings."
+  },
+  {
+   "key": "S|54|9001|0",
+   "bundle": "table 54",
+   "cn": "菇菇",
+   "text": "Shroomie"
+  },
+  {
+   "key": "S|54|9001|1",
+   "bundle": "table 54",
+   "cn": "菇菇的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Shroomie avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9002|0",
+   "bundle": "table 54",
+   "cn": "果冻菇",
+   "text": "Jelly Shroomie"
+  },
+  {
+   "key": "S|54|9002|1",
+   "bundle": "table 54",
+   "cn": "果冻菇的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Jelly Shroomie avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9003|0",
+   "bundle": "table 54",
+   "cn": "南瓜的笑容",
+   "text": "Pumpkin's Smile"
+  },
+  {
+   "key": "S|54|9003|1",
+   "bundle": "table 54",
+   "cn": "南瓜的笑容的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Pumpkin's Smile avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9004|0",
+   "bundle": "table 54",
+   "cn": "铸币大头",
+   "text": "Mintage Head Shot"
+  },
+  {
+   "key": "S|54|9004|1",
+   "bundle": "table 54",
+   "cn": "铸币大头的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mintage Head Shot avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9005|0",
+   "bundle": "table 54",
+   "cn": "菲大头",
+   "text": "Fei's Head Shot"
+  },
+  {
+   "key": "S|54|9005|1",
+   "bundle": "table 54",
+   "cn": "菲大头的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Fei's Head Shot avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9006|0",
+   "bundle": "table 54",
+   "cn": "李大头",
+   "text": "Lee's Head Shot"
+  },
+  {
+   "key": "S|54|9006|1",
+   "bundle": "table 54",
+   "cn": "李大头的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lee's Head Shot avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9007|0",
+   "bundle": "table 54",
+   "cn": "圣诞姜饼人",
+   "text": "Christmas Gingerbread Man"
+  },
+  {
+   "key": "S|54|9007|1",
+   "bundle": "table 54",
+   "cn": "圣诞姜饼人的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A Christmas Gingerbread Man avatar sticker that can be changed in your phone's profile picture settings."
+  },
+  {
+   "key": "S|54|9008|0",
+   "bundle": "table 54",
+   "cn": "圣诞雪人",
+   "text": "Christmas Snowman"
+  },
+  {
+   "key": "S|54|9008|1",
+   "bundle": "table 54",
+   "cn": "圣诞雪人的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Christmas Snowman profile sticker, can be changed in the phone's personal profile."
+  },
+  {
+   "key": "S|54|9011|0",
+   "bundle": "table 54",
+   "cn": "不要在意细节",
+   "text": "Never Mind the Details"
+  },
+  {
+   "key": "S|54|9011|1",
+   "bundle": "table 54",
+   "cn": "不要在意细节的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Never Mind the Details avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9012|0",
+   "bundle": "table 54",
+   "cn": "插刀",
+   "text": "Stabbed"
+  },
+  {
+   "key": "S|54|9012|1",
+   "bundle": "table 54",
+   "cn": "插刀的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Stabbed avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9013|0",
+   "bundle": "table 54",
+   "cn": "吃瓜",
+   "text": "Spill The Tea"
+  },
+  {
+   "key": "S|54|9013|1",
+   "bundle": "table 54",
+   "cn": "吃瓜的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Spill The Tea avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9014|0",
+   "bundle": "table 54",
+   "cn": "憧憬",
+   "text": "Longing"
+  },
+  {
+   "key": "S|54|9014|1",
+   "bundle": "table 54",
+   "cn": "憧憬的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Longing avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9015|0",
+   "bundle": "table 54",
+   "cn": "加载中",
+   "text": "Loading"
+  },
+  {
+   "key": "S|54|9015|1",
+   "bundle": "table 54",
+   "cn": "加载中的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Loading avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9016|0",
+   "bundle": "table 54",
+   "cn": "惊讶",
+   "text": "Surprised"
+  },
+  {
+   "key": "S|54|9016|1",
+   "bundle": "table 54",
+   "cn": "惊讶的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Surprised avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9017|0",
+   "bundle": "table 54",
+   "cn": "开心",
+   "text": "Happy"
+  },
+  {
+   "key": "S|54|9017|1",
+   "bundle": "table 54",
+   "cn": "开心的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Happy avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9018|0",
+   "bundle": "table 54",
+   "cn": "威胁",
+   "text": "Threaten"
+  },
+  {
+   "key": "S|54|9018|1",
+   "bundle": "table 54",
+   "cn": "威胁的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Threaten avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9019|0",
+   "bundle": "table 54",
+   "cn": "捂脸",
+   "text": "Facepalm"
+  },
+  {
+   "key": "S|54|9019|1",
+   "bundle": "table 54",
+   "cn": "捂脸的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Facepalm avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9020|0",
+   "bundle": "table 54",
+   "cn": "疑惑",
+   "text": "Confused"
+  },
+  {
+   "key": "S|54|9020|1",
+   "bundle": "table 54",
+   "cn": "疑惑的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Confused avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9101|0",
+   "bundle": "table 54",
+   "cn": "章鱼怪",
+   "text": "Giant Octopus"
+  },
+  {
+   "key": "S|54|9101|1",
+   "bundle": "table 54",
+   "cn": "章鱼怪的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Giant Octopus avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9102|0",
+   "bundle": "table 54",
+   "cn": "针筒兔子",
+   "text": "Syringe Bunny"
+  },
+  {
+   "key": "S|54|9102|1",
+   "bundle": "table 54",
+   "cn": "针筒兔子的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Syringe Bunny avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9103|0",
+   "bundle": "table 54",
+   "cn": "纸板飞机",
+   "text": "Cardboard Plane"
+  },
+  {
+   "key": "S|54|9103|1",
+   "bundle": "table 54",
+   "cn": "纸板飞机的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Cardboard Plane avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9104|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9105|0",
+   "bundle": "table 54",
+   "cn": "鹿头将军",
+   "text": "Antlered General"
+  },
+  {
+   "key": "S|54|9105|1",
+   "bundle": "table 54",
+   "cn": "鹿头将军的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Antlered General avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9106|0",
+   "bundle": "table 54",
+   "cn": "姜饼人",
+   "text": "Gingerbread Man"
+  },
+  {
+   "key": "S|54|9106|1",
+   "bundle": "table 54",
+   "cn": "姜饼人的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Gingerbread Man avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9107|0",
+   "bundle": "table 54",
+   "cn": "雪王",
+   "text": "Frost Monarch"
+  },
+  {
+   "key": "S|54|9107|1",
+   "bundle": "table 54",
+   "cn": "雪王的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Frost Monarch avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9108|0",
+   "bundle": "table 54",
+   "cn": "电锯小鬼",
+   "text": "Chainsaw Imp"
+  },
+  {
+   "key": "S|54|9108|1",
+   "bundle": "table 54",
+   "cn": "电锯小鬼的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Chainsaw Imp avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9109|0",
+   "bundle": "table 54",
+   "cn": "怪手飞盒",
+   "text": "Claw Crate"
+  },
+  {
+   "key": "S|54|9109|1",
+   "bundle": "table 54",
+   "cn": "怪手飞盒的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Claw Crate avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9110|0",
+   "bundle": "table 54",
+   "cn": "狐面武士",
+   "text": "Fox-Faced Samurai"
+  },
+  {
+   "key": "S|54|9110|1",
+   "bundle": "table 54",
+   "cn": "狐面武士的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Fox-Faced Samurai avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9111|0",
+   "bundle": "table 54",
+   "cn": "糖果炸弹",
+   "text": "Candy Bomb"
+  },
+  {
+   "key": "S|54|9111|1",
+   "bundle": "table 54",
+   "cn": "糖果炸弹的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Candy Bomb avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9112|0",
+   "bundle": "table 54",
+   "cn": "时钟斧头",
+   "text": "Clock Axe"
+  },
+  {
+   "key": "S|54|9112|1",
+   "bundle": "table 54",
+   "cn": "时钟斧头的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Clock Axe avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9113|0",
+   "bundle": "table 54",
+   "cn": "电磁炮",
+   "text": "Railgun"
+  },
+  {
+   "key": "S|54|9113|1",
+   "bundle": "table 54",
+   "cn": "电磁炮的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Railgun avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9114|0",
+   "bundle": "table 54",
+   "cn": "晴天娃娃",
+   "text": "Sunshine Doll"
+  },
+  {
+   "key": "S|54|9114|1",
+   "bundle": "table 54",
+   "cn": "晴天娃娃的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Sunshine Doll avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9115|0",
+   "bundle": "table 54",
+   "cn": "阴阳师",
+   "text": "Onmyoji"
+  },
+  {
+   "key": "S|54|9115|1",
+   "bundle": "table 54",
+   "cn": "阴阳师的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Onmyoji avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9116|0",
+   "bundle": "table 54",
+   "cn": "折纸鲨鱼",
+   "text": "Origami Shark"
+  },
+  {
+   "key": "S|54|9116|1",
+   "bundle": "table 54",
+   "cn": "折纸鲨鱼的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Origami Shark avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9117|0",
+   "bundle": "table 54",
+   "cn": "提灯妖怪",
+   "text": "Hand Lantern Demon"
+  },
+  {
+   "key": "S|54|9117|1",
+   "bundle": "table 54",
+   "cn": "提灯妖怪的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Hand Lantern Demon avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9118|0",
+   "bundle": "table 54",
+   "cn": "吹笛人",
+   "text": "Pipers"
+  },
+  {
+   "key": "S|54|9118|1",
+   "bundle": "table 54",
+   "cn": "吹笛人的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Pipers avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9119|0",
+   "bundle": "table 54",
+   "cn": "伞妖",
+   "text": "Umbrella Yokai"
+  },
+  {
+   "key": "S|54|9119|1",
+   "bundle": "table 54",
+   "cn": "伞妖的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Umbrella Yokai avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9120|0",
+   "bundle": "table 54",
+   "cn": "电池怪",
+   "text": "Battery Fiend"
+  },
+  {
+   "key": "S|54|9120|1",
+   "bundle": "table 54",
+   "cn": "电池怪的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Battery Fiend avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9121|0",
+   "bundle": "table 54",
+   "cn": "怪笑纸人",
+   "text": "Cackling Paperman"
+  },
+  {
+   "key": "S|54|9121|1",
+   "bundle": "table 54",
+   "cn": "怪笑纸人的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Cackling Paperman avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9122|0",
+   "bundle": "table 54",
+   "cn": "老虎机",
+   "text": "Slot Machine"
+  },
+  {
+   "key": "S|54|9122|1",
+   "bundle": "table 54",
+   "cn": "老虎机的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Slot Machine avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9123|0",
+   "bundle": "table 54",
+   "cn": "金属巨像",
+   "text": "Metal Colossus"
+  },
+  {
+   "key": "S|54|9123|1",
+   "bundle": "table 54",
+   "cn": "金属巨像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Metal Colossus avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9124|0",
+   "bundle": "table 54",
+   "cn": "布丁汪汪",
+   "text": "Pudding Pup"
+  },
+  {
+   "key": "S|54|9124|1",
+   "bundle": "table 54",
+   "cn": "布丁汪汪的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Pudding Pup avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9125|0",
+   "bundle": "table 54",
+   "cn": "纸板恐龙",
+   "text": "Cardboard Dino"
+  },
+  {
+   "key": "S|54|9125|1",
+   "bundle": "table 54",
+   "cn": "纸板恐龙的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Cardboard Dino avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9126|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9127|0",
+   "bundle": "table 54",
+   "cn": "铁臂屠夫",
+   "text": "Ironarm Butcher"
+  },
+  {
+   "key": "S|54|9127|1",
+   "bundle": "table 54",
+   "cn": "铁臂屠夫的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Ironarm Butcher avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9128|0",
+   "bundle": "table 54",
+   "cn": "留声机",
+   "text": "Gramophone"
+  },
+  {
+   "key": "S|54|9128|1",
+   "bundle": "table 54",
+   "cn": "留声机的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Gramophone avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9129|0",
+   "bundle": "table 54",
+   "cn": "淤泥怪锤",
+   "text": "Mudmaul"
+  },
+  {
+   "key": "S|54|9129|1",
+   "bundle": "table 54",
+   "cn": "淤泥怪锤的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mudmaul avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9130|0",
+   "bundle": "table 54",
+   "cn": "蛋筒鼓槌",
+   "text": "Cone Drumstick"
+  },
+  {
+   "key": "S|54|9130|1",
+   "bundle": "table 54",
+   "cn": "蛋筒鼓槌的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Cone Drumstick avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9131|0",
+   "bundle": "table 54",
+   "cn": "刺河豚",
+   "text": "Spiked Pufferfish"
+  },
+  {
+   "key": "S|54|9131|1",
+   "bundle": "table 54",
+   "cn": "刺河豚的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Spiked Pufferfish avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9132|0",
+   "bundle": "table 54",
+   "cn": "猫猫男爵",
+   "text": "Cat Baron"
+  },
+  {
+   "key": "S|54|9132|1",
+   "bundle": "table 54",
+   "cn": "猫猫男爵的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Cat Baron avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9133|0",
+   "bundle": "table 54",
+   "cn": "乌鸦伯爵",
+   "text": "Crow Earl"
+  },
+  {
+   "key": "S|54|9133|1",
+   "bundle": "table 54",
+   "cn": "乌鸦伯爵的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Crow Earl avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9134|0",
+   "bundle": "table 54",
+   "cn": "三味线僧人",
+   "text": "Shamisen Monk"
+  },
+  {
+   "key": "S|54|9134|1",
+   "bundle": "table 54",
+   "cn": "三味线僧人的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Shamisen Monk avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9135|0",
+   "bundle": "table 54",
+   "cn": "炮兵",
+   "text": "Gunner"
+  },
+  {
+   "key": "S|54|9135|1",
+   "bundle": "table 54",
+   "cn": "炮兵的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Gunner avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9136|0",
+   "bundle": "table 54",
+   "cn": "笑脸长戟",
+   "text": "Smiley Halberd"
+  },
+  {
+   "key": "S|54|9136|1",
+   "bundle": "table 54",
+   "cn": "笑脸长戟的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Smiley Halberd avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9137|0",
+   "bundle": "table 54",
+   "cn": "怒脸刺锤",
+   "text": "Wrathful Mace"
+  },
+  {
+   "key": "S|54|9137|1",
+   "bundle": "table 54",
+   "cn": "怒脸刺锤的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Wrathful Mace avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9138|0",
+   "bundle": "table 54",
+   "cn": "独轮角马",
+   "text": "Unicycle Unicorn"
+  },
+  {
+   "key": "S|54|9138|1",
+   "bundle": "table 54",
+   "cn": "独轮角马的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Unicycle Unicorn avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9139|0",
+   "bundle": "table 54",
+   "cn": "流星锤",
+   "text": "Meteor Hammer"
+  },
+  {
+   "key": "S|54|9139|1",
+   "bundle": "table 54",
+   "cn": "流星锤的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Meteor Hammer avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9140|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9141|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9142|0",
+   "bundle": "table 54",
+   "cn": "蜡烛棍僧",
+   "text": "Candle Staff Monk"
+  },
+  {
+   "key": "S|54|9142|1",
+   "bundle": "table 54",
+   "cn": "蜡烛棍僧的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Candle Staff Monk avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9143|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9144|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9145|0",
+   "bundle": "table 54",
+   "cn": "魔眼黑手",
+   "text": "Gloomeye Enforcer"
+  },
+  {
+   "key": "S|54|9145|1",
+   "bundle": "table 54",
+   "cn": "魔眼黑手的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Gloomeye Enforcer avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9146|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9147|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9148|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9149|1",
+   "bundle": "table 54",
+   "cn": "的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9150|0",
+   "bundle": "table 54",
+   "cn": "小雪人",
+   "text": "Little Snowman"
+  },
+  {
+   "key": "S|54|9150|1",
+   "bundle": "table 54",
+   "cn": "小雪人的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Little Snowman avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9301|0",
+   "bundle": "table 54",
+   "cn": "诗的照片",
+   "text": "Photo of Shiika"
+  },
+  {
+   "key": "S|54|9301|1",
+   "bundle": "table 54",
+   "cn": "诗的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Shiika avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9302|0",
+   "bundle": "table 54",
+   "cn": "珂的照片",
+   "text": "Photo of Coco"
+  },
+  {
+   "key": "S|54|9302|1",
+   "bundle": "table 54",
+   "cn": "珂的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Coco avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9303|0",
+   "bundle": "table 54",
+   "cn": "可的照片",
+   "text": "Photo of Cacao"
+  },
+  {
+   "key": "S|54|9303|1",
+   "bundle": "table 54",
+   "cn": "可的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Cacao avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9304|0",
+   "bundle": "table 54",
+   "cn": "伏吃饭团的照片",
+   "text": "Photo of Musubi Eating Rice Balls"
+  },
+  {
+   "key": "S|54|9304|1",
+   "bundle": "table 54",
+   "cn": "伏吃饭团的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Musubi Eating Rice Balls avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9305|0",
+   "bundle": "table 54",
+   "cn": "伏的照片",
+   "text": "Photo of Musubi"
+  },
+  {
+   "key": "S|54|9305|1",
+   "bundle": "table 54",
+   "cn": "伏的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Musubi avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9306|0",
+   "bundle": "table 54",
+   "cn": "芙的照片",
+   "text": "Photo of Flavoure"
+  },
+  {
+   "key": "S|54|9306|1",
+   "bundle": "table 54",
+   "cn": "芙的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Flavoure avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9307|0",
+   "bundle": "table 54",
+   "cn": "妙的照片",
+   "text": "Photo of Miao"
+  },
+  {
+   "key": "S|54|9307|1",
+   "bundle": "table 54",
+   "cn": "妙的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Miao avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9308|0",
+   "bundle": "table 54",
+   "cn": "光的照片",
+   "text": "Photo of Hikari"
+  },
+  {
+   "key": "S|54|9308|1",
+   "bundle": "table 54",
+   "cn": "光的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Hikari avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9309|0",
+   "bundle": "table 54",
+   "cn": "莉的照片",
+   "text": "Photo of Millia"
+  },
+  {
+   "key": "S|54|9309|1",
+   "bundle": "table 54",
+   "cn": "莉的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Millia avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9310|0",
+   "bundle": "table 54",
+   "cn": "格的照片",
+   "text": "Grid's photo"
+  },
+  {
+   "key": "S|54|9310|1",
+   "bundle": "table 54",
+   "cn": "格的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "The avatar sticker of Grid's photo can be changed in the phone's personal avatar."
+  },
+  {
+   "key": "S|54|9311|0",
+   "bundle": "table 54",
+   "cn": "丹的照片",
+   "text": "Photo of Dan"
+  },
+  {
+   "key": "S|54|9311|1",
+   "bundle": "table 54",
+   "cn": "丹的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Dan avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9312|0",
+   "bundle": "table 54",
+   "cn": "梦的照片",
+   "text": "Photo of Luna"
+  },
+  {
+   "key": "S|54|9312|1",
+   "bundle": "table 54",
+   "cn": "梦的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Luna avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9313|0",
+   "bundle": "table 54",
+   "cn": "芥的照片",
+   "text": "Photo of Sage"
+  },
+  {
+   "key": "S|54|9313|1",
+   "bundle": "table 54",
+   "cn": "芥的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Sage avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9314|0",
+   "bundle": "table 54",
+   "cn": "索的照片",
+   "text": "Photo of Saul"
+  },
+  {
+   "key": "S|54|9314|1",
+   "bundle": "table 54",
+   "cn": "索的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Saul avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9315|0",
+   "bundle": "table 54",
+   "cn": "苏的照片",
+   "text": "Photo of Sue"
+  },
+  {
+   "key": "S|54|9315|1",
+   "bundle": "table 54",
+   "cn": "苏的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Sue avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9316|0",
+   "bundle": "table 54",
+   "cn": "红的照片",
+   "text": "Photo of Hedy"
+  },
+  {
+   "key": "S|54|9316|1",
+   "bundle": "table 54",
+   "cn": "红的照片的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Photo of Hedy avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9317|0",
+   "bundle": "table 54",
+   "cn": "夕浓的记录R",
+   "text": "Sibyl's Record R"
+  },
+  {
+   "key": "S|54|9317|1",
+   "bundle": "table 54",
+   "cn": "夕浓的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Sibyl's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9318|0",
+   "bundle": "table 54",
+   "cn": "夕浓的记录M",
+   "text": "Sibyl's Record M"
+  },
+  {
+   "key": "S|54|9318|1",
+   "bundle": "table 54",
+   "cn": "夕浓的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Sibyl's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9319|0",
+   "bundle": "table 54",
+   "cn": "夕浓的记录L",
+   "text": "Sibyl's Record L"
+  },
+  {
+   "key": "S|54|9319|1",
+   "bundle": "table 54",
+   "cn": "夕浓的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Sibyl's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9320|0",
+   "bundle": "table 54",
+   "cn": "凯的记录R",
+   "text": "Kai's Record R"
+  },
+  {
+   "key": "S|54|9320|1",
+   "bundle": "table 54",
+   "cn": "凯的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Kai's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9321|0",
+   "bundle": "table 54",
+   "cn": "凯的记录M",
+   "text": "Kai's Record M"
+  },
+  {
+   "key": "S|54|9321|1",
+   "bundle": "table 54",
+   "cn": "凯的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Kai's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9322|0",
+   "bundle": "table 54",
+   "cn": "凯的记录L",
+   "text": "Kai's Record L"
+  },
+  {
+   "key": "S|54|9322|1",
+   "bundle": "table 54",
+   "cn": "凯的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Kai's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9323|0",
+   "bundle": "table 54",
+   "cn": "朵拉的记录R",
+   "text": "Dora's Record R"
+  },
+  {
+   "key": "S|54|9323|1",
+   "bundle": "table 54",
+   "cn": "朵拉的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Dora's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9324|0",
+   "bundle": "table 54",
+   "cn": "朵拉的记录M",
+   "text": "Dora's Record M"
+  },
+  {
+   "key": "S|54|9324|1",
+   "bundle": "table 54",
+   "cn": "朵拉的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Dora's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9325|0",
+   "bundle": "table 54",
+   "cn": "朵拉的记录L",
+   "text": "Dora's Record L"
+  },
+  {
+   "key": "S|54|9325|1",
+   "bundle": "table 54",
+   "cn": "朵拉的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Dora's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9326|0",
+   "bundle": "table 54",
+   "cn": "丹的肖像",
+   "text": "Dan's Portrait"
+  },
+  {
+   "key": "S|54|9326|1",
+   "bundle": "table 54",
+   "cn": "丹的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Dan's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9327|0",
+   "bundle": "table 54",
+   "cn": "魔理的记录R",
+   "text": "Mory's Record R"
+  },
+  {
+   "key": "S|54|9327|1",
+   "bundle": "table 54",
+   "cn": "魔理的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mory's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9328|0",
+   "bundle": "table 54",
+   "cn": "魔理的记录M",
+   "text": "Mory's Record M"
+  },
+  {
+   "key": "S|54|9328|1",
+   "bundle": "table 54",
+   "cn": "魔理的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mory's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9329|0",
+   "bundle": "table 54",
+   "cn": "魔理的记录L",
+   "text": "Mory's Record L"
+  },
+  {
+   "key": "S|54|9329|1",
+   "bundle": "table 54",
+   "cn": "魔理的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mory's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9330|0",
+   "bundle": "table 54",
+   "cn": "小丘的记录R",
+   "text": "Chloe's Record R"
+  },
+  {
+   "key": "S|54|9330|1",
+   "bundle": "table 54",
+   "cn": "小丘的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Chloe's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9331|0",
+   "bundle": "table 54",
+   "cn": "小丘的记录M",
+   "text": "Chloe's Record M"
+  },
+  {
+   "key": "S|54|9331|1",
+   "bundle": "table 54",
+   "cn": "小丘的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Chloe's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9332|0",
+   "bundle": "table 54",
+   "cn": "小丘的记录L",
+   "text": "Chloe's Record L"
+  },
+  {
+   "key": "S|54|9332|1",
+   "bundle": "table 54",
+   "cn": "小丘的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Chloe's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9333|0",
+   "bundle": "table 54",
+   "cn": "伏的肖像",
+   "text": "Musubi's Portrait"
+  },
+  {
+   "key": "S|54|9333|1",
+   "bundle": "table 54",
+   "cn": "伏的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Musubi's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9334|0",
+   "bundle": "table 54",
+   "cn": "光的肖像",
+   "text": "Hikari's Portrait"
+  },
+  {
+   "key": "S|54|9334|1",
+   "bundle": "table 54",
+   "cn": "光的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Hikari's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9335|0",
+   "bundle": "table 54",
+   "cn": "简的记录L",
+   "text": "Jane's Record L"
+  },
+  {
+   "key": "S|54|9335|1",
+   "bundle": "table 54",
+   "cn": "简的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Jane's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9336|0",
+   "bundle": "table 54",
+   "cn": "简的记录M",
+   "text": "Jane's Record M"
+  },
+  {
+   "key": "S|54|9336|1",
+   "bundle": "table 54",
+   "cn": "简的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Jane's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9337|0",
+   "bundle": "table 54",
+   "cn": "简的记录R",
+   "text": "Jane's Record R"
+  },
+  {
+   "key": "S|54|9337|1",
+   "bundle": "table 54",
+   "cn": "简的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Jane's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9338|0",
+   "bundle": "table 54",
+   "cn": "阿妮亚的记录R",
+   "text": "Arnia's Record R"
+  },
+  {
+   "key": "S|54|9338|1",
+   "bundle": "table 54",
+   "cn": "阿妮亚的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Arnia's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9339|0",
+   "bundle": "table 54",
+   "cn": "阿妮亚的记录M",
+   "text": "Arnia's Record M"
+  },
+  {
+   "key": "S|54|9339|1",
+   "bundle": "table 54",
+   "cn": "阿妮亚的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Arnia's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9340|0",
+   "bundle": "table 54",
+   "cn": "阿妮亚的记录L",
+   "text": "Arnia's Record L"
+  },
+  {
+   "key": "S|54|9340|1",
+   "bundle": "table 54",
+   "cn": "阿妮亚的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Arnia's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9341|0",
+   "bundle": "table 54",
+   "cn": "珂的肖像",
+   "text": "Coco's Portrait"
+  },
+  {
+   "key": "S|54|9341|1",
+   "bundle": "table 54",
+   "cn": "珂的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Coco's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9342|0",
+   "bundle": "table 54",
+   "cn": "莉的肖像",
+   "text": "Millia's Portrait"
+  },
+  {
+   "key": "S|54|9342|1",
+   "bundle": "table 54",
+   "cn": "莉的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Millia's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9343|0",
+   "bundle": "table 54",
+   "cn": "米拉的记录R",
+   "text": "Mila's Record R"
+  },
+  {
+   "key": "S|54|9343|1",
+   "bundle": "table 54",
+   "cn": "米拉的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mila's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9344|0",
+   "bundle": "table 54",
+   "cn": "米拉的记录M",
+   "text": "Mila's Record M"
+  },
+  {
+   "key": "S|54|9344|1",
+   "bundle": "table 54",
+   "cn": "米拉的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mila's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9345|0",
+   "bundle": "table 54",
+   "cn": "米拉的记录L",
+   "text": "Mila's Record L"
+  },
+  {
+   "key": "S|54|9345|1",
+   "bundle": "table 54",
+   "cn": "米拉的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Mila's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9346|0",
+   "bundle": "table 54",
+   "cn": "妙的肖像",
+   "text": "Miao's Portrait"
+  },
+  {
+   "key": "S|54|9346|1",
+   "bundle": "table 54",
+   "cn": "妙的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Miao's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9347|0",
+   "bundle": "table 54",
+   "cn": "佩吉的记录L",
+   "text": "Peggy's Record L"
+  },
+  {
+   "key": "S|54|9347|1",
+   "bundle": "table 54",
+   "cn": "佩吉的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Peggy's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9348|0",
+   "bundle": "table 54",
+   "cn": "佩吉的记录M",
+   "text": "Peggy's Record M"
+  },
+  {
+   "key": "S|54|9348|1",
+   "bundle": "table 54",
+   "cn": "佩吉的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Peggy's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9349|0",
+   "bundle": "table 54",
+   "cn": "诗的肖像",
+   "text": "Shiika's Portrait"
+  },
+  {
+   "key": "S|54|9349|1",
+   "bundle": "table 54",
+   "cn": "诗的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Shiika's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9350|0",
+   "bundle": "table 54",
+   "cn": "海月的记录R",
+   "text": "Harriet's Record R"
+  },
+  {
+   "key": "S|54|9350|1",
+   "bundle": "table 54",
+   "cn": "海月的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Harriet's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9351|0",
+   "bundle": "table 54",
+   "cn": "海月的记录M",
+   "text": "Harriet's Record M"
+  },
+  {
+   "key": "S|54|9351|1",
+   "bundle": "table 54",
+   "cn": "海月的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Harriet's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9352|0",
+   "bundle": "table 54",
+   "cn": "海月的记录L",
+   "text": "Harriet's Record L"
+  },
+  {
+   "key": "S|54|9352|1",
+   "bundle": "table 54",
+   "cn": "海月的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Harriet's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9353|0",
+   "bundle": "table 54",
+   "cn": "桃的肖像",
+   "text": "Momoko's Portrait"
+  },
+  {
+   "key": "S|54|9353|1",
+   "bundle": "table 54",
+   "cn": "桃的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Momoko's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9354|0",
+   "bundle": "table 54",
+   "cn": "兔的肖像",
+   "text": "Bunnie's Portrait"
+  },
+  {
+   "key": "S|54|9354|1",
+   "bundle": "table 54",
+   "cn": "兔的肖像的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Bunnie's Portrait avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9355|0",
+   "bundle": "table 54",
+   "cn": "贝蒂的记录R",
+   "text": "Betty's Record R"
+  },
+  {
+   "key": "S|54|9355|1",
+   "bundle": "table 54",
+   "cn": "贝蒂的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Betty's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9356|0",
+   "bundle": "table 54",
+   "cn": "贝蒂的记录M",
+   "text": "Betty's Record M"
+  },
+  {
+   "key": "S|54|9356|1",
+   "bundle": "table 54",
+   "cn": "贝蒂的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Betty's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9357|0",
+   "bundle": "table 54",
+   "cn": "贝蒂的记录L",
+   "text": "Betty's Record L"
+  },
+  {
+   "key": "S|54|9357|1",
+   "bundle": "table 54",
+   "cn": "贝蒂的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Betty's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9358|0",
+   "bundle": "table 54",
+   "cn": "聆的记录R",
+   "text": "Lehn's Record R"
+  },
+  {
+   "key": "S|54|9358|1",
+   "bundle": "table 54",
+   "cn": "聆的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lehn's Record R avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9359|0",
+   "bundle": "table 54",
+   "cn": "聆的记录M",
+   "text": "Lehn's Record M"
+  },
+  {
+   "key": "S|54|9359|1",
+   "bundle": "table 54",
+   "cn": "聆的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lehn's Record M avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9360|0",
+   "bundle": "table 54",
+   "cn": "聆的记录L",
+   "text": "Lehn's Record L"
+  },
+  {
+   "key": "S|54|9360|1",
+   "bundle": "table 54",
+   "cn": "聆的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Lehn's Record L avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9361|0",
+   "bundle": "table 54",
+   "cn": "塞纳菲娜",
+   "text": "Serafina"
+  },
+  {
+   "key": "S|54|9361|1",
+   "bundle": "table 54",
+   "cn": "塞纳菲娜的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of the Serafina avatar. Can replace the active avatar in My Avatar."
+  },
+  {
+   "key": "S|54|9362|0",
+   "bundle": "table 54",
+   "cn": "斯汀格的记录R",
+   "text": "Stinger's Record R"
+  },
+  {
+   "key": "S|54|9362|1",
+   "bundle": "table 54",
+   "cn": "斯汀格的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Stinger's Record R profile sticker can be changed in the phone's profile picture settings."
+  },
+  {
+   "key": "S|54|9363|0",
+   "bundle": "table 54",
+   "cn": "斯汀格的记录M",
+   "text": "Stinger's Records M"
+  },
+  {
+   "key": "S|54|9363|1",
+   "bundle": "table 54",
+   "cn": "斯汀格的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "The avatar sticker for Stinger's Records M can be changed in the avatar section of the phone."
+  },
+  {
+   "key": "S|54|9364|0",
+   "bundle": "table 54",
+   "cn": "斯汀格的记录L",
+   "text": "Stinger's Log L"
+  },
+  {
+   "key": "S|54|9364|1",
+   "bundle": "table 54",
+   "cn": "斯汀格的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Stinger's Log L avatar sticker can be changed in the phone's personal avatar."
+  },
+  {
+   "key": "S|54|9365|0",
+   "bundle": "table 54",
+   "cn": "魁的记录R",
+   "text": "Kui's Record R"
+  },
+  {
+   "key": "S|54|9365|1",
+   "bundle": "table 54",
+   "cn": "魁的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Kui's RecordR profile sticker, can be changed in the phone's profile picture settings."
+  },
+  {
+   "key": "S|54|9366|0",
+   "bundle": "table 54",
+   "cn": "魁的记录M",
+   "text": "Leader's QuestM"
+  },
+  {
+   "key": "S|54|9366|1",
+   "bundle": "table 54",
+   "cn": "魁的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Leader's QuestM profile sticker, can be changed in the phone's personal profile settings."
+  },
+  {
+   "key": "S|54|9367|0",
+   "bundle": "table 54",
+   "cn": "魁的记录L",
+   "text": "Kui's RecordL"
+  },
+  {
+   "key": "S|54|9367|1",
+   "bundle": "table 54",
+   "cn": "魁的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A sticker of Kui's Leader's QuestL avatar that can be changed in the phone's profile picture settings."
+  },
+  {
+   "key": "S|54|9368|0",
+   "bundle": "table 54",
+   "cn": "阿廖沙的记录M",
+   "text": "Aliatha's Archives M"
+  },
+  {
+   "key": "S|54|9368|1",
+   "bundle": "table 54",
+   "cn": "阿廖沙的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Aliatha's Archives M profile sticker, can be changed in the phone's personal profile settings."
+  },
+  {
+   "key": "S|54|9369|0",
+   "bundle": "table 54",
+   "cn": "花梨的记录R",
+   "text": "Kaori's Record R"
+  },
+  {
+   "key": "S|54|9369|1",
+   "bundle": "table 54",
+   "cn": "花梨的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Kaori's Record R profile sticker, can be changed in the phone's personal profile settings."
+  },
+  {
+   "key": "S|54|9370|0",
+   "bundle": "table 54",
+   "cn": "花梨的记录M",
+   "text": "Kaori's Record M"
+  },
+  {
+   "key": "S|54|9370|1",
+   "bundle": "table 54",
+   "cn": "花梨的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Kaori's Record RM profile sticker, can be changed in the phone's profile avatar settings."
+  },
+  {
+   "key": "S|54|9371|0",
+   "bundle": "table 54",
+   "cn": "花梨的记录L",
+   "text": "Kaori's Record RL"
+  },
+  {
+   "key": "S|54|9371|1",
+   "bundle": "table 54",
+   "cn": "花梨的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Profile sticker for Kaori's Record RL, can be changed in the phone's personal profile settings."
+  },
+  {
+   "key": "S|54|9372|0",
+   "bundle": "table 54",
+   "cn": "阿廖沙的记录R",
+   "text": "Aliatha's Log R"
+  },
+  {
+   "key": "S|54|9372|1",
+   "bundle": "table 54",
+   "cn": "阿廖沙的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Aliatha's Log R Avatar Sticker, can be changed in the phone's personal avatar."
+  },
+  {
+   "key": "S|54|9373|0",
+   "bundle": "table 54",
+   "cn": "佩吉的记录R",
+   "text": "Peggy's Log R"
+  },
+  {
+   "key": "S|54|9373|1",
+   "bundle": "table 54",
+   "cn": "佩吉的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Page's Log R Avatar Sticker, can be equipped in the mobile phone profile avatar."
+  },
+  {
+   "key": "S|54|9374|0",
+   "bundle": "table 54",
+   "cn": "阿廖沙的记录L",
+   "text": "Aliatha's Log L"
+  },
+  {
+   "key": "S|54|9374|1",
+   "bundle": "table 54",
+   "cn": "阿廖沙的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "An Avatar Sticker of Aliatha's Log L, which can be used to change your profile picture on your phone."
+  },
+  {
+   "key": "S|54|9375|0",
+   "bundle": "table 54",
+   "cn": "安柏的记录L",
+   "text": "Amber's Log L"
+  },
+  {
+   "key": "S|54|9375|1",
+   "bundle": "table 54",
+   "cn": "安柏的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Amber's Log L Avatar Sticker can be changed in the mobile avatar."
+  },
+  {
+   "key": "S|54|9376|0",
+   "bundle": "table 54",
+   "cn": "安柏的记录M",
+   "text": "Amber's Log M"
+  },
+  {
+   "key": "S|54|9376|1",
+   "bundle": "table 54",
+   "cn": "安柏的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Amber's Log M Avatar Sticker, can be used to change the personal avatar on the phone."
+  },
+  {
+   "key": "S|54|9377|0",
+   "bundle": "table 54",
+   "cn": "安柏的记录R",
+   "text": "Amber's Log R"
+  },
+  {
+   "key": "S|54|9377|1",
+   "bundle": "table 54",
+   "cn": "安柏的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "An Avatar Sticker featuring Amber's Log R. Can be used to change your profile picture on your phone."
+  },
+  {
+   "key": "S|54|9378|0",
+   "bundle": "table 54",
+   "cn": "绿的记录L",
+   "text": "Green Log L"
+  },
+  {
+   "key": "S|54|9378|1",
+   "bundle": "table 54",
+   "cn": "绿的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Green Log L Avatar Sticker, can be used to change your profile picture on your phone."
+  },
+  {
+   "key": "S|54|9379|0",
+   "bundle": "table 54",
+   "cn": "绿的记录M",
+   "text": "Green Log M"
+  },
+  {
+   "key": "S|54|9379|1",
+   "bundle": "table 54",
+   "cn": "绿的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Green Log M Avatar Sticker, which can be equipped on your phone's profile picture."
+  },
+  {
+   "key": "S|54|9380|0",
+   "bundle": "table 54",
+   "cn": "绿的记录R",
+   "text": "Green Log R"
+  },
+  {
+   "key": "S|54|9380|1",
+   "bundle": "table 54",
+   "cn": "绿的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Log R Green Avatar Sticker, can be equipped in the phone's profile picture."
+  },
+  {
+   "key": "S|54|9381|0",
+   "bundle": "table 54",
+   "cn": "青鬼的记录L",
+   "text": "Blue Ghost's Log L"
+  },
+  {
+   "key": "S|54|9381|1",
+   "bundle": "table 54",
+   "cn": "青鬼的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Avatar Sticker of Blue Ghost's Log L, which can be used to change your profile picture on your phone."
+  },
+  {
+   "key": "S|54|9382|0",
+   "bundle": "table 54",
+   "cn": "青鬼的记录M",
+   "text": "Blue Ghost's Log M"
+  },
+  {
+   "key": "S|54|9382|1",
+   "bundle": "table 54",
+   "cn": "青鬼的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "A Blue Ghost Log M Avatar Sticker. Can be used to change your profile picture on your phone."
+  },
+  {
+   "key": "S|54|9383|0",
+   "bundle": "table 54",
+   "cn": "青鬼的记录R",
+   "text": "Blue Ghost's Log R"
+  },
+  {
+   "key": "S|54|9383|1",
+   "bundle": "table 54",
+   "cn": "青鬼的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Avatar Sticker of Blue Ghost's Log R, can be swapped in the mobile profile avatar."
+  },
+  {
+   "key": "S|54|9384|0",
+   "bundle": "table 54",
+   "cn": "波比的记录R",
+   "text": "Poppy's Log R"
+  },
+  {
+   "key": "S|54|9384|1",
+   "bundle": "table 54",
+   "cn": "波比的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Pobby's Log R Avatar Sticker can be used to change your phone profile picture."
+  },
+  {
+   "key": "S|54|9385|0",
+   "bundle": "table 54",
+   "cn": "波比的记录M",
+   "text": "Poby's Log M"
+  },
+  {
+   "key": "S|54|9385|1",
+   "bundle": "table 54",
+   "cn": "波比的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Poppy's Log M Avatar Sticker, can be changed in the phone's profile avatar."
+  },
+  {
+   "key": "S|54|9386|0",
+   "bundle": "table 54",
+   "cn": "波比的记录L",
+   "text": "Poppi's Log L"
+  },
+  {
+   "key": "S|54|9386|1",
+   "bundle": "table 54",
+   "cn": "波比的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Poppi's Log L Avatar Sticker, which can be used for changing the mobile avatar."
+  },
+  {
+   "key": "S|54|9387|0",
+   "bundle": "table 54",
+   "cn": "鲁特的记录L",
+   "text": "Lute's Log L"
+  },
+  {
+   "key": "S|54|9387|1",
+   "bundle": "table 54",
+   "cn": "鲁特的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "The Avatar Sticker of Root’s Log L can be used to change your mobile avatar profile picture."
+  },
+  {
+   "key": "S|54|9388|0",
+   "bundle": "table 54",
+   "cn": "鲁特的记录M",
+   "text": "Rut's Log M"
+  },
+  {
+   "key": "S|54|9388|1",
+   "bundle": "table 54",
+   "cn": "鲁特的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Lute's Log M Avatar Sticker. Can be used in the phone's profile to change your avatar."
+  },
+  {
+   "key": "S|54|9389|0",
+   "bundle": "table 54",
+   "cn": "鲁特的记录R",
+   "text": "Lute's Log R"
+  },
+  {
+   "key": "S|54|9389|1",
+   "bundle": "table 54",
+   "cn": "鲁特的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Lute's Log R Avatar Sticker, which can be used to change your phone's profile avatar."
+  },
+  {
+   "key": "S|54|9390|0",
+   "bundle": "table 54",
+   "cn": "萝西的记录L",
+   "text": "Roxie's Log L"
+  },
+  {
+   "key": "S|54|9390|1",
+   "bundle": "table 54",
+   "cn": "萝西的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Rosie's Log L Avatar Sticker, can be equipped in your mobile profile."
+  },
+  {
+   "key": "S|54|9391|0",
+   "bundle": "table 54",
+   "cn": "萝西的记录M",
+   "text": "Lucie's Log M"
+  },
+  {
+   "key": "S|54|9391|1",
+   "bundle": "table 54",
+   "cn": "萝西的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Rosie's Log M Avatar Sticker, can be swapped in the mobile profile avatar."
+  },
+  {
+   "key": "S|54|9392|0",
+   "bundle": "table 54",
+   "cn": "萝西的记录R",
+   "text": "Lucy's Log R"
+  },
+  {
+   "key": "S|54|9392|1",
+   "bundle": "table 54",
+   "cn": "萝西的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Lucy's Log R Avatar Sticker can be changed in the mobile's personal avatar."
+  },
+  {
+   "key": "S|54|9393|0",
+   "bundle": "table 54",
+   "cn": "纱拉孚的记录L",
+   "text": "Sarov's Log L"
+  },
+  {
+   "key": "S|54|9393|1",
+   "bundle": "table 54",
+   "cn": "纱拉孚的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Avatar Sticker of Sarafu's Log L. Can be used to replace personal avatar on the phone."
+  },
+  {
+   "key": "S|54|9394|0",
+   "bundle": "table 54",
+   "cn": "纱拉孚的记录M",
+   "text": "Saraf's Log M"
+  },
+  {
+   "key": "S|54|9394|1",
+   "bundle": "table 54",
+   "cn": "纱拉孚的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Serafu's Log M Avatar Sticker, can be used to change your profile picture on your phone."
+  },
+  {
+   "key": "S|54|9395|0",
+   "bundle": "table 54",
+   "cn": "纱拉孚的记录R",
+   "text": "Saraf Log R"
+  },
+  {
+   "key": "S|54|9395|1",
+   "bundle": "table 54",
+   "cn": "纱拉孚的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Sarah's Avatar Sticker of Log R, which can be used to change your phone's profile picture."
+  },
+  {
+   "key": "S|54|9396|0",
+   "bundle": "table 54",
+   "cn": "浮士德的记录L",
+   "text": "Faust's Log L"
+  },
+  {
+   "key": "S|54|9396|1",
+   "bundle": "table 54",
+   "cn": "浮士德的记录L的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Faust's Log L Avatar Sticker, which can be used to change your profile avatar on your phone."
+  },
+  {
+   "key": "S|54|9397|0",
+   "bundle": "table 54",
+   "cn": "浮士德的记录M",
+   "text": "Faust's Log M"
+  },
+  {
+   "key": "S|54|9397|1",
+   "bundle": "table 54",
+   "cn": "浮士德的记录M的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Faust's Log M Avatar Sticker, can be switched in the phone's profile picture."
+  },
+  {
+   "key": "S|54|9398|0",
+   "bundle": "table 54",
+   "cn": "浮士德的记录R",
+   "text": "Faust's Log R"
+  },
+  {
+   "key": "S|54|9398|1",
+   "bundle": "table 54",
+   "cn": "浮士德的记录R的头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Faust's Log R Avatar Sticker, which can be changed in the phone's personal avatar."
+  },
+  {
+   "key": "S|54|9399|0",
+   "bundle": "table 54",
+   "cn": "爱-透明低语",
+   "text": "Love-Transparent Whisper"
+  },
+  {
+   "key": "S|54|9399|1",
+   "bundle": "table 54",
+   "cn": "爱的特殊头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Love's special avatar sticker can be changed in the personal avatar of the mobile phone."
+  },
+  {
+   "key": "S|54|9400|0",
+   "bundle": "table 54",
+   "cn": "兔-睡前故事",
+   "text": "Rabbit-bedtime story"
+  },
+  {
+   "key": "S|54|9400|1",
+   "bundle": "table 54",
+   "cn": "兔的特殊头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Rabbit's special avatar sticker can be changed in the personal avatar of the mobile phone."
+  },
+  {
+   "key": "S|54|9401|0",
+   "bundle": "table 54",
+   "cn": "梦-被窝酣眠",
+   "text": "Dream-sleeping soundly under the covers"
+  },
+  {
+   "key": "S|54|9401|1",
+   "bundle": "table 54",
+   "cn": "梦的特殊头像贴纸，可以在手机的个人头像里进行更换。",
+   "text": "Meng's special avatar sticker can be changed in the personal avatar of the mobile phone."
+  },
+  {
+   "key": "S|64|1001|0",
+   "bundle": "table 64",
+   "cn": "饭友",
+   "text": "Foodie"
+  },
+  {
+   "key": "S|64|1002|0",
+   "bundle": "table 64",
+   "cn": "朋友",
+   "text": "Friend"
+  },
+  {
+   "key": "S|64|1003|0",
+   "bundle": "table 64",
+   "cn": "闺蜜",
+   "text": "Bestie"
+  },
+  {
+   "key": "S|64|1004|0",
+   "bundle": "table 64",
+   "cn": "基友",
+   "text": "Bro"
+  },
+  {
+   "key": "S|64|1005|0",
+   "bundle": "table 64",
+   "cn": "兄弟",
+   "text": "Brother"
+  },
+  {
+   "key": "S|64|1006|0",
+   "bundle": "table 64",
+   "cn": "姐妹",
+   "text": "Sister"
+  },
+  {
+   "key": "S|64|1007|0",
+   "bundle": "table 64",
+   "cn": "老铁",
+   "text": "Bro"
+  },
+  {
+   "key": "S|64|1008|0",
+   "bundle": "table 64",
+   "cn": "好搭档",
+   "text": "Good Buddy"
+  },
+  {
+   "key": "S|64|1009|0",
+   "bundle": "table 64",
+   "cn": "罗塔双钻",
+   "text": "Rota Double Diamond"
+  },
+  {
+   "key": "S|64|1010|0",
+   "bundle": "table 64",
+   "cn": "我的伙伴",
+   "text": "My Partner"
+  },
+  {
+   "key": "S|64|2001|0",
+   "bundle": "table 64",
+   "cn": "亲友",
+   "text": "Kin"
+  },
+  {
+   "key": "S|64|2002|0",
+   "bundle": "table 64",
+   "cn": "男友",
+   "text": "Boyfriend"
+  },
+  {
+   "key": "S|64|2003|0",
+   "bundle": "table 64",
+   "cn": "女友",
+   "text": "Girlfriend"
+  },
+  {
+   "key": "S|64|2004|0",
+   "bundle": "table 64",
+   "cn": "好基友",
+   "text": "Homies"
+  },
+  {
+   "key": "S|64|2005|0",
+   "bundle": "table 64",
+   "cn": "好兄弟",
+   "text": "Bro"
+  },
+  {
+   "key": "S|64|2006|0",
+   "bundle": "table 64",
+   "cn": "好姐妹",
+   "text": "Good Sister"
+  },
+  {
+   "key": "S|64|2007|0",
+   "bundle": "table 64",
+   "cn": "小情侣",
+   "text": "Young Couple"
+  },
+  {
+   "key": "S|64|2008|0",
+   "bundle": "table 64",
+   "cn": "开放死党",
+   "text": "Open Buddy"
+  },
+  {
+   "key": "S|64|2009|0",
+   "bundle": "table 64",
+   "cn": "携手同行",
+   "text": "Hand in Hand"
+  },
+  {
+   "key": "S|64|2010|0",
+   "bundle": "table 64",
+   "cn": "罗塔双强",
+   "text": "Rota Duo"
+  },
+  {
+   "key": "S|64|3001|0",
+   "bundle": "table 64",
+   "cn": "密友",
+   "text": "Close Friend"
+  },
+  {
+   "key": "S|64|3002|0",
+   "bundle": "table 64",
+   "cn": "知音",
+   "text": "Bosom Friend"
+  },
+  {
+   "key": "S|64|3003|0",
+   "bundle": "table 64",
+   "cn": "真爱",
+   "text": "True Love"
+  },
+  {
+   "key": "S|64|3004|0",
+   "bundle": "table 64",
+   "cn": "本命",
+   "text": "Favorite"
+  },
+  {
+   "key": "S|64|3005|0",
+   "bundle": "table 64",
+   "cn": "绝配",
+   "text": "Perfect Match"
+  },
+  {
+   "key": "S|64|3006|0",
+   "bundle": "table 64",
+   "cn": "灵魂挚友",
+   "text": "Soulmate"
+  },
+  {
+   "key": "S|64|3007|0",
+   "bundle": "table 64",
+   "cn": "真心与你",
+   "text": "True to You"
+  },
+  {
+   "key": "S|64|3008|0",
+   "bundle": "table 64",
+   "cn": "友谊永存",
+   "text": "Friendship Forever"
+  },
+  {
+   "key": "S|64|3009|0",
+   "bundle": "table 64",
+   "cn": "天长地久",
+   "text": "Eternal and unchanging"
+  },
+  {
+   "key": "S|64|3010|0",
+   "bundle": "table 64",
+   "cn": "二人幸终",
+   "text": "They lived happily ever after."
+  },
+  {
+   "key": "S|64|3011|0",
+   "bundle": "table 64",
+   "cn": "空间双神",
+   "text": "Field Gods"
+  },
+  {
+   "key": "S|6|101002|0",
+   "bundle": "table 6",
+   "cn": "芙蕾芙尔・德维莱",
+   "text": "Flavoure Deviller"
+  },
+  {
+   "key": "S|6|102002|0",
+   "bundle": "table 6",
+   "cn": "艾美・可可",
+   "text": "Emer Cacao"
+  },
+  {
+   "key": "S|6|102003|0",
+   "bundle": "table 6",
+   "cn": "威尔沃・拉尼阿基亚",
+   "text": "Velvel Lanlakea"
+  },
+  {
+   "key": "S|6|301002|0",
+   "bundle": "table 6",
+   "cn": "琳・泽西",
+   "text": "Lynn Jersey"
+  },
+  {
+   "key": "S|6|302002|0",
+   "bundle": "table 6",
+   "cn": "莱克西・布朗温",
+   "text": "Lexy Bronwen"
+  },
+  {
+   "key": "S|6|302003|0",
+   "bundle": "table 6",
+   "cn": "米莉亚・崴凡利",
+   "text": "Millia Whitevalley"
+  },
+  {
+   "key": "S|6|302004|0",
+   "bundle": "table 6",
+   "cn": "康妮・艾蕾塔",
+   "text": "Connie Aletta"
+  },
+  {
+   "key": "S|6|401003|0",
+   "bundle": "table 6",
+   "cn": "蓝希・拉古纳",
+   "text": "Lacy Laguna"
+  }
+ ]
+}

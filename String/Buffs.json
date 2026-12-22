@@ -1,0 +1,931 @@
+{
+ "tab": "Buffs",
+ "language": "English",
+ "count": 154,
+ "rows": [
+  {
+   "key": "S|40|5013000|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013000|1",
+   "bundle": "table 40",
+   "cn": "持续掉血Lv1",
+   "text": "HP Loss Over Time - Lv.1"
+  },
+  {
+   "key": "S|40|5013001|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013001|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv1",
+   "text": "Movement Speed Boost (%) - Lv.1"
+  },
+  {
+   "key": "S|40|5013002|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013002|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv1",
+   "text": "Max HP Boost (%) - Lv.1"
+  },
+  {
+   "key": "S|40|5013003|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013003|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv1",
+   "text": "ATK Boost (%) - Lv.1"
+  },
+  {
+   "key": "S|40|5013004|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013004|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv1",
+   "text": "DEF Boost (%) - Lv.1"
+  },
+  {
+   "key": "S|40|5013005|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013005|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv1",
+   "text": "CRIT Rate Boost - Lv.1"
+  },
+  {
+   "key": "S|40|5013006|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013006|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv1",
+   "text": "CRIT DMG Multiplier Boost - Lv.1"
+  },
+  {
+   "key": "S|40|5013007|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013007|1",
+   "bundle": "table 40",
+   "cn": "Break一击伤害倍率提升Lv1",
+   "text": "Break Hit DMG Multiplier Boost - Lv.1"
+  },
+  {
+   "key": "S|40|5013008|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013008|1",
+   "bundle": "table 40",
+   "cn": "Break中伤害倍率提升Lv1",
+   "text": "DMG Multiplier Boost Against Broken Targets - Lv.1"
+  },
+  {
+   "key": "S|40|5013009|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013009|1",
+   "bundle": "table 40",
+   "cn": "造成的Break值倍率提升Lv1",
+   "text": "Break Value Multiplier Boost - Lv.1"
+  },
+  {
+   "key": "S|40|5013010|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013010|1",
+   "bundle": "table 40",
+   "cn": "持续回血Lv1",
+   "text": "Heal Over Time - Lv.1"
+  },
+  {
+   "key": "S|40|5013011|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013011|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv2",
+   "text": "Movement Speed Boost (%) - Lv.2"
+  },
+  {
+   "key": "S|40|5013012|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013012|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv2",
+   "text": "Max HP Boost (%) - Lv.2"
+  },
+  {
+   "key": "S|40|5013013|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013013|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv2",
+   "text": "ATK Boost (%) - Lv.2"
+  },
+  {
+   "key": "S|40|5013014|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013014|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv2",
+   "text": "DEF Boost (%) - Lv.2"
+  },
+  {
+   "key": "S|40|5013015|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013015|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv2",
+   "text": "CRIT Rate Boost - Lv.2"
+  },
+  {
+   "key": "S|40|5013016|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013016|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv2",
+   "text": "CRIT DMG Multiplier Boost - Lv.2"
+  },
+  {
+   "key": "S|40|5013017|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013017|1",
+   "bundle": "table 40",
+   "cn": "Break一击伤害倍率提升Lv2",
+   "text": "Break Hit DMG Multiplier Boost - Lv.2"
+  },
+  {
+   "key": "S|40|5013018|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013018|1",
+   "bundle": "table 40",
+   "cn": "Break中伤害倍率提升Lv2",
+   "text": "DMG Multiplier Boost Against Broken Targets - Lv.2"
+  },
+  {
+   "key": "S|40|5013019|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013019|1",
+   "bundle": "table 40",
+   "cn": "造成的Break值倍率提升Lv2",
+   "text": "Break Value Multiplier Boost - Lv.2"
+  },
+  {
+   "key": "S|40|5013020|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013020|1",
+   "bundle": "table 40",
+   "cn": "持续回血Lv2",
+   "text": "Heal Over Time - Lv.2"
+  },
+  {
+   "key": "S|40|5013021|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013021|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv3",
+   "text": "Movement Speed Boost (%) - Lv.3"
+  },
+  {
+   "key": "S|40|5013022|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013022|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv3",
+   "text": "Max HP Boost (%) - Lv.3"
+  },
+  {
+   "key": "S|40|5013023|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013023|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv3",
+   "text": "ATK Boost (%) - Lv.3"
+  },
+  {
+   "key": "S|40|5013024|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013024|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv3",
+   "text": "DEF Boost (%) - Lv.3"
+  },
+  {
+   "key": "S|40|5013025|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013025|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv3",
+   "text": "CRIT Rate Boost - Lv.3"
+  },
+  {
+   "key": "S|40|5013026|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013026|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv3",
+   "text": "CRIT DMG Multiplier Boost - Lv.3"
+  },
+  {
+   "key": "S|40|5013027|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013027|1",
+   "bundle": "table 40",
+   "cn": "Break一击伤害倍率提升Lv3",
+   "text": "Break Hit DMG Multiplier Boost - Lv.3"
+  },
+  {
+   "key": "S|40|5013028|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013028|1",
+   "bundle": "table 40",
+   "cn": "Break中伤害倍率提升Lv3",
+   "text": "DMG Multiplier Boost Against Broken Targets - Lv.3"
+  },
+  {
+   "key": "S|40|5013029|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013029|1",
+   "bundle": "table 40",
+   "cn": "造成的Break值倍率提升Lv3",
+   "text": "Break Value Multiplier Boost - Lv.3"
+  },
+  {
+   "key": "S|40|5013030|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013030|1",
+   "bundle": "table 40",
+   "cn": "持续回血Lv3",
+   "text": "Heal Over Time - Lv.3"
+  },
+  {
+   "key": "S|40|5013031|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013031|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv4",
+   "text": "Movement Speed Boost (%) - Lv.4"
+  },
+  {
+   "key": "S|40|5013032|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013032|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv4",
+   "text": "Max HP Boost (%) - Lv.4"
+  },
+  {
+   "key": "S|40|5013033|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013033|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv4",
+   "text": "ATK Boost (%) - Lv.4"
+  },
+  {
+   "key": "S|40|5013034|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013034|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv4",
+   "text": "DEF Boost (%) - Lv.4"
+  },
+  {
+   "key": "S|40|5013035|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013035|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv4",
+   "text": "CRIT Rate Boost - Lv.4"
+  },
+  {
+   "key": "S|40|5013036|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013036|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv4",
+   "text": "CRIT DMG Multiplier Boost - Lv.4"
+  },
+  {
+   "key": "S|40|5013037|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013037|1",
+   "bundle": "table 40",
+   "cn": "Break一击伤害倍率提升Lv4",
+   "text": "Break Hit DMG Multiplier Boost - Lv.4"
+  },
+  {
+   "key": "S|40|5013038|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013038|1",
+   "bundle": "table 40",
+   "cn": "Break中伤害倍率提升Lv4",
+   "text": "DMG Multiplier Boost Against Broken Targets - Lv.4"
+  },
+  {
+   "key": "S|40|5013039|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013039|1",
+   "bundle": "table 40",
+   "cn": "造成的Break值倍率提升Lv4",
+   "text": "Break Value Multiplier Boost - Lv.4"
+  },
+  {
+   "key": "S|40|5013040|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013040|1",
+   "bundle": "table 40",
+   "cn": "持续回血Lv4",
+   "text": "Heal Over Time - Lv.4"
+  },
+  {
+   "key": "S|40|5013041|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013041|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv5",
+   "text": "Movement Speed Boost (%) - Lv.5"
+  },
+  {
+   "key": "S|40|5013042|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013042|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv5",
+   "text": "Max HP Boost (%) - Lv.5"
+  },
+  {
+   "key": "S|40|5013043|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013043|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv5",
+   "text": "ATK Boost (%) - Lv.5"
+  },
+  {
+   "key": "S|40|5013044|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013044|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv5",
+   "text": "DEF Boost (%) - Lv.5"
+  },
+  {
+   "key": "S|40|5013045|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013045|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv5",
+   "text": "CRIT Rate Boost - Lv.5"
+  },
+  {
+   "key": "S|40|5013046|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013046|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv5",
+   "text": "CRIT DMG Multiplier Boost - Lv.5"
+  },
+  {
+   "key": "S|40|5013047|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013047|1",
+   "bundle": "table 40",
+   "cn": "Break一击伤害倍率提升Lv5",
+   "text": "Break Hit DMG Multiplier Boost - Lv.5"
+  },
+  {
+   "key": "S|40|5013048|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013048|1",
+   "bundle": "table 40",
+   "cn": "Break中伤害倍率提升Lv5",
+   "text": "DMG Multiplier Boost Against Broken Targets - Lv.5"
+  },
+  {
+   "key": "S|40|5013049|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013049|1",
+   "bundle": "table 40",
+   "cn": "造成的Break值倍率提升Lv5",
+   "text": "Break Value Multiplier Boost - Lv.5"
+  },
+  {
+   "key": "S|40|5013050|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013050|1",
+   "bundle": "table 40",
+   "cn": "持续回血Lv5",
+   "text": "Heal Over Time - Lv.5"
+  },
+  {
+   "key": "S|40|5013051|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013051|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv6",
+   "text": "Movement Speed Boost (%) - Lv.6"
+  },
+  {
+   "key": "S|40|5013052|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013052|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv6",
+   "text": "Max HP Boost (%) - Lv.6"
+  },
+  {
+   "key": "S|40|5013053|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013053|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv6",
+   "text": "ATK Boost (%) - Lv.6"
+  },
+  {
+   "key": "S|40|5013054|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013054|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv6",
+   "text": "DEF Boost (%) - Lv.6"
+  },
+  {
+   "key": "S|40|5013055|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013055|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv6",
+   "text": "CRIT Rate Boost - Lv.6"
+  },
+  {
+   "key": "S|40|5013056|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013056|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv6",
+   "text": "CRIT DMG Multiplier Boost - Lv.6"
+  },
+  {
+   "key": "S|40|5013057|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013057|1",
+   "bundle": "table 40",
+   "cn": "Break一击伤害倍率提升Lv6",
+   "text": "Break Hit DMG Multiplier Boost - Lv.6"
+  },
+  {
+   "key": "S|40|5013058|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013058|1",
+   "bundle": "table 40",
+   "cn": "Break中伤害倍率提升Lv6",
+   "text": "DMG Multiplier Boost Against Broken Targets - Lv.6"
+  },
+  {
+   "key": "S|40|5013059|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013059|1",
+   "bundle": "table 40",
+   "cn": "造成的Break值倍率提升Lv6",
+   "text": "Break Value Multiplier Boost - Lv.6"
+  },
+  {
+   "key": "S|40|5013060|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013060|1",
+   "bundle": "table 40",
+   "cn": "持续回血Lv6",
+   "text": "Heal Over Time - Lv.6"
+  },
+  {
+   "key": "S|40|5013061|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013061|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv7",
+   "text": "Movement Speed Boost (%) - Lv.7"
+  },
+  {
+   "key": "S|40|5013062|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013062|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv7",
+   "text": "Max HP Boost (%) - Lv.7"
+  },
+  {
+   "key": "S|40|5013063|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013063|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv7",
+   "text": "ATK Boost (%) - Lv.7"
+  },
+  {
+   "key": "S|40|5013064|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013064|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv7",
+   "text": "DEF Boost (%) - Lv.7"
+  },
+  {
+   "key": "S|40|5013065|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013065|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv7",
+   "text": "CRIT Rate Boost - Lv.7"
+  },
+  {
+   "key": "S|40|5013066|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013066|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv7",
+   "text": "CRIT DMG Multiplier Boost - Lv.7"
+  },
+  {
+   "key": "S|40|5013067|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013067|1",
+   "bundle": "table 40",
+   "cn": "Break一击伤害倍率提升Lv7",
+   "text": "Break Hit DMG Multiplier Boost - Lv.7"
+  },
+  {
+   "key": "S|40|5013068|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013068|1",
+   "bundle": "table 40",
+   "cn": "Break中伤害倍率提升Lv7",
+   "text": "DMG Multiplier Boost Against Broken Targets - Lv.7"
+  },
+  {
+   "key": "S|40|5013069|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013069|1",
+   "bundle": "table 40",
+   "cn": "造成的Break值倍率提升Lv7",
+   "text": "Break Value Multiplier Boost - Lv.7"
+  },
+  {
+   "key": "S|40|5013070|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013070|1",
+   "bundle": "table 40",
+   "cn": "持续回血Lv7",
+   "text": "Heal Over Time - Lv.7"
+  },
+  {
+   "key": "S|40|5013071|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013071|1",
+   "bundle": "table 40",
+   "cn": "移动速度百分比提升Lv8",
+   "text": "Movement Speed Boost (%) - Lv.8"
+  },
+  {
+   "key": "S|40|5013072|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013072|1",
+   "bundle": "table 40",
+   "cn": "最大生命值百分比提升Lv8",
+   "text": "Max HP Boost (%) - Lv.8"
+  },
+  {
+   "key": "S|40|5013073|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013073|1",
+   "bundle": "table 40",
+   "cn": "攻击力百分比提升Lv8",
+   "text": "ATK Boost (%) - Lv.8"
+  },
+  {
+   "key": "S|40|5013074|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013074|1",
+   "bundle": "table 40",
+   "cn": "防御力百分比提升Lv8",
+   "text": "DEF Boost (%) - Lv.8"
+  },
+  {
+   "key": "S|40|5013075|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013075|1",
+   "bundle": "table 40",
+   "cn": "暴击率提升Lv8",
+   "text": "CRIT Rate Boost - Lv.8"
+  },
+  {
+   "key": "S|40|5013076|0",
+   "bundle": "table 40",
+   "cn": "料理效果",
+   "text": "Cuisine Effect"
+  },
+  {
+   "key": "S|40|5013076|1",
+   "bundle": "table 40",
+   "cn": "暴击伤害倍率提升Lv8",
+   "text": "CRIT DMG Multiplier Boost - Lv.8"
+  }
+ ]
+}

@@ -1,0 +1,1843 @@
+{
+ "tab": "Poster",
+ "language": "English",
+ "count": 306,
+ "rows": [
+  {
+   "key": "S|3|10010|0",
+   "bundle": "table 3",
+   "cn": "暖冬早茶",
+   "text": "Winter Warm-Up Tea"
+  },
+  {
+   "key": "S|3|10010|1",
+   "bundle": "table 3",
+   "cn": "冬日的清晨，早茶时间一如平常，蓝玫瑰也一如既往，静静绽放。",
+   "text": "On a winter morning, teatime passes as usual, and the blue rose blooms quietly as ever."
+  },
+  {
+   "key": "S|3|10020|0",
+   "bundle": "table 3",
+   "cn": "画室绿荫",
+   "text": "Shade in the Studio"
+  },
+  {
+   "key": "S|3|10020|1",
+   "bundle": "table 3",
+   "cn": "他坐在画室常坐的位置上，忽然发现头顶一直存在着一抹绿荫。",
+   "text": "Sitting in his usual spot in the studio， he suddenly noticed a patch of green shade that had always been above him。"
+  },
+  {
+   "key": "S|3|10030|0",
+   "bundle": "table 3",
+   "cn": "可可的休息日",
+   "text": "Cacao's Day Off"
+  },
+  {
+   "key": "S|3|10030|1",
+   "bundle": "table 3",
+   "cn": "作为客人品尝咖啡，是另一种别样的香味。",
+   "text": "Tasting coffee as a guest brings forth a distinct， exceptional aroma。"
+  },
+  {
+   "key": "S|3|10040|0",
+   "bundle": "table 3",
+   "cn": "妙与喵",
+   "text": "Miao and Meow"
+  },
+  {
+   "key": "S|3|10040|1",
+   "bundle": "table 3",
+   "cn": "雨后街边，妙遇见了一只流浪的野猫。",
+   "text": "On the roadside after rain， Miao met a stray cat。"
+  },
+  {
+   "key": "S|3|10050|0",
+   "bundle": "table 3",
+   "cn": "她的废墟",
+   "text": "Her Ruins"
+  },
+  {
+   "key": "S|3|10050|1",
+   "bundle": "table 3",
+   "cn": "她的乐园。",
+   "text": "Her Paradise。"
+  },
+  {
+   "key": "S|3|10060|0",
+   "bundle": "table 3",
+   "cn": "摘桔子",
+   "text": "Pick Oranges"
+  },
+  {
+   "key": "S|3|10060|1",
+   "bundle": "table 3",
+   "cn": "草帽，橙子，莉的笑容，都被阳光染成了金色。",
+   "text": "Straw Hat， CC， Millia's smile， all dyed golden by the sunlight。"
+  },
+  {
+   "key": "S|3|10070|0",
+   "bundle": "table 3",
+   "cn": "像姐姐一样",
+   "text": "Like a Big Sister"
+  },
+  {
+   "key": "S|3|10070|1",
+   "bundle": "table 3",
+   "cn": "“别乱动哦，等姐姐帮你扎一个饭团形状的马尾辫！”“好，别忘了蝴蝶结！”",
+   "text": "\"Hold still now, let Sis tie you a ponytail shaped like an Onigiri!\" \"Okay, don't forget the Bow!\""
+  },
+  {
+   "key": "S|3|10080|0",
+   "bundle": "table 3",
+   "cn": "今天的时尚",
+   "text": "Today's Trend"
+  },
+  {
+   "key": "S|3|10080|1",
+   "bundle": "table 3",
+   "cn": "闪闪发光的大头贴——优雅、可爱、还要酷！一样也不少！",
+   "text": "A sparkling Photo Sticker—elegant, cute, and cool! It's got it all!"
+  },
+  {
+   "key": "S|3|10090|0",
+   "bundle": "table 3",
+   "cn": "动画主角",
+   "text": "Anime Protagonist"
+  },
+  {
+   "key": "S|3|10090|1",
+   "bundle": "table 3",
+   "cn": "警长莉莉和她的新朋友们，闪·亮·登·场！",
+   "text": "Sheriff Lily and her new friends, shining bright on the stage!"
+  },
+  {
+   "key": "S|3|10100|0",
+   "bundle": "table 3",
+   "cn": "休息日",
+   "text": "Day Off"
+  },
+  {
+   "key": "S|3|10100|1",
+   "bundle": "table 3",
+   "cn": "摘下拳套和护膝，小伏只是一个扎着蝴蝶结的普通女孩。",
+   "text": "Without her gloves and kneepads， Kobushi is just an ordinary girl wearing a Bow。"
+  },
+  {
+   "key": "S|3|10110|0",
+   "bundle": "table 3",
+   "cn": "行程",
+   "text": "Schedule"
+  },
+  {
+   "key": "S|3|10110|1",
+   "bundle": "table 3",
+   "cn": "“行程已经订好了，可不能让下一位采访对象等得太久。”",
+   "text": "\"The itinerary is already set, can't keep the next interviewee waiting too long.\""
+  },
+  {
+   "key": "S|3|10120|0",
+   "bundle": "table 3",
+   "cn": "钟楼",
+   "text": "Clock Tower"
+  },
+  {
+   "key": "S|3|10120|1",
+   "bundle": "table 3",
+   "cn": "她就像一名时间的守门人，伫立于钟楼之下。",
+   "text": "She stands beneath the Bell Tower like a Gatekeeper of time."
+  },
+  {
+   "key": "S|3|10130|0",
+   "bundle": "table 3",
+   "cn": "浮于世",
+   "text": "Drifting Soul"
+  },
+  {
+   "key": "S|3|10130|1",
+   "bundle": "table 3",
+   "cn": "故国比加里，念之如幻梦。肃羽难留世，浮之海石榴。",
+   "text": "My homeland Hikari Kindom， remembered like a fleeting dream。 The solemn feathers cannot stay in this world， drifting upon Tsubaki。"
+  },
+  {
+   "key": "S|3|10140|0",
+   "bundle": "table 3",
+   "cn": "避雨",
+   "text": "Shelter from Rain"
+  },
+  {
+   "key": "S|3|10140|1",
+   "bundle": "table 3",
+   "cn": "一场骤雨，有人在店内休憩，有人在檐下等待。路边的小猫，你也在躲雨吗？",
+   "text": "A sudden downpour， some rest inside the shop， others wait under the eaves。 Little cat by the roadside， are you taking shelter from the rain too？"
+  },
+  {
+   "key": "S|3|10150|0",
+   "bundle": "table 3",
+   "cn": "启程之朝",
+   "text": "Dawn of Departure"
+  },
+  {
+   "key": "S|3|10150|1",
+   "bundle": "table 3",
+   "cn": "那天的清晨也是如此，旅程从这里开始。",
+   "text": "The morning of that day was the same， the journey began from here。"
+  },
+  {
+   "key": "S|3|10160|0",
+   "bundle": "table 3",
+   "cn": "小吃街",
+   "text": "Food Street"
+  },
+  {
+   "key": "S|3|10160|1",
+   "bundle": "table 3",
+   "cn": "“下一家！下一家！”“莉也要吃！”",
+   "text": "\"Next one! Next one!\" \"Millia wants to eat too!\""
+  },
+  {
+   "key": "S|3|10170|0",
+   "bundle": "table 3",
+   "cn": "滑雪修行",
+   "text": "Ski Training"
+  },
+  {
+   "key": "S|3|10170|1",
+   "bundle": "table 3",
+   "cn": "滑雪也是一种修行！哇，世界倒转了！",
+   "text": "Skiing is also a form of practice！ Wow， the world is upside down！"
+  },
+  {
+   "key": "S|3|10180|0",
+   "bundle": "table 3",
+   "cn": "回味",
+   "text": "Aftertaste"
+  },
+  {
+   "key": "S|3|10180|1",
+   "bundle": "table 3",
+   "cn": "那是一个秋日的下午，离开咖啡厅后，她仍在回味刚刚遇见的故事。",
+   "text": "It was an autumn afternoon. After leaving the Café, she was still immersed in the Aftertaste of the story she had just encountered."
+  },
+  {
+   "key": "S|3|10190|0",
+   "bundle": "table 3",
+   "cn": "偶像SHOW",
+   "text": "Idol Show"
+  },
+  {
+   "key": "S|3|10190|1",
+   "bundle": "table 3",
+   "cn": "“今晚这条街都是我的SHOW！”海报旁写着这样的宣传语。",
+   "text": "\"Tonight this whole street is my SHOW!\" Such promotional words were written beside the poster."
+  },
+  {
+   "key": "S|3|10200|0",
+   "bundle": "table 3",
+   "cn": "密室",
+   "text": "Secret Chamber"
+  },
+  {
+   "key": "S|3|10200|1",
+   "bundle": "table 3",
+   "cn": "“钥匙会不会就藏在里面……要不，强行打开看看？”",
+   "text": "\"Could the Key be hidden inside... Should we try forcing it open?\""
+  },
+  {
+   "key": "S|3|10210|0",
+   "bundle": "table 3",
+   "cn": "旅途下一站",
+   "text": "Next Stop"
+  },
+  {
+   "key": "S|3|10210|1",
+   "bundle": "table 3",
+   "cn": "“珂，下一站就定在那里——怎么样？”“嗯，一起去吧。”",
+   "text": "\"Cho, let's make there our next stop—what do you say?\" \"Mm, let's go together.\""
+  },
+  {
+   "key": "S|3|10220|0",
+   "bundle": "table 3",
+   "cn": "意外来电",
+   "text": "Unexpected Call"
+  },
+  {
+   "key": "S|3|10220|1",
+   "bundle": "table 3",
+   "cn": "妙接受了突如其来的邀请。准备一场约会对她来说从来不是问题。",
+   "text": "Miao accepted the sudden invitation。 Preparing for a date was never a problem for her。"
+  },
+  {
+   "key": "S|3|10230|0",
+   "bundle": "table 3",
+   "cn": "摇下车窗",
+   "text": "Roll Down Car Window"
+  },
+  {
+   "key": "S|3|10230|1",
+   "bundle": "table 3",
+   "cn": "“要带你一程吗？”",
+   "text": "\"Need a ride?\""
+  },
+  {
+   "key": "S|3|10240|0",
+   "bundle": "table 3",
+   "cn": "快餐时间",
+   "text": "Fast Food Break"
+  },
+  {
+   "key": "S|3|10240|1",
+   "bundle": "table 3",
+   "cn": "“啊——我的汉堡！我的薯条！我的可乐！”“希望人没事……”",
+   "text": "\"Ah—my burger! My fries! My cola!\" \"Hope they're okay...\""
+  },
+  {
+   "key": "S|3|10250|0",
+   "bundle": "table 3",
+   "cn": "即兴涂鸦",
+   "text": "Impromptu Graffiti"
+  },
+  {
+   "key": "S|3|10250|1",
+   "bundle": "table 3",
+   "cn": "来一场和雨点打碟的即兴涂鸦。",
+   "text": "Doodle along with raindrops in an Impromptu Graffiti。"
+  },
+  {
+   "key": "S|3|10260|0",
+   "bundle": "table 3",
+   "cn": "停泊",
+   "text": "Mooring"
+  },
+  {
+   "key": "S|3|10260|1",
+   "bundle": "table 3",
+   "cn": "晒着日光的下午茶，散发着海水和绿植的香气。在港湾停摆一日。",
+   "text": "An afternoon tea basking in sunlight， exuding the fragrance of seawater and greenery。 A day's respite at the harbor。"
+  },
+  {
+   "key": "S|3|10270|0",
+   "bundle": "table 3",
+   "cn": "采莲",
+   "text": "Lotus Picker"
+  },
+  {
+   "key": "S|3|10270|1",
+   "bundle": "table 3",
+   "cn": "每逢故乡的仲夏时节，她也曾如此泛舟采莲。",
+   "text": "In midsummer back in her hometown， she would also go boating to gather lotus like this。"
+  },
+  {
+   "key": "S|3|10280|0",
+   "bundle": "table 3",
+   "cn": "温室",
+   "text": "Greenhouse"
+  },
+  {
+   "key": "S|3|10280|1",
+   "bundle": "table 3",
+   "cn": "为无法独自存活的植物延续生命，是植物所愿吗？",
+   "text": "To prolong the life of plants that cannot survive on their own—is this truly what plants desire?"
+  },
+  {
+   "key": "S|3|10290|0",
+   "bundle": "table 3",
+   "cn": "设计图",
+   "text": "Schematic"
+  },
+  {
+   "key": "S|3|10290|1",
+   "bundle": "table 3",
+   "cn": "金色的阳光铺满工作台，照亮了一份崭新的设计图。",
+   "text": "Golden sunlight spills across the workbench， illuminating a brand-new Schematic。"
+  },
+  {
+   "key": "S|3|10300|0",
+   "bundle": "table 3",
+   "cn": "空间",
+   "text": "field"
+  },
+  {
+   "key": "S|3|10300|1",
+   "bundle": "table 3",
+   "cn": "你在哪里？在看着谁？",
+   "text": "Where are you？ Who are you looking at？"
+  },
+  {
+   "key": "S|3|10310|0",
+   "bundle": "table 3",
+   "cn": "吃播",
+   "text": "Mukbang"
+  },
+  {
+   "key": "S|3|10310|1",
+   "bundle": "table 3",
+   "cn": "“琪琪的试吃环节又开始啦！别忘了点赞关注哦！”",
+   "text": "Qiqi's taste-testing session is starting again! Don't forget to like and follow!"
+  },
+  {
+   "key": "S|3|10320|0",
+   "bundle": "table 3",
+   "cn": "玫瑰庭院",
+   "text": "Rose Garden"
+  },
+  {
+   "key": "S|3|10320|1",
+   "bundle": "table 3",
+   "cn": "芙坐在蓝色的玫瑰庭院中，静静享受沁入茶水中的淡淡花香。",
+   "text": "Flavoure sits in the blue Rose Garden， quietly enjoying the faint floral fragrance steeped in the tea。"
+  },
+  {
+   "key": "S|3|10330|0",
+   "bundle": "table 3",
+   "cn": "舞台时刻",
+   "text": "Showtime"
+  },
+  {
+   "key": "S|3|10330|1",
+   "bundle": "table 3",
+   "cn": "音乐奏响，灯光就绪，舞台缓缓升起，苏打汽水的演唱会就此开始！",
+   "text": "The music plays， the lights are ready， the Stage slowly rises， Soda Pop's Concert begins！"
+  },
+  {
+   "key": "S|3|10340|0",
+   "bundle": "table 3",
+   "cn": "幻梦",
+   "text": "Daydream"
+  },
+  {
+   "key": "S|3|10340|1",
+   "bundle": "table 3",
+   "cn": "游乐园，就像梦境的一种形式。在旋转中，没有出口。",
+   "text": "An amusement park, like a form of dream. In rotation, there is no exit."
+  },
+  {
+   "key": "S|3|10350|0",
+   "bundle": "table 3",
+   "cn": "构思",
+   "text": "Concept"
+  },
+  {
+   "key": "S|3|10350|1",
+   "bundle": "table 3",
+   "cn": "在下午茶结束之前，但愿他能写出一个让自己满意的故事。",
+   "text": "Before the Afternoon Tea ends， may he write a story that satisfies himself。"
+  },
+  {
+   "key": "S|3|10360|0",
+   "bundle": "table 3",
+   "cn": "喝点",
+   "text": "Drink up"
+  },
+  {
+   "key": "S|3|10360|1",
+   "bundle": "table 3",
+   "cn": "“要不要喝点？我请客！运动饮料，健康点！”",
+   "text": "\"Want to Drink up? My treat! Sports Drink, healthier choice!\""
+  },
+  {
+   "key": "S|3|10370|0",
+   "bundle": "table 3",
+   "cn": "照料花草",
+   "text": "Tend Plants"
+  },
+  {
+   "key": "S|3|10370|1",
+   "bundle": "table 3",
+   "cn": "不想画画的时候，帕也会找点别的事情来做，比如照料花草。",
+   "text": "When he doesn't feel like drawing， Parsifal finds other things to do， like Tend Plants。"
+  },
+  {
+   "key": "S|3|10380|0",
+   "bundle": "table 3",
+   "cn": "吹吹风",
+   "text": "Catch the Breeze"
+  },
+  {
+   "key": "S|3|10380|1",
+   "bundle": "table 3",
+   "cn": "琳决定把丽菈拽出去透透气，来一场开开心心的短途旅行。",
+   "text": "Lynn decides to drag Rele out for some fresh air and go on a Happy short Journey."
+  },
+  {
+   "key": "S|3|10390|0",
+   "bundle": "table 3",
+   "cn": "假日泳池",
+   "text": "Holiday Pool"
+  },
+  {
+   "key": "S|3|10390|1",
+   "bundle": "table 3",
+   "cn": "是游泳好呢？还是晒太阳？或者，来聊天吧！",
+   "text": "Should we go swimming? Or sunbathing? Or maybe... let's chat!"
+  },
+  {
+   "key": "S|3|10400|0",
+   "bundle": "table 3",
+   "cn": "午后",
+   "text": "Afternoon"
+  },
+  {
+   "key": "S|3|10400|1",
+   "bundle": "table 3",
+   "cn": "草芥感受着午后的阳光，这份温暖，陌生又怀念。",
+   "text": "Sagel feels the afternoon sunlight, this warmth both unfamiliar and nostalgic."
+  },
+  {
+   "key": "S|3|10410|0",
+   "bundle": "table 3",
+   "cn": "读书角",
+   "text": "Reading Nook"
+  },
+  {
+   "key": "S|3|10410|1",
+   "bundle": "table 3",
+   "cn": "宿舍楼休息区的读书角，是兔在睡前最喜欢去的地方。",
+   "text": "The Reading Nook in the dormitory lounge area is Tutu's favorite place to visit before bed."
+  },
+  {
+   "key": "S|3|10420|0",
+   "bundle": "table 3",
+   "cn": "魔女休息中",
+   "text": "Resting Witch"
+  },
+  {
+   "key": "S|3|10420|1",
+   "bundle": "table 3",
+   "cn": "脱下大警长的外套，摘下小魔女的帽子，现在是莉的休息时间。",
+   "text": "Take off Chief Sheriff's coat， remove Witch's Hat， now it's Millia's rest time。"
+  },
+  {
+   "key": "S|3|10430|0",
+   "bundle": "table 3",
+   "cn": "小小诗歌",
+   "text": "Little Poem"
+  },
+  {
+   "key": "S|3|10430|1",
+   "bundle": "table 3",
+   "cn": "滴答、滴答，时间到了！要和诗一起去探索空间吗？",
+   "text": "Tick-tock, tick-tock, time's up! Shall we go Explore the field with Shiika?"
+  },
+  {
+   "key": "S|3|10440|0",
+   "bundle": "table 3",
+   "cn": "小小光",
+   "text": "Little Hikari"
+  },
+  {
+   "key": "S|3|10440|1",
+   "bundle": "table 3",
+   "cn": "好不容易回到了这个世界，光要把见到的都记录下来。",
+   "text": "After finally returning to this World， Hikari must Log everything she sees。"
+  },
+  {
+   "key": "S|3|10450|0",
+   "bundle": "table 3",
+   "cn": "小小可可",
+   "text": "Little Cacao"
+  },
+  {
+   "key": "S|3|10450|1",
+   "bundle": "table 3",
+   "cn": "想喝可可泡的热可可吗？还是点一份特别定制的套餐？",
+   "text": "Want to drink hot cocoa brewed by Cacao？ Or order a specially customized set meal？"
+  },
+  {
+   "key": "S|3|10460|0",
+   "bundle": "table 3",
+   "cn": "极地摄影",
+   "text": "Polar Photography"
+  },
+  {
+   "key": "S|3|10460|1",
+   "bundle": "table 3",
+   "cn": "“动起来就不会觉得冷了，桃桃已经准备好拍摄啦！”",
+   "text": "\"Moving around will keep you warm! Momo is all ready for the shoot!\""
+  },
+  {
+   "key": "S|3|10470|0",
+   "bundle": "table 3",
+   "cn": "医务室",
+   "text": "Infirmary"
+  },
+  {
+   "key": "S|3|10470|1",
+   "bundle": "table 3",
+   "cn": "“这么想被我治疗吗？追备好了就请坐吧，这位患者。”",
+   "text": "\"So eager for my Heal? Take a seat when you're ready, patient.\""
+  },
+  {
+   "key": "S|3|10480|0",
+   "bundle": "table 3",
+   "cn": "小小兔",
+   "text": "Chibiusa"
+  },
+  {
+   "key": "S|3|10480|1",
+   "bundle": "table 3",
+   "cn": "为了不迷路，兔兔记下了杂货摊、服装店、绿化带……咦？怎么绕回来了？",
+   "text": "To avoid getting lost, Tutu noted down the General Store, clothing shop, Greenbelt... Huh? How did we circle back?"
+  },
+  {
+   "key": "S|3|10490|0",
+   "bundle": "table 3",
+   "cn": "小小魔女",
+   "text": "Little Witch"
+  },
+  {
+   "key": "S|3|10490|1",
+   "bundle": "table 3",
+   "cn": "砰砰砰！现在是正义的小魔女——莉的变装时间！",
+   "text": "Bang Bang Bang! It's time for justice's little witch—Millia's costume change!"
+  },
+  {
+   "key": "S|3|10500|0",
+   "bundle": "table 3",
+   "cn": "小小梦",
+   "text": "Little Dream"
+  },
+  {
+   "key": "S|3|10500|1",
+   "bundle": "table 3",
+   "cn": "梦的梦幻衣橱，不是只会在梦里出现哦。",
+   "text": "Moon's Dream Wardrobe isn't just something you'll see in dreams."
+  },
+  {
+   "key": "S|3|10510|0",
+   "bundle": "table 3",
+   "cn": "小小菲",
+   "text": "Little Fei"
+  },
+  {
+   "key": "S|3|10510|1",
+   "bundle": "table 3",
+   "cn": "菲有很多想做的事：涂涂写写、画画、唱歌，还有……和大家一起探索！",
+   "text": "Fei has many things she wants to do: doodling, drawing, singing, and... Exploring with everyone!"
+  },
+  {
+   "key": "S|3|10520|0",
+   "bundle": "table 3",
+   "cn": "警长的恶作剧",
+   "text": "Sheriff's Mischief"
+  },
+  {
+   "key": "S|3|10520|1",
+   "bundle": "table 3",
+   "cn": "“不许动！莉要逮捕你——砰！被吓了一跳吧？”",
+   "text": "\"Freeze! Millia's gonna arrest you—Bang! Gotcha, didn't I?\""
+  },
+  {
+   "key": "S|3|10530|0",
+   "bundle": "table 3",
+   "cn": "小雏菊",
+   "text": "Daisy"
+  },
+  {
+   "key": "S|3|10530|1",
+   "bundle": "table 3",
+   "cn": "草坪上的小雏菊开了，兔似乎闻见了一股淡淡的清香。",
+   "text": "Daisies bloomed on the lawn， and Tutu seemed to catch a whiff of faint fragrance。"
+  },
+  {
+   "key": "S|3|10540|0",
+   "bundle": "table 3",
+   "cn": "浮水",
+   "text": "Floating"
+  },
+  {
+   "key": "S|3|10540|1",
+   "bundle": "table 3",
+   "cn": "漂浮于两个蓝色的世界之间，人和动物都在同样的世界里。",
+   "text": "Floating between two blue worlds， where humans and animals coexist in the same realm。"
+  },
+  {
+   "key": "S|3|10560|0",
+   "bundle": "table 3",
+   "cn": "花间手作",
+   "text": "Floral Artisan"
+  },
+  {
+   "key": "S|3|10560|1",
+   "bundle": "table 3",
+   "cn": "蔷薇花开了，丹小姐为模特量身定制的裙子也印上了春天的色彩。",
+   "text": "The roses bloomed， and the dress Miss Deningha tailored for the model was imprinted with the colors of spring。"
+  },
+  {
+   "key": "S|3|10570|0",
+   "bundle": "table 3",
+   "cn": "捉蝴蝶",
+   "text": "Butterfly Hunt"
+  },
+  {
+   "key": "S|3|10570|1",
+   "bundle": "table 3",
+   "cn": "五彩斑斓的花朵点缀着庭院，莉追逐着春天的蝴蝶。",
+   "text": "Colorful Flowers adorn the Garden， Millia chases after spring butterflies。"
+  },
+  {
+   "key": "S|3|10590|0",
+   "bundle": "table 3",
+   "cn": "小小裁缝",
+   "text": "Little Tailor"
+  },
+  {
+   "key": "S|3|10590|1",
+   "bundle": "table 3",
+   "cn": "这里是丹小姐的工作间，你想定制什么样的服装呢？",
+   "text": "Here is Miss Deningha's workshop, what kind of Clothing would you like to customize?"
+  },
+  {
+   "key": "S|3|10600|0",
+   "bundle": "table 3",
+   "cn": "小小妙芬",
+   "text": "Little Miao Fen"
+  },
+  {
+   "key": "S|3|10600|1",
+   "bundle": "table 3",
+   "cn": "既要可爱又要酷，这就是妙的风格！",
+   "text": "Being both cute and cool， this is Miao's style！"
+  },
+  {
+   "key": "S|3|10610|0",
+   "bundle": "table 3",
+   "cn": "小小桃桃",
+   "text": "Little Momoko"
+  },
+  {
+   "key": "S|3|10610|1",
+   "bundle": "table 3",
+   "cn": "苏打汽水的桃桃，又在荧幕上元气满满地和大家见面了！",
+   "text": "Soda Pop's Momo meets everyone again on screen with full energy!"
+  },
+  {
+   "key": "S|3|10620|0",
+   "bundle": "table 3",
+   "cn": "咖啡座",
+   "text": "Café"
+  },
+  {
+   "key": "S|3|10620|1",
+   "bundle": "table 3",
+   "cn": "咖啡厅的迎新会即将结束，另一个探索小队的故事也将拉开序幕。",
+   "text": "The welcoming party at the Café is coming to an end， as another story of the Unit is about to unfold。"
+  },
+  {
+   "key": "S|3|10630|0",
+   "bundle": "table 3",
+   "cn": "小小橙橙",
+   "text": "Little CC"
+  },
+  {
+   "key": "S|3|10630|1",
+   "bundle": "table 3",
+   "cn": "好天气玩好游戏，跟着橙橙来玩吧！",
+   "text": "Great weather for great games， come play with CC！"
+  },
+  {
+   "key": "S|3|10640|0",
+   "bundle": "table 3",
+   "cn": "小小索伦",
+   "text": "Little Sauron"
+  },
+  {
+   "key": "S|3|10640|1",
+   "bundle": "table 3",
+   "cn": "翻翻医疗笔记，今天想进行什么样的实验——不对，是什么样的治疗呢？",
+   "text": "Flipping through medical notes, what kind of experiment—no, what kind of treatment shall we perform today?"
+  },
+  {
+   "key": "S|3|10650|0",
+   "bundle": "table 3",
+   "cn": "拉花",
+   "text": "latte art"
+  },
+  {
+   "key": "S|3|10650|1",
+   "bundle": "table 3",
+   "cn": "“欢迎光临。”可可站在柜台后，将奶油缓缓倒入煮好的咖啡中。",
+   "text": "\"Warm Welcome.\" Cacao stood behind the counter, slowly pouring Cream into the brewed coffee."
+  },
+  {
+   "key": "S|3|10660|0",
+   "bundle": "table 3",
+   "cn": "选择困难症",
+   "text": "Decision Paralysis"
+  },
+  {
+   "key": "S|3|10660|1",
+   "bundle": "table 3",
+   "cn": "“这个颜色好一点、还是刚刚那个好一点呢？”“有黑白不就可以了嘛！”",
+   "text": "\"Is this color better, or was the previous one better?\" \"Isn't having black and white enough already!\""
+  },
+  {
+   "key": "S|3|10670|0",
+   "bundle": "table 3",
+   "cn": "太平乐",
+   "text": "Melody of Peace"
+  },
+  {
+   "key": "S|3|10670|1",
+   "bundle": "table 3",
+   "cn": "爆竹带岁声，狮虎争送迎。",
+   "text": "Firecrackers herald the new year， lion and tiger dance in festive cheer。"
+  },
+  {
+   "key": "S|3|10680|0",
+   "bundle": "table 3",
+   "cn": "访客",
+   "text": "Visitor"
+  },
+  {
+   "key": "S|3|10680|1",
+   "bundle": "table 3",
+   "cn": "深夜来访的客人摇晃着手中的玻璃杯，似乎正在等待某个特殊的时刻。",
+   "text": "The late-night visitor sways the glass in hand， seemingly awaiting some special moment。"
+  },
+  {
+   "key": "S|3|10690|0",
+   "bundle": "table 3",
+   "cn": "不睡莲",
+   "text": "Sleepless Lotus"
+  },
+  {
+   "key": "S|3|10690|1",
+   "bundle": "table 3",
+   "cn": "她好像做了一个很黑很长的噩梦，现在终于醒来，看到了光。",
+   "text": "It seems she had a long， dark nightmare， but now she's finally awake and sees the light。"
+  },
+  {
+   "key": "S|3|10700|0",
+   "bundle": "table 3",
+   "cn": "吃火锅",
+   "text": "Have Hot Pot"
+  },
+  {
+   "key": "S|3|10700|1",
+   "bundle": "table 3",
+   "cn": "“肉片全都浮上来了，大家快吃吧！”“呜，好辣……”",
+   "text": "\"All the Meat Slices are floating to the top, dig in everyone!\" \"Ugh, so spicy...\""
+  },
+  {
+   "key": "S|3|10710|0",
+   "bundle": "table 3",
+   "cn": "清凉海岸",
+   "text": "Bracing Shore"
+  },
+  {
+   "key": "S|3|10710|1",
+   "bundle": "table 3",
+   "cn": "“快来这边，很凉快哦！”",
+   "text": "\"Come over here, it's nice and cool!\""
+  },
+  {
+   "key": "S|3|10720|0",
+   "bundle": "table 3",
+   "cn": "俯瞰城市",
+   "text": "View from Above"
+  },
+  {
+   "key": "S|3|10720|1",
+   "bundle": "table 3",
+   "cn": "清晨，覆盖着稀薄雾气的城市，正在她的眼中悄然苏醒。",
+   "text": "In the morning, the city veiled in thin mist quietly awakens before her eyes."
+  },
+  {
+   "key": "S|3|10730|0",
+   "bundle": "table 3",
+   "cn": "图书馆女孩",
+   "text": "Library Girl"
+  },
+  {
+   "key": "S|3|10730|1",
+   "bundle": "table 3",
+   "cn": "日复一日，女孩独自一人坐在这里，试图用书页拼凑“真实”。",
+   "text": "Day after day， the girl sits here alone， trying to piece together 'truth' with pages。"
+  },
+  {
+   "key": "S|3|10740|0",
+   "bundle": "table 3",
+   "cn": "眼中所见",
+   "text": "In My Eyes"
+  },
+  {
+   "key": "S|3|10740|1",
+   "bundle": "table 3",
+   "cn": "她的眼中倒映着另一个世界，这个世界也始终注视着她。",
+   "text": "Another World is reflected in her EYE， and this World always gazes back at her。"
+  },
+  {
+   "key": "S|3|10750|0",
+   "bundle": "table 3",
+   "cn": "遐思",
+   "text": "Reverie"
+  },
+  {
+   "key": "S|3|10750|1",
+   "bundle": "table 3",
+   "cn": "他的思绪追着白鸽深入另一个世界，飞向远方。",
+   "text": "His thoughts chase Dove deep into Another World， flying toward the distance。"
+  },
+  {
+   "key": "S|3|10760|0",
+   "bundle": "table 3",
+   "cn": "海边假日",
+   "text": "Seaside Holiday"
+  },
+  {
+   "key": "S|3|10760|1",
+   "bundle": "table 3",
+   "cn": "琳的野餐车停在了海边，她打算来一场只属于自己的夏日派对。",
+   "text": "Lynn's picnic Vehicle parked by the seaside， she plans to hold a summer Party just for herself。"
+  },
+  {
+   "key": "S|3|10770|0",
+   "bundle": "table 3",
+   "cn": "时间阶梯",
+   "text": "Ladder of Time"
+  },
+  {
+   "key": "S|3|10770|1",
+   "bundle": "table 3",
+   "cn": "“咔哒。”时钟的指针向下转动，时间的旅人又登上了一级台阶。",
+   "text": "\"Click.\" The hands of Behaim turned downward, and the Traveler of Time ascended another step."
+  },
+  {
+   "key": "S|3|10780|0",
+   "bundle": "table 3",
+   "cn": "返乡",
+   "text": "Call of Home"
+  },
+  {
+   "key": "S|3|10780|1",
+   "bundle": "table 3",
+   "cn": "从热闹的海岸行至荒芜的戈壁，带上一杯公司门口的咖啡，一路向南。",
+   "text": "From the bustling coast to the desolate desert， take a cup of coffee from the Corporation's entrance， and head all the way south。"
+  },
+  {
+   "key": "S|3|10790|0",
+   "bundle": "table 3",
+   "cn": "底牌",
+   "text": "Trump Card"
+  },
+  {
+   "key": "S|3|10790|1",
+   "bundle": "table 3",
+   "cn": "“Checkmate.”",
+   "text": "Checkmate."
+  },
+  {
+   "key": "S|3|10800|0",
+   "bundle": "table 3",
+   "cn": "雨茶",
+   "text": "Rain Tea"
+  },
+  {
+   "key": "S|3|10800|1",
+   "bundle": "table 3",
+   "cn": "细雨烟茶烹顾渚，良泊故旧是蒙山。",
+   "text": "Fine rain steams Guzhu tea with care， Bo Liang's old friend is Mountain rare。"
+  },
+  {
+   "key": "S|3|10810|0",
+   "bundle": "table 3",
+   "cn": "桃桃假日",
+   "text": "Momo Holiday"
+  },
+  {
+   "key": "S|3|10810|1",
+   "bundle": "table 3",
+   "cn": "桃色大墨镜，给桃桃放个假。美食的照片，给宁宁发个吧。OK！",
+   "text": "Pink sunglasses， giving Momo a break。 Photos of delicious food， sending some to Nini。 OK！"
+  },
+  {
+   "key": "S|3|10820|0",
+   "bundle": "table 3",
+   "cn": "椿之时",
+   "text": "Tsubaki's Hour"
+  },
+  {
+   "key": "S|3|10820|1",
+   "bundle": "table 3",
+   "cn": "海石榴再次盛开之时，她也再次回到了这里……",
+   "text": "When Tsubaki blooms again, she returns to Here..."
+  },
+  {
+   "key": "S|3|10830|0",
+   "bundle": "table 3",
+   "cn": "开牌仪式",
+   "text": "Card Reveal"
+  },
+  {
+   "key": "S|3|10830|1",
+   "bundle": "table 3",
+   "cn": "昏暗的灯光下，洛跪坐在烛光里，选中了今天的第一张牌。",
+   "text": "In the dim lamplight, Lolomay knelt amidst the candlelight and drew her first Card of the day."
+  },
+  {
+   "key": "S|3|10840|0",
+   "bundle": "table 3",
+   "cn": "询问笔录",
+   "text": "Interrogation Record"
+  },
+  {
+   "key": "S|3|10840|1",
+   "bundle": "table 3",
+   "cn": "“至此，所有的疑点都解开了。哼，真是太帅了。”",
+   "text": "\"With this, all doubts have been cleared. Hmph, simply magnificent.\""
+  },
+  {
+   "key": "S|3|10850|0",
+   "bundle": "table 3",
+   "cn": "欢迎光临",
+   "text": "Warm Welcome"
+  },
+  {
+   "key": "S|3|10850|1",
+   "bundle": "table 3",
+   "cn": "“欢迎光临Star Buster咖啡厅！”",
+   "text": "Warm Welcome to Star Buster Café！"
+  },
+  {
+   "key": "S|3|10860|0",
+   "bundle": "table 3",
+   "cn": "培育",
+   "text": "Nurture"
+  },
+  {
+   "key": "S|3|10860|1",
+   "bundle": "table 3",
+   "cn": "沐浴在清澈透明的水与阳光之中，一株株植物正在静静地生长。",
+   "text": "Bathed in Clear Water and sunlight， the Plants grow quietly。"
+  },
+  {
+   "key": "S|3|10870|0",
+   "bundle": "table 3",
+   "cn": "该战斗了",
+   "text": "Time to Fight"
+  },
+  {
+   "key": "S|3|10870|1",
+   "bundle": "table 3",
+   "cn": "光接下了她的第一个探索任务。",
+   "text": "Hikari accepted her first Exploration Quest。"
+  },
+  {
+   "key": "S|3|10880|0",
+   "bundle": "table 3",
+   "cn": "空间回廊",
+   "text": "Spatial Corridor"
+  },
+  {
+   "key": "S|3|10880|1",
+   "bundle": "table 3",
+   "cn": "走过《天暗世间》、见过森罗万象的她，又一次回到了这里。",
+   "text": "Having walked through Darkened World and witnessed All Creation, she has returned to Here once again."
+  },
+  {
+   "key": "S|3|10890|0",
+   "bundle": "table 3",
+   "cn": "笼中梦",
+   "text": "Caged Dream"
+  },
+  {
+   "key": "S|3|10890|1",
+   "bundle": "table 3",
+   "cn": "她梦见自己在笼中做梦。",
+   "text": "She dreamed of dreaming inside a cage。"
+  },
+  {
+   "key": "S|3|10900|0",
+   "bundle": "table 3",
+   "cn": "午间习作",
+   "text": "Noon Practice"
+  },
+  {
+   "key": "S|3|10900|1",
+   "bundle": "table 3",
+   "cn": "暖风习习的午后，丽菈正在寻找一位合适的速写模特。",
+   "text": "On a balmy afternoon with gentle breezes， Rele was searching for a suitable sketch model。"
+  },
+  {
+   "key": "S|3|10910|0",
+   "bundle": "table 3",
+   "cn": "小小珂",
+   "text": "Little Cho"
+  },
+  {
+   "key": "S|3|10910|1",
+   "bundle": "table 3",
+   "cn": "寻找答案的过程同样重要，因此要记录下旅行中的点点滴滴。",
+   "text": "The process of seeking answers is equally important， so remember to Log every detail of your Journey。"
+  },
+  {
+   "key": "S|3|10920|0",
+   "bundle": "table 3",
+   "cn": "小小草芥",
+   "text": "Tiny Sagel"
+  },
+  {
+   "key": "S|3|10920|1",
+   "bundle": "table 3",
+   "cn": "和花店门口的植物一样，草芥只是安静地坐在这里。",
+   "text": "Just like the plants outside the flower shop， Sagel sits quietly Here。"
+  },
+  {
+   "key": "S|3|10930|0",
+   "bundle": "table 3",
+   "cn": "小小伏",
+   "text": "Little Kobushi"
+  },
+  {
+   "key": "S|3|10930|1",
+   "bundle": "table 3",
+   "cn": "小伏的便当里有饭团、丸子、点心、炸鸡……啊！被吃完了？",
+   "text": "Kobushi's bento box has Onigiri, dumplings, desserts, fried chicken... Ah! All gone?"
+  },
+  {
+   "key": "S|3|10940|0",
+   "bundle": "table 3",
+   "cn": "小小格",
+   "text": "Tiny Grid"
+  },
+  {
+   "key": "S|3|10940|1",
+   "bundle": "table 3",
+   "cn": "咯咯咯……行李箱里的衣服已经全被格撕碎了——骗你的。",
+   "text": "Hehehe... All the clothes in the suitcase are torn apart by Gazetter—Just kidding."
+  },
+  {
+   "key": "S|3|10950|0",
+   "bundle": "table 3",
+   "cn": "小小琪琪",
+   "text": "Little Qiqi"
+  },
+  {
+   "key": "S|3|10950|1",
+   "bundle": "table 3",
+   "cn": "“周末狂欢节”正式开播！只要关注了琪琪，每天都会变成购物狂欢节！",
+   "text": "\"Weekend Carnival\" is now live! Follow Qiqi and every day becomes a shopping carnival!"
+  },
+  {
+   "key": "S|3|10960|0",
+   "bundle": "table 3",
+   "cn": "小小琳",
+   "text": "Little Lynn"
+  },
+  {
+   "key": "S|3|10960|1",
+   "bundle": "table 3",
+   "cn": "薯条、汉堡、冰淇淋！坚持每天跳舞，吃快餐也能保持好身材。",
+   "text": "Fries, burgers, ice cream! Keep dancing every day, and you can stay in shape even with fast food."
+  },
+  {
+   "key": "S|3|10970|0",
+   "bundle": "table 3",
+   "cn": "畅游乐园",
+   "text": "Joyland"
+  },
+  {
+   "key": "S|3|10970|1",
+   "bundle": "table 3",
+   "cn": "气球、糖果、木马和摩天轮，这就是属于小孩子的童话世界！",
+   "text": "Balloon, candy, carousel and Ferris wheel, this is the fairy tale world that belongs to children!"
+  },
+  {
+   "key": "S|3|10980|0",
+   "bundle": "table 3",
+   "cn": "缸中景",
+   "text": "Scenery in a Jar"
+  },
+  {
+   "key": "S|3|10980|1",
+   "bundle": "table 3",
+   "cn": "满树樱花倒映在碧绿的水面，这是谁家别致的樱花庭院。",
+   "text": "A canopy of cherry blossoms reflects upon the emerald waters—whose exquisite Garden is this?"
+  },
+  {
+   "key": "S|3|10990|0",
+   "bundle": "table 3",
+   "cn": "风暴印象",
+   "text": "Storm Impression"
+  },
+  {
+   "key": "S|3|10990|1",
+   "bundle": "table 3",
+   "cn": "在逐渐逼近的风暴前长久伫立，只为完成眼前的一幅画。",
+   "text": "Standing long before the approaching storm， just to complete the painting at hand。"
+  },
+  {
+   "key": "S|3|11000|0",
+   "bundle": "table 3",
+   "cn": "地球仪",
+   "text": "globe"
+  },
+  {
+   "key": "S|3|11000|1",
+   "bundle": "table 3",
+   "cn": "她的书桌上，尚未完成的地球仪刚刚搭好了框架。那时候她还不知道……",
+   "text": "On her desk, the unfinished terrestrial globe had just taken shape. Back then, she didn't know yet..."
+  },
+  {
+   "key": "S|3|11010|0",
+   "bundle": "table 3",
+   "cn": "瓶中小径",
+   "text": "Path in a Bottle"
+  },
+  {
+   "key": "S|3|11010|1",
+   "bundle": "table 3",
+   "cn": "“我们在看瓶中小径的时候，也会有人像这样看着我们吗？”",
+   "text": "\"When we look at Path in a Bottle, is there someone watching us like this too?\""
+  },
+  {
+   "key": "S|3|11020|0",
+   "bundle": "table 3",
+   "cn": "早上好",
+   "text": "Good Morning"
+  },
+  {
+   "key": "S|3|11020|1",
+   "bundle": "table 3",
+   "cn": "“早上好，队长！”菲穿过人群而来。",
+   "text": "\"Good Morning, Captain!\" Fei made her way through the crowd."
+  },
+  {
+   "key": "S|3|11030|0",
+   "bundle": "table 3",
+   "cn": "野外探索",
+   "text": "Explore the Wild"
+  },
+  {
+   "key": "S|3|11030|1",
+   "bundle": "table 3",
+   "cn": "在开满野花的树丛中，她们进行了一次野外探索。",
+   "text": "Amidst bushes blooming with wildflowers， they embarked on an exploration of the wilderness。"
+  },
+  {
+   "key": "S|3|11040|0",
+   "bundle": "table 3",
+   "cn": "贝海姆世界",
+   "text": "Behaim Realm"
+  },
+  {
+   "key": "S|3|11040|1",
+   "bundle": "table 3",
+   "cn": "远游的朋友，于另一个世界再会。",
+   "text": "The Far-Traveling Friend， meet again in Another World。"
+  },
+  {
+   "key": "S|3|11050|0",
+   "bundle": "table 3",
+   "cn": "夜巡",
+   "text": "Night Patrol"
+  },
+  {
+   "key": "S|3|11050|1",
+   "bundle": "table 3",
+   "cn": "“前辈，现在应该专心工作。”“当然，结束后要去喝杯咖啡吗？我请客。”",
+   "text": "\"Senior, you should focus on your work now.\" \"Of course, how about grabbing coffee after this? My treat.\""
+  },
+  {
+   "key": "S|3|11060|0",
+   "bundle": "table 3",
+   "cn": "试衣间",
+   "text": "Fitting Room"
+  },
+  {
+   "key": "S|3|11060|1",
+   "bundle": "table 3",
+   "cn": "精挑细选，换上一身新裙子。衣服不在多，在于喜欢。",
+   "text": "Picked and chosen carefully， changed into a brand-new dress。 It's not about having many clothes， but about wearing what you love。"
+  },
+  {
+   "key": "S|3|11070|0",
+   "bundle": "table 3",
+   "cn": "一起抓菇菇",
+   "text": "Let's Catch Shroomie"
+  },
+  {
+   "key": "S|3|11070|1",
+   "bundle": "table 3",
+   "cn": "“加油！离抓到菇菇就差一点了！”“嘿嘿，看我的吧！”",
+   "text": "\"Go For It! You're almost there to catch the Shroomie!\" \"Hehe, leave it to me!\""
+  },
+  {
+   "key": "S|3|11080|0",
+   "bundle": "table 3",
+   "cn": "镜像世界",
+   "text": "Mirrored World"
+  },
+  {
+   "key": "S|3|11080|1",
+   "bundle": "table 3",
+   "cn": "从雨后镜面般的积水中，菲看见了她所熟悉的另一个世界。",
+   "text": "From the mirror-like puddle after rain， Fei saw Another World she was familiar with。"
+  },
+  {
+   "key": "S|3|11090|0",
+   "bundle": "table 3",
+   "cn": "时钟书塔",
+   "text": "Clocktower Library"
+  },
+  {
+   "key": "S|3|11090|1",
+   "bundle": "table 3",
+   "cn": "穿过空间与时间，登上知识的阶梯。",
+   "text": "Through space and time， ascend the ladder of knowledge。"
+  },
+  {
+   "key": "S|3|11100|0",
+   "bundle": "table 3",
+   "cn": "幻想樱花道",
+   "text": "Cherry Fantasy"
+  },
+  {
+   "key": "S|3|11100|1",
+   "bundle": "table 3",
+   "cn": "少女漫画总是从樱花树下的浪漫邂逅开始——咦，那里的少年少女就像漫画书里的……",
+   "text": "Shoujo manga always begins with romantic encounters under the Cherry Blossom Tree—huh, the boy and girl there are just like in the comic book..."
+  },
+  {
+   "key": "S|3|11110|0",
+   "bundle": "table 3",
+   "cn": "时间之轮",
+   "text": "Wheel of Time"
+  },
+  {
+   "key": "S|3|11110|1",
+   "bundle": "table 3",
+   "cn": "静止的时间之上，她在向往流动的远方。",
+   "text": "Above the frozen time， she yearns for the flowing distance。"
+  },
+  {
+   "key": "S|3|11120|0",
+   "bundle": "table 3",
+   "cn": "绿荫小憩",
+   "text": "Shaded Respite"
+  },
+  {
+   "key": "S|3|11120|1",
+   "bundle": "table 3",
+   "cn": "“嘘……兔兔睡着了，就这样安静地待一会吧？”",
+   "text": "\"Shh... Tutu's asleep. Let's stay quiet for a while, okay?\""
+  },
+  {
+   "key": "S|3|11130|0",
+   "bundle": "table 3",
+   "cn": "瑞虎新衣",
+   "text": "Tiger's New Attire"
+  },
+  {
+   "key": "S|3|11130|1",
+   "bundle": "table 3",
+   "cn": "“最新的演出服，怎么样啊？嘿嘿~是大伙送我的！”",
+   "text": "\"How do you like my new Stage Costume? Hehe~ Everyone gave it to me!\""
+  },
+  {
+   "key": "S|3|11140|0",
+   "bundle": "table 3",
+   "cn": "地狱红辣套餐",
+   "text": "Hellfire Spicy Combo"
+  },
+  {
+   "key": "S|3|11140|1",
+   "bundle": "table 3",
+   "cn": "“这就是传说中的地狱红辣套餐吗？！”“快尝一口，琳你一定会爱上这个味道的！”",
+   "text": "\"Is this the legendary Hellfire Spicy Combo?!\" \"Try a bite, Lynn! You're gonna love this flavor!\""
+  },
+  {
+   "key": "S|3|11150|0",
+   "bundle": "table 3",
+   "cn": "映像-115名",
+   "text": "Footage-115"
+  },
+  {
+   "key": "S|3|11150|1",
+   "bundle": "table 3",
+   "cn": "映像-115说明",
+   "text": "Footage-115 Description"
+  },
+  {
+   "key": "S|3|11160|0",
+   "bundle": "table 3",
+   "cn": "映像-116名",
+   "text": "Footage-116"
+  },
+  {
+   "key": "S|3|11160|1",
+   "bundle": "table 3",
+   "cn": "映像-116说明",
+   "text": "Footage-116 Description"
+  },
+  {
+   "key": "S|3|11170|0",
+   "bundle": "table 3",
+   "cn": "直辉的快乐",
+   "text": "Naoki's Joy"
+  },
+  {
+   "key": "S|3|11170|1",
+   "bundle": "table 3",
+   "cn": "他沉浸在分享与收获的快乐当中，因为每一条文字都是宝贵的回忆。",
+   "text": "He immerses himself in the joy of sharing and receiving， for every piece of text is a precious memory。"
+  },
+  {
+   "key": "S|3|11180|0",
+   "bundle": "table 3",
+   "cn": "映像-118名",
+   "text": "Footage-118"
+  },
+  {
+   "key": "S|3|11180|1",
+   "bundle": "table 3",
+   "cn": "映像-118说明",
+   "text": "Footage-118 Description"
+  },
+  {
+   "key": "S|3|11190|0",
+   "bundle": "table 3",
+   "cn": "魔术转转转",
+   "text": "Magic Spinspinspin"
+  },
+  {
+   "key": "S|3|11190|1",
+   "bundle": "table 3",
+   "cn": "“小马，转！魔术，变！彩带，玩具，还有我最喜欢的糖——表演，要开始啦！”",
+   "text": "Pony, spin! Magic, appear! Ribbons, toys, and my favorite sugar—Performance, it’s about to begin!"
+  },
+  {
+   "key": "S|3|11200|0",
+   "bundle": "table 3",
+   "cn": "烟花",
+   "text": "Fireworks"
+  },
+  {
+   "key": "S|3|11200|1",
+   "bundle": "table 3",
+   "cn": "烟花好漂亮啊——上次和大家一起看烟花，好像是很久以前的事了……那下次再一起来看吧？",
+   "text": "The fireworks are so beautiful... It feels like ages since we last watched them together. Shall we come see them again next time?"
+  },
+  {
+   "key": "S|3|11210|0",
+   "bundle": "table 3",
+   "cn": "眼中之眼",
+   "text": "Eye Within Eye"
+  },
+  {
+   "key": "S|3|11210|1",
+   "bundle": "table 3",
+   "cn": "诗的眼中看到的，是在远处凝视的“眼”。",
+   "text": "What Shiika's EYE sees is the Gaze watching from afar."
+  },
+  {
+   "key": "S|3|11220|0",
+   "bundle": "table 3",
+   "cn": "凝视",
+   "text": "Gaze"
+  },
+  {
+   "key": "S|3|11220|1",
+   "bundle": "table 3",
+   "cn": "绝对不要抬头——因为“黑月”只会带走送月的人。",
+   "text": "Never look up—for the Black Moon only takes those who bid Lunar Farewell."
+  },
+  {
+   "key": "S|3|11230|0",
+   "bundle": "table 3",
+   "cn": "眼现象",
+   "text": "Staring EYE"
+  },
+  {
+   "key": "S|3|11230|1",
+   "bundle": "table 3",
+   "cn": "樱庭的天空出现了“眼”，带来的不仅仅是恐惧，还有……",
+   "text": "The sky of Sakuraba bore witness to the EYE, bringing not just fear, but also..."
+  },
+  {
+   "key": "S|3|11240|0",
+   "bundle": "table 3",
+   "cn": "诗的战斗",
+   "text": "Battle of Poetry"
+  },
+  {
+   "key": "S|3|11240|1",
+   "bundle": "table 3",
+   "cn": "如果有灰物出现，我们就一起打倒它！",
+   "text": "If Ashen Creatures appear， let's take them down together！"
+  },
+  {
+   "key": "S|3|11250|0",
+   "bundle": "table 3",
+   "cn": "努力的理由",
+   "text": "The Reason for Striving"
+  },
+  {
+   "key": "S|3|11250|1",
+   "bundle": "table 3",
+   "cn": "为了找到姐姐，为了面对“眼”和那片黑暗的世界，无论遇到什么我都不会逃避。",
+   "text": "To find Sis， to face EYE and that Dark World， I will never run away no matter what。"
+  },
+  {
+   "key": "S|3|11260|0",
+   "bundle": "table 3",
+   "cn": "找回失去的",
+   "text": "Reclaim What's Lost"
+  },
+  {
+   "key": "S|3|11260|1",
+   "bundle": "table 3",
+   "cn": "“在空间能找回失去的一切”——曾经失去的，这样就找回了一个。",
+   "text": "\"Reclaim What's Lost in the field\"—what was once lost has now been reclaimed."
+  },
+  {
+   "key": "S|3|11270|0",
+   "bundle": "table 3",
+   "cn": "诗的朋友",
+   "text": "Poetry Companion"
+  },
+  {
+   "key": "S|3|11270|1",
+   "bundle": "table 3",
+   "cn": "珂？你怎么在这里？",
+   "text": "Cho？ What are you doing Here？"
+  },
+  {
+   "key": "S|3|11280|0",
+   "bundle": "table 3",
+   "cn": "熟悉的背影",
+   "text": "Familiar Figure"
+  },
+  {
+   "key": "S|3|11280|1",
+   "bundle": "table 3",
+   "cn": "那个熟悉的背影，现在又出现在了她的面前。",
+   "text": "That Familiar Figure now appeared before her once again."
+  },
+  {
+   "key": "S|3|11290|0",
+   "bundle": "table 3",
+   "cn": "幽灵的歌声",
+   "text": "Ghost's Serenade"
+  },
+  {
+   "key": "S|3|11290|1",
+   "bundle": "table 3",
+   "cn": "是‘幽灵的歌声’……响起来了！",
+   "text": "It's 'Ghost's Serenade'... it's playing!"
+  },
+  {
+   "key": "S|3|11300|0",
+   "bundle": "table 3",
+   "cn": "幽灵海伦",
+   "text": "Ghost Helen"
+  },
+  {
+   "key": "S|3|11300|1",
+   "bundle": "table 3",
+   "cn": "你好！你是海伦吗？",
+   "text": "Hello！ Are you Halorn？"
+  },
+  {
+   "key": "S|3|11310|0",
+   "bundle": "table 3",
+   "cn": "来访者",
+   "text": "The Caller"
+  },
+  {
+   "key": "S|3|11310|1",
+   "bundle": "table 3",
+   "cn": "至少在‘湮灭’来临之前，我们都还有选择的余地。",
+   "text": "At least before 'oblivion' arrives， we still have room for choice。"
+  },
+  {
+   "key": "S|3|11320|0",
+   "bundle": "table 3",
+   "cn": "神秘少女",
+   "text": "Mysterious Female"
+  },
+  {
+   "key": "S|3|11320|1",
+   "bundle": "table 3",
+   "cn": "不过看她手臂的颜色，感觉很奇怪，她应该是人类吧？",
+   "text": "But judging by the color of her arms, it feels strange. She should be Human, right?"
+  },
+  {
+   "key": "S|3|11330|0",
+   "bundle": "table 3",
+   "cn": "集会",
+   "text": "Gathering"
+  },
+  {
+   "key": "S|3|11330|1",
+   "bundle": "table 3",
+   "cn": "这是咖啡厅，是大家一起吃甜点喝咖啡聊天的地方。",
+   "text": "This is the Café, a place where everyone gathers to enjoy desserts, drink coffee, and chat."
+  },
+  {
+   "key": "S|3|11340|0",
+   "bundle": "table 3",
+   "cn": "比加里的回忆",
+   "text": "Bikari's Memories"
+  },
+  {
+   "key": "S|3|11340|1",
+   "bundle": "table 3",
+   "cn": "一千七百年的回忆啊，那一定很长吧？",
+   "text": "Memories spanning seventeen hundred years... that must be quite lengthy, no?"
+  },
+  {
+   "key": "S|3|11350|0",
+   "bundle": "table 3",
+   "cn": "辉与和",
+   "text": "Hikari and Nagomi"
+  },
+  {
+   "key": "S|3|11350|1",
+   "bundle": "table 3",
+   "cn": "我的弟弟，他把这两种花纹放在了一起。",
+   "text": "My younger brother, he put these two patterns together."
+  },
+  {
+   "key": "S|3|11360|0",
+   "bundle": "table 3",
+   "cn": "光",
+   "text": "Hikari"
+  },
+  {
+   "key": "S|3|11360|1",
+   "bundle": "table 3",
+   "cn": "等天亮起来的时候，‘光’会比夜晚多很多。",
+   "text": "When dawn breaks， there will be much more Hikari than in night。"
+  },
+  {
+   "key": "S|3|11370|0",
+   "bundle": "table 3",
+   "cn": "伏的误会",
+   "text": "Kobushi's Misunderstanding"
+  },
+  {
+   "key": "S|3|11370|1",
+   "bundle": "table 3",
+   "cn": "师姐说过看到这种白衣服的坏人一定要出手，这次就让我小伏来——",
+   "text": "Senior sister said we must strike when we see bad guys in white clothes. This time, let Kobushi handle it—"
+  },
+  {
+   "key": "S|3|11380|0",
+   "bundle": "table 3",
+   "cn": "兔的祈祷",
+   "text": "Rabbit's Prayer"
+  },
+  {
+   "key": "S|3|11380|1",
+   "bundle": "table 3",
+   "cn": "像是庙会红红的灯笼……灯笼是月兔在保佑我，是家人在等我回家。",
+   "text": "Like the crimson lanterns at the temple fair... The Lantern is The Moon Rabbit watching over me, it's my family waiting for my return."
+  },
+  {
+   "key": "S|3|11390|0",
+   "bundle": "table 3",
+   "cn": "难忘的回忆",
+   "text": "Unforgettable Memory"
+  },
+  {
+   "key": "S|3|11390|1",
+   "bundle": "table 3",
+   "cn": "最后一次演出也是阿虎第一次登台。",
+   "text": "The last performance was also Tiger's first time on stage。"
+  },
+  {
+   "key": "S|3|11400|0",
+   "bundle": "table 3",
+   "cn": "洛洛莓的礼物",
+   "text": "Lolomay's gift"
+  },
+  {
+   "key": "S|3|11400|1",
+   "bundle": "table 3",
+   "cn": "这是最棒的礼物，以及最浪漫的惊喜——祝你，生日快乐。",
+   "text": "This is the best gift, and the most romantic surprise—wishing you a happy birthday."
+  },
+  {
+   "key": "S|3|11410|0",
+   "bundle": "table 3",
+   "cn": "小孩子的游戏",
+   "text": "Child's Game"
+  },
+  {
+   "key": "S|3|11410|1",
+   "bundle": "table 3",
+   "cn": "在童话般的蛋糕世界里，格和莉你追我赶，玩起了小孩子的游戏。",
+   "text": "In the fairytale-like Cake World， Gazetter and Millia chased each other， playing Child's Game。"
+  },
+  {
+   "key": "S|3|11420|0",
+   "bundle": "table 3",
+   "cn": "再见了，魔女",
+   "text": "Farewell， Witch"
+  },
+  {
+   "key": "S|3|11420|1",
+   "bundle": "table 3",
+   "cn": "谢谢你们能来，几位小小的魔女。再见——愿那颗“星星”能保佑你们。",
+   "text": "Thank you for coming, Little Witches. Farewell—may that \"star\" bless you."
+  },
+  {
+   "key": "S|3|11430|0",
+   "bundle": "table 3",
+   "cn": "献给你们的歌",
+   "text": "A Song Dedicated to You"
+  },
+  {
+   "key": "S|3|11430|1",
+   "bundle": "table 3",
+   "cn": "队长还有大家都在期待宁宁的歌声——来吧，一起将这首歌献给大家！",
+   "text": "Captain and everyone are looking forward to Nini's singing—come on, let's dedicate this song to them all!"
+  },
+  {
+   "key": "S|3|11440|0",
+   "bundle": "table 3",
+   "cn": "请听我们的歌",
+   "text": "Please listen to our song."
+  },
+  {
+   "key": "S|3|11440|1",
+   "bundle": "table 3",
+   "cn": "和桃桃一起的话，就一定可以……请听，我们的歌！",
+   "text": "With Momo by your side, you can surely... Listen, our Song!"
+  },
+  {
+   "key": "S|3|11450|0",
+   "bundle": "table 3",
+   "cn": "心愿璀璨如星",
+   "text": "Wish as Bright as a Star"
+  },
+  {
+   "key": "S|3|11450|1",
+   "bundle": "table 3",
+   "cn": "被小心翼翼珍藏着的心愿，在舞台中央闪闪发光——“队长，我回来了。”",
+   "text": "A carefully cherished wish sparkles at the center of the Stage—\"Captain, I'm back.\""
+  },
+  {
+   "key": "S|3|11460|0",
+   "bundle": "table 3",
+   "cn": "映像-146名",
+   "text": "Footage-146"
+  },
+  {
+   "key": "S|3|11460|1",
+   "bundle": "table 3",
+   "cn": "映像-146说明",
+   "text": "Footage-146 Description"
+  },
+  {
+   "key": "S|3|11470|0",
+   "bundle": "table 3",
+   "cn": "映像-147名",
+   "text": "Footage-147th"
+  },
+  {
+   "key": "S|3|11470|1",
+   "bundle": "table 3",
+   "cn": "映像-147说明",
+   "text": "Footage-147 Description"
+  },
+  {
+   "key": "S|3|11480|0",
+   "bundle": "table 3",
+   "cn": "映像-148名",
+   "text": "Footage-148"
+  },
+  {
+   "key": "S|3|11480|1",
+   "bundle": "table 3",
+   "cn": "映像-148说明",
+   "text": "Footage-148 Description"
+  },
+  {
+   "key": "S|3|11490|0",
+   "bundle": "table 3",
+   "cn": "映像-149名",
+   "text": "Footage-149"
+  },
+  {
+   "key": "S|3|11490|1",
+   "bundle": "table 3",
+   "cn": "映像-149说明",
+   "text": "Footage-149 Description"
+  },
+  {
+   "key": "S|3|11500|0",
+   "bundle": "table 3",
+   "cn": "映像-150名",
+   "text": "Footage-150"
+  },
+  {
+   "key": "S|3|11500|1",
+   "bundle": "table 3",
+   "cn": "映像-150说明",
+   "text": "Footage-150 Description"
+  },
+  {
+   "key": "S|3|12000|0",
+   "bundle": "table 3",
+   "cn": "星、音波、不稳定",
+   "text": "Star, Sonic, Unstable"
+  },
+  {
+   "key": "S|3|12000|1",
+   "bundle": "table 3",
+   "cn": "荧幕中，双人的偶像如邻星闪耀，屏幕外，一人的歌声难以独自歌唱。",
+   "text": "On screen, the duo Idols shine like Neighboring Stars; off screen, a lone voice struggles to sing alone."
+  },
+  {
+   "key": "S|3|12010|0",
+   "bundle": "table 3",
+   "cn": "阳光照耀的心愿",
+   "text": "Wishes Bathed in Sunlight"
+  },
+  {
+   "key": "S|3|12010|1",
+   "bundle": "table 3",
+   "cn": "怀揣各自的心愿，在耀眼的阳光中汇聚在一起。一路走来，感谢陪伴有你。",
+   "text": "Carrying their respective wishes, they gather under the dazzling sunlight. Thank you for accompanying us along the way."
+  },
+  {
+   "key": "S|3|12020|0",
+   "bundle": "table 3",
+   "cn": "星河照亮的心愿",
+   "text": "Wishes Illuminated by the Starry River"
+  },
+  {
+   "key": "S|3|12020|1",
+   "bundle": "table 3",
+   "cn": "怀揣各自的心愿，在璀璨的星光中交汇在一起。一路走来，感谢陪伴有你。",
+   "text": "Carrying their own wishes, they converge under the dazzling starlight. Thank you for accompanying us all this way."
+  },
+  {
+   "key": "S|3|12030|0",
+   "bundle": "table 3",
+   "cn": "万圣糖果梦",
+   "text": "Halloween Sugar Moon"
+  },
+  {
+   "key": "S|3|12030|1",
+   "bundle": "table 3",
+   "cn": "小小吸血鬼，抱着糖果准备入睡。愿她在万圣节，做一个糖果般甜蜜的梦。",
+   "text": "Little Vampire, hugging Sugar, ready to sleep. May she have a Sweet dream like Sugar on Halloween."
+  },
+  {
+   "key": "S|3|12040|0",
+   "bundle": "table 3",
+   "cn": "流金雀神梦",
+   "text": "Flowing Gold Sparrow Kami Moon"
+  },
+  {
+   "key": "S|3|12040|1",
+   "bundle": "table 3",
+   "cn": "翠玉烟霞，雀神临世。四喜轻摇烟杆，将满桌胜负化作指尖金雀。愿她在流光溢彩的牌局里，做一个财运亨通、胜果如糖般的甘甜美梦。",
+   "text": "Emerald jade and smoky mist, the Sparrow Kami descends to the world. SiXi gently sways her pipe, turning the table's victory and defeat into a golden sparrow at her fingertips. May she, in the radiant and dazzling game of tiles, dream a sweet dream of booming fortune and victories as sweet as sugar."
+  }
+ ]
+}

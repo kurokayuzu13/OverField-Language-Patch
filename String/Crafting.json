@@ -1,0 +1,1807 @@
+{
+ "tab": "Crafting",
+ "language": "English",
+ "count": 300,
+ "rows": [
+  {
+   "key": "S|49|35101|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35101|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率1%",
+   "text": "Increases handicraft crafting success rate by 1%."
+  },
+  {
+   "key": "S|49|35101|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+5",
+   "text": "Adventurer ATK +5"
+  },
+  {
+   "key": "S|49|35102|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35102|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率2%",
+   "text": "Increases handicraft crafting success rate by 2%."
+  },
+  {
+   "key": "S|49|35102|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+10",
+   "text": "Adventurer ATK +10"
+  },
+  {
+   "key": "S|49|35103|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35103|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率3%",
+   "text": "Increases handicraft crafting success rate by 3%."
+  },
+  {
+   "key": "S|49|35103|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+15",
+   "text": "Adventurer ATK +15"
+  },
+  {
+   "key": "S|49|35104|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35104|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率4%",
+   "text": "Increases handicraft crafting success rate by 4%."
+  },
+  {
+   "key": "S|49|35104|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+20",
+   "text": "Adventurer ATK +20"
+  },
+  {
+   "key": "S|49|35105|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35105|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率5%",
+   "text": "Increases handicraft crafting success rate by 5%."
+  },
+  {
+   "key": "S|49|35105|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+25",
+   "text": "Adventurer ATK +25"
+  },
+  {
+   "key": "S|49|35106|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35106|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率6%",
+   "text": "Increases handicraft crafting success rate by 6%."
+  },
+  {
+   "key": "S|49|35106|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+30",
+   "text": "Adventurer ATK +30"
+  },
+  {
+   "key": "S|49|35107|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35107|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率7%",
+   "text": "Increases handicraft crafting success rate by 7%."
+  },
+  {
+   "key": "S|49|35107|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+35",
+   "text": "Adventurer ATK +35"
+  },
+  {
+   "key": "S|49|35108|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35108|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率8%",
+   "text": "Increases handicraft crafting success rate by 8%."
+  },
+  {
+   "key": "S|49|35108|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+40",
+   "text": "Adventurer ATK +40"
+  },
+  {
+   "key": "S|49|35109|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35109|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率9%",
+   "text": "Increases handicraft crafting success rate by 9%."
+  },
+  {
+   "key": "S|49|35109|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+45",
+   "text": "Adventurer ATK +45"
+  },
+  {
+   "key": "S|49|35110|0",
+   "bundle": "table 49",
+   "cn": "手艺专精",
+   "text": "Handicraft Mastery"
+  },
+  {
+   "key": "S|49|35110|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺制作成功率10%",
+   "text": "Increases handicraft crafting success rate by 10%."
+  },
+  {
+   "key": "S|49|35110|2",
+   "bundle": "table 49",
+   "cn": "探索员攻击力+50",
+   "text": "Adventurer ATK +50"
+  },
+  {
+   "key": "S|49|35201|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35201|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率1%",
+   "text": "Increases handicraft processing success rate by 1%."
+  },
+  {
+   "key": "S|49|35201|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|49|35202|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35202|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率2%",
+   "text": "Increases handicraft processing success rate by 2%."
+  },
+  {
+   "key": "S|49|35202|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|49|35203|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35203|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率3%",
+   "text": "Increases handicraft processing success rate by 3%."
+  },
+  {
+   "key": "S|49|35203|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|49|35204|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35204|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率4%",
+   "text": "Increases handicraft processing success rate by 4%."
+  },
+  {
+   "key": "S|49|35204|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|49|35205|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35205|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率5%",
+   "text": "Increases handicraft processing success rate by 5%."
+  },
+  {
+   "key": "S|49|35205|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|49|35206|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35206|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率6%",
+   "text": "Increases handicraft processing success rate by 6%."
+  },
+  {
+   "key": "S|49|35206|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|49|35207|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35207|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率7%",
+   "text": "Increases handicraft processing success rate by 7%."
+  },
+  {
+   "key": "S|49|35207|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|49|35208|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35208|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率8%",
+   "text": "Increases handicraft processing success rate by 8%."
+  },
+  {
+   "key": "S|49|35208|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|49|35209|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35209|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率9%",
+   "text": "Increases handicraft processing success rate by 9%."
+  },
+  {
+   "key": "S|49|35209|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|49|35210|0",
+   "bundle": "table 49",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|49|35210|1",
+   "bundle": "table 49",
+   "cn": "提升手工艺加工成功率10%",
+   "text": "Increases handicraft processing success rate by 10%."
+  },
+  {
+   "key": "S|49|35210|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  },
+  {
+   "key": "S|49|35301|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35301|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少2%",
+   "text": "Reduces material cost for handicrafts by 2%."
+  },
+  {
+   "key": "S|49|35301|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+5",
+   "text": "Adventurer DEF +5"
+  },
+  {
+   "key": "S|49|35302|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35302|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少4%",
+   "text": "Reduces material cost for handicrafts by 4%."
+  },
+  {
+   "key": "S|49|35302|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+10",
+   "text": "Adventurer DEF +10"
+  },
+  {
+   "key": "S|49|35303|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35303|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少6%",
+   "text": "Reduces material cost for handicrafts by 6%."
+  },
+  {
+   "key": "S|49|35303|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+15",
+   "text": "Adventurer DEF +15"
+  },
+  {
+   "key": "S|49|35304|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35304|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少8%",
+   "text": "Reduces material cost for handicrafts by 8%."
+  },
+  {
+   "key": "S|49|35304|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+20",
+   "text": "Adventurer DEF +20"
+  },
+  {
+   "key": "S|49|35305|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35305|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少10%",
+   "text": "Reduces material cost for handicrafts by 10%."
+  },
+  {
+   "key": "S|49|35305|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+25",
+   "text": "Adventurer DEF +25"
+  },
+  {
+   "key": "S|49|35306|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35306|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少12%",
+   "text": "Reduces material cost for handicrafts by 12%."
+  },
+  {
+   "key": "S|49|35306|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+30",
+   "text": "Adventurer DEF +30"
+  },
+  {
+   "key": "S|49|35307|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35307|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少14%",
+   "text": "Reduces material cost for handicrafts by 14%."
+  },
+  {
+   "key": "S|49|35307|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+35",
+   "text": "Adventurer DEF +35"
+  },
+  {
+   "key": "S|49|35308|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35308|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少16%",
+   "text": "Reduces material cost for handicrafts by 16%."
+  },
+  {
+   "key": "S|49|35308|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+40",
+   "text": "Adventurer DEF +40"
+  },
+  {
+   "key": "S|49|35309|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35309|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少18%",
+   "text": "Reduces material cost for handicrafts by 18%."
+  },
+  {
+   "key": "S|49|35309|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+45",
+   "text": "Adventurer DEF +45"
+  },
+  {
+   "key": "S|49|35310|0",
+   "bundle": "table 49",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|49|35310|1",
+   "bundle": "table 49",
+   "cn": "手工艺制作所需材料减少20%",
+   "text": "Reduces material cost for handicrafts by 20%."
+  },
+  {
+   "key": "S|49|35310|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+50",
+   "text": "Adventurer DEF +50"
+  },
+  {
+   "key": "S|49|35401|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35401|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复1点精力",
+   "text": "Recover 1 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35401|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+5",
+   "text": "Adventurer DEF +5"
+  },
+  {
+   "key": "S|49|35402|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35402|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复2点精力",
+   "text": "Recover 2 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35402|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+10",
+   "text": "Adventurer DEF +10"
+  },
+  {
+   "key": "S|49|35403|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35403|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复3点精力",
+   "text": "Recover 3 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35403|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+15",
+   "text": "Adventurer DEF +15"
+  },
+  {
+   "key": "S|49|35404|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35404|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复4点精力",
+   "text": "Recover 4 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35404|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+20",
+   "text": "Adventurer DEF +20"
+  },
+  {
+   "key": "S|49|35405|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35405|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复5点精力",
+   "text": "Recover 5 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35405|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+25",
+   "text": "Adventurer DEF +25"
+  },
+  {
+   "key": "S|49|35406|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35406|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复6点精力",
+   "text": "Recover 6 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35406|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+30",
+   "text": "Adventurer DEF +30"
+  },
+  {
+   "key": "S|49|35407|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35407|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复7点精力",
+   "text": "Recover 7 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35407|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+35",
+   "text": "Adventurer DEF +35"
+  },
+  {
+   "key": "S|49|35408|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35408|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复8点精力",
+   "text": "Recover 8 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35408|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+40",
+   "text": "Adventurer DEF +40"
+  },
+  {
+   "key": "S|49|35409|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35409|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复9点精力",
+   "text": "Recover 9 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35409|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+45",
+   "text": "Adventurer DEF +45"
+  },
+  {
+   "key": "S|49|35410|0",
+   "bundle": "table 49",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|49|35410|1",
+   "bundle": "table 49",
+   "cn": "加工和制作成功后恢复10点精力",
+   "text": "Recover 10 Energy after successful Processing"
+  },
+  {
+   "key": "S|49|35410|2",
+   "bundle": "table 49",
+   "cn": "探索员防御值+50",
+   "text": "Adventurer DEF +50"
+  },
+  {
+   "key": "S|49|35501|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35501|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有10%概率随机返还1个材料",
+   "text": "10% chance to get back 1 random material on successful crafting."
+  },
+  {
+   "key": "S|49|35501|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|49|35502|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35502|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有10%概率随机返还2个材料",
+   "text": "10% chance to get back 2 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35502|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|49|35503|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35503|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有10%概率随机返还3个材料",
+   "text": "10% chance to get back 3 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35503|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|49|35504|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35504|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有10%概率随机返还4个材料",
+   "text": "10% chance to get back 4 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35504|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|49|35505|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35505|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有10%概率随机返还5个材料",
+   "text": "10% chance to get back 5 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35505|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|49|35506|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35506|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有12%概率随机返还5个材料",
+   "text": "12% chance to get back 5 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35506|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|49|35507|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35507|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有14%概率随机返还5个材料",
+   "text": "14% chance to get back 5 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35507|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|49|35508|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35508|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有16%概率随机返还5个材料",
+   "text": "16% chance to get back 5 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35508|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|49|35509|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35509|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有18%概率随机返还5个材料",
+   "text": "18% chance to get back 5 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35509|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|49|35510|0",
+   "bundle": "table 49",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|49|35510|1",
+   "bundle": "table 49",
+   "cn": "制作成功时有20%概率随机返还5个材料",
+   "text": "20% chance to get back 5 random materials on successful crafting."
+  },
+  {
+   "key": "S|49|35510|2",
+   "bundle": "table 49",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  },
+  {
+   "key": "S|50|33101|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33101|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升1%成功率",
+   "text": "Increases textile processing success rate by 1%."
+  },
+  {
+   "key": "S|50|33101|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+5",
+   "text": "Adventurer ATK +5"
+  },
+  {
+   "key": "S|50|33102|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33102|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升2%成功率",
+   "text": "Increases textile processing success rate by 2%."
+  },
+  {
+   "key": "S|50|33102|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+10",
+   "text": "Adventurer ATK +10"
+  },
+  {
+   "key": "S|50|33103|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33103|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升3%成功率",
+   "text": "Increases textile processing success rate by 3%."
+  },
+  {
+   "key": "S|50|33103|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+15",
+   "text": "Adventurer ATK +15"
+  },
+  {
+   "key": "S|50|33104|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33104|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升4%成功率",
+   "text": "Increases textile processing success rate by 4%."
+  },
+  {
+   "key": "S|50|33104|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+20",
+   "text": "Adventurer ATK +20"
+  },
+  {
+   "key": "S|50|33105|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33105|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升5%成功率",
+   "text": "Increases textile processing success rate by 5%."
+  },
+  {
+   "key": "S|50|33105|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+25",
+   "text": "Adventurer ATK +25"
+  },
+  {
+   "key": "S|50|33106|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33106|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升6%成功率",
+   "text": "Increases textile processing success rate by 6%."
+  },
+  {
+   "key": "S|50|33106|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+30",
+   "text": "Adventurer ATK +30"
+  },
+  {
+   "key": "S|50|33107|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33107|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升7%成功率",
+   "text": "Increases textile processing success rate by 7%."
+  },
+  {
+   "key": "S|50|33107|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+35",
+   "text": "Adventurer ATK +35"
+  },
+  {
+   "key": "S|50|33108|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33108|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升8%成功率",
+   "text": "Increases textile processing success rate by 8%."
+  },
+  {
+   "key": "S|50|33108|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+40",
+   "text": "Adventurer ATK +40"
+  },
+  {
+   "key": "S|50|33109|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33109|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升9%成功率",
+   "text": "Increases textile processing success rate by 9%."
+  },
+  {
+   "key": "S|50|33109|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+45",
+   "text": "Adventurer ATK +45"
+  },
+  {
+   "key": "S|50|33110|0",
+   "bundle": "table 50",
+   "cn": "加工精通",
+   "text": "Textile Mastery"
+  },
+  {
+   "key": "S|50|33110|1",
+   "bundle": "table 50",
+   "cn": "纺织加工时提升10%成功率",
+   "text": "Increases textile processing success rate by 10%."
+  },
+  {
+   "key": "S|50|33110|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+50",
+   "text": "Adventurer ATK +50"
+  },
+  {
+   "key": "S|50|33201|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33201|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升1%成功率",
+   "text": "Increases weaving success rate by 1%."
+  },
+  {
+   "key": "S|50|33201|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|50|33202|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33202|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升2%成功率",
+   "text": "Increases weaving success rate by 2%."
+  },
+  {
+   "key": "S|50|33202|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|50|33203|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33203|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升3%成功率",
+   "text": "Increases weaving success rate by 3%."
+  },
+  {
+   "key": "S|50|33203|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|50|33204|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33204|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升4%成功率",
+   "text": "Increases weaving success rate by 4%."
+  },
+  {
+   "key": "S|50|33204|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|50|33205|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33205|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升5%成功率",
+   "text": "Increases weaving success rate by 5%."
+  },
+  {
+   "key": "S|50|33205|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|50|33206|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33206|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升6%成功率",
+   "text": "Increases weaving success rate by 6%."
+  },
+  {
+   "key": "S|50|33206|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|50|33207|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33207|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升7%成功率",
+   "text": "Increases weaving success rate by 7%."
+  },
+  {
+   "key": "S|50|33207|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|50|33208|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33208|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升8%成功率",
+   "text": "Increases weaving success rate by 8%."
+  },
+  {
+   "key": "S|50|33208|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|50|33209|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33209|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升9%成功率",
+   "text": "Increases weaving success rate by 9%."
+  },
+  {
+   "key": "S|50|33209|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|50|33210|0",
+   "bundle": "table 50",
+   "cn": "纺织精通",
+   "text": "Weaving Mastery"
+  },
+  {
+   "key": "S|50|33210|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时提升10%成功率",
+   "text": "Increases weaving success rate by 10%."
+  },
+  {
+   "key": "S|50|33210|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  },
+  {
+   "key": "S|50|33301|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33301|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少2%所需材料",
+   "text": "Reduces weaving material consumption by 2%."
+  },
+  {
+   "key": "S|50|33301|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+5",
+   "text": "Adventurer ATK +5"
+  },
+  {
+   "key": "S|50|33302|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33302|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少4%所需材料",
+   "text": "Reduces weaving material consumption by 4%."
+  },
+  {
+   "key": "S|50|33302|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+10",
+   "text": "Adventurer ATK +10"
+  },
+  {
+   "key": "S|50|33303|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33303|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少6%所需材料",
+   "text": "Reduces weaving material consumption by 6%."
+  },
+  {
+   "key": "S|50|33303|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+15",
+   "text": "Adventurer ATK +15"
+  },
+  {
+   "key": "S|50|33304|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33304|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少8%所需材料",
+   "text": "Reduces weaving material consumption by 8%."
+  },
+  {
+   "key": "S|50|33304|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+20",
+   "text": "Adventurer ATK +20"
+  },
+  {
+   "key": "S|50|33305|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33305|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少10%所需材料",
+   "text": "Reduces weaving material consumption by 10%."
+  },
+  {
+   "key": "S|50|33305|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+25",
+   "text": "Adventurer ATK +25"
+  },
+  {
+   "key": "S|50|33306|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33306|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少12%所需材料",
+   "text": "Reduces weaving material consumption by 12%."
+  },
+  {
+   "key": "S|50|33306|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+30",
+   "text": "Adventurer ATK +30"
+  },
+  {
+   "key": "S|50|33307|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33307|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少14%所需材料",
+   "text": "Reduces weaving material consumption by 14%."
+  },
+  {
+   "key": "S|50|33307|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+35",
+   "text": "Adventurer ATK +35"
+  },
+  {
+   "key": "S|50|33308|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33308|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少16%所需材料",
+   "text": "Reduces weaving material consumption by 16%."
+  },
+  {
+   "key": "S|50|33308|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+40",
+   "text": "Adventurer ATK +40"
+  },
+  {
+   "key": "S|50|33309|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33309|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少18%所需材料",
+   "text": "Reduces weaving material consumption by 18%."
+  },
+  {
+   "key": "S|50|33309|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+45",
+   "text": "Adventurer ATK +45"
+  },
+  {
+   "key": "S|50|33310|0",
+   "bundle": "table 50",
+   "cn": "节省大师",
+   "text": "Efficiency Expert"
+  },
+  {
+   "key": "S|50|33310|1",
+   "bundle": "table 50",
+   "cn": "纺织织造时减少20%所需材料",
+   "text": "Reduces weaving material consumption by 20%."
+  },
+  {
+   "key": "S|50|33310|2",
+   "bundle": "table 50",
+   "cn": "探索员攻击力+50",
+   "text": "Adventurer ATK +50"
+  },
+  {
+   "key": "S|50|33401|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33401|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有10%概率随机返还1个材料",
+   "text": "10% chance to get back 1 random material on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33401|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|50|33402|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33402|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有10%概率随机返还2个材料",
+   "text": "10% chance to get back 2 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33402|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|50|33403|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33403|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有10%概率随机返还3个材料",
+   "text": "10% chance to get back 3 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33403|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|50|33404|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33404|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有10%概率随机返还4个材料",
+   "text": "10% chance to get back 4 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33404|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|50|33405|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33405|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有10%概率随机返还5个材料",
+   "text": "10% chance to get back 5 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33405|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|50|33406|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33406|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有12%概率随机返还5个材料",
+   "text": "12% chance to get back 5 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33406|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|50|33407|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33407|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有14%概率随机返还5个材料",
+   "text": "14% chance to get back 5 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33407|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|50|33408|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33408|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有16%概率随机返还5个材料",
+   "text": "16% chance to get back 5 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33408|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|50|33409|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33409|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有18%概率随机返还5个材料",
+   "text": "18% chance to get back 5 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33409|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|50|33410|0",
+   "bundle": "table 50",
+   "cn": "节俭精通",
+   "text": "Frugality Mastery"
+  },
+  {
+   "key": "S|50|33410|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功时有20%概率随机返还5个材料",
+   "text": "20% chance to get back 5 random materials on successful processing or weaving."
+  },
+  {
+   "key": "S|50|33410|2",
+   "bundle": "table 50",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  },
+  {
+   "key": "S|50|33501|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33501|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复1点精力",
+   "text": "Recover 1 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33501|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+5",
+   "text": "Adventurer DEF +5"
+  },
+  {
+   "key": "S|50|33502|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33502|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复2点精力",
+   "text": "Recover 2 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33502|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+10",
+   "text": "Adventurer DEF +10"
+  },
+  {
+   "key": "S|50|33503|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33503|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复3点精力",
+   "text": "Recover 3 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33503|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+15",
+   "text": "Adventurer DEF +15"
+  },
+  {
+   "key": "S|50|33504|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33504|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复4点精力",
+   "text": "Recover 4 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33504|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+20",
+   "text": "Adventurer DEF +20"
+  },
+  {
+   "key": "S|50|33505|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33505|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复5点精力",
+   "text": "Recover 5 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33505|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+25",
+   "text": "Adventurer DEF +25"
+  },
+  {
+   "key": "S|50|33506|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33506|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复6点精力",
+   "text": "Recover 6 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33506|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+30",
+   "text": "Adventurer DEF +30"
+  },
+  {
+   "key": "S|50|33507|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33507|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复7点精力",
+   "text": "Recover 7 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33507|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+35",
+   "text": "Adventurer DEF +35"
+  },
+  {
+   "key": "S|50|33508|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33508|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复8点精力",
+   "text": "Recover 8 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33508|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+40",
+   "text": "Adventurer DEF +40"
+  },
+  {
+   "key": "S|50|33509|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33509|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复9点精力",
+   "text": "Recover 9 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33509|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+45",
+   "text": "Adventurer DEF +45"
+  },
+  {
+   "key": "S|50|33510|0",
+   "bundle": "table 50",
+   "cn": "劳逸结合",
+   "text": "Work-Life Balance"
+  },
+  {
+   "key": "S|50|33510|1",
+   "bundle": "table 50",
+   "cn": "加工和织造成功后恢复10点精力",
+   "text": "Recover 10 Energy after successful Processing and weaving"
+  },
+  {
+   "key": "S|50|33510|2",
+   "bundle": "table 50",
+   "cn": "探索员防御值+50",
+   "text": "Adventurer DEF +50"
+  }
+ ]
+}

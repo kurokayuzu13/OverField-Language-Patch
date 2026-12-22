@@ -1,0 +1,499 @@
+{
+ "tab": "Riddles",
+ "language": "English",
+ "count": 82,
+ "rows": [
+  {
+   "key": "S|34|1|1",
+   "bundle": "table 34",
+   "cn": "将鼓全部翻到正面",
+   "text": "Flip all drums to their front side."
+  },
+  {
+   "key": "S|34|1|2",
+   "bundle": "table 34",
+   "cn": "被敲击的鼓会连带周围一同翻转",
+   "text": "Drums flip along with their adjacent ones when struck."
+  },
+  {
+   "key": "S|34|1|4",
+   "bundle": "table 34",
+   "cn": "鼓面翻转",
+   "text": "Drum Flip"
+  },
+  {
+   "key": "S|34|2|1",
+   "bundle": "table 34",
+   "cn": "修正铃铛乐谱",
+   "text": "Fix the bell score"
+  },
+  {
+   "key": "S|34|2|2",
+   "bundle": "table 34",
+   "cn": "用石头敲击错位的铃铛",
+   "text": "Hit the misplaced bells with stones"
+  },
+  {
+   "key": "S|34|2|4",
+   "bundle": "table 34",
+   "cn": "音乐铃铛",
+   "text": "Musical Bells"
+  },
+  {
+   "key": "S|34|3|1",
+   "bundle": "table 34",
+   "cn": "将绣球踢至终点",
+   "text": "Kick the embroidered ball to the destination."
+  },
+  {
+   "key": "S|34|3|2",
+   "bundle": "table 34",
+   "cn": "距离终点",
+   "text": "Distance to the Destination:"
+  },
+  {
+   "key": "S|34|3|3",
+   "bundle": "table 34",
+   "cn": "米",
+   "text": "m"
+  },
+  {
+   "key": "S|34|3|4",
+   "bundle": "table 34",
+   "cn": "绣球转移",
+   "text": "Ball Launch"
+  },
+  {
+   "key": "S|34|4|1",
+   "bundle": "table 34",
+   "cn": "寻找猫猫雕像",
+   "text": "Look for the cat-shaped statue."
+  },
+  {
+   "key": "S|34|4|2",
+   "bundle": "table 34",
+   "cn": "距离雕像",
+   "text": "Distance to the Statue:"
+  },
+  {
+   "key": "S|34|4|3",
+   "bundle": "table 34",
+   "cn": "米",
+   "text": "m"
+  },
+  {
+   "key": "S|34|4|4",
+   "bundle": "table 34",
+   "cn": "寻找玩偶",
+   "text": "Find the Doll"
+  },
+  {
+   "key": "S|34|5|1",
+   "bundle": "table 34",
+   "cn": "按顺序给花盆浇水",
+   "text": "Water the flowerpots in order."
+  },
+  {
+   "key": "S|34|5|2",
+   "bundle": "table 34",
+   "cn": "花盆还剩",
+   "text": "Remaining Flowerpots:"
+  },
+  {
+   "key": "S|34|5|3",
+   "bundle": "table 34",
+   "cn": "盆",
+   "text": "pot"
+  },
+  {
+   "key": "S|34|5|4",
+   "bundle": "table 34",
+   "cn": "顺序浇花",
+   "text": "Water in Order"
+  },
+  {
+   "key": "S|34|6|1",
+   "bundle": "table 34",
+   "cn": "用射线解锁封印",
+   "text": "Break the seal with the laser."
+  },
+  {
+   "key": "S|34|6|2",
+   "bundle": "table 34",
+   "cn": "旋转发射台瞄准",
+   "text": "Rotate the launcher to aim."
+  },
+  {
+   "key": "S|34|6|4",
+   "bundle": "table 34",
+   "cn": "射线连接",
+   "text": "Laser Connected"
+  },
+  {
+   "key": "S|34|7|1",
+   "bundle": "table 34",
+   "cn": "丢出石头穿过圆环",
+   "text": "Throw the stone through the rings."
+  },
+  {
+   "key": "S|34|7|2",
+   "bundle": "table 34",
+   "cn": "需要一次穿过所有圆环",
+   "text": "Must pass through all rings in one throw."
+  },
+  {
+   "key": "S|34|7|4",
+   "bundle": "table 34",
+   "cn": "投石穿环",
+   "text": "Stone Throwing Challenge"
+  },
+  {
+   "key": "S|34|8|1",
+   "bundle": "table 34",
+   "cn": "找到钥匙来开锁",
+   "text": "Find the key to unlock."
+  },
+  {
+   "key": "S|34|8|2",
+   "bundle": "table 34",
+   "cn": "魔法钥匙就在附近",
+   "text": "The magic key is somewhere nearby."
+  },
+  {
+   "key": "S|34|8|4",
+   "bundle": "table 34",
+   "cn": "寻找钥匙",
+   "text": "Find the Key"
+  },
+  {
+   "key": "S|34|9|1",
+   "bundle": "table 34",
+   "cn": "点亮整张星图",
+   "text": "Light up the entire star chart."
+  },
+  {
+   "key": "S|34|9|2",
+   "bundle": "table 34",
+   "cn": "还需点亮",
+   "text": "Stars Left to Light Up:"
+  },
+  {
+   "key": "S|34|9|3",
+   "bundle": "table 34",
+   "cn": "颗",
+   "text": "(No Translation Needed)"
+  },
+  {
+   "key": "S|34|9|4",
+   "bundle": "table 34",
+   "cn": "星座投影",
+   "text": "Constellation Projection"
+  },
+  {
+   "key": "S|34|10|1",
+   "bundle": "table 34",
+   "cn": "追踪逃走的光球",
+   "text": "Track the fleeing orb."
+  },
+  {
+   "key": "S|34|10|2",
+   "bundle": "table 34",
+   "cn": "光球还会逃跑",
+   "text": "The orb can still escape:"
+  },
+  {
+   "key": "S|34|10|3",
+   "bundle": "table 34",
+   "cn": "次",
+   "text": "times."
+  },
+  {
+   "key": "S|34|10|4",
+   "bundle": "table 34",
+   "cn": "追踪光球",
+   "text": "Track the Orb"
+  },
+  {
+   "key": "S|34|11|1",
+   "bundle": "table 34",
+   "cn": "踩上并点亮所有平台",
+   "text": "Step on and light up all platforms."
+  },
+  {
+   "key": "S|34|11|2",
+   "bundle": "table 34",
+   "cn": "还需点亮",
+   "text": "Platforms Left to Light Up:"
+  },
+  {
+   "key": "S|34|11|3",
+   "bundle": "table 34",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|34|11|4",
+   "bundle": "table 34",
+   "cn": "点亮灯台",
+   "text": "Light Up the Platforms"
+  },
+  {
+   "key": "S|34|12|1",
+   "bundle": "table 34",
+   "cn": "丢出石头命中风铃",
+   "text": "Throw a stone to hit the wind chime."
+  },
+  {
+   "key": "S|34|12|2",
+   "bundle": "table 34",
+   "cn": "距离风铃",
+   "text": "Distance to the Wind Chime:"
+  },
+  {
+   "key": "S|34|12|3",
+   "bundle": "table 34",
+   "cn": "米",
+   "text": "m"
+  },
+  {
+   "key": "S|34|12|4",
+   "bundle": "table 34",
+   "cn": "瞄准风铃",
+   "text": "Aim at the Wind Chime"
+  },
+  {
+   "key": "S|34|13|1",
+   "bundle": "table 34",
+   "cn": "为泥土浇水",
+   "text": "Water the soil."
+  },
+  {
+   "key": "S|34|13|2",
+   "bundle": "table 34",
+   "cn": "剩余面积",
+   "text": "Unplanted Area:"
+  },
+  {
+   "key": "S|34|13|3",
+   "bundle": "table 34",
+   "cn": "待浇水",
+   "text": "Needs Watering:"
+  },
+  {
+   "key": "S|34|13|4",
+   "bundle": "table 34",
+   "cn": "草坪生长",
+   "text": "Lawn Cultivation"
+  },
+  {
+   "key": "S|34|14|1",
+   "bundle": "table 34",
+   "cn": "旋转圆盘拼出图案",
+   "text": "Rotate the disc to complete the pattern."
+  },
+  {
+   "key": "S|34|14|2",
+   "bundle": "table 34",
+   "cn": "控制圆盘与中心对齐",
+   "text": "Align the disc with the center."
+  },
+  {
+   "key": "S|34|14|4",
+   "bundle": "table 34",
+   "cn": "旋转圆盘",
+   "text": "Rotate the Disc"
+  },
+  {
+   "key": "S|34|15|1",
+   "bundle": "table 34",
+   "cn": "将礼物叠放进圆圈",
+   "text": "Stack the gifts inside the circle."
+  },
+  {
+   "key": "S|34|15|2",
+   "bundle": "table 34",
+   "cn": "还需叠放",
+   "text": "Gifts Left to Stack:"
+  },
+  {
+   "key": "S|34|15|3",
+   "bundle": "table 34",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|34|15|4",
+   "bundle": "table 34",
+   "cn": "堆叠礼物",
+   "text": "Stack Gifts"
+  },
+  {
+   "key": "S|34|16|1",
+   "bundle": "table 34",
+   "cn": "将烤串上的食材全部烤熟",
+   "text": "Grill all ingredients on the skewer to perfection."
+  },
+  {
+   "key": "S|34|16|2",
+   "bundle": "table 34",
+   "cn": "还需烤熟",
+   "text": "Skewers Left to Grill:"
+  },
+  {
+   "key": "S|34|16|3",
+   "bundle": "table 34",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|34|16|4",
+   "bundle": "table 34",
+   "cn": "烧烤肉串",
+   "text": "Grill Skewers"
+  },
+  {
+   "key": "S|34|17|1",
+   "bundle": "table 34",
+   "cn": "将食材全部放进天平",
+   "text": "Place all ingredients on the scale."
+  },
+  {
+   "key": "S|34|17|2",
+   "bundle": "table 34",
+   "cn": "还需放置",
+   "text": "Ingredients Left to Place:"
+  },
+  {
+   "key": "S|34|17|3",
+   "bundle": "table 34",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|34|17|4",
+   "bundle": "table 34",
+   "cn": "平衡食材",
+   "text": "Balance the Ingredients"
+  },
+  {
+   "key": "S|34|18|1",
+   "bundle": "table 34",
+   "cn": "用竹签整齐地串起食材",
+   "text": "Skewer the ingredients neatly onto the bamboo sticks."
+  },
+  {
+   "key": "S|34|18|2",
+   "bundle": "table 34",
+   "cn": "还需串满",
+   "text": "Bamboo Sticks Left to Skewer:"
+  },
+  {
+   "key": "S|34|18|3",
+   "bundle": "table 34",
+   "cn": "支",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|34|18|4",
+   "bundle": "table 34",
+   "cn": "串起食材",
+   "text": "Skewer Ingredients"
+  },
+  {
+   "key": "S|34|19|1",
+   "bundle": "table 34",
+   "cn": "踩上所有蘑菇，让它们变成深色",
+   "text": "Step on all mushrooms to turn them dark."
+  },
+  {
+   "key": "S|34|19|2",
+   "bundle": "table 34",
+   "cn": "还需变色",
+   "text": "Light Mushrooms Left:"
+  },
+  {
+   "key": "S|34|19|3",
+   "bundle": "table 34",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|34|19|4",
+   "bundle": "table 34",
+   "cn": "弹跳蘑菇",
+   "text": "Bouncy Mushrooms"
+  },
+  {
+   "key": "S|34|20|0",
+   "bundle": "table 34",
+   "cn": "将<color=red>奶油软管</color>拿起，<color=red>在地上画线</color>。用挤出的奶油<color=red>还原</color>地上的实例，宝箱就会出现。",
+   "text": "Pick up the <color=red>Cream Tube</color> and <color=red>draw a line on the ground</color>. Use the squeezed cream to <color=red>reveal</color> the pattern on the ground, and the chest will appear."
+  },
+  {
+   "key": "S|34|20|1",
+   "bundle": "table 34",
+   "cn": "描绘地上的图案",
+   "text": "Tracing the Pattern on the Ground"
+  },
+  {
+   "key": "S|34|20|2",
+   "bundle": "table 34",
+   "cn": "与图案相似度",
+   "text": "Similarity to Pattern"
+  },
+  {
+   "key": "S|34|20|4",
+   "bundle": "table 34",
+   "cn": "奶油画线",
+   "text": "Cream Brushstroke"
+  },
+  {
+   "key": "S|34|21|1",
+   "bundle": "table 34",
+   "cn": "按顺序踩踏跳台",
+   "text": "Step on the platforms in order"
+  },
+  {
+   "key": "S|34|21|2",
+   "bundle": "table 34",
+   "cn": "当前踩踏",
+   "text": "Current Stomp"
+  },
+  {
+   "key": "S|34|21|3",
+   "bundle": "table 34",
+   "cn": "号",
+   "text": "number"
+  },
+  {
+   "key": "S|34|21|4",
+   "bundle": "table 34",
+   "cn": "饼干跳台",
+   "text": "Biscuit Platform"
+  },
+  {
+   "key": "S|34|22|1",
+   "bundle": "table 34",
+   "cn": "连贯地点亮砖块",
+   "text": "Light bricks consistently"
+  },
+  {
+   "key": "S|34|22|2",
+   "bundle": "table 34",
+   "cn": "还剩砖块",
+   "text": "Bricks left"
+  },
+  {
+   "key": "S|34|22|3",
+   "bundle": "table 34",
+   "cn": "个",
+   "text": "(No translation needed)"
+  },
+  {
+   "key": "S|34|22|4",
+   "bundle": "table 34",
+   "cn": "一笔砖块",
+   "text": "One-Stroke Bricks"
+  }
+ ]
+}

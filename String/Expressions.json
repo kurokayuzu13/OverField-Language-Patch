@@ -1,0 +1,949 @@
+{
+ "tab": "Expressions",
+ "language": "English",
+ "count": 157,
+ "rows": [
+  {
+   "key": "S|41|1020|0",
+   "bundle": "table 41",
+   "cn": "丢骰子",
+   "text": "Roll Dice"
+  },
+  {
+   "key": "S|41|1050|0",
+   "bundle": "table 41",
+   "cn": "篝火",
+   "text": "Campfire"
+  },
+  {
+   "key": "S|41|1070|0",
+   "bundle": "table 41",
+   "cn": "纸飞机",
+   "text": "Paper Plane"
+  },
+  {
+   "key": "S|41|1060|0",
+   "bundle": "table 41",
+   "cn": "击掌",
+   "text": "High Five"
+  },
+  {
+   "key": "S|41|1061|0",
+   "bundle": "table 41",
+   "cn": "拥抱",
+   "text": "Hug I"
+  },
+  {
+   "key": "S|41|1062|0",
+   "bundle": "table 41",
+   "cn": "拥抱",
+   "text": "Hug II"
+  },
+  {
+   "key": "S|41|1063|0",
+   "bundle": "table 41",
+   "cn": "握手",
+   "text": "Handshake I"
+  },
+  {
+   "key": "S|41|1064|0",
+   "bundle": "table 41",
+   "cn": "握手",
+   "text": "Handshake II"
+  },
+  {
+   "key": "S|41|1065|0",
+   "bundle": "table 41",
+   "cn": "搓脸",
+   "text": "Rub Cheeks I"
+  },
+  {
+   "key": "S|41|1066|0",
+   "bundle": "table 41",
+   "cn": "搓脸",
+   "text": "Rub Cheeks II"
+  },
+  {
+   "key": "S|41|1067|0",
+   "bundle": "table 41",
+   "cn": "转圈圈",
+   "text": "Spin Together"
+  },
+  {
+   "key": "S|41|1068|0",
+   "bundle": "table 41",
+   "cn": "双轮舞",
+   "text": "Tandem Dance"
+  },
+  {
+   "key": "S|41|1069|0",
+   "bundle": "table 41",
+   "cn": "喂汤圆",
+   "text": "Feed Tangyuan"
+  },
+  {
+   "key": "S|41|10700|0",
+   "bundle": "table 41",
+   "cn": "抱摔",
+   "text": "hug and throw"
+  },
+  {
+   "key": "S|41|2000|0",
+   "bundle": "table 41",
+   "cn": "空手",
+   "text": "Bare Hands"
+  },
+  {
+   "key": "S|41|2000|1",
+   "bundle": "table 41",
+   "cn": "鱼竿",
+   "text": "Fishing Rod"
+  },
+  {
+   "key": "S|41|2001|0",
+   "bundle": "table 41",
+   "cn": "鱼竿",
+   "text": "Fishing Rod"
+  },
+  {
+   "key": "S|41|2001|1",
+   "bundle": "table 41",
+   "cn": "鱼竿",
+   "text": "Fishing Rod"
+  },
+  {
+   "key": "S|41|2002|0",
+   "bundle": "table 41",
+   "cn": "捕虫网",
+   "text": "Bug Net"
+  },
+  {
+   "key": "S|41|2002|1",
+   "bundle": "table 41",
+   "cn": "捕虫网",
+   "text": "Bug Net"
+  },
+  {
+   "key": "S|41|2003|0",
+   "bundle": "table 41",
+   "cn": "伐木斧头",
+   "text": "Logging Axe"
+  },
+  {
+   "key": "S|41|2003|1",
+   "bundle": "table 41",
+   "cn": "伐木斧头",
+   "text": "Lumber Axe"
+  },
+  {
+   "key": "S|41|2004|0",
+   "bundle": "table 41",
+   "cn": "挖矿锤",
+   "text": "Mining Hammer"
+  },
+  {
+   "key": "S|41|2004|1",
+   "bundle": "table 41",
+   "cn": "挖矿锤",
+   "text": "Mining Hammer"
+  },
+  {
+   "key": "S|41|2005|0",
+   "bundle": "table 41",
+   "cn": "采集手套",
+   "text": "Gathering Gloves"
+  },
+  {
+   "key": "S|41|2005|1",
+   "bundle": "table 41",
+   "cn": "采集手套",
+   "text": "Harvest Gloves"
+  },
+  {
+   "key": "S|41|2006|0",
+   "bundle": "table 41",
+   "cn": "装水瓶",
+   "text": "Water Bottle"
+  },
+  {
+   "key": "S|41|2006|1",
+   "bundle": "table 41",
+   "cn": "装水瓶",
+   "text": "Water Bottle"
+  },
+  {
+   "key": "S|41|2007|0",
+   "bundle": "table 41",
+   "cn": "座驾",
+   "text": "Vehicle"
+  },
+  {
+   "key": "S|41|2007|1",
+   "bundle": "table 41",
+   "cn": "装水瓶",
+   "text": "Water Bottle"
+  },
+  {
+   "key": "S|41|2008|0",
+   "bundle": "table 41",
+   "cn": "铲子",
+   "text": "Shovel"
+  },
+  {
+   "key": "S|41|1010|0",
+   "bundle": "table 41",
+   "cn": "扫地",
+   "text": "Sweep"
+  },
+  {
+   "key": "S|41|1030|0",
+   "bundle": "table 41",
+   "cn": "浇花",
+   "text": "Water Plants"
+  },
+  {
+   "key": "S|41|1040|0",
+   "bundle": "table 41",
+   "cn": "扔石头",
+   "text": "Throw Stone"
+  },
+  {
+   "key": "S|41|1071|0",
+   "bundle": "table 41",
+   "cn": "扔雪球",
+   "text": "Throw Snowball"
+  },
+  {
+   "key": "S|41|1090|0",
+   "bundle": "table 41",
+   "cn": "前摔倒",
+   "text": "Trip"
+  },
+  {
+   "key": "S|41|1100|0",
+   "bundle": "table 41",
+   "cn": "失衡后仰",
+   "text": "Stagger"
+  },
+  {
+   "key": "S|41|1110|0",
+   "bundle": "table 41",
+   "cn": "惊讶",
+   "text": "Startled"
+  },
+  {
+   "key": "S|41|1120|0",
+   "bundle": "table 41",
+   "cn": "打招呼",
+   "text": "Greet"
+  },
+  {
+   "key": "S|41|1130|0",
+   "bundle": "table 41",
+   "cn": "拍手",
+   "text": "Clap"
+  },
+  {
+   "key": "S|41|1140|0",
+   "bundle": "table 41",
+   "cn": "捂脸跪下",
+   "text": "Fall to Knees"
+  },
+  {
+   "key": "S|41|1150|0",
+   "bundle": "table 41",
+   "cn": "生气",
+   "text": "Angry"
+  },
+  {
+   "key": "S|41|1160|0",
+   "bundle": "table 41",
+   "cn": "跪下捶地",
+   "text": "Frustrated Pound"
+  },
+  {
+   "key": "S|41|1170|0",
+   "bundle": "table 41",
+   "cn": "孔明灯",
+   "text": "Sky Lantern"
+  },
+  {
+   "key": "S|41|1190|0",
+   "bundle": "table 41",
+   "cn": "扔出烟花",
+   "text": "Throw Firecracker"
+  },
+  {
+   "key": "S|41|1191|0",
+   "bundle": "table 41",
+   "cn": "放礼花",
+   "text": "Launch Firework"
+  },
+  {
+   "key": "S|41|1192|0",
+   "bundle": "table 41",
+   "cn": "放烟花",
+   "text": "Ground Fountain"
+  },
+  {
+   "key": "S|41|1200|0",
+   "bundle": "table 41",
+   "cn": "应援",
+   "text": "Waving Penlight"
+  },
+  {
+   "key": "S|41|1210|0",
+   "bundle": "table 41",
+   "cn": "仙女棒",
+   "text": "Sparkler"
+  },
+  {
+   "key": "S|41|3000|0",
+   "bundle": "table 41",
+   "cn": "宕机",
+   "text": "System Crash"
+  },
+  {
+   "key": "S|41|3005|0",
+   "bundle": "table 41",
+   "cn": "怎么搞的",
+   "text": "What?!"
+  },
+  {
+   "key": "S|41|3010|0",
+   "bundle": "table 41",
+   "cn": "吃瓜",
+   "text": "Eating Watermelon"
+  },
+  {
+   "key": "S|41|3015|0",
+   "bundle": "table 41",
+   "cn": "威胁",
+   "text": "Threaten"
+  },
+  {
+   "key": "S|41|3020|0",
+   "bundle": "table 41",
+   "cn": "开心",
+   "text": "Joyful"
+  },
+  {
+   "key": "S|41|3025|0",
+   "bundle": "table 41",
+   "cn": "慌张",
+   "text": "Panic"
+  },
+  {
+   "key": "S|41|3030|0",
+   "bundle": "table 41",
+   "cn": "憧憬",
+   "text": "Excited"
+  },
+  {
+   "key": "S|41|3035|0",
+   "bundle": "table 41",
+   "cn": "捂脸",
+   "text": "Facepalm"
+  },
+  {
+   "key": "S|41|3040|0",
+   "bundle": "table 41",
+   "cn": "受伤",
+   "text": "Stabbed"
+  },
+  {
+   "key": "S|41|3045|0",
+   "bundle": "table 41",
+   "cn": "疑惑",
+   "text": "Confused"
+  },
+  {
+   "key": "S|41|3050|0",
+   "bundle": "table 41",
+   "cn": "别在意",
+   "text": "Don't Sweat It"
+  },
+  {
+   "key": "S|41|3055|0",
+   "bundle": "table 41",
+   "cn": "扭一扭",
+   "text": "Dance"
+  },
+  {
+   "key": "S|41|3060|0",
+   "bundle": "table 41",
+   "cn": "送巧克力",
+   "text": "Give Chocolate"
+  },
+  {
+   "key": "S|41|3065|0",
+   "bundle": "table 41",
+   "cn": "转圈",
+   "text": "Spin"
+  },
+  {
+   "key": "S|41|3070|0",
+   "bundle": "table 41",
+   "cn": "欢呼雀跃",
+   "text": "Joyful Jump"
+  },
+  {
+   "key": "S|41|3075|0",
+   "bundle": "table 41",
+   "cn": "画爱心",
+   "text": "Heart"
+  },
+  {
+   "key": "S|41|3080|0",
+   "bundle": "table 41",
+   "cn": "耶耶耶",
+   "text": "Heck Yeah"
+  },
+  {
+   "key": "S|41|3085|0",
+   "bundle": "table 41",
+   "cn": "摆动",
+   "text": "Arm Sway"
+  },
+  {
+   "key": "S|41|3090|0",
+   "bundle": "table 41",
+   "cn": "加油",
+   "text": "Go For It!"
+  },
+  {
+   "key": "S|41|3095|0",
+   "bundle": "table 41",
+   "cn": "哼歌",
+   "text": "Humming"
+  },
+  {
+   "key": "S|41|3100|0",
+   "bundle": "table 41",
+   "cn": "轻松",
+   "text": "Fluffy"
+  },
+  {
+   "key": "S|41|3105|0",
+   "bundle": "table 41",
+   "cn": "用力摇晃",
+   "text": "Angry Shake"
+  },
+  {
+   "key": "S|41|3110|0",
+   "bundle": "table 41",
+   "cn": "好耶",
+   "text": "Yay!"
+  },
+  {
+   "key": "S|41|3115|0",
+   "bundle": "table 41",
+   "cn": "戴墨镜",
+   "text": "Sunglasses"
+  },
+  {
+   "key": "S|41|3120|0",
+   "bundle": "table 41",
+   "cn": "抓狂",
+   "text": "Enraged"
+  },
+  {
+   "key": "S|41|3125|0",
+   "bundle": "table 41",
+   "cn": "期待",
+   "text": "Looking Forward"
+  },
+  {
+   "key": "S|41|3130|0",
+   "bundle": "table 41",
+   "cn": "好心情",
+   "text": "Sunny Yukai"
+  },
+  {
+   "key": "S|41|3135|0",
+   "bundle": "table 41",
+   "cn": "朝前摆手",
+   "text": "Monkey Dance"
+  },
+  {
+   "key": "S|41|3140|0",
+   "bundle": "table 41",
+   "cn": "快乐地跳起",
+   "text": "Skipping Jump"
+  },
+  {
+   "key": "S|41|3145|0",
+   "bundle": "table 41",
+   "cn": "学鸭子",
+   "text": "Caramelldansen"
+  },
+  {
+   "key": "S|41|3150|0",
+   "bundle": "table 41",
+   "cn": "花园鳗",
+   "text": "Garden Eel"
+  },
+  {
+   "key": "S|41|3155|0",
+   "bundle": "table 41",
+   "cn": "鱼",
+   "text": "Sakana~"
+  },
+  {
+   "key": "S|41|3160|0",
+   "bundle": "table 41",
+   "cn": "一起跳",
+   "text": "Group Jump"
+  },
+  {
+   "key": "S|41|3165|0",
+   "bundle": "table 41",
+   "cn": "拜托了",
+   "text": "Please...!"
+  },
+  {
+   "key": "S|41|3170|0",
+   "bundle": "table 41",
+   "cn": "热汤伺候",
+   "text": "Hot Soup!"
+  },
+  {
+   "key": "S|41|3175|0",
+   "bundle": "table 41",
+   "cn": "疯狂地爬行",
+   "text": "Frantic Crawl"
+  },
+  {
+   "key": "S|41|3180|0",
+   "bundle": "table 41",
+   "cn": "晕了",
+   "text": "Dizzy"
+  },
+  {
+   "key": "S|41|3185|0",
+   "bundle": "table 41",
+   "cn": "墨镜舞",
+   "text": "Sunglasses Dance"
+  },
+  {
+   "key": "S|41|3190|0",
+   "bundle": "table 41",
+   "cn": "抱膝滚动",
+   "text": "Rolling Around"
+  },
+  {
+   "key": "S|41|3195|0",
+   "bundle": "table 41",
+   "cn": "兴奋的跺脚",
+   "text": "Excited Stomps"
+  },
+  {
+   "key": "S|41|3200|0",
+   "bundle": "table 41",
+   "cn": "摇一摇",
+   "text": "Shake Cola"
+  },
+  {
+   "key": "S|41|3205|0",
+   "bundle": "table 41",
+   "cn": "鼓励舞",
+   "text": "Cheer Dance"
+  },
+  {
+   "key": "S|41|3210|0",
+   "bundle": "table 41",
+   "cn": "胯下运球",
+   "text": "Through the Legs"
+  },
+  {
+   "key": "S|41|3215|0",
+   "bundle": "table 41",
+   "cn": "手肘传球",
+   "text": "Elbow Pass"
+  },
+  {
+   "key": "S|41|3220|0",
+   "bundle": "table 41",
+   "cn": "完美收场",
+   "text": "Perfect Ending"
+  },
+  {
+   "key": "S|41|3225|0",
+   "bundle": "table 41",
+   "cn": "撕报纸",
+   "text": "Tear Newspaper"
+  },
+  {
+   "key": "S|41|3230|0",
+   "bundle": "table 41",
+   "cn": "还不能睡",
+   "text": "No Sleeping Yet"
+  },
+  {
+   "key": "S|41|3235|0",
+   "bundle": "table 41",
+   "cn": "发射爱心",
+   "text": "Heart Shoot"
+  },
+  {
+   "key": "S|41|3240|0",
+   "bundle": "table 41",
+   "cn": "亮晶晶",
+   "text": "Kirakira"
+  },
+  {
+   "key": "S|41|3245|0",
+   "bundle": "table 41",
+   "cn": "Orz",
+   "text": "Orz"
+  },
+  {
+   "key": "S|41|3250|0",
+   "bundle": "table 41",
+   "cn": "啊哈哈",
+   "text": "Ahaha"
+  },
+  {
+   "key": "S|41|3255|0",
+   "bundle": "table 41",
+   "cn": "锵锵锵",
+   "text": "Ta-da!"
+  },
+  {
+   "key": "S|41|3260|0",
+   "bundle": "table 41",
+   "cn": "干大杯",
+   "text": "Cheers"
+  },
+  {
+   "key": "S|41|3265|0",
+   "bundle": "table 41",
+   "cn": "快乐干杯",
+   "text": "Happy Cheers"
+  },
+  {
+   "key": "S|41|3270|0",
+   "bundle": "table 41",
+   "cn": "心动",
+   "text": "Heartthrob"
+  },
+  {
+   "key": "S|41|3275|0",
+   "bundle": "table 41",
+   "cn": "画个圈圈",
+   "text": "Drawing Circles"
+  },
+  {
+   "key": "S|41|3280|0",
+   "bundle": "table 41",
+   "cn": "舞蹈A",
+   "text": "Dance A"
+  },
+  {
+   "key": "S|41|3285|0",
+   "bundle": "table 41",
+   "cn": "舞蹈B",
+   "text": "Dance B"
+  },
+  {
+   "key": "S|41|3290|0",
+   "bundle": "table 41",
+   "cn": "舞蹈C",
+   "text": "Dance C"
+  },
+  {
+   "key": "S|41|3295|0",
+   "bundle": "table 41",
+   "cn": "舞蹈D",
+   "text": "Dance D"
+  },
+  {
+   "key": "S|41|3300|0",
+   "bundle": "table 41",
+   "cn": "奇怪姿势舞",
+   "text": "Weird Pose Dance"
+  },
+  {
+   "key": "S|41|3305|0",
+   "bundle": "table 41",
+   "cn": "讨厌讨厌",
+   "text": "No No No!"
+  },
+  {
+   "key": "S|41|3310|0",
+   "bundle": "table 41",
+   "cn": "闪亮登场",
+   "text": "Sparkling Debut"
+  },
+  {
+   "key": "S|41|3315|0",
+   "bundle": "table 41",
+   "cn": "灵魂出窍",
+   "text": "Soul Leaving Body"
+  },
+  {
+   "key": "S|41|3320|0",
+   "bundle": "table 41",
+   "cn": "蕾塞舞",
+   "text": "Reese dance"
+  },
+  {
+   "key": "S|41|3325|0",
+   "bundle": "table 41",
+   "cn": "好寂寞",
+   "text": "so lonely"
+  },
+  {
+   "key": "S|41|3330|0",
+   "bundle": "table 41",
+   "cn": "高雅人士1",
+   "text": "elegant people 1"
+  },
+  {
+   "key": "S|41|3335|0",
+   "bundle": "table 41",
+   "cn": "高雅人士2",
+   "text": "elegant people 2"
+  },
+  {
+   "key": "S|41|3340|0",
+   "bundle": "table 41",
+   "cn": "高雅人士3",
+   "text": "elegant people 3"
+  },
+  {
+   "key": "S|41|3345|0",
+   "bundle": "table 41",
+   "cn": "高雅人士4",
+   "text": "elegant people 4"
+  },
+  {
+   "key": "S|41|3350|0",
+   "bundle": "table 41",
+   "cn": "高雅人士5",
+   "text": "elegant people 5"
+  },
+  {
+   "key": "S|41|3355|0",
+   "bundle": "table 41",
+   "cn": "高雅人士6",
+   "text": "elegant people 6"
+  },
+  {
+   "key": "S|41|3360|0",
+   "bundle": "table 41",
+   "cn": "高雅人士7",
+   "text": "elegant people 7"
+  },
+  {
+   "key": "S|41|3365|0",
+   "bundle": "table 41",
+   "cn": "高雅人士8",
+   "text": "Elegant people 8"
+  },
+  {
+   "key": "S|41|3370|0",
+   "bundle": "table 41",
+   "cn": "高雅人士9",
+   "text": "elegant people 9"
+  },
+  {
+   "key": "S|41|3375|0",
+   "bundle": "table 41",
+   "cn": "高雅人士10",
+   "text": "elegant people 10"
+  },
+  {
+   "key": "S|41|3380|0",
+   "bundle": "table 41",
+   "cn": "高雅人士11",
+   "text": "elegant people 11"
+  },
+  {
+   "key": "S|41|3385|0",
+   "bundle": "table 41",
+   "cn": "芝麻虫虫",
+   "text": "sesame bug"
+  },
+  {
+   "key": "S|41|3390|0",
+   "bundle": "table 41",
+   "cn": "芭蕾礼仪",
+   "text": "ballet etiquette"
+  },
+  {
+   "key": "S|41|3395|0",
+   "bundle": "table 41",
+   "cn": "手势舞",
+   "text": "hand dance"
+  },
+  {
+   "key": "S|41|3400|0",
+   "bundle": "table 41",
+   "cn": "高雅人士12",
+   "text": "elegant people 12"
+  },
+  {
+   "key": "S|41|3405|0",
+   "bundle": "table 41",
+   "cn": "高雅人士13",
+   "text": "elegant people 13"
+  },
+  {
+   "key": "S|41|3410|0",
+   "bundle": "table 41",
+   "cn": "打喷嚏",
+   "text": "sneeze"
+  },
+  {
+   "key": "S|41|3415|0",
+   "bundle": "table 41",
+   "cn": "右滚",
+   "text": "Scroll right"
+  },
+  {
+   "key": "S|41|3420|0",
+   "bundle": "table 41",
+   "cn": "左滚",
+   "text": "Scroll left"
+  },
+  {
+   "key": "S|41|3425|0",
+   "bundle": "table 41",
+   "cn": "泄气",
+   "text": "discouraged"
+  },
+  {
+   "key": "S|41|4000|0",
+   "bundle": "table 41",
+   "cn": "菇菇舞蹈",
+   "text": "Shroomie Dance"
+  },
+  {
+   "key": "S|41|4001|0",
+   "bundle": "table 41",
+   "cn": "倒火锅汤",
+   "text": "Hot Pot Splash"
+  },
+  {
+   "key": "S|41|4500|0",
+   "bundle": "table 41",
+   "cn": "摇摆舞",
+   "text": "Swing Dance"
+  },
+  {
+   "key": "S|41|4505|0",
+   "bundle": "table 41",
+   "cn": "即兴演唱",
+   "text": "Improvised Concert"
+  },
+  {
+   "key": "S|41|4510|0",
+   "bundle": "table 41",
+   "cn": "冷酷警员",
+   "text": "Cool Cop"
+  },
+  {
+   "key": "S|41|4515|0",
+   "bundle": "table 41",
+   "cn": "吓你一跳",
+   "text": "Peekaboo!"
+  },
+  {
+   "key": "S|41|4520|0",
+   "bundle": "table 41",
+   "cn": "直播打卡",
+   "text": "Stream Starting!"
+  },
+  {
+   "key": "S|41|4525|0",
+   "bundle": "table 41",
+   "cn": "花之舞",
+   "text": "Dance of Flowers"
+  },
+  {
+   "key": "S|41|4530|0",
+   "bundle": "table 41",
+   "cn": "拍照取材",
+   "text": "Photo Shoot"
+  },
+  {
+   "key": "S|41|4535|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属08",
+   "text": "Exclusive Emote 08"
+  },
+  {
+   "key": "S|41|4540|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属09",
+   "text": "Exclusive Emote 09"
+  },
+  {
+   "key": "S|41|4545|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属10",
+   "text": "Exclusive Emote 10"
+  },
+  {
+   "key": "S|41|4550|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属11",
+   "text": "Exclusive Emote 11"
+  },
+  {
+   "key": "S|41|4555|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属12",
+   "text": "Exclusive Emote 12"
+  },
+  {
+   "key": "S|41|4560|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属13",
+   "text": "Exclusive Emote 13"
+  },
+  {
+   "key": "S|41|4565|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属14",
+   "text": "Exclusive Emote 14"
+  },
+  {
+   "key": "S|41|4570|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属15",
+   "text": "Exclusive Emote 15"
+  },
+  {
+   "key": "S|41|4575|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属16",
+   "text": "Exclusive Emote 16"
+  },
+  {
+   "key": "S|41|4580|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属17",
+   "text": "Exclusive Emote 17"
+  },
+  {
+   "key": "S|41|4585|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属18",
+   "text": "Exclusive Emote 18"
+  },
+  {
+   "key": "S|41|4590|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属19",
+   "text": "Exclusive Emote 19"
+  },
+  {
+   "key": "S|41|4595|0",
+   "bundle": "table 41",
+   "cn": "表情_角色专属20",
+   "text": "Exclusive Emote 20"
+  }
+ ]
+}

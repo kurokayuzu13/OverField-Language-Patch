@@ -1,0 +1,2083 @@
+{
+ "tab": "Fishing_and_Crafting",
+ "language": "English",
+ "count": 346,
+ "rows": [
+  {
+   "key": "S|47|100|0",
+   "bundle": "table 47",
+   "cn": "用力过猛鱼竿耐久度减少5点",
+   "text": "You pulled too hard! Your fishing rod's durability is reduced by 5."
+  },
+  {
+   "key": "S|47|101|0",
+   "bundle": "table 47",
+   "cn": "完美的下杆钓到鱼的概率提升",
+   "text": "A perfect cast! It just upped your chance of a catch!"
+  },
+  {
+   "key": "S|47|102|0",
+   "bundle": "table 47",
+   "cn": "甩杆过猛鱼饵好像飞走了",
+   "text": "Oops—you cast too hard, and the bait's gone."
+  },
+  {
+   "key": "S|47|200|0",
+   "bundle": "table 47",
+   "cn": "浮标附近出现了好像出现了气泡",
+   "text": "Look! Bubbles near the float—something's down there!"
+  },
+  {
+   "key": "S|47|201|0",
+   "bundle": "table 47",
+   "cn": "好像钓到了奇怪的东西",
+   "text": "Seems like you've caught something odd."
+  },
+  {
+   "key": "S|47|202|0",
+   "bundle": "table 47",
+   "cn": "似乎一点动静都没有",
+   "text": "No sign of a bite… dead calm."
+  },
+  {
+   "key": "S|47|203|0",
+   "bundle": "table 47",
+   "cn": "感觉运气不错貌似能够获得好东西",
+   "text": "Feels like luck is on your side! You might just reel in something great."
+  },
+  {
+   "key": "S|47|204|0",
+   "bundle": "table 47",
+   "cn": "阳光明媚好多鱼儿浮出了水面",
+   "text": "Sunshine brings more fish to the surface! Great fishing weather!"
+  },
+  {
+   "key": "S|47|210|0",
+   "bundle": "table 47",
+   "cn": "触发了主动技能</color><#009CFF>小型鱼精通</color>",
+   "text": "Triggered the active skill: </color><#009CFF>Small Fish Mastery</color>"
+  },
+  {
+   "key": "S|47|220|0",
+   "bundle": "table 47",
+   "cn": "触发了主动技能</color><#009CFF>中型鱼精通</color>",
+   "text": "Triggered the active skill: </color><#009CFF>Medium Fish Mastery</color>"
+  },
+  {
+   "key": "S|47|230|0",
+   "bundle": "table 47",
+   "cn": "触发了主动技能</color><#009CFF>大型鱼精通</color>",
+   "text": "Triggered the active skill: </color><#009CFF>Large Fish Mastery</color>"
+  },
+  {
+   "key": "S|47|240|0",
+   "bundle": "table 47",
+   "cn": "心情不错渐渐地哼起了小歌",
+   "text": "Spirits high, you start humming as you fish."
+  },
+  {
+   "key": "S|47|250|0",
+   "bundle": "table 47",
+   "cn": "突然来了只小猫它好像察觉到了什么",
+   "text": "A curious kitten shows up—it seems to notice something."
+  },
+  {
+   "key": "S|47|260|0",
+   "bundle": "table 47",
+   "cn": "感觉鱼竿有点抖动好像快要上钩了",
+   "text": "A tug! Something's about to bite!"
+  },
+  {
+   "key": "S|47|301|0",
+   "bundle": "table 47",
+   "cn": "好像被什么缠住了鱼竿耐久减少5点",
+   "text": "The line's caught on something! Your fishing rod's durability is reduced by 5."
+  },
+  {
+   "key": "S|47|302|0",
+   "bundle": "table 47",
+   "cn": "人品爆发一次钓上来两条",
+   "text": "What luck! Two fish with one cast!"
+  },
+  {
+   "key": "S|47|32101|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32101|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+10%",
+   "text": "Fishing Success Rate +10%"
+  },
+  {
+   "key": "S|47|32101|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+5",
+   "text": "Character ATK +5"
+  },
+  {
+   "key": "S|47|32102|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32102|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+12%",
+   "text": "Fishing Success Rate +12%"
+  },
+  {
+   "key": "S|47|32102|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+10",
+   "text": "Character ATK +10"
+  },
+  {
+   "key": "S|47|32103|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32103|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+14%",
+   "text": "Fishing Success Rate +14%"
+  },
+  {
+   "key": "S|47|32103|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+15",
+   "text": "Character ATK +15"
+  },
+  {
+   "key": "S|47|32104|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32104|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+16%",
+   "text": "Fishing Success Rate +16%"
+  },
+  {
+   "key": "S|47|32104|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+20",
+   "text": "Character ATK +20"
+  },
+  {
+   "key": "S|47|32105|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32105|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+18%",
+   "text": "Fishing Success Rate +18%"
+  },
+  {
+   "key": "S|47|32105|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+25",
+   "text": "Character ATK +25"
+  },
+  {
+   "key": "S|47|32106|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32106|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+20%",
+   "text": "Fishing Success Rate +20%"
+  },
+  {
+   "key": "S|47|32106|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+30",
+   "text": "Character ATK +30"
+  },
+  {
+   "key": "S|47|32107|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32107|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+22%",
+   "text": "Fishing Success Rate +22%"
+  },
+  {
+   "key": "S|47|32107|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+35",
+   "text": "Character ATK +35"
+  },
+  {
+   "key": "S|47|32108|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32108|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+24%",
+   "text": "Fishing Success Rate +24%"
+  },
+  {
+   "key": "S|47|32108|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+40",
+   "text": "Character ATK +40"
+  },
+  {
+   "key": "S|47|32109|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32109|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+26%",
+   "text": "Fishing Success Rate +26%"
+  },
+  {
+   "key": "S|47|32109|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+45",
+   "text": "Character ATK +45"
+  },
+  {
+   "key": "S|47|32110|0",
+   "bundle": "table 47",
+   "cn": "幸运",
+   "text": "Luck"
+  },
+  {
+   "key": "S|47|32110|1",
+   "bundle": "table 47",
+   "cn": "钓鱼成功率+28%",
+   "text": "Fishing Success Rate +28%"
+  },
+  {
+   "key": "S|47|32110|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+50",
+   "text": "Character ATK +50"
+  },
+  {
+   "key": "S|47|32201|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32201|1",
+   "bundle": "table 47",
+   "cn": "5%概率额外获得一次产出",
+   "text": "5% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32201|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+10",
+   "text": "Character HP +10"
+  },
+  {
+   "key": "S|47|32202|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32202|1",
+   "bundle": "table 47",
+   "cn": "6%概率额外获得一次产出",
+   "text": "6% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32202|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+20",
+   "text": "Character HP +20"
+  },
+  {
+   "key": "S|47|32203|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32203|1",
+   "bundle": "table 47",
+   "cn": "7%概率额外获得一次产出",
+   "text": "7% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32203|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+30",
+   "text": "Character HP +30"
+  },
+  {
+   "key": "S|47|32204|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32204|1",
+   "bundle": "table 47",
+   "cn": "8%概率额外获得一次产出",
+   "text": "8% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32204|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+40",
+   "text": "Character HP +40"
+  },
+  {
+   "key": "S|47|32205|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32205|1",
+   "bundle": "table 47",
+   "cn": "9%概率额外获得一次产出",
+   "text": "9% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32205|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+50",
+   "text": "Character HP +50"
+  },
+  {
+   "key": "S|47|32206|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32206|1",
+   "bundle": "table 47",
+   "cn": "10%概率额外获得一次产出",
+   "text": "10% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32206|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+60",
+   "text": "Character HP +60"
+  },
+  {
+   "key": "S|47|32207|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32207|1",
+   "bundle": "table 47",
+   "cn": "11%概率额外获得一次产出",
+   "text": "11% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32207|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+70",
+   "text": "Character HP +70"
+  },
+  {
+   "key": "S|47|32208|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32208|1",
+   "bundle": "table 47",
+   "cn": "12%概率额外获得一次产出",
+   "text": "12% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32208|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+80",
+   "text": "Character HP +80"
+  },
+  {
+   "key": "S|47|32209|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32209|1",
+   "bundle": "table 47",
+   "cn": "13%概率额外获得一次产出",
+   "text": "13% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32209|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+90",
+   "text": "Character HP +90"
+  },
+  {
+   "key": "S|47|32210|0",
+   "bundle": "table 47",
+   "cn": "不劳而获",
+   "text": "Windfall"
+  },
+  {
+   "key": "S|47|32210|1",
+   "bundle": "table 47",
+   "cn": "14%概率额外获得一次产出",
+   "text": "14% chance to gain an extra catch."
+  },
+  {
+   "key": "S|47|32210|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+100",
+   "text": "Character HP +100"
+  },
+  {
+   "key": "S|47|32301|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32301|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间10%",
+   "text": "Reduces fishing time by 10%."
+  },
+  {
+   "key": "S|47|32301|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+5",
+   "text": "Character DEF +5"
+  },
+  {
+   "key": "S|47|32302|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32302|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间12%",
+   "text": "Reduces fishing time by 12%."
+  },
+  {
+   "key": "S|47|32302|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+10",
+   "text": "Character DEF +10"
+  },
+  {
+   "key": "S|47|32303|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32303|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间14%",
+   "text": "Reduces fishing time by 14%."
+  },
+  {
+   "key": "S|47|32303|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+15",
+   "text": "Character DEF +15"
+  },
+  {
+   "key": "S|47|32304|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32304|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间16%",
+   "text": "Reduces fishing time by 16%."
+  },
+  {
+   "key": "S|47|32304|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+20",
+   "text": "Character DEF +20"
+  },
+  {
+   "key": "S|47|32305|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32305|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间18%",
+   "text": "Reduces fishing time by 18%."
+  },
+  {
+   "key": "S|47|32305|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+25",
+   "text": "Character DEF +25"
+  },
+  {
+   "key": "S|47|32306|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32306|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间20%",
+   "text": "Reduces fishing time by 20%."
+  },
+  {
+   "key": "S|47|32306|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+30",
+   "text": "Character DEF +30"
+  },
+  {
+   "key": "S|47|32307|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32307|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间22%",
+   "text": "Reduces fishing time by 22%."
+  },
+  {
+   "key": "S|47|32307|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+35",
+   "text": "Character DEF +35"
+  },
+  {
+   "key": "S|47|32308|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32308|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间24%",
+   "text": "Reduces fishing time by 24%."
+  },
+  {
+   "key": "S|47|32308|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+40",
+   "text": "Character DEF +40"
+  },
+  {
+   "key": "S|47|32309|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32309|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间26%",
+   "text": "Reduces fishing time by 26%."
+  },
+  {
+   "key": "S|47|32309|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+45",
+   "text": "Character DEF +45"
+  },
+  {
+   "key": "S|47|32310|0",
+   "bundle": "table 47",
+   "cn": "钓鱼专精",
+   "text": "Fishing Mastery"
+  },
+  {
+   "key": "S|47|32310|1",
+   "bundle": "table 47",
+   "cn": "减少钓鱼时间28%",
+   "text": "Reduces fishing time by 28%."
+  },
+  {
+   "key": "S|47|32310|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+50",
+   "text": "Character DEF +50"
+  },
+  {
+   "key": "S|47|32401|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32401|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升5%",
+   "text": "Increases the chance to catch small fish by 5%."
+  },
+  {
+   "key": "S|47|32401|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+5",
+   "text": "Character ATK +5"
+  },
+  {
+   "key": "S|47|32402|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32402|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升10%",
+   "text": "Increases the chance to catch small fish by 10%."
+  },
+  {
+   "key": "S|47|32402|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+10",
+   "text": "Character ATK +10"
+  },
+  {
+   "key": "S|47|32403|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32403|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升15%",
+   "text": "Increases the chance to catch small fish by 15%."
+  },
+  {
+   "key": "S|47|32403|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+15",
+   "text": "Character ATK +15"
+  },
+  {
+   "key": "S|47|32404|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32404|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升20%",
+   "text": "Increases the chance to catch small fish by 20%."
+  },
+  {
+   "key": "S|47|32404|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+20",
+   "text": "Character ATK +20"
+  },
+  {
+   "key": "S|47|32405|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32405|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升25%",
+   "text": "Increases the chance to catch small fish by 25%."
+  },
+  {
+   "key": "S|47|32405|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+25",
+   "text": "Character ATK +25"
+  },
+  {
+   "key": "S|47|32406|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32406|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升30%",
+   "text": "Increases the chance to catch small fish by 30%."
+  },
+  {
+   "key": "S|47|32406|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+30",
+   "text": "Character ATK +30"
+  },
+  {
+   "key": "S|47|32407|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32407|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升35%",
+   "text": "Increases the chance to catch small fish by 35%."
+  },
+  {
+   "key": "S|47|32407|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+35",
+   "text": "Character ATK +35"
+  },
+  {
+   "key": "S|47|32408|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32408|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升40%",
+   "text": "Increases the chance to catch small fish by 40%."
+  },
+  {
+   "key": "S|47|32408|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+40",
+   "text": "Character ATK +40"
+  },
+  {
+   "key": "S|47|32409|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32409|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升45%",
+   "text": "Increases the chance to catch small fish by 45%."
+  },
+  {
+   "key": "S|47|32409|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+45",
+   "text": "Character ATK +45"
+  },
+  {
+   "key": "S|47|32410|0",
+   "bundle": "table 47",
+   "cn": "小型鱼精通",
+   "text": "Small Fish Mastery"
+  },
+  {
+   "key": "S|47|32410|1",
+   "bundle": "table 47",
+   "cn": "钓到小型鱼概率提升50%",
+   "text": "Increases the chance to catch small fish by 50%."
+  },
+  {
+   "key": "S|47|32410|2",
+   "bundle": "table 47",
+   "cn": "角色攻击力+50",
+   "text": "Character ATK +50"
+  },
+  {
+   "key": "S|47|32501|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32501|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升5%",
+   "text": "Increases the chance to catch medium fish by 5%."
+  },
+  {
+   "key": "S|47|32501|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+10",
+   "text": "Character HP +10"
+  },
+  {
+   "key": "S|47|32502|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32502|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升10%",
+   "text": "Increases the chance to catch medium fish by 10%."
+  },
+  {
+   "key": "S|47|32502|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+20",
+   "text": "Character HP +20"
+  },
+  {
+   "key": "S|47|32503|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32503|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升15%",
+   "text": "Increases the chance to catch medium fish by 15%."
+  },
+  {
+   "key": "S|47|32503|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+30",
+   "text": "Character HP +30"
+  },
+  {
+   "key": "S|47|32504|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32504|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升20%",
+   "text": "Increases the chance to catch medium fish by 20%."
+  },
+  {
+   "key": "S|47|32504|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+40",
+   "text": "Character HP +40"
+  },
+  {
+   "key": "S|47|32505|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32505|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升25%",
+   "text": "Increases the chance to catch medium fish by 25%."
+  },
+  {
+   "key": "S|47|32505|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+50",
+   "text": "Character HP +50"
+  },
+  {
+   "key": "S|47|32506|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32506|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升30%",
+   "text": "Increases the chance to catch medium fish by 30%."
+  },
+  {
+   "key": "S|47|32506|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+60",
+   "text": "Character HP +60"
+  },
+  {
+   "key": "S|47|32507|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32507|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升35%",
+   "text": "Increases the chance to catch medium fish by 35%."
+  },
+  {
+   "key": "S|47|32507|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+70",
+   "text": "Character HP +70"
+  },
+  {
+   "key": "S|47|32508|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32508|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升40%",
+   "text": "Increases the chance to catch medium fish by 40%."
+  },
+  {
+   "key": "S|47|32508|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+80",
+   "text": "Character HP +80"
+  },
+  {
+   "key": "S|47|32509|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32509|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升45%",
+   "text": "Increases the chance to catch medium fish by 45%."
+  },
+  {
+   "key": "S|47|32509|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+90",
+   "text": "Character HP +90"
+  },
+  {
+   "key": "S|47|32510|0",
+   "bundle": "table 47",
+   "cn": "中型鱼精通",
+   "text": "Medium Fish Mastery"
+  },
+  {
+   "key": "S|47|32510|1",
+   "bundle": "table 47",
+   "cn": "钓到中型鱼概率提升50%",
+   "text": "Increases the chance to catch medium fish by 50%."
+  },
+  {
+   "key": "S|47|32510|2",
+   "bundle": "table 47",
+   "cn": "角色生命值+100",
+   "text": "Character HP +100"
+  },
+  {
+   "key": "S|47|32601|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32601|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升5%",
+   "text": "Increases the chance to catch large fish by 5%."
+  },
+  {
+   "key": "S|47|32601|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+5",
+   "text": "Character DEF +5"
+  },
+  {
+   "key": "S|47|32602|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32602|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升10%",
+   "text": "Increases the chance to catch large fish by 10%."
+  },
+  {
+   "key": "S|47|32602|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+10",
+   "text": "Character DEF +10"
+  },
+  {
+   "key": "S|47|32603|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32603|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升15%",
+   "text": "Increases the chance to catch large fish by 15%."
+  },
+  {
+   "key": "S|47|32603|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+15",
+   "text": "Character DEF +15"
+  },
+  {
+   "key": "S|47|32604|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32604|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升20%",
+   "text": "Increases the chance to catch large fish by 20%."
+  },
+  {
+   "key": "S|47|32604|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+20",
+   "text": "Character DEF +20"
+  },
+  {
+   "key": "S|47|32605|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32605|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升25%",
+   "text": "Increases the chance to catch large fish by 25%."
+  },
+  {
+   "key": "S|47|32605|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+25",
+   "text": "Character DEF +25"
+  },
+  {
+   "key": "S|47|32606|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32606|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升30%",
+   "text": "Increases the chance to catch large fish by 30%."
+  },
+  {
+   "key": "S|47|32606|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+30",
+   "text": "Character DEF +30"
+  },
+  {
+   "key": "S|47|32607|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32607|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升35%",
+   "text": "Increases the chance to catch large fish by 35%."
+  },
+  {
+   "key": "S|47|32607|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+35",
+   "text": "Character DEF +35"
+  },
+  {
+   "key": "S|47|32608|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32608|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升40%",
+   "text": "Increases the chance to catch large fish by 40%."
+  },
+  {
+   "key": "S|47|32608|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+40",
+   "text": "Character DEF +40"
+  },
+  {
+   "key": "S|47|32609|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32609|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升45%",
+   "text": "Increases the chance to catch large fish by 45%."
+  },
+  {
+   "key": "S|47|32609|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+45",
+   "text": "Character DEF +45"
+  },
+  {
+   "key": "S|47|32610|0",
+   "bundle": "table 47",
+   "cn": "大型鱼精通",
+   "text": "Large Fish Mastery"
+  },
+  {
+   "key": "S|47|32610|1",
+   "bundle": "table 47",
+   "cn": "钓到大型鱼概率提升50%",
+   "text": "Increases the chance to catch large fish by 50%."
+  },
+  {
+   "key": "S|47|32610|2",
+   "bundle": "table 47",
+   "cn": "角色防御值+50",
+   "text": "Character DEF +50"
+  },
+  {
+   "key": "S|48|34101|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34101|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率1%",
+   "text": "Increases ornament production success rate by 1%."
+  },
+  {
+   "key": "S|48|34101|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+5",
+   "text": "Adventurer ATK +5"
+  },
+  {
+   "key": "S|48|34102|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34102|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率2%",
+   "text": "Increases ornament production success rate by 2%."
+  },
+  {
+   "key": "S|48|34102|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+10",
+   "text": "Adventurer ATK +10"
+  },
+  {
+   "key": "S|48|34103|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34103|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率3%",
+   "text": "Increases ornament production success rate by 3%."
+  },
+  {
+   "key": "S|48|34103|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+15",
+   "text": "Adventurer ATK +15"
+  },
+  {
+   "key": "S|48|34104|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34104|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率4%",
+   "text": "Increases ornament production success rate by 4%."
+  },
+  {
+   "key": "S|48|34104|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+20",
+   "text": "Adventurer ATK +20"
+  },
+  {
+   "key": "S|48|34105|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34105|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率5%",
+   "text": "Increases ornament production success rate by 5%."
+  },
+  {
+   "key": "S|48|34105|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+25",
+   "text": "Adventurer ATK +25"
+  },
+  {
+   "key": "S|48|34106|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34106|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率6%",
+   "text": "Increases ornament production success rate by 6%."
+  },
+  {
+   "key": "S|48|34106|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+30",
+   "text": "Adventurer ATK +30"
+  },
+  {
+   "key": "S|48|34107|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34107|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率7%",
+   "text": "Increases ornament production success rate by 7%."
+  },
+  {
+   "key": "S|48|34107|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+35",
+   "text": "Adventurer ATK +35"
+  },
+  {
+   "key": "S|48|34108|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34108|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率8%",
+   "text": "Increases ornament production success rate by 8%."
+  },
+  {
+   "key": "S|48|34108|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+40",
+   "text": "Adventurer ATK +40"
+  },
+  {
+   "key": "S|48|34109|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34109|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率9%",
+   "text": "Increases ornament production success rate by 9%."
+  },
+  {
+   "key": "S|48|34109|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+45",
+   "text": "Adventurer ATK +45"
+  },
+  {
+   "key": "S|48|34110|0",
+   "bundle": "table 48",
+   "cn": "制造专精",
+   "text": "Crafting Mastery"
+  },
+  {
+   "key": "S|48|34110|1",
+   "bundle": "table 48",
+   "cn": "提升装饰品制造成功率10%",
+   "text": "Increases ornament production success rate by 10%."
+  },
+  {
+   "key": "S|48|34110|2",
+   "bundle": "table 48",
+   "cn": "探索员攻击力+50",
+   "text": "Adventurer ATK +50"
+  },
+  {
+   "key": "S|48|34201|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34201|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加10000",
+   "text": "Increases ornament placement limit by 10,000."
+  },
+  {
+   "key": "S|48|34201|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|48|34202|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34202|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加20000",
+   "text": "Increases ornament placement limit by 20,000."
+  },
+  {
+   "key": "S|48|34202|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|48|34203|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34203|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加30000",
+   "text": "Increases ornament placement limit by 30,000."
+  },
+  {
+   "key": "S|48|34203|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|48|34204|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34204|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加40000",
+   "text": "Increases ornament placement limit by 40,000."
+  },
+  {
+   "key": "S|48|34204|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|48|34205|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34205|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加50000",
+   "text": "Increases ornament placement limit by 50,000."
+  },
+  {
+   "key": "S|48|34205|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|48|34206|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34206|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加60000",
+   "text": "Increases ornament placement limit by 60,000."
+  },
+  {
+   "key": "S|48|34206|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|48|34207|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34207|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加70000",
+   "text": "Increases ornament placement limit by 70,000."
+  },
+  {
+   "key": "S|48|34207|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|48|34208|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34208|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加80000",
+   "text": "Increases ornament placement limit by 80,000."
+  },
+  {
+   "key": "S|48|34208|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|48|34209|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34209|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加90000",
+   "text": "Increases ornament placement limit by 90,000."
+  },
+  {
+   "key": "S|48|34209|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|48|34210|0",
+   "bundle": "table 48",
+   "cn": "收纳大师",
+   "text": "Storage Master"
+  },
+  {
+   "key": "S|48|34210|1",
+   "bundle": "table 48",
+   "cn": "装饰品摆放上限增加100000",
+   "text": "Increases ornament placement limit by 100,000."
+  },
+  {
+   "key": "S|48|34210|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  },
+  {
+   "key": "S|48|34301|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34301|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加2次",
+   "text": "You can give 2 more Likes each day."
+  },
+  {
+   "key": "S|48|34301|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+5",
+   "text": "Adventurer DEF +5"
+  },
+  {
+   "key": "S|48|34302|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34302|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加3次",
+   "text": "You can give 3 more Likes each day."
+  },
+  {
+   "key": "S|48|34302|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+10",
+   "text": "Adventurer DEF +10"
+  },
+  {
+   "key": "S|48|34303|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34303|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加4次",
+   "text": "You can give 4 more Likes each day."
+  },
+  {
+   "key": "S|48|34303|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+15",
+   "text": "Adventurer DEF +15"
+  },
+  {
+   "key": "S|48|34304|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34304|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加5次",
+   "text": "You can give 5 more Likes each day."
+  },
+  {
+   "key": "S|48|34304|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+20",
+   "text": "Adventurer DEF +20"
+  },
+  {
+   "key": "S|48|34305|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34305|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加7次",
+   "text": "You can give 7 more Likes each day."
+  },
+  {
+   "key": "S|48|34305|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+25",
+   "text": "Adventurer DEF +25"
+  },
+  {
+   "key": "S|48|34306|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34306|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加9次",
+   "text": "You can give 9 more Likes each day."
+  },
+  {
+   "key": "S|48|34306|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+30",
+   "text": "Adventurer DEF +30"
+  },
+  {
+   "key": "S|48|34307|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34307|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加11次",
+   "text": "You can give 11 more Likes each day."
+  },
+  {
+   "key": "S|48|34307|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+35",
+   "text": "Adventurer DEF +35"
+  },
+  {
+   "key": "S|48|34308|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34308|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加13次",
+   "text": "You can give 13 more Likes each day."
+  },
+  {
+   "key": "S|48|34308|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+40",
+   "text": "Adventurer DEF +40"
+  },
+  {
+   "key": "S|48|34309|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34309|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加15次",
+   "text": "You can give 15 more Likes each day."
+  },
+  {
+   "key": "S|48|34309|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+45",
+   "text": "Adventurer DEF +45"
+  },
+  {
+   "key": "S|48|34310|0",
+   "bundle": "table 48",
+   "cn": "热心者",
+   "text": "Enthusiast"
+  },
+  {
+   "key": "S|48|34310|1",
+   "bundle": "table 48",
+   "cn": "每日可点赞次数增加17次",
+   "text": "You can give 17 more Likes each day."
+  },
+  {
+   "key": "S|48|34310|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+50",
+   "text": "Adventurer DEF +50"
+  },
+  {
+   "key": "S|48|34401|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34401|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少2%",
+   "text": "Reduces material cost for ornament by 2%."
+  },
+  {
+   "key": "S|48|34401|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+5",
+   "text": "Adventurer DEF +5"
+  },
+  {
+   "key": "S|48|34402|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34402|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少4%",
+   "text": "Reduces material cost for ornament by 4%."
+  },
+  {
+   "key": "S|48|34402|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+10",
+   "text": "Adventurer DEF +10"
+  },
+  {
+   "key": "S|48|34403|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34403|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少6%",
+   "text": "Reduces material cost for ornament by 6%."
+  },
+  {
+   "key": "S|48|34403|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+15",
+   "text": "Adventurer DEF +15"
+  },
+  {
+   "key": "S|48|34404|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34404|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少8%",
+   "text": "Reduces material cost for ornament by 8%."
+  },
+  {
+   "key": "S|48|34404|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+20",
+   "text": "Adventurer DEF +20"
+  },
+  {
+   "key": "S|48|34405|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34405|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少10%",
+   "text": "Reduces material cost for ornament by 10%."
+  },
+  {
+   "key": "S|48|34405|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+25",
+   "text": "Adventurer DEF +25"
+  },
+  {
+   "key": "S|48|34406|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34406|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少12%",
+   "text": "Reduces material cost for ornament by 12%."
+  },
+  {
+   "key": "S|48|34406|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+30",
+   "text": "Adventurer DEF +30"
+  },
+  {
+   "key": "S|48|34407|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34407|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少14%",
+   "text": "Reduces material cost for ornament by 14%."
+  },
+  {
+   "key": "S|48|34407|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+35",
+   "text": "Adventurer DEF +35"
+  },
+  {
+   "key": "S|48|34408|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34408|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少16%",
+   "text": "Reduces material cost for ornament by 16%."
+  },
+  {
+   "key": "S|48|34408|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+40",
+   "text": "Adventurer DEF +40"
+  },
+  {
+   "key": "S|48|34409|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34409|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少18%",
+   "text": "Reduces material cost for ornament by 18%."
+  },
+  {
+   "key": "S|48|34409|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+45",
+   "text": "Adventurer DEF +45"
+  },
+  {
+   "key": "S|48|34410|0",
+   "bundle": "table 48",
+   "cn": "节俭精通",
+   "text": "Material Efficiency Mastery"
+  },
+  {
+   "key": "S|48|34410|1",
+   "bundle": "table 48",
+   "cn": "制作装饰品所需材料减少20%",
+   "text": "Reduces material cost for ornament by 20%."
+  },
+  {
+   "key": "S|48|34410|2",
+   "bundle": "table 48",
+   "cn": "探索员防御值+50",
+   "text": "Adventurer DEF +50"
+  },
+  {
+   "key": "S|48|34501|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "A change of work is as good as a rest"
+  },
+  {
+   "key": "S|48|34501|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复1点精力",
+   "text": "Restores 1 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34501|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+10",
+   "text": "Adventurer HP +10"
+  },
+  {
+   "key": "S|48|34502|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "A balance between work and rest"
+  },
+  {
+   "key": "S|48|34502|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复2点精力",
+   "text": "Restores 2 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34502|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+20",
+   "text": "Adventurer HP +20"
+  },
+  {
+   "key": "S|48|34503|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "All work and no play"
+  },
+  {
+   "key": "S|48|34503|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复3点精力",
+   "text": "Restores 3 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34503|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+30",
+   "text": "Adventurer HP +30"
+  },
+  {
+   "key": "S|48|34504|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "Work-life balance"
+  },
+  {
+   "key": "S|48|34504|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复4点精力",
+   "text": "Restores 4 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34504|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+40",
+   "text": "Adventurer HP +40"
+  },
+  {
+   "key": "S|48|34505|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "Work and rest combined"
+  },
+  {
+   "key": "S|48|34505|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复5点精力",
+   "text": "Restores 5 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34505|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+50",
+   "text": "Adventurer HP +50"
+  },
+  {
+   "key": "S|48|34506|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "Work-life balance"
+  },
+  {
+   "key": "S|48|34506|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复6点精力",
+   "text": "Restores 6 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34506|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+60",
+   "text": "Adventurer HP +60"
+  },
+  {
+   "key": "S|48|34507|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "Work-life balance"
+  },
+  {
+   "key": "S|48|34507|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复7点精力",
+   "text": "Restores 7 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34507|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+70",
+   "text": "Adventurer HP +70"
+  },
+  {
+   "key": "S|48|34508|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "Work and rest in proper proportion."
+  },
+  {
+   "key": "S|48|34508|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复8点精力",
+   "text": "Restores 8 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34508|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+80",
+   "text": "Adventurer HP +80"
+  },
+  {
+   "key": "S|48|34509|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "Work and rest in balance"
+  },
+  {
+   "key": "S|48|34509|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复9点精力",
+   "text": "Restores 9 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34509|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+90",
+   "text": "Adventurer HP +90"
+  },
+  {
+   "key": "S|48|34510|0",
+   "bundle": "table 48",
+   "cn": "劳逸结合",
+   "text": "A change of work is as good as a rest."
+  },
+  {
+   "key": "S|48|34510|1",
+   "bundle": "table 48",
+   "cn": "制作成功后恢复10点精力",
+   "text": "Restores 10 Energy upon successful crafting"
+  },
+  {
+   "key": "S|48|34510|2",
+   "bundle": "table 48",
+   "cn": "探索员生命值+100",
+   "text": "Adventurer HP +100"
+  }
+ ]
+}

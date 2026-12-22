@@ -1,0 +1,43 @@
+{
+ "tab": "Player_Level",
+ "language": "English",
+ "count": 6,
+ "rows": [
+  {
+   "key": "S|39|1|0",
+   "bundle": "table 39",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|39|1|1",
+   "bundle": "table 39",
+   "cn": "1",
+   "text": "1"
+  },
+  {
+   "key": "S|39|1010|0",
+   "bundle": "table 39",
+   "cn": "怪物强度提升↑",
+   "text": "Monster Difficulty Up ↑"
+  },
+  {
+   "key": "S|39|1010|1",
+   "bundle": "table 39",
+   "cn": "可以获得2阶段武器及模块↑",
+   "text": "More T2 Weapon and Module Drops ↑"
+  },
+  {
+   "key": "S|39|1020|0",
+   "bundle": "table 39",
+   "cn": "怪物强度提升↑",
+   "text": "Monster Difficulty Up ↑"
+  },
+  {
+   "key": "S|39|1020|1",
+   "bundle": "table 39",
+   "cn": "可以获得3阶段武器及模块↑",
+   "text": "More T3 Weapon and Module Drops ↑"
+  }
+ ]
+}
