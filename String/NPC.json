@@ -1,0 +1,277 @@
+{
+ "tab": "NPC",
+ "language": "Korean",
+ "count": 45,
+ "rows": [
+  {
+   "key": "S|8|1152|0",
+   "bundle": "table 8",
+   "cn": "52",
+   "text": "52"
+  },
+  {
+   "key": "S|8|1152|1",
+   "bundle": "table 8",
+   "cn": "No.1152",
+   "text": "No.1152"
+  },
+  {
+   "key": "S|8|10001|0",
+   "bundle": "table 8",
+   "cn": "绫",
+   "text": "아야"
+  },
+  {
+   "key": "S|8|10001|1",
+   "bundle": "table 8",
+   "cn": "咖啡厅女仆",
+   "text": "카페 메이드"
+  },
+  {
+   "key": "S|8|10001|2",
+   "bundle": "table 8",
+   "cn": "咖啡店的<color=blue>小绫</color>似乎有新的委托需要帮忙",
+   "text": "커피숍의<color=blue>아야</color>에게 새로운 의뢰가 있는 것 같아"
+  },
+  {
+   "key": "S|8|10001|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>小绫</color>的委托已完成，快去咖啡店领取酬劳吧。",
+   "text": "<color=blue>아야</color>의 의뢰를 완료했으니, 서둘러 커피숍에서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10002|0",
+   "bundle": "table 8",
+   "cn": "梓",
+   "text": "아즈사"
+  },
+  {
+   "key": "S|8|10002|1",
+   "bundle": "table 8",
+   "cn": "咖啡厅女仆",
+   "text": "카페 메이드"
+  },
+  {
+   "key": "S|8|10002|2",
+   "bundle": "table 8",
+   "cn": "咖啡店的<color=blue>小梓</color>似乎有新的委托需要帮忙",
+   "text": "커피숍의 <color=blue>아즈사</color>에게 새로운 의뢰가 있는 것 같아"
+  },
+  {
+   "key": "S|8|10002|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>小梓</color>的委托已完成，快去咖啡店领取酬劳吧。",
+   "text": "<color=blue>아즈사</color>의 의뢰를 완료했어요, 서둘러 커피숍에서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10003|0",
+   "bundle": "table 8",
+   "cn": "雪莉",
+   "text": "셜리"
+  },
+  {
+   "key": "S|8|10003|1",
+   "bundle": "table 8",
+   "cn": "杂货店姐姐",
+   "text": "잡화점 언니"
+  },
+  {
+   "key": "S|8|10003|2",
+   "bundle": "table 8",
+   "cn": "杂货店的<color=blue>雪莉</color>似乎有新的委托需要帮忙",
+   "text": "잡화점의 <color=blue>셜리</color>에게 새로운 의뢰가 있는 것 같아요"
+  },
+  {
+   "key": "S|8|10003|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>雪莉</color>的委托已完成，快去杂货店领取酬劳吧。",
+   "text": "<color=blue>셜리</color>의 의뢰를 완료했으니, 빨리 잡화점으로 가서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10004|0",
+   "bundle": "table 8",
+   "cn": "理查德",
+   "text": "리처드"
+  },
+  {
+   "key": "S|8|10004|1",
+   "bundle": "table 8",
+   "cn": "服装店老板",
+   "text": "의상점 주인"
+  },
+  {
+   "key": "S|8|10004|2",
+   "bundle": "table 8",
+   "cn": "服装店老板<color=blue>理查德</color>似乎有新的委托需要帮忙",
+   "text": "의상 가게 주인 <color=blue>리처드</color>에게 새로운 의뢰가 있는 것 같아요"
+  },
+  {
+   "key": "S|8|10004|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>理查德</color>的委托已完成，快去服装店领取酬劳吧。",
+   "text": "<color=blue>리처드</color>의 의뢰를 완료했으니, 서둘러 의상점에서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10005|0",
+   "bundle": "table 8",
+   "cn": "芳汀",
+   "text": "팡틴"
+  },
+  {
+   "key": "S|8|10005|1",
+   "bundle": "table 8",
+   "cn": "公司前台",
+   "text": "회사 프론트 데스크"
+  },
+  {
+   "key": "S|8|10005|2",
+   "bundle": "table 8",
+   "cn": "公司前台的<color=blue>芳汀</color>似乎有新的委托需要帮忙",
+   "text": "회사 프론트 데스크의 <color=blue>팡틴</color>에게 새로운 의뢰가 있는 것 같아요"
+  },
+  {
+   "key": "S|8|10005|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>芳汀</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>팡틴</color>의 의뢰를 완료했으니, 회사로 가서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10006|0",
+   "bundle": "table 8",
+   "cn": "荧荧",
+   "text": "영이"
+  },
+  {
+   "key": "S|8|10006|1",
+   "bundle": "table 8",
+   "cn": "引导内勤",
+   "text": "가이드 내근"
+  },
+  {
+   "key": "S|8|10006|2",
+   "bundle": "table 8",
+   "cn": "<color=blue>荧荧</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>영이</color>가 새로운 의뢰를 도와줄 필요가 있는 것 같아"
+  },
+  {
+   "key": "S|8|10006|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>荧荧</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>영이</color>의 의뢰를 완료했으니, 빨리 회사로 가서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10007|0",
+   "bundle": "table 8",
+   "cn": "夕月",
+   "text": "석월"
+  },
+  {
+   "key": "S|8|10007|1",
+   "bundle": "table 8",
+   "cn": "饰品店店长",
+   "text": "악세서리 샵 점장"
+  },
+  {
+   "key": "S|8|10007|2",
+   "bundle": "table 8",
+   "cn": "饰品店的<color=blue>夕月</color>似乎有新的委托需要帮忙",
+   "text": "악세서리 샵의 <color=blue>석월</color>에게 새로운 의뢰가 있는 것 같아요"
+  },
+  {
+   "key": "S|8|10007|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>夕月</color>的委托已完成，快去饰品店领取酬劳吧。",
+   "text": "<color=blue>석월</color>의 의뢰를 완료했으니, 서둘러 악세서리 샵에서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10008|0",
+   "bundle": "table 8",
+   "cn": "常苔石",
+   "text": "상태석"
+  },
+  {
+   "key": "S|8|10008|1",
+   "bundle": "table 8",
+   "cn": "小吃店大爷",
+   "text": "분식점 아저씨"
+  },
+  {
+   "key": "S|8|10008|2",
+   "bundle": "table 8",
+   "cn": "小吃店的<color=blue>常苔石</color>似乎有新的委托需要帮忙",
+   "text": "분식점의 <color=blue>상태석</color>에게 새로운 의뢰가 있는 것 같다"
+  },
+  {
+   "key": "S|8|10008|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>常苔石</color>的委托已完成，快去小吃店领取酬劳吧。",
+   "text": "<color=blue>상태석</color>의 의뢰를 완료했으니, 빨리 분식점으로 가서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|10009|0",
+   "bundle": "table 8",
+   "cn": "周漆园",
+   "text": "주치원"
+  },
+  {
+   "key": "S|8|10009|1",
+   "bundle": "table 8",
+   "cn": "探索部部长",
+   "text": "탐색팀 부장"
+  },
+  {
+   "key": "S|8|10009|2",
+   "bundle": "table 8",
+   "cn": "<color=blue>探索部部长</color>似乎有新的委托需要帮忙",
+   "text": "<color=blue>탐색팀 부장</color>이 새로운 의뢰를 도와줄 사람을 찾는 것 같다"
+  },
+  {
+   "key": "S|8|10009|3",
+   "bundle": "table 8",
+   "cn": "<color=blue>探索部部长</color>的委托已完成，快去公司领取酬劳吧。",
+   "text": "<color=blue>탐색팀 부장</color>의 의뢰를 완료했으니, 어서 회사로 가서 보상을 받으세요."
+  },
+  {
+   "key": "S|8|1021101|0",
+   "bundle": "table 8",
+   "cn": "富有万圣节气息的风车路牌，指引着前往某处破败庭院的方向。",
+   "text": "할로윈 분위기가 물씬 풍기는 풍차 모양의 표지판. 어느 허름한 정원으로 향하는 길을 안내한다."
+  },
+  {
+   "key": "S|8|1021201|0",
+   "bundle": "table 8",
+   "cn": "装满了不知名液体的大锅，里面正在咕嘟咕嘟地冒着泡泡。",
+   "text": "정체를 알 수 없는 액체로 가득 찬 커다란 솥. 안에서는 보글보글 거품이 끓어오르고 있다."
+  },
+  {
+   "key": "S|8|1027101|0",
+   "bundle": "table 8",
+   "cn": "雪人手中的风车哗啦啦转着，不见一点要融化的迹象。",
+   "text": "눈사람 손에 든 풍차가 바람에 살랑살랑 돌아가는데, 조금도 녹을 기미가 보이지 않았다."
+  },
+  {
+   "key": "S|8|120141101|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|120141201|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|320141101|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  },
+  {
+   "key": "S|8|320141201|0",
+   "bundle": "table 8",
+   "cn": "REN-41",
+   "text": "REN-41"
+  }
+ ]
+}

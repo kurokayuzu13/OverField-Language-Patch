@@ -1,0 +1,397 @@
+{
+ "tab": "Handbook",
+ "language": "Korean",
+ "count": 65,
+ "rows": [
+  {
+   "key": "S|51|10010|0",
+   "bundle": "table 51",
+   "cn": "数列推演",
+   "text": "수열 추론"
+  },
+  {
+   "key": "S|51|10010|1",
+   "bundle": "table 51",
+   "cn": "MIMETIC SPACE",
+   "text": "모사 공간"
+  },
+  {
+   "key": "S|51|10010|2",
+   "bundle": "table 51",
+   "cn": "经验/金币",
+   "text": "경험치/코인"
+  },
+  {
+   "key": "S|51|10011|0",
+   "bundle": "table 51",
+   "cn": "记录演练",
+   "text": "기록 훈련"
+  },
+  {
+   "key": "S|51|10011|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|10012|0",
+   "bundle": "table 51",
+   "cn": "星币回收",
+   "text": "별빛 코인 회수"
+  },
+  {
+   "key": "S|51|10012|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|10013|0",
+   "bundle": "table 51",
+   "cn": "宠物食材仓库",
+   "text": "펫 식재료 창고"
+  },
+  {
+   "key": "S|51|10013|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|20010|0",
+   "bundle": "table 51",
+   "cn": "专项训练",
+   "text": "전문 훈련"
+  },
+  {
+   "key": "S|51|20010|1",
+   "bundle": "table 51",
+   "cn": "TRAIN SPACE",
+   "text": "트레인 스페이스"
+  },
+  {
+   "key": "S|51|20010|2",
+   "bundle": "table 51",
+   "cn": "晋阶素材",
+   "text": "진급 소재"
+  },
+  {
+   "key": "S|51|20011|0",
+   "bundle": "table 51",
+   "cn": "斩击特训",
+   "text": "참격 특훈"
+  },
+  {
+   "key": "S|51|20011|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|20012|0",
+   "bundle": "table 51",
+   "cn": "打击特训",
+   "text": "타격 특훈"
+  },
+  {
+   "key": "S|51|20012|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|20013|0",
+   "bundle": "table 51",
+   "cn": "射击特训",
+   "text": "슈팅 특훈"
+  },
+  {
+   "key": "S|51|20013|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|20014|0",
+   "bundle": "table 51",
+   "cn": "力场特训",
+   "text": "마법 특훈"
+  },
+  {
+   "key": "S|51|20014|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30010|0",
+   "bundle": "table 51",
+   "cn": "生态模拟",
+   "text": "생태 시뮬레이션"
+  },
+  {
+   "key": "S|51|30010|1",
+   "bundle": "table 51",
+   "cn": "MODEL SPACE",
+   "text": "모델 스페이스"
+  },
+  {
+   "key": "S|51|30010|2",
+   "bundle": "table 51",
+   "cn": "防具模块/武器",
+   "text": "방어구 모듈/무기"
+  },
+  {
+   "key": "S|51|30011|0",
+   "bundle": "table 51",
+   "cn": "高温模拟",
+   "text": "고온 시뮬레이션"
+  },
+  {
+   "key": "S|51|30011|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30012|0",
+   "bundle": "table 51",
+   "cn": "湿度模拟",
+   "text": "습도 시뮬레이션"
+  },
+  {
+   "key": "S|51|30012|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30013|0",
+   "bundle": "table 51",
+   "cn": "气压模拟",
+   "text": "기압 시뮬레이션"
+  },
+  {
+   "key": "S|51|30013|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30014|0",
+   "bundle": "table 51",
+   "cn": "光谱模拟",
+   "text": "스펙트럼 시뮬레이션"
+  },
+  {
+   "key": "S|51|30014|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30015|0",
+   "bundle": "table 51",
+   "cn": "暗箱模拟",
+   "text": "암실 시뮬레이션"
+  },
+  {
+   "key": "S|51|30015|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30016|0",
+   "bundle": "table 51",
+   "cn": "常态模拟",
+   "text": "일반 시뮬레이션"
+  },
+  {
+   "key": "S|51|30016|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30017|0",
+   "bundle": "table 51",
+   "cn": "震动模拟",
+   "text": "진동 시뮬레이션"
+  },
+  {
+   "key": "S|51|30017|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30018|0",
+   "bundle": "table 51",
+   "cn": "冲击模拟",
+   "text": "충격 시뮬레이션"
+  },
+  {
+   "key": "S|51|30018|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|30019|0",
+   "bundle": "table 51",
+   "cn": "重力模拟",
+   "text": "중력 시뮬레이션"
+  },
+  {
+   "key": "S|51|30019|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|40010|0",
+   "bundle": "table 51",
+   "cn": "幻月试炼",
+   "text": "환상 시련"
+  },
+  {
+   "key": "S|51|40010|1",
+   "bundle": "table 51",
+   "cn": "MOON SPACE",
+   "text": "문 스페이스"
+  },
+  {
+   "key": "S|51|40010|2",
+   "bundle": "table 51",
+   "cn": "技能升级素材",
+   "text": "스킬 업그레이드 소재"
+  },
+  {
+   "key": "S|51|40011|0",
+   "bundle": "table 51",
+   "cn": "半月试炼",
+   "text": "반달 시련"
+  },
+  {
+   "key": "S|51|40011|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|40012|0",
+   "bundle": "table 51",
+   "cn": "满月试炼",
+   "text": "만월 시련"
+  },
+  {
+   "key": "S|51|40012|1",
+   "bundle": "table 51",
+   "cn": "每日开放",
+   "text": "매일 개방"
+  },
+  {
+   "key": "S|51|101|0",
+   "bundle": "table 51",
+   "cn": "樱庭世界·昼",
+   "text": "벚꽃 세계·낮"
+  },
+  {
+   "key": "S|51|101|1",
+   "bundle": "table 51",
+   "cn": "Garden Realm-Day",
+   "text": "서막-스토리 2 완료 후 해금"
+  },
+  {
+   "key": "S|51|102|0",
+   "bundle": "table 51",
+   "cn": "贝海姆世界·正",
+   "text": "베하임 세계·정방향"
+  },
+  {
+   "key": "S|51|102|1",
+   "bundle": "table 51",
+   "cn": "Behaim Realm-Regular",
+   "text": "챕터 2-스토리 2 완료 후 해금"
+  },
+  {
+   "key": "S|51|103|0",
+   "bundle": "table 51",
+   "cn": "樱庭世界·夜",
+   "text": "벚꽃 세계·밤"
+  },
+  {
+   "key": "S|51|103|1",
+   "bundle": "table 51",
+   "cn": "Garden Realm-Night",
+   "text": "스토리 추진에 따라 해금"
+  },
+  {
+   "key": "S|51|104|0",
+   "bundle": "table 51",
+   "cn": "贝海姆世界·逆",
+   "text": "베하임 세계·역방향"
+  },
+  {
+   "key": "S|51|104|1",
+   "bundle": "table 51",
+   "cn": "Behaim Realm-Reverse",
+   "text": "베하임 렐름-리버스"
+  },
+  {
+   "key": "S|51|105|0",
+   "bundle": "table 51",
+   "cn": "水晶球",
+   "text": "수정구"
+  },
+  {
+   "key": "S|51|105|1",
+   "bundle": "table 51",
+   "cn": "Snow Dome",
+   "text": "스노우 돔"
+  },
+  {
+   "key": "S|51|106|0",
+   "bundle": "table 51",
+   "cn": "鸳鸯锅",
+   "text": "원앙 냄비"
+  },
+  {
+   "key": "S|51|106|1",
+   "bundle": "table 51",
+   "cn": "Huo Guo",
+   "text": "훠궈"
+  },
+  {
+   "key": "S|51|107|0",
+   "bundle": "table 51",
+   "cn": "谢尔盖蛋糕世界·蜜",
+   "text": "세르게이의 케이크 세계·낮"
+  },
+  {
+   "key": "S|51|107|1",
+   "bundle": "table 51",
+   "cn": "Cake",
+   "text": "케이크"
+  },
+  {
+   "key": "S|51|108|0",
+   "bundle": "table 51",
+   "cn": "星愿学园",
+   "text": "별소원 학원"
+  },
+  {
+   "key": "S|51|108|1",
+   "bundle": "table 51",
+   "cn": "Wishing Star School",
+   "text": "위싱 스타 스쿨"
+  },
+  {
+   "key": "S|51|1015007|0",
+   "bundle": "table 51",
+   "cn": "需完成主线故事，序章06后解锁",
+   "text": "메인 스토리 서막 06 완료 후 해금"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "tab": "Team_Gameplay",
+ "language": "Korean",
+ "count": 12,
+ "rows": [
+  {
+   "key": "S|62|1001|0",
+   "bundle": "table 62",
+   "cn": "破坏气球",
+   "text": "풍선 터뜨리기"
+  },
+  {
+   "key": "S|62|1001|1",
+   "bundle": "table 62",
+   "cn": "ATTACK BALLON",
+   "text": "어택 발론"
+  },
+  {
+   "key": "S|62|1001|2",
+   "bundle": "table 62",
+   "cn": "罗塔花园广场",
+   "text": "로타 에덴광장"
+  },
+  {
+   "key": "S|62|1002|0",
+   "bundle": "table 62",
+   "cn": "浮空冒险",
+   "text": "공중 모험"
+  },
+  {
+   "key": "S|62|1002|1",
+   "bundle": "table 62",
+   "cn": "FLOAT PLATFORM",
+   "text": "플로팅 플랫폼"
+  },
+  {
+   "key": "S|62|1002|2",
+   "bundle": "table 62",
+   "cn": "罗塔花园广场",
+   "text": "로타 에덴광장"
+  },
+  {
+   "key": "S|62|1003|0",
+   "bundle": "table 62",
+   "cn": "鱼叉大战",
+   "text": "작살 대전"
+  },
+  {
+   "key": "S|62|1003|1",
+   "bundle": "table 62",
+   "cn": "SPEAR FIGHT",
+   "text": "작살 대전"
+  },
+  {
+   "key": "S|62|1003|2",
+   "bundle": "table 62",
+   "cn": "罗塔花园广场",
+   "text": "로타 에덴광장"
+  },
+  {
+   "key": "S|62|100101|0",
+   "bundle": "table 62",
+   "cn": "破坏气球 「3-16人」",
+   "text": "풍선 터뜨리기 「3-16명」"
+  },
+  {
+   "key": "S|62|100201|0",
+   "bundle": "table 62",
+   "cn": "浮空冒险 「3-16人」",
+   "text": "공중 부양 모험 「3-16명」"
+  },
+  {
+   "key": "S|62|100301|0",
+   "bundle": "table 62",
+   "cn": "鱼叉大战 「6-20人」",
+   "text": "작살 대전 「6-20명」"
+  }
+ ]
+}
