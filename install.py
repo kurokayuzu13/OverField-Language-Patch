@@ -24,8 +24,8 @@ import zlib
 
 import manifest
 
-REVISION = '2026-11-25-19-54-41'
-SUPPORTED_REVISIONS = ('2026-11-25-19-54-41', '2026-12-04-03-00-00')
+REVISION = '2026-12-04-03-00-00'
+SUPPORTED_REVISIONS = ('2026-12-04-03-00-00',)
 SERVER_REVISION = '2026-11-25-19-54-41'
 PACKAGE = Path('launcher_Data/yoo/DefaultPackage')
 RECORD_KEYS = {'name', 'unity_crc', 'hash', 'crc', 'size', 'encrypted', 'tags', 'deps'}
@@ -347,22 +347,43 @@ class Installer:
                 'Backup is not for this installation')
         files = state.get('files')
         require(isinstance(files, dict) and files, 'Backup holds no bundle files')
-        saved = {}
+        # 1) validate EVERYTHING before writing a single byte
+        saved, saved_info = {}, {}
         for name, item in files.items():
             data = self.contained(directory / item['file'], directory).read_bytes()
             require(hashlib.sha256(data).hexdigest() == item['sha256'],
                     'Backup checksum mismatch: ' + name)
             saved[name] = data
-        restored = 0
-        for name, item in files.items():
-            destination = self.contained(Path(item['path']), self.game)
-            self.atomic_bytes(destination, saved[name])
             if item.get('info_file'):
                 info_raw = self.contained(directory / item['info_file'], directory).read_bytes()
                 require(hashlib.sha256(info_raw).hexdigest() == item['info_sha256'],
                         'Backup __info checksum mismatch: ' + name)
-                self.atomic_bytes(destination.parent / '__info', info_raw)
-            restored += 1
+                saved_info[name] = info_raw
+        # 2) snapshot what is on disk now; 3) write, and undo everything on any failure
+        undo = []
+        for name, item in files.items():
+            destination = self.contained(Path(item['path']), self.game)
+            info_path = destination.parent / '__info'
+            undo.append((destination, destination.read_bytes() if destination.is_file() else None,
+                         info_path, info_path.read_bytes() if name in saved_info and info_path.is_file() else None))
+        restored = 0
+        try:
+            for name, item in files.items():
+                destination = self.contained(Path(item['path']), self.game)
+                self.atomic_bytes(destination, saved[name])
+                if name in saved_info:
+                    self.atomic_bytes(destination.parent / '__info', saved_info[name])
+                restored += 1
+        except BaseException:
+            for destination, old_data, info_path, old_info in reversed(undo):
+                try:
+                    if old_data is not None:
+                        self.atomic_bytes(destination, old_data)
+                    if old_info is not None:
+                        self.atomic_bytes(info_path, old_info)
+                except OSError:
+                    pass
+            raise
         return {'status': 'restored', 'mode': 'inplace', 'backup': str(directory),
                 'bundles_restored': restored, 'caches': 'preserved'}
 

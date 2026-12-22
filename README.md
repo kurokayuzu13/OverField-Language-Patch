@@ -1,52 +1,71 @@
-# OverField 한국어 패치 v0.2
+# OverField English Patch v0.2
 
-Windows용 오버필드(중국어 클라이언트)를 위한 한국어 패치입니다. 게임의 YooAsset 번들 파일에 직접 한국어 내용을 기록합니다. XUnity, BepInEx, 번역 오버레이는 필요 없습니다.
+Native English localization for the Chinese Windows client of **OverField**. The patch overwrites English content directly into the game's YooAsset bundle files; it does not require XUnity, BepInEx, or a translation overlay.
 
-## v0.2 변경 사항
+## What changed in v0.2
 
-- **제자리(in-place) 설치.** 게임 매니페스트가 이미 가리키는 경로의 번들 내용만 덮어씁니다. 매니페스트, `.hash`, 버전 포인터는 **전혀 수정하지 않습니다**. 런처의 리소스 검증은 항상 원래 조합을 보므로 "리소스 목록 업데이트 실패" 오류가 발생하지 않습니다.
-- **덮어쓰기 전에 원본 번들을 백업.** 덮어쓰는 모든 파일(캐시 `__info` 포함)은 `PatchBackups\unmodified`에 SHA-256과 함께 저장되며, `--restore`로 중국어 클라이언트 상태로 되돌릴 수 있습니다.
-- 번들 14개: 한국어 UI/씬 번들 13개 + `pbstaticconfigure` 텍스트 번들(항목 순서와 ID는 원본 유지, protobuf 길이만 재계산).
+- **In-place install.** Bundle file contents are overwritten at the paths the game's own manifest already points to. The manifest, its `.hash` and the version pointer are **never modified**, so the launcher's resource verification always sees the original triplet and can never fail with "failed to update the resource manifest".
+- **The original bundle files are backed up first.** Every file the patch overwrites (and its cache `__info`) is copied to `PatchBackups\unmodified` with a SHA-256 in `state.json`, so `--restore` can put the original Chinese client back. The manifest is not touched either way.
+- 14 bundle files: 13 localized UI/scene bundles plus a rebuilt `pbstaticconfigure` text bundle whose entry framing is preserved from the original file (only text values change; all protobuf lengths are recomputed, entry order and ids stay those of the original).
 
-## 포함 내용
+## What is included
 
-- v0.2 전체 세트: 번들 14개(현지화 13개 + `pbstaticconfigure`).
-- 중국어 원문과 대응이 확인된 곳은 공식 한국어 텍스트, 대응이 없는 곳은 검수된 대체 텍스트.
-- 표준 라이브러리만 사용하는 Python 설치 프로그램(게임 루트 검증, 기본은 읽기 전용 확인, 보호된 쓰기).
+- The complete v0.2 patch set: 14 bundle files (13 localized bundles + `pbstaticconfigure`).
+- Official English donor text where a matching Chinese source was verified, with curated fallback text for content without a matching donor.
+- A standard-library Python installer with game-root validation, read-only checks by default, and guarded in-place writes.
 
-"전체 세트"는 이 릴리스에 포함된 번들 14개를 의미하며, **게임 전체가 100% 한국어가 되었다는 뜻은 아닙니다**. 확인하지 못한 화면도 남아 있습니다.
+"Complete patch set" means all 14 bundles in this release, **not verified 100% English coverage of the entire game**. Some names still use different attested donor variants in different contexts, and every runtime screen has not been exhaustively audited.
 
-## 호환성
+## Compatibility
 
-| 항목 | 지원 값 |
+| Requirement | Supported value |
 | --- | --- |
-| 플랫폼 | Windows PC |
-| 클라이언트 | 중국어 클라이언트, 프로그램 빌드 `2026-10-21-14-05-50` |
-| 활성 YooAsset 리비전 | `2026-11-25-19-54-41` 또는 `2026-12-04-03-00-00` |
-| 매니페스트 형식 | YooAsset `2.0.0` |
-| 설치 프로그램 | Python 3.10 이상, 외부 패키지 불필요 |
+| Platform | Windows PC |
+| Client | Chinese client, program build `2026-10-21-14-05-50` used for this patch |
+| Active YooAsset revision | `2026-11-25-19-54-41` or `2026-12-04-03-00-00` |
+| Manifest format | YooAsset `2.0.0` |
+| Installer | Python 3.10 or newer; no third-party packages |
 
-설치 프로그램은 무엇을 읽기 전에 게임 루트를 검증합니다. `launcher.exe`, `launcher_Data\data.unity3d`, 매니페스트 버전 포인터가 없으면 `Not an OverField game root`로 중단합니다.
+The installer validates the game root before reading anything: `launcher.exe`, `launcher_Data\data.unity3d` and the manifest version pointer must exist, otherwise it refuses with `Not an OverField game root`. No Android client is supported by this release.
 
-## 설치 상태 확인
+## Check what is installed
 
-    python install.py --game "C:\path\to\OverField" --check
+    python install.py --game "C:\path	o\OverField" --check
 
-읽기 전용입니다(서버 조회도, 파일 쓰기도 하지 않음). `--human`을 붙이면 열 형식 보고서가 출력됩니다.
+Read-only: it never queries the server and never writes a file. Add `--human` for the column summary. The in-place mode reports how many of the 14 files still need overwriting. `--check` and `--apply` both leave the manifest untouched.
 
-## 설치 방법
+## Install
 
-1. OverField를 완전히 종료합니다.
-2. 패치를 게임 폴더 밖에 압축 해제합니다.
-3. `install.cmd`를 실행하고 `launcher.exe`가 있는 폴더를 끌어다 놓거나 경로를 입력합니다.
-4. 먼저 읽기 전용 확인이 실행되고 메뉴가 나옵니다. 1 = 설치, 2 = 복원, 3 = 종료.
-5. 설치 후 게임을 실행해 확인합니다.
+No Python knowledge needed. Extract the patch anywhere (outside the game directory is safest), then:
 
-명령줄 사용 시:
+**Easiest - install.cmd:**
 
-    python install.py --game "C:\path\to\OverField" --check
-    python install.py --game "C:\path\to\OverField" --apply
+1. Close OverField completely.
+2. Run `install.cmd` in the extracted folder.
+3. Type the full path to your OverField folder (the one containing `launcher.exe`), or drag that folder onto `install.cmd`.
+4. It runs the read-only check first, then offers menu 1 (install), 2 (restore), 3 (quit). Menu 2 copies the backed-up originals back over the patched bundles.
 
-## 검증과 한계
+The game folder can be anywhere - Steam (`D:\SteamLibrary\steamapps\common\OverField`), a standalone install, or any custom location. The installer never assumes a Steam path.
 
-쓰기 전에 각 번들을 `payload.json`의 SHA-256과 대조합니다. 파일 일치는 실제 화면 표시나 번역 완전성을 보장하지 않습니다. 이 버전은 **사전 릴리스**입니다.
+**Manual - terminal:**
+
+1. Close OverField completely.
+2. Check first, pointing `--game` at YOUR install root:
+
+   ```powershell
+   py -3 install.py --game "C:\Games\OverField" --check
+   ```
+
+3. Apply only after the check succeeds:
+
+   ```powershell
+   py -3 install.py --game "C:\Games\OverField" --apply
+   ```
+
+4. Start OverField and inspect the dialogue names and the main menu.
+
+Do not copy a manifest from another installation or rename bundles manually. The installer writes only the 14 bundle files listed in `payload.json`, keeps every manifest record untouched, and leaves superseded bundles on disk.
+
+## Verification and limits
+
+Each payload bundle was checked against its SHA-256 in `payload.json` before writing. File consistency does not establish runtime coverage or visual fit. This is a **prerelease**, not a declaration that every translation or screen is finished.

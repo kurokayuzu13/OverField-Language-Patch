@@ -1,26 +1,31 @@
-OverField 한국어 패치 v0.2 - 설치 안내
-=========================================
+OverField English Patch v0.2 - install notes (plain ASCII)
+===========================================================
 
-1. OverField를 완전히 종료하세요.
-2. 이 ZIP을 게임 폴더 밖에 압축 해제하세요.
-3. install.cmd를 실행하고 launcher.exe가 있는 폴더를 끌어다
-   놓거나 경로를 입력하세요.
-4. 먼저 읽기 전용 확인이 실행됩니다. 이 릴리스는 매니페스트를
-   전혀 수정하지 않으므로 시작 시 리소스 목록 업데이트 오류가
-   발생하지 않습니다.
-5. 메뉴에서 1을 선택하면 적용됩니다. 원본 번들 파일은
-   PatchBackups\unmodified에 저장되며 메뉴 2로 복원할 수 있습니다.
+1. Close OverField completely.
+2. Extract this zip anywhere OUTSIDE the game folder.
+3. Run install.cmd and drag the game folder onto it (the folder that
+   contains launcher.exe), or type the full path when asked.
+4. It runs a read-only check first. The manifest of your game is never
+   modified by this release: the patch overwrites bundle file contents
+   in place, so the launcher can never report a manifest update failure.
+5. Choose menu 1 to apply. The original bundle files are copied to
+   PatchBackups\unmodified before they are overwritten, so menu 2 can
+   put them back later. The manifest is not touched either way.
 
-명령줄 사용 시:
+Command line equivalent:
 
-    python install.py --game "C:\path\to\OverField" --check
-    python install.py --game "C:\path\to\OverField" --apply
+    python install.py --game "C:\path	o\OverField" --check
+    python install.py --game "C:\path	o\OverField" --apply
 
---check 출력 예:
+What --check reports:
 
-    번들: 14개 중 N개를 덮어써야 함 (매니페스트는 미변경)
+    Bundles: N of 14 files need overwriting (manifest untouched)
 
-지원 리비전: 2026-11-25-19-54-41 및 2026-12-04-03-00-00
+Resource versions
 
-Python 3.10 이상이 필요합니다. 외부 패키지는 필요 없습니다.
-자세한 내용은 README.md를 참고하세요.
+    Accepted active revisions: 2026-11-25-19-54-41 and 2026-12-04-03-00-00.
+    The version pointer of your game is read but never rewritten by
+    --check or --apply in this release.
+
+Requires Python 3.10 or newer. No third-party packages.
+Full details: README.md
