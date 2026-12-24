@@ -1,56 +1,55 @@
-# OverField Japanese Patch v0.5
+# OverField 日本語パッチ v0.5
 
-Native Japanese localization for the Chinese Windows client of **OverField**. The patch
-replaces bundle contents directly at the paths the game's YooAsset manifest already
-points to; it does not need XUnity, BepInEx or a translation overlay.
+中国語版 Windows クライアント **OverField** のためのネイティブ日本語ローカライズです。
+パッチはゲームの YooAsset マニフェストが指すパスへバンドルの内容を直接上書きするため、
+XUnity・BepInEx・翻訳オーバーレイは不要です。
 
-## What changed in v0.5
+## v0.5 の変更点
 
-- `payload.json` `patch_version` = `v0.5` with the 429 bundle payload, revision
-  `2026-12-04-03-00-00`.
-- Japanese: the per-bundle `LiberationSans SDF` in the menutask UI had no fallback at
-  all and no kana glyphs; it now falls back to `2_SourceHanSansSC-Medium SDF 1`
-  (dynamic, kana-capable). The 7 kana labels using it render real glyphs.
-- `String/` holds the per-category translation JSON regenerated from the master sheet
-  (48 tabs, 155637 rows); `sheet/OverField-Translation-Master.xlsx` is the master.
-- Orphan bundle files that were no longer listed in `payload.json` removed from
-  `bundles/`.
+- `payload.json` の `patch_version` を `v0.5` に、バンドル 429 個、リビジョン
+  `2026-12-04-03-00-00`。
+- 日本語: menutask UI のバンドル内 `LiberationSans SDF` はフォールバックも仮名グリフも
+  持っていませんでした。動的フォント `2_SourceHanSansSC-Medium SDF 1` をフォールバックに
+  追加し、このフォントを使っていた仮名ラベル 7 個が正しく描画されるようになりました。
+- `String/` にシートから再生成したカテゴリ別の翻訳 JSON（48 タブ、155637 行）、
+  `sheet/OverField-Translation-Master.xlsx` にマスターワークブックを同梱。
+- `payload.json` から外れた孤立バンドルファイルを `bundles/` から削除。
 
-## Install in place
+## インプレース導入
 
-`install.py` overwrites bundle file contents where the active manifest already looks
-for them (flat `StreamingAssets` first, then `CacheFiles` with a matching `__info`).
-The manifest, its `.hash` and the version pointer are never modified, so the
-launcher's resource verification always sees the original triplet.
+`install.py` は、現在のマニフェストが参照している場所（まずフラットな
+`StreamingAssets`、次に一致する `__info` を持つ `CacheFiles`）のバンドル内容を
+上書きします。マニフェスト本体、`.hash`、バージョン指定子は一切変更しないため、
+ランチャーのリソース検証は常に元の三点セットを見ます。
 
-Before the first overwrite every target file (and its cache `__info`) is copied to
-`PatchBackups\unmodified` with a SHA-256 in `state.json`; `--restore` puts the
-original Chinese client back.
+初回の上書き前に、対象ファイル（およびキャッシュの `__info`）は SHA-256 付きで
+`PatchBackups\unmodified` に退避されます。`--restore` で元の中国語クライアントに
+戻せます。
 
-## What is included
+## 同梱内容
 
-- 429 bundle files: `bundles/` in the package, listed in `payload.json` with
-  `name`, `file`, `sha256`, `size`.
-- `install.py` (standard library only, Python 3.10+), `install.cmd`, `manifest.py`.
-- `String/` translation JSON per sheet tab and `sheet/OverField-Translation-Master.xlsx`.
+- バンドル 429 個: `bundles/`（`payload.json` に `name` / `file` / `sha256` / `size` で
+  列挙）。
+- `install.py`（標準ライブラリのみ、Python 3.10 以上）、`install.cmd`、`manifest.py`。
+- `String/` のタブ別翻訳 JSON と `sheet/OverField-Translation-Master.xlsx`。
 
-## Compatibility
+## 対応環境
 
-| Requirement | Supported value |
+| 項目 | 対応値 |
 | --- | --- |
-| Platform | Windows PC |
-| Client | Chinese client, program build `2026-10-21-14-05-50` |
-| Active YooAsset revision | `2026-12-04-03-00-00` (or the earlier 2026-11-25 revision) |
-| Manifest format | YooAsset `2.0.0` |
-| Installer | Python 3.10 or newer, no third-party packages |
+| プラットフォーム | Windows PC |
+| クライアント | 中国語クライアント、プログラムビルド `2026-10-21-14-05-50` |
+| YooAsset リビジョン | `2026-12-04-03-00-00`（旧 2026-11-25 も可） |
+| マニフェスト形式 | YooAsset `2.0.0` |
+| インストーラ | Python 3.10 以上、外部パッケージ不要 |
 
-## Check and install
+## 確認とインストール
 
     python install.py --game "C:\path\to\OverField" --check
     python install.py --game "C:\path\to\OverField" --human --check
 
-Read-only: `--check` never writes a file. `--apply` performs the guarded in-place
-write, `--restore <backup dir>` puts the originals back.
+`--check` は読み取り専用でファイルを書きません。`--apply` が保護付きのインプレース
+書き込みを行い、`--restore <backup dir>` が元のファイルを戻します。
 
-`install.cmd` wraps the same flow: close OverField, drag the game folder onto
-`install.cmd`, then pick menu 1 (install), 2 (restore) or 3 (quit).
+`install.cmd` も同じ流れをラップしています。OverField を終了し、ゲームフォルダを
+`install.cmd` にドラッグして、メニュー 1（インストール）/ 2（復元）/ 3（終了）を選びます。
