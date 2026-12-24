@@ -15,7 +15,10 @@ Versi: **v0.5** (stabil, sudah diverifikasi di game)
 - `sheet/` master `OverField-Translation-Master.xlsx`.
 
 ## Catatan font (v0.5)
-- KO: `思源宋体-Heavy SDF` + `LiberationSans SDF` menutask dapat fallback
-  `2_SourceHanSansSC-Medium SDF 1` (dynamic, sumber TTF punya 11172 suku kata Hangul).
-- JP: menutask `LiberationSans SDF` dapat fallback yang sama.
-- Audit seluruh bundle: 0 label yang rantai font-nya tidak bisa render bahasanya.
+- Korean: `思源宋体-Heavy SDF` (path_id -7864031068147384616, 419 static chars, 0
+  Hangul) and the per-bundle `LiberationSans SDF` in the menutask UI got a
+  Hangul-capable fallback (`2_SourceHanSansSC-Medium SDF 1`, dynamic, all 11172
+  Hangul syllables in the source TTF). 562 Korean labels that drew empty boxes now
+  render real glyphs; audit over all bundles: 0 labels left without a usable glyph.
+
+Audit seluruh bundle: 0 label yang rantai font-nya tidak bisa render bahasanya.

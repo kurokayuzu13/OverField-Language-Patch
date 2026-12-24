@@ -13,7 +13,6 @@
   all. Both now list `2_SourceHanSansSC-Medium SDF 1` (dynamic, source TTF carries all
   11172 Hangul syllables) as a fallback. Audit across all 430 bundles: 0 Hangul labels
   left without a usable glyph.
-- Japanese: the menutask `LiberationSans SDF` got the same fallback for 7 kana labels.
 
 ### Compatibility
 - Chinese Windows client, program build `2026-10-21-14-05-50`.
