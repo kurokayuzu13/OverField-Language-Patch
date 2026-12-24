@@ -1,48 +1,43 @@
-"""Package the verified release payload; binary bundles stay outside Git."""
+"""Validate the in-place payload and package the release zip.
+
+Usage: python build_release.py [--out DIR]
+"""
+import argparse
 import hashlib
 import json
-from pathlib import Path
 import zipfile
-import zlib
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-VERSION = 'v0.1.3'
+LABEL = 'English'  # replaced per branch by the release builder
 
 
 def main():
-    metadata = json.loads((ROOT / 'payload.json').read_text(encoding='utf-8'))
-    if metadata['patch_version'] != VERSION:
-        raise ValueError('Package version does not match builder')
-    files = [ROOT / name for name in ('install.cmd', 'install.py', 'manifest.py', 'payload.json', 'README.md', 'INSTALL.txt')]
-    files.extend(sorted((ROOT / 'reports').glob('*.json')))
-    for bundle in metadata['bundles']:
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--out', default=str(ROOT / 'dist'))
+    args = ap.parse_args()
+    meta = json.loads((ROOT / 'payload.json').read_text(encoding='utf-8'))
+    for bundle in meta['bundles']:
         path = ROOT / bundle['file']
         data = path.read_bytes()
-        target = bundle['target_record']
-        if (hashlib.md5(data).hexdigest() != target['hash']
-                or hashlib.sha256(data).hexdigest() != bundle['sha256']
-                or len(data) != target['size']
-                or zlib.crc32(data).to_bytes(4, 'little').hex() != target['crc']):
-            raise ValueError(f'Bundle integrity failure: {path.name}')
-        files.append(path)
-    for path in files:
-        if not path.is_file():
-            raise FileNotFoundError(path)
-    output = ROOT / 'dist' / f'OverField-English-Patch-{VERSION}.zip'
-    output.parent.mkdir(exist_ok=True)
-    with zipfile.ZipFile(output, 'x', zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
+        if (hashlib.sha256(data).hexdigest() != bundle['sha256']
+                or len(data) != bundle['size']):
+            raise ValueError('Bundle integrity failure: %s' % path.name)
+    files = [ROOT / n for n in ('install.cmd', 'install.py', 'manifest.py', 'payload.json',
+                                'README.md', 'INSTALL.txt', 'release-notes.md')]
+    files.extend(sorted((ROOT / 'reports').glob('*.json')))
+    files.extend(sorted((ROOT / 'tests').glob('*.py')))
+    files.extend(sorted((ROOT / 'String').glob('*.json')))
+    files.append(ROOT / 'sheet' / 'OverField-Translation-Master.xlsx')
+    files.extend(ROOT / bundle['file'] for bundle in meta['bundles'])
+    out = Path(args.out) / ('OverField-%s-Patch-%s.zip' % (LABEL, meta['patch_version']))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED, compresslevel=3) as z:
         for path in files:
-            archive.write(path, path.relative_to(ROOT).as_posix())
-    with zipfile.ZipFile(output) as archive:
-        if archive.testzip() is not None or len(archive.namelist()) != len(files):
-            raise ValueError('Release archive integrity failed')
-    digest = hashlib.sha256(output.read_bytes()).hexdigest()
-    checksum = output.parent / 'SHA256SUMS.txt'
-    with checksum.open('x', encoding='ascii', newline='\n') as stream:
-        stream.write(f'{digest}  {output.name}\n')
-    print(json.dumps({'archive': str(output), 'size': output.stat().st_size,
-                      'sha256': digest, 'bundles': len(metadata['bundles']),
-                      'archive_members': len(files)}, indent=2))
+            z.write(path, path.relative_to(ROOT).as_posix())
+    print(json.dumps({'archive': str(out), 'size': out.stat().st_size,
+                      'members': len(files),
+                      'sha256': hashlib.sha256(out.read_bytes()).hexdigest()}, indent=2))
 
 
 if __name__ == '__main__':

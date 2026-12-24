@@ -30,6 +30,7 @@ SERVER_REVISION = '2026-11-25-19-54-41'
 PACKAGE = Path('launcher_Data/yoo/DefaultPackage')
 RECORD_KEYS = {'name', 'unity_crc', 'hash', 'crc', 'size', 'encrypted', 'tags', 'deps'}
 LANGUAGES = {'en': 'english', 'ja': 'japanese', 'ko': 'korean', 'zh': 'chinese'}
+LANG_LABEL = {'en': 'English', 'ja': 'Japanese', 'ko': 'Korean', 'zh': 'Chinese'}
 
 VERDICTS = {'unmodified-chinese-client': 'no patch - original Chinese client',
             'english-patch-installed': 'English patch installed',
@@ -48,6 +49,27 @@ class InstallError(ValueError):
 def require(condition, message):
     if not condition:
         raise InstallError(message)
+
+
+PROGRESS_ENABLED = False
+PROGRESS_WIDTH = 30
+
+
+def progress(done, total, label=''):
+    """Render one updating `[x%]####` bar on stderr.
+
+    A no-op unless --progress was passed, so library use and the unit tests
+    never write to stderr. Always terminated with a newline once complete, so
+    the human report that follows starts on a clean line.
+    """
+    if not PROGRESS_ENABLED or not total:
+        return
+    ratio = min(max(done / total, 0.0), 1.0)
+    filled = int(round(ratio * PROGRESS_WIDTH))
+    bar = '#' * filled + '.' * (PROGRESS_WIDTH - filled)
+    ending = '\n' if done >= total else ''
+    sys.stderr.write('\r[%3d%%]%s %s%s' % (int(ratio * 100), bar, label, ending))
+    sys.stderr.flush()
 
 
 def digest(data):
@@ -101,8 +123,74 @@ def read_json(path):
     return json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=json_no_duplicates)
 
 
-def game_running():
-    """Fail closed if a Windows/WSL process query cannot be completed."""
+def _path_forms(path):
+    """Long and 8.3 short spellings of one directory, for prefix matching.
+
+    Windows reports a process path in whichever form the process was launched
+    with -- `C:\\Users\\ADMINI~1\\...` or `C:\\Users\\Administrator\\...`. Both
+    spellings name the same folder, so the scope check has to accept either one
+    or a running game looks closed.
+    """
+    forms = []
+    try:
+        resolved = str(Path(path).resolve())
+    except (OSError, ValueError):
+        return forms
+    forms.append(resolved)
+    if os.name == 'nt':
+        try:
+            import ctypes
+            buffer = ctypes.create_unicode_buffer(32768)
+            written = ctypes.windll.kernel32.GetShortPathNameW(
+                resolved, buffer, len(buffer))
+            if written and buffer.value and buffer.value not in forms:
+                forms.append(buffer.value)
+        except (AttributeError, OSError, ValueError):
+            pass
+    return forms
+
+
+# Process names OverField ships. `launcher.exe` alone is too generic to act on
+# without a path, so it only counts when its executable sits in the game folder.
+GAME_PROCESS_NAMES = ('launcher.exe', 'overfield-win64-shipping.exe')
+
+
+def _long_path(path):
+    """Expand an 8.3 short spelling (`ADMINI~1`) into its long form."""
+    if os.name != 'nt' or not path:
+        return path
+    try:
+        import ctypes
+        buffer = ctypes.create_unicode_buffer(32768)
+        written = ctypes.windll.kernel32.GetLongPathNameW(path, buffer, len(buffer))
+        if written and buffer.value:
+            return buffer.value
+    except (AttributeError, OSError, ValueError):
+        pass
+    return path
+
+
+def _scoped(executable, scope_forms):
+    """True when `executable` lives under one of `scope_forms`."""
+    if not executable:
+        return False
+    lowered = _long_path(executable).replace('/', '\\').lower()
+    for form in scope_forms:
+        prefix = _long_path(form).replace('/', '\\').lower().rstrip('\\') + '\\'
+        if lowered.startswith(prefix):
+            return True
+    return False
+
+
+def game_running(root=None):
+    """True when this OverField installation is still running.
+
+    `root` is the game directory. When it is supplied a candidate process only
+    counts if its executable lives under that directory. Matching the bare
+    process name alone flags every unrelated `launcher.exe` on the machine,
+    which is the false positive that made the installer refuse a closed game.
+    """
+    scope_forms = _path_forms(root) if root is not None else []
     wsl = sys.platform.startswith('linux') and 'microsoft' in Path(
         '/proc/sys/kernel/osrelease').read_text().lower()
     if os.name == 'nt' or wsl:
@@ -112,20 +200,43 @@ def game_running():
             if candidate.is_file():
                 powershell = str(candidate)
         if powershell:
+            # PowerShell only reports pid/name/path; the folder test happens in
+            # Python so no path ever has to be embedded in a PowerShell literal.
             script = ("$ErrorActionPreference='Stop';$ProgressPreference='SilentlyContinue';"
                       "$p=@(Get-CimInstance Win32_Process | Where-Object {"
-                      "$_.Name -match '^(launcher|overfield)(-win64-shipping)?\\.exe$'});"
-                      "if($p.Count -gt 0){Write-Output 'RUNNING'}else{Write-Output 'CLOSED'}")
+                      "$_.Name -match '^(launcher|OverField-Win64-Shipping)\\.exe$'});"
+                      "foreach($x in $p){"
+                      "Write-Output ($x.ProcessId.ToString() + [char]9 + $x.Name + [char]9 + "
+                      "[string]$x.ExecutablePath)};"
+                      "Write-Output 'SCAN-END'")
             encoded = base64.b64encode(script.encode('utf-16le')).decode('ascii')
             try:
                 result = subprocess.run([powershell, '-NoProfile', '-NonInteractive',
                                          '-EncodedCommand', encoded], capture_output=True,
                                         timeout=30, check=True)
-                answer = result.stdout.decode('utf-8-sig').strip()
-                if answer in ('RUNNING', 'CLOSED'):
-                    return answer == 'RUNNING'
+                lines = result.stdout.decode('utf-8-sig', 'replace').splitlines()
             except (OSError, subprocess.SubprocessError, UnicodeError):
-                pass
+                lines = []
+            if any(line.strip() == 'SCAN-END' for line in lines):
+                found = []
+                for line in lines:
+                    fields = line.split('\t')
+                    if len(fields) != 3 or not fields[0].strip().isdigit():
+                        continue
+                    found.append((fields[1].strip(), fields[2].strip()))
+                for name, executable in found:
+                    if not executable:
+                        # Path hidden (protected process). Only the uniquely named
+                        # shipping binary is trusted without a path.
+                        if name.lower() == 'overfield-win64-shipping.exe':
+                            return True
+                        continue
+                    if not scope_forms or _scoped(executable, scope_forms):
+                        return True
+                return False
+        # Fallback: tasklist cannot report the executable path, so it is only
+        # trusted for the uniquely named shipping binary. A bare `launcher.exe`
+        # is far too generic to act on without a path.
         tasklist = shutil.which('tasklist.exe')
         if not tasklist and wsl:
             candidate = Path('/mnt/c/Windows/System32/tasklist.exe')
@@ -141,27 +252,36 @@ def game_running():
                 rows = list(csv.reader(output.splitlines()))
                 require(rows and all(len(row) >= 2 and row[1].isdigit() for row in rows),
                         'Could not parse Windows process list')
-                return any(re.fullmatch(r'(launcher|overfield)(-win64-shipping)?\.exe',
-                                        row[0], re.IGNORECASE) for row in rows)
+                if any(re.fullmatch(r'OverField-Win64-Shipping\.exe', row[0], re.IGNORECASE)
+                       for row in rows):
+                    return True
+                # tasklist cannot report the executable path, so a bare
+                # `launcher.exe` is never enough to claim the game is running --
+                # it would flag every unrelated launcher on the machine.
             except (OSError, subprocess.SubprocessError):
                 pass
         raise InstallError('Cannot verify Windows processes; close the game and fix PowerShell/tasklist access')
     require(sys.platform.startswith('linux') and Path('/proc').is_dir(),
             'Process checking is supported on Windows, WSL, and Linux only')
     for entry in Path('/proc').iterdir():
-        if entry.name.isdigit():
-            try:
-                name = (entry / 'comm').read_text().strip().lower()
-                command = (entry / 'cmdline').read_bytes().lower()
-            except FileNotFoundError:
-                continue
-            except PermissionError as error:
-                raise InstallError('Cannot inspect process ' + entry.name) from error
-            if name in ('launcher', 'launcher.exe', 'overfield', 'overfield.exe'):
-                return True
-            if any(part.rsplit(b'/', 1)[-1] in (b'launcher.exe', b'overfield.exe')
-                   for part in command.split(b'\x00')):
-                return True
+        if not entry.name.isdigit():
+            continue
+        try:
+            command = (entry / 'cmdline').read_bytes()
+        except FileNotFoundError:
+            continue
+        except PermissionError as error:
+            raise InstallError('Cannot inspect process ' + entry.name) from error
+        parts = [part for part in command.split(bytes([0])) if part]
+        names = [part.rsplit(b'/', 1)[-1].decode('utf-8', 'replace').lower()
+                 for part in parts]
+        if not any(name in GAME_PROCESS_NAMES for name in names):
+            continue
+        if not scope_forms:
+            return True
+        executable = parts[0].decode('utf-8', 'replace') if parts and parts[0].startswith(b'/') else ''
+        if _scoped(executable, scope_forms):
+            return True
     return False
 
 
@@ -231,7 +351,11 @@ class Installer:
                     and len(relative.parts) == 2 and relative.parts[0] == 'bundles'
                     and relative.name == target['hash'] + '.bundle', 'Invalid payload bundle path')
             path = self.contained(self.package / filename, self.package)
-            require(path.is_file(), 'Missing payload bundle: ' + filename)
+            require(path.is_file(),
+                    'Missing payload bundle: %s. This is an installer-only copy: '
+                    'the patch folder must also contain its bundles/ directory. '
+                    'Extract the full zip (or the 7z package), not the small '
+                    'installer zip.' % filename)
             identity = file_identity(path)
             require(all(identity[key] == target[key] for key in ('hash', 'crc', 'size'))
                     and identity['sha256'] == entry['sha256'],
@@ -265,7 +389,11 @@ class Installer:
                     and len(relative.parts) == 2 and relative.parts[0] == 'bundles',
                     'Invalid payload bundle path')
             path = self.contained(self.package / filename, self.package)
-            require(path.is_file(), 'Missing payload bundle: ' + filename)
+            require(path.is_file(),
+                    'Missing payload bundle: %s. This is an installer-only copy: '
+                    'the patch folder must also contain its bundles/ directory. '
+                    'Extract the full zip (or the 7z package), not the small '
+                    'installer zip.' % filename)
             identity = file_identity(path)
             require(isinstance(entry['sha256'], str)
                     and re.fullmatch('[0-9a-f]{64}', entry['sha256'])
@@ -293,7 +421,9 @@ class Installer:
         active = self.read_active(sync_server=False)
         current = {r['name']: r for r in active['document']['bundles']}
         pending = 0
-        for entry in payload['bundles']:
+        total = len(payload['bundles'])
+        for index, entry in enumerate(payload['bundles'], 1):
+            progress(index, total, 'checking bundles')
             require(entry['name'] in current, 'Missing manifest bundle: ' + entry['name'])
             destination, _kind = self.inplace_destination(current[entry['name']])
             require(destination is not None,
@@ -319,7 +449,9 @@ class Installer:
             return directory, 'existing backup kept (originals already saved)'
         current = {r['name']: r for r in active['document']['bundles']}
         files = {}
-        for entry in self.load_payload()['bundles']:
+        backup_payload = self.load_payload()['bundles']
+        for index, entry in enumerate(backup_payload, 1):
+            progress(index, len(backup_payload), 'backing up originals')
             destination, kind = self.inplace_destination(current[entry['name']])
             data = destination.read_bytes()
             name = 'files/%03d_%s' % (len(files), destination.name)
@@ -349,7 +481,8 @@ class Installer:
         require(isinstance(files, dict) and files, 'Backup holds no bundle files')
         # 1) validate EVERYTHING before writing a single byte
         saved, saved_info = {}, {}
-        for name, item in files.items():
+        for index, (name, item) in enumerate(files.items(), 1):
+            progress(index, len(files), 'verifying backup')
             data = self.contained(directory / item['file'], directory).read_bytes()
             require(hashlib.sha256(data).hexdigest() == item['sha256'],
                     'Backup checksum mismatch: ' + name)
@@ -368,7 +501,8 @@ class Installer:
                          info_path, info_path.read_bytes() if name in saved_info and info_path.is_file() else None))
         restored = 0
         try:
-            for name, item in files.items():
+            for index, (name, item) in enumerate(files.items(), 1):
+                progress(index, len(files), 'restoring originals')
                 destination = self.contained(Path(item['path']), self.game)
                 self.atomic_bytes(destination, saved[name])
                 if name in saved_info:
@@ -388,7 +522,7 @@ class Installer:
                 'bundles_restored': restored, 'caches': 'preserved'}
 
     def apply_inplace(self):
-        require(not game_running(), 'Game is running; close launcher.exe/OverField before applying')
+        require(not game_running(self.game), 'Game is running; close launcher.exe/OverField before applying')
         with self.write_lock():
             payload, active, pending = self.plan_inplace()
             current = {r['name']: r for r in active['document']['bundles']}
@@ -398,7 +532,8 @@ class Installer:
                 directory = self.contained(self.game / 'PatchBackups' / 'unmodified')
                 backup_status = 'skipped - patch already installed, original backup left untouched'
             written = []
-            for entry in payload['bundles']:
+            for index, entry in enumerate(payload['bundles'], 1):
+                progress(index, len(payload['bundles']), 'writing bundles')
                 record = current[entry['name']]
                 destination, kind = self.inplace_destination(record)
                 source = self.package / entry['file']
@@ -417,42 +552,6 @@ class Installer:
                     'backup': str(directory), 'backup_status': backup_status,
                     'was_already_installed': pending == 0}
 
-    @staticmethod
-    def query_server_revision(timeout=10):
-        """Ask the login server which resource revision it currently expects.
-
-        Mirrors the game's SyncGMConfig request. Returns the patch part of
-        currentVersion (e.g. '2026-11-25-19-54-41') or None when the server
-        cannot be reached. A None result means 'unknown', not 'roll back'.
-        """
-        import urllib.request as _ur
-        url = 'http://server.of.yuuyuu.cc/dispatch/client_hot_update'
-        body = json.dumps({'version': '2026-10-21-14-05-50', 'version2': '0',
-                           'accountType': 9999, 'os': 0}).encode()
-        data = None
-        for request in (_ur.Request(url, data=body,
-                                    headers={'Content-Type': 'application/json',
-                                             'User-Agent': 'Mozilla/5.0',
-                                             'Accept': 'application/json'}),
-                        _ur.Request(url + '?version=2026-10-21-14-05-50&version2=0'
-                                          '&accountType=9999&os=0',
-                                    headers={'User-Agent': 'Mozilla/5.0',
-                                             'Accept': 'application/json'})):
-            try:
-                with _ur.urlopen(request, timeout=timeout) as response:
-                    data = json.load(response)
-                break
-            except Exception:  # noqa: BLE001
-                data = None
-        try:
-            if data is None:
-                raise ValueError('no answer')
-            current = data.get('currentVersion', '')
-            patch = current.split('_', 1)[-1]
-            return patch if re.fullmatch(r'20[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9]{2}', patch) else None
-        except Exception:  # noqa: BLE001
-            return None
-
     HOT_OSS_URL = 'http://server.of.yuuyuu.cc/Resources'
     PROGRAM_VERSION = '2026-10-21-14-05-50'
     BACKUP_DIRS = ('PatchBackups', 'EnglishPatchBackups', 'JapanesePatchBackups', 'KoreanPatchBackups')
@@ -470,87 +569,17 @@ class Installer:
             return None
         return raw
 
-    def ensure_server_revision(self, revision):
-        """Match the local resource pointer to the revision the server expects.
-
-        Order: already correct -> switch to a local triplet -> restore the triplet
-        from a backup -> download it from the hot update host. Returns
-        (revision, version_bytes); never raises for a server problem, so a dead or
-        changed server cannot break the patch.
-        """
-        if (self.game / '.ofp-no-server-sync').is_file():
-            return revision, self.version_path.read_bytes()
-        server_revision = self.query_server_revision()
-        if server_revision is None:
-            print('Server resource version unavailable; keeping %s.' % revision, file=sys.stderr)
-            return revision, self.version_path.read_bytes()
-        if server_revision == revision:
-            return revision, self.version_path.read_bytes()
-
-        raw = self._manifest_triplet_ok(self.manifest_dir, server_revision)
-        source = 'local'
-        if raw is None:
-            import glob as _glob
-            for folder in self.BACKUP_DIRS:
-                root = self.game / folder
-                if not root.is_dir():
-                    continue
-                pattern = str(root / '**' / f'PackageManifest_DefaultPackage_{server_revision}.bytes')
-                for candidate in _glob.glob(pattern, recursive=True):
-                    raw = self._manifest_triplet_ok(Path(candidate).parent, server_revision)
-                    if raw is not None:
-                        source = 'backup:' + str(Path(candidate).parent.name)
-                        break
-                if raw is not None:
-                    break
-        if raw is None:
-            raw = self.download_manifest(server_revision)
-            source = 'download'
-        if raw is None:
-            print('Server wants %s but it is not available locally or from the update host; '
-                  'keeping %s.' % (server_revision, revision), file=sys.stderr)
-            return revision, self.version_path.read_bytes()
-
-        target = self.contained(self.manifest_dir / f'PackageManifest_DefaultPackage_{server_revision}.bytes')
-        self.atomic_bytes(target, raw)
-        self.atomic_bytes(target.with_suffix('.hash'), digest(raw).encode('ascii') + b'\n')
-        self.atomic_bytes(self.version_path, server_revision.encode('ascii'))
-        print('Resource version updated to %s (%s).' % (server_revision, source), file=sys.stderr)
-        return server_revision, server_revision.encode('ascii')
-
-    def download_manifest(self, revision):
-        import urllib.request as _ur
-        base = '%s/%s/PackageManifest_DefaultPackage_%s' % (self.HOT_OSS_URL, self.PROGRAM_VERSION, revision)
-        try:
-            with _ur.urlopen(_ur.Request(base + '.hash', headers={'User-Agent': 'Mozilla/5.0'}),
-                             timeout=30) as response:
-                expected = response.read().decode('ascii').strip().lower()
-            with _ur.urlopen(_ur.Request(base + '.bytes', headers={'User-Agent': 'Mozilla/5.0'}),
-                             timeout=120) as response:
-                raw = response.read()
-        except Exception as error:  # noqa: BLE001
-            print('Manifest download failed for %s: %s' % (revision, error), file=sys.stderr)
-            return None
-        if digest(raw) != expected:
-            print('Downloaded manifest checksum mismatch for %s.' % revision, file=sys.stderr)
-            return None
-        return raw
-
     def read_active(self, sync_server=False):
-        """Read (and optionally server-sync) the active manifest triplet.
+        """Read the active manifest triplet. Offline by design.
 
-        sync_server=False (the --check path) is pure: it never writes to the
-        game folder, never queries the server and never moves the pointer, so
-        a read-only check cannot change the data it is reporting on.
+        `sync_server` is accepted for call compatibility and ignored: the installer
+        never contacts the game server. A read-only check therefore cannot move the
+        resource pointer or change the data it is reporting on.
         """
         self.contained(self.version_path)
         version_bytes = self.version_path.read_bytes()
         revision = version_bytes.decode('ascii').strip()
         require(revision in SUPPORTED_REVISIONS, 'Incompatible active revision: ' + revision)
-        server_revision = None
-        if sync_server:
-            revision, version_bytes = self.ensure_server_revision(revision)
-            server_revision = revision
         path = self.contained(self.manifest_dir / f'PackageManifest_DefaultPackage_{revision}.bytes')
         hash_path = self.contained(path.with_suffix('.hash'))
         raw, hash_bytes = path.read_bytes(), hash_path.read_bytes()
@@ -563,7 +592,7 @@ class Installer:
         require(len(names) == len(set(names)), 'Duplicate manifest bundle names')
         return {'document': document, 'raw': raw, 'hash': hash_bytes,
                 'version': version_bytes, 'path': path, 'hash_path': hash_path,
-                'server_revision': server_revision}
+                'server_revision': None}
 
     def shipped_record(self, entry):
         """Record identity the patch actually writes: `shipped` block or target record."""
@@ -696,7 +725,8 @@ class Installer:
         unknown = []
         matched = []
         cache_bad = []
-        for entry in payload['bundles']:
+        for index, entry in enumerate(payload['bundles'], 1):
+            progress(index, len(payload['bundles']), 'reading patch state')
             name = entry['source_record']['name']
             target = self.shipped_record(entry)
             cache = self.cache_state(entry)
@@ -853,7 +883,7 @@ class Installer:
 
     def commit(self, active, raw, hash_bytes, version, verify):
         self.assert_unchanged(active)
-        require(not game_running(), 'Game is running; close launcher.exe/OverField before writing')
+        require(not game_running(self.game), 'Game is running; close launcher.exe/OverField before writing')
         self.assert_unchanged(active)
         try:
             self.atomic_bytes(active['path'], raw)
@@ -873,7 +903,7 @@ class Installer:
             raise
 
     def apply(self):
-        require(not game_running(), 'Game is running; close launcher.exe/OverField before applying')
+        require(not game_running(self.game), 'Game is running; close launcher.exe/OverField before applying')
         with self.write_lock():
             payload, active, installed, pending, cache_pending = self.plan(sync_server=True)
             # Force mode: always rewrite every bundle + record. An existing install of this
@@ -889,14 +919,16 @@ class Installer:
             else:
                 directory = self.backup(active, installed)
                 backup_status = 'written to PatchBackups\\unmodified'
-            for entry in payload['bundles']:
+            for index, entry in enumerate(payload['bundles'], 1):
+                progress(index, len(payload['bundles']), 'staging caches')
                 self.stage_cache(entry)
 
             def verify():
                 current = self.read_active(sync_server=True)
                 require(current['raw'] == installed and current['version'] == active['version'],
                         'Installed manifest verification failed')
-                for entry in payload['bundles']:
+                for index, entry in enumerate(payload['bundles'], 1):
+                    progress(index, len(payload['bundles']), 'verifying caches')
                     self.verify_cache(entry)
 
             self.commit(active, installed, digest(installed).encode('ascii'), active['version'], verify)
@@ -906,7 +938,7 @@ class Installer:
                     'was_already_installed': already_installed}
 
     def restore(self, directory):
-        require(not game_running(), 'Game is running; close launcher.exe/OverField before restoring')
+        require(not game_running(self.game), 'Game is running; close launcher.exe/OverField before restoring')
         with self.write_lock():
             directory = Path(directory).resolve()
             require(directory.is_dir(), 'Backup directory does not exist')
@@ -960,24 +992,16 @@ def render_human(installer, result, action, mode='check'):
     installed = result.get('installed')
     if installed:
         verdict = installed['verdict']
-        rows.append(('Installed Patch', '%s" patch" / %s' % (
+        rows.append(('Installed Patch', '%s patch / %s' % (
             language.lower(),
             'installed' if verdict.endswith('-patch-installed') else verdict)))
-    rows.append(('Patch', '%s patch %s' % (language.lower(), payload.get('patch_version', ''))))
+    rows.append(('Patch', '%s Patch %s' % (
+        LANG_LABEL.get(payload.get('language', 'en'), 'English'),
+        payload.get('patch_version', ''))))
     rows.append(('Targets revision', str(payload.get('revision', ''))))
     active = result.get('revision')
     if active:
         rows.append(('Active revision', str(active)))
-    server = None
-    if not (installer.game / '.ofp-no-server-sync').is_file():
-        try:
-            server = installer.query_server_revision()
-        except Exception:  # noqa: BLE001 - a quiet report must never fail on the network
-            server = None
-    if server:
-        rows.append(('Server revision', '%s (%s)' % (server, 'agrees' if server == active else 'differs')))
-    else:
-        rows.append(('Server revision', 'unreachable - active revision left untouched'))
     if result.get('mode') == 'inplace':
         if 'bundles_written' in result:
             rows.append(('Bundles', '%d bundle files overwritten in place (manifest untouched)'
@@ -1015,12 +1039,12 @@ def render_human(installer, result, action, mode='check'):
             rows = [row for row in rows if row[0] != 'Backups folder']
             rows.insert(1, ('Backups folder', str(result['backup'])))
     elif mode == 'apply':
-        header = ('PATCHING SUCCESS : OverField-%s-Patch-%s'
-                  % ('En' if payload.get('language', 'en') == 'en' else payload.get('language', 'en').title(),
-                     payload.get('patch_version', '')))
+        header = 'PATCHING SUCCESS : %s Patch %s' % (
+            LANG_LABEL.get(payload.get('language', 'en'), 'English'),
+            payload.get('patch_version', ''))
         width = 67
     else:
-        header = '========= Checking server resource version for this patch ========='
+        header = '========= Checking patch state against this OverField install ========='
     pad = max(len(label) for label, _ in rows)
     lines = [header]
     for label, value in rows:
@@ -1034,14 +1058,32 @@ def render_human(installer, result, action, mode='check'):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--game', type=Path, required=True, help='OverField installation root')
+    parser.add_argument('--game', type=Path, help='OverField installation root')
     parser.add_argument('--human', action='store_true',
                         help='compact column report instead of JSON (used by install.cmd)')
+    parser.add_argument('--progress', action='store_true',
+                        help='draw an updating [ 50%%]############### progress bar on stderr')
+    parser.add_argument('--process-state', action='store_true',
+                        help='probe only: exit 0 when OverField is closed, 1 when running, '
+                             '2 when the probe itself failed (used by install.cmd)')
     actions = parser.add_mutually_exclusive_group()
     actions.add_argument('--check', action='store_true', help='Read-only validation (default)')
     actions.add_argument('--apply', action='store_true', help='Install after backing up the manifest')
     actions.add_argument('--restore', metavar='BACKUP_DIR', type=Path, help='Restore an installer backup')
     args = parser.parse_args(argv)
+    if args.process_state:
+        # Probe-only mode: no game path, no writes. Distinct exit codes so the
+        # batch wrapper can tell "game closed" apart from "probe unavailable".
+        try:
+            return 1 if game_running(args.game) else 0
+        except (InstallError, OSError, ValueError) as error:
+            print('ERROR: ' + str(error), file=sys.stderr)
+            return 2
+    if not args.game:
+        parser.error('the following arguments are required: --game')
+    if args.progress:
+        global PROGRESS_ENABLED
+        PROGRESS_ENABLED = True
     try:
         installer = Installer(args.game)
         inplace = read_json(installer.package / 'payload.json').get('mode') == 'inplace'

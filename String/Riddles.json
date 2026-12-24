@@ -1,8 +1,14 @@
 {
  "tab": "Riddles",
  "language": "Japanese",
- "count": 82,
+ "count": 103,
  "rows": [
+  {
+   "key": "S|34|1|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n当石头命中<color=red>鼓面</color>时，会翻转它，同时带动其<u><color=red>上下左右的全部鼓面</color></u>一并翻转。\n当<color=red>所有鼓面不再打×</color>时，宝箱便会出现。",
+   "text": "<color=red>石を拾う</color>後、画面をドラッグして<color=red>狙いを定め</color>、もう一度画面をタップしてそれを<color=red>投げ出します</color>。\n石が<color=red>太鼓の面</color>に命中した時、それをひっくり返し、同時にその<u><color=red>上下左右のすべての太鼓の面</color></u>を一緒にひっくり返します。\n<color=red>すべての太鼓の面が×印なしになる</color>時、宝箱が現れます。"
+  },
   {
    "key": "S|34|1|1",
    "bundle": "table 34",
@@ -22,6 +28,12 @@
    "text": "ドラム返し"
   },
   {
+   "key": "S|34|2|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n木板上<color=red>正确的乐谱</color>与铃铛的排列有些许不同。\n找到位置<color=red>错误的铃铛</color>，用<u><color=red>石头敲击来纠正它</color></u>的位置。\n<color=red>所有铃铛位置正确</color>后，便能按照乐谱演奏。",
+   "text": "<color=red>石を拾った後</color>、画面を動かして<color=red>狙いを定め</color>、再度タップすると<color=red>石を投げます</color>。\n\n鈴の並び方が、木の板に表示された<color=red>正しい楽譜</color>と少し異なります。\n<color=red>間違った鈴</color>は、<u><i><color=red>石を当てて正しい位置に直せます</color></i></u>。\n楽譜通りに演奏できるように、<color=red>すべての鈴を修正</color>してください。"
+  },
+  {
    "key": "S|34|2|1",
    "bundle": "table 34",
    "cn": "修正铃铛乐谱",
@@ -38,6 +50,12 @@
    "bundle": "table 34",
    "cn": "音乐铃铛",
    "text": "鈴の楽譜"
+  },
+  {
+   "key": "S|34|3|0",
+   "bundle": "table 34",
+   "cn": "附近的某处存在一个<color=red>球网符文</color>，屏幕上的<color=red>箭头</color>能够帮你找到它。\n将面前的绣球<color=red>踢入远处符文范围</color>中，宝箱自会出现。\n\n<u><color=red>攻击绣球，就能将它打飞得更远。</color></u>",
+   "text": "近くのどこかに<color=red>球網ルーン</color>が存在し、画面の<color=red>矢印</color>がそれを見つけるのを助けてくれます。\n目の前の<color=red>手毬</color>を<color=red>遠くのルーン範囲に蹴り込む</color>と、<color=red>宝箱</color>が自然に現れます。\n\n<u><color=red>攻撃手毬をすると、それをより遠くに飛ばすことができます。</color></u>"
   },
   {
    "key": "S|34|3|1",
@@ -64,6 +82,12 @@
    "text": "蹴鞠パズル"
   },
   {
+   "key": "S|34|4|0",
+   "bundle": "table 34",
+   "cn": "<color=red>石像灵</color>很害羞，初次碰到时它会<color=red>逃走</color>。\n<u><color=red>跟随追踪器的指示</color></u>，再次<color=red>抓住</color>它。\n\n再次抓住石像灵时，它会给你一个宝箱。",
+   "text": "<color=red>石像霊</color>はとても恥ずかしがり屋で、初めて触れると<color=red>逃げ出します</color>。\n<u><color=red>トラッカーの指示に従って</color></u>、再度<color=red>捕まえて</color>ください。\n\n石像霊を再び捕まえると、<color=red>宝箱</color>をくれます。"
+  },
+  {
    "key": "S|34|4|1",
    "bundle": "table 34",
    "cn": "寻找猫猫雕像",
@@ -86,6 +110,12 @@
    "bundle": "table 34",
    "cn": "寻找玩偶",
    "text": "彫像探し"
+  },
+  {
+   "key": "S|34|5|0",
+   "bundle": "table 34",
+   "cn": "为<color=red>空花盆</color>浇花，使其长出<color=red>花朵</color>。\n花盆形状的<color=red>边数</color>由小到大决定了浇花的顺序。\n<u><color=red>从小到大按顺序浇花</color></u>，可以让它们长出越来越鲜艳的花朵。\n若是选错了浇花顺序，花朵就会<color=red>逃回土中</color>。\n\n为<color=red>最后的大花盆</color>浇花后，宝箱会作为奖励出现。",
+   "text": "<color=red>空の植木鉢</color>に水をやり、<color=red>花</color>を咲かせます。\n植木鉢の形の<color=red>辺の数</color>が小さいものから大きいものへと、水をやる順序を決定します。\n<u><color=red>小さいものから順に水をやる</color></u>と、より鮮やかな花を咲かせることができます。\nもし水をやる順序を間違えると、花は<color=red>土の中へ逃げる</color>ことがあります。\n<color=red>最後の大植木鉢</color>に水をやった後、宝箱が報酬として現れます。"
   },
   {
    "key": "S|34|5|1",
@@ -112,6 +142,12 @@
    "text": "水やりゲーム"
   },
   {
+   "key": "S|34|6|0",
+   "bundle": "table 34",
+   "cn": "控制旋转<color=red>射线发射台</color>，用射线命中<color=red>被封印的宝箱</color>。\n<u><color=red>你可以用射线激活其他发射台</color></u>，从而绕过障碍物，或调整射线的高度。\n\n用射线<color=red>破坏封印</color>后，里面的宝箱就是你的奖励。",
+   "text": "<color=red>レイ発射台</color>の回転を制御し、レイで<color=red>封印された宝箱</color>を命中させてください。\n<u><color=red>レイを使って他の発射台を起動できます</color></u>。これにより、障害物を迂回したり、レイの高さを調整したりできます。\nレイで<color=red>封印破壊</color>した後、中身の宝箱があなたの報酬となります。"
+  },
+  {
    "key": "S|34|6|1",
    "bundle": "table 34",
    "cn": "用射线解锁封印",
@@ -128,6 +164,12 @@
    "bundle": "table 34",
    "cn": "射线连接",
    "text": "ビーム繋ぎ"
+  },
+  {
+   "key": "S|34|7|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n当石头一次穿过<u><color=red>所有圆环</color></u>，宝箱便会出现。",
+   "text": "<color=red>石を拾う</color>後、画面をドラッグして<color=red>狙いを定め</color>、もう一度画面をタップして<color=red>投げる</color>。石が一度に<u><color=red>すべてのリング</color></u>を通過すると、宝箱が現れます。"
   },
   {
    "key": "S|34|7|1",
@@ -148,6 +190,12 @@
    "text": "石投げ"
   },
   {
+   "key": "S|34|8|0",
+   "bundle": "table 34",
+   "cn": "虽然宝箱就在眼前，但<color=red>魔法锁</color>会阻挡你靠近它。幸运的是，用来解开魔法锁的<color=red>钥匙</color>就在附近。\n\n找到并<u><color=red>拾取钥匙</color></u>，就可以拿到宝箱内的奖励了。",
+   "text": "宝箱が目の前にあるが、<color=red>魔法の錠</color>があなたの接近を阻む。幸いなことに、魔法の錠を解くための<color=red>鍵</color>が近くにある。\n見つけて<u><color=red>鍵を拾い上げる</color></u>と、宝箱の中の報酬を手に入れることができる。"
+  },
+  {
    "key": "S|34|8|1",
    "bundle": "table 34",
    "cn": "找到钥匙来开锁",
@@ -164,6 +212,12 @@
    "bundle": "table 34",
    "cn": "寻找钥匙",
    "text": "鍵探し"
+  },
+  {
+   "key": "S|34|9|0",
+   "bundle": "table 34",
+   "cn": "眼前的星图需要被<color=red>点亮</color>，与上面代表星星的圆点交互即可点亮相应的星星。<color=red>点亮较大的星星</color>，可以带动其附近较小的星星一并被点亮。\n\n当整张星图的<u><color=red>星星全部被点亮</color></u>时，宝箱便会出现。",
+   "text": "目前の星図は<color=red>点灯</color>させる必要があります。上部にある星を表す円点とインタラクションするだけで、対応する星を点灯できます。<color=red>大きな星を点灯</color>させると、その現在の小さな星も一緒に点灯させることができます。\\n\\n星図全体の<u><color=red>星が全て点灯</color></u>すると、宝箱が出現します。"
   },
   {
    "key": "S|34|9|1",
@@ -190,6 +244,12 @@
    "text": "星座の投影"
   },
   {
+   "key": "S|34|10|0",
+   "bundle": "table 34",
+   "cn": "将面前的光球<color=red>抓住</color>吧。不过光球可不会乖乖被你抓住，靠近它就会<color=red>逃跑</color>。持续追踪它，直到它疲惫为止吧。\n\n将疲惫的光球<u><color=red>抓住</color></u>时，宝箱便会出现。",
+   "text": "面前の光球を<color=red>捕まえ</color>ましょう。ただし、光球は簡単には捕まえられません。近づくと<color=red>逃げ</color>ます。疲れるまで追い続けましょう。\n\n疲れた光球を<u><color=red>捕まえ</color></u>ると、宝箱が現れます。"
+  },
+  {
    "key": "S|34|10|1",
    "bundle": "table 34",
    "cn": "追踪逃走的光球",
@@ -212,6 +272,12 @@
    "bundle": "table 34",
    "cn": "追踪光球",
    "text": "オーブ探し"
+  },
+  {
+   "key": "S|34|11|0",
+   "bundle": "table 34",
+   "cn": "踩上灯台，将全部平台<color=red>点亮</color>吧。灯台会随着你的靠近，逐渐变得<color=red>透明</color>。\n不用担心，<u><color=red>踩上透明的灯台，就能将它们彻底点亮了</color></u>。\n\n点亮全部的灯台后，宝箱便会出现。",
+   "text": "灯台に乗って、すべての足場を<color=red>点灯</color>させよう。灯台は近づくにつれて、少しずつ<color=red>透明</color>になっていく。\\n心配しなくていい。<u><color=red>透明な灯台に乗れば、完全に点灯できる</color></u>。\\n\\nすべての灯台を点灯すると、宝箱が出現する。"
   },
   {
    "key": "S|34|11|1",
@@ -238,6 +304,12 @@
    "text": "灯台を点灯させる"
   },
   {
+   "key": "S|34|12|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n投掷石头<u><color=red>命中空中的风铃</color></u>，宝箱便会出现。",
+   "text": "<color=red>石を拾う</color>後、画面をドラッグして<color=red>狙いを定める</color>、もう一度画面をクリックしてそれを<color=red>投げる</color>。\n石を投げて<u><color=red>空中の風鈴に命中させる</color></u>と、宝箱が現れます。"
+  },
+  {
    "key": "S|34|12|1",
    "bundle": "table 34",
    "cn": "丢出石头命中风铃",
@@ -260,6 +332,12 @@
    "bundle": "table 34",
    "cn": "瞄准风铃",
    "text": "風鈴当て"
+  },
+  {
+   "key": "S|34|13|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起花盆</color>为泥土<color=red>浇水</color>，让光秃的泥土被植物<color=red>覆盖</color>。\n\n<u><color=red>整片泥土布满植物时</color></u>，宝箱便会出现。",
+   "text": "<color=red>植木鉢を持ち上げて</color>泥に<color=red>水をやり</color>、むき出しの泥を植物で<color=red>覆わせる</color>。\n\n<u><color=red>泥全体が植物でいっぱいになる時</color></u>、宝箱が現れます。"
   },
   {
    "key": "S|34|13|1",
@@ -286,6 +364,12 @@
    "text": "植物育成"
   },
   {
+   "key": "S|34|14|0",
+   "bundle": "table 34",
+   "cn": "<color=red>接触圆盘</color>使其<color=red>旋转</color>，让外圈的花纹与<color=red>中心</color>对齐。\n\n<u><color=red>所有圆盘全部对齐后</color></u>，宝箱便会出现。",
+   "text": "<color=red>接触ディスク</color>を<color=red>回転</color>させ、外側の模様を<color=red>センター</color>に合わせる。\n\n<u><color=red>全ディスクが揃った後</color></u>、宝箱が出現します。"
+  },
+  {
    "key": "S|34|14|1",
    "bundle": "table 34",
    "cn": "旋转圆盘拼出图案",
@@ -302,6 +386,12 @@
    "bundle": "table 34",
    "cn": "旋转圆盘",
    "text": "円盤回転"
+  },
+  {
+   "key": "S|34|15|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起礼物</color>，将它们全部放进<color=red>圆圈</color>显示的范围中，小心不让礼物<color=red>跌出范围</color>。\n\n<u><color=red>将所有礼物叠放完成后</color></u>，宝箱便会出现。",
+   "text": "<color=red>プレゼントを拾う</color>、それらをすべて<color=red>円</color>で表示された範囲の中に入れ、プレゼントが<color=red>範囲から落ちない</color>ように注意してください。\n\n<u><color=red>すべてのプレゼントを積み重ね終わった後</color></u>、宝箱が現れます。"
   },
   {
    "key": "S|34|15|1",
@@ -328,6 +418,12 @@
    "text": "ギフト積み"
   },
   {
+   "key": "S|34|16|0",
+   "bundle": "table 34",
+   "cn": "遥控<color=red>巨大的烤串</color>，将它移动到<color=red>火焰</color>上旋转，让上面的所有食材<color=red>全部被烤熟</color>。\n\n<u><color=red>将烤串完全烤熟后</color></u>，宝箱便会出现。",
+   "text": "<color=red>巨大な串焼き</color>をリモコンで操作し、それを<color=red>炎</color>の上に移動させて回転させ、その上の全ての食材を<color=red>完全に焼き上げる</color>。\n\n<u><color=red>串焼きを完全に焼き上げた後</color></u>、宝箱が現れる。"
+  },
+  {
    "key": "S|34|16|1",
    "bundle": "table 34",
    "cn": "将烤串上的食材全部烤熟",
@@ -350,6 +446,12 @@
    "bundle": "table 34",
    "cn": "烧烤肉串",
    "text": "焼き肉串"
+  },
+  {
+   "key": "S|34|17|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起大小各异的食材</color>，将它们全部放进<color=red>天平</color>的两端，注意确保天平两端<color=red>重量一致</color>。\n\n<u><color=red>所有食材进入天平，同时两边重量平均时</color></u>，宝箱便会出现。",
+   "text": "<color=red>大小さまざまな食材を手に取る</color>、それらすべてを<color=red>天秤</color>の両端に入れ、天秤の両端の<color=red>重さ一致</color>するように注意する。<u><color=red>すべての食材が天秤に入り、同時に両辺の重さが平均であるとき</color></u>、宝箱が現れる。"
   },
   {
    "key": "S|34|17|1",
@@ -376,6 +478,12 @@
    "text": "食材分け"
   },
   {
+   "key": "S|34|18|0",
+   "bundle": "table 34",
+   "cn": "将周围的<color=red>食材</color>拿起，按照特定的顺序串到<color=red>签子上</color>，将它们<color=red>以规整的方式</color>串在一起。\n\n当<u><color=red>所有食材都被以整齐的方式串满竹签</color></u>时，宝箱便会出现。",
+   "text": "周りの<color=red>食材</color>を拾い上げ、特定の順序で<color=red>串</color>に刺し、それらを<color=red>整然とした方法で</color>一緒に串刺しにする。\n\n<u><color=red>すべての食材が整然と竹串に刺し終わった</color></u>時、宝箱が現れる。"
+  },
+  {
    "key": "S|34|18|1",
    "bundle": "table 34",
    "cn": "用竹签整齐地串起食材",
@@ -398,6 +506,12 @@
    "bundle": "table 34",
    "cn": "串起食材",
    "text": "サンザシ飴作り"
+  },
+  {
+   "key": "S|34|19|0",
+   "bundle": "table 34",
+   "cn": "踩上空中的<color=red>弹力蘑菇</color>并<color=red>高高跃起</color>。弹力蘑菇被踩后会在深色和浅色间<color=red>切换</color>。\n\n当<u><color=red>所有蘑菇都变成深色</color></u>时，宝箱便会出现。",
+   "text": "空中の<color=red>バウンスマッシュ</color>を踏んで<color=red>高く跳躍</color>する。バウンスマッシュは踏まれると、深い色と浅い色の間で<color=red>切り替え</color>が行われる。当<u><color=red>すべてのキノコが暗い色に変わった</color></u>時、宝箱が出現する。"
   },
   {
    "key": "S|34|19|1",
@@ -448,6 +562,12 @@
    "text": "クリーム画線"
   },
   {
+   "key": "S|34|21|0",
+   "bundle": "table 34",
+   "cn": "按照顺序<color=red>跳上饼干平台</color>。\n踩上错误的平台会被送回起点。\n\n按顺序跳跃<color=red>抵达终点</color>，宝箱就会出现。",
+   "text": "順番に<color=red>ビスケットのプラットフォームへ飛び乗る</color>。\\n間違ったプラットフォームに乗るとスタート地点に戻されます。\\n\\n順番にジャンプして<color=red>ゴールにたどり着く</color>と、宝箱が出現します。"
+  },
+  {
    "key": "S|34|21|1",
    "bundle": "table 34",
    "cn": "按顺序踩踏跳台",
@@ -470,6 +590,12 @@
    "bundle": "table 34",
    "cn": "饼干跳台",
    "text": "ビスケット足場"
+  },
+  {
+   "key": "S|34|22|0",
+   "bundle": "table 34",
+   "cn": "规划路线<color=red>点亮脚下的砖块</color>。 像一笔画般不要经过重复的格子。 \n\n连贯地<color=red>踩遍每一个格子</color>，宝箱就会出现。",
+   "text": "ルートを計画し、<color=red>足元のタイルを点灯させよう</color>。一筆書きと同じように、同じマスを二度通らないこと。\\n\\n<color=red>すべてのマスを続けて踏んで</color>いくと、宝箱が現れる。"
   },
   {
    "key": "S|34|22|1",

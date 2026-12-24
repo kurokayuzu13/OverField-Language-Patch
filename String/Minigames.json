@@ -1,8 +1,14 @@
 {
  "tab": "Minigames",
  "language": "Japanese",
- "count": 18,
+ "count": 21,
  "rows": [
+  {
+   "key": "S|63|1001|0",
+   "bundle": "table 63",
+   "cn": "用<color=red>任何方式</color>攻击气球，将它们<color=red>打破</color>。\n打破的气球越多，最终的评价就会越高。\n\n有些<i><u><color=red>大范围技能可以打破多个气球</color></u></i>，多多利用，群策群力来提高效率吧。",
+   "text": "<color=red>どんな方法でも</color>風船を攻撃して、<color=red>割って</color>ください。\\n風船を割るほど、最終評価が高くなります。\\n\\n<i><u><color=red>広範囲スキルなら複数の風船を割れます</color></u></i>。ぜひ活用して、みんなで協力して効率を上げましょう。"
+  },
   {
    "key": "S|63|1001|1",
    "bundle": "table 63",
@@ -40,6 +46,12 @@
    "text": "残り風船{0}個"
   },
   {
+   "key": "S|63|1002|0",
+   "bundle": "table 63",
+   "cn": "触发平台上的<color=red>法阵</color>，会召唤<color=red>前后的浮空平台</color>。离开法阵后，前后的法阵就会逐渐缩小消失。\n在时限内<color=red>抵达最终的大法阵</color>。\n越多人到达终点，最终的评价就会越高。\n\n如果感到困难，可以<i><u><color=red>邀请其他玩家来帮你踩住法阵</color></u></i>。",
+   "text": "台の<color=red>魔法陣</color>を踏むと、<color=red>前後の空の浮き台</color>が呼び出されます。魔法陣から離れると、前後の魔法陣は徐々に縮んで消えます。\\n制限時間内に<color=red>最後の大魔法陣にたどり着く</color>こと。\\nゴールに到達する人が多いほど、最終評価が高くなります。\\n\\nHARDと感じたら、<i><u><color=red>他のプレイヤーを招待して魔法陣を踏んでもらう</color></u></i>こともできます。"
+  },
+  {
    "key": "S|63|1002|1",
    "bundle": "table 63",
    "cn": "无",
@@ -74,6 +86,12 @@
    "bundle": "table 63",
    "cn": "抵达终点已有{0}/{1}人",
    "text": "ゴール到達者 {0}/{1}人"
+  },
+  {
+   "key": "S|63|1003|0",
+   "bundle": "table 63",
+   "cn": "在<color=red>限时</color>内，使用<color=red>鱼枪</color>不断攻击<color=red>对方的高塔</color>，让它缓缓下沉！\n一方的高塔<color=red>完全沉入海中</color>，或<color=red>时间归零</color>后游戏结束。\n\n命中越多，对方塔下沉得越快，胜利就离你越近！\n<i><u><color=red>与队友协力作战，集中火力击溃对手的高塔吧！</color></u></i>",
+   "text": "<color=red>制限時間</color>内に、<color=red>銛</color>で<color=red>相手の塔</color>を攻撃し続けて、ゆっくりと沈めよう！\\nどちらかの塔が<color=red>完全に海に沈む</color>か、<color=red>時間が0になる</color>とゲーム終了。\\n\\n命中させるほど相手の塔は速く沈み、勝利が近づく！\\n<i><u><color=red>仲間と協力して、火力を集中させ相手の塔を撃ち崩そう！</color></u></i>"
   },
   {
    "key": "S|63|1003|1",
