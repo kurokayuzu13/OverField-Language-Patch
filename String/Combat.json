@@ -1,7 +1,7 @@
 {
  "tab": "Combat",
  "language": "English",
- "count": 6963,
+ "count": 7005,
  "rows": [
   {
    "key": "S|7|1010100|0",
@@ -26752,6 +26752,12 @@
    "text": "Stack the Tiles"
   },
   {
+   "key": "S|7|40135300|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
+  },
+  {
    "key": "S|7|40135300|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -26792,6 +26798,12 @@
    "bundle": "table 7",
    "cn": "牌山·起",
    "text": "Stack the Tiles"
+  },
+  {
+   "key": "S|7|40135301|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
   },
   {
    "key": "S|7|40135301|2",
@@ -26836,6 +26848,12 @@
    "text": "Stack the Tiles"
   },
   {
+   "key": "S|7|40135302|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
+  },
+  {
    "key": "S|7|40135302|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -26876,6 +26894,12 @@
    "bundle": "table 7",
    "cn": "牌山·起",
    "text": "Stack the Tiles"
+  },
+  {
+   "key": "S|7|40135303|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
   },
   {
    "key": "S|7|40135303|2",
@@ -26920,6 +26944,12 @@
    "text": "Stack the Tiles"
   },
   {
+   "key": "S|7|40135304|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
+  },
+  {
    "key": "S|7|40135304|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -26960,6 +26990,12 @@
    "bundle": "table 7",
    "cn": "牌山·起",
    "text": "Stack the Tiles"
+  },
+  {
+   "key": "S|7|40135305|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
   },
   {
    "key": "S|7|40135305|2",
@@ -27004,6 +27040,12 @@
    "text": "Stack the Tiles"
   },
   {
+   "key": "S|7|40135306|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
+  },
+  {
    "key": "S|7|40135306|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -27044,6 +27086,12 @@
    "bundle": "table 7",
    "cn": "牌山·起",
    "text": "Stack the Tiles"
+  },
+  {
+   "key": "S|7|40135307|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
   },
   {
    "key": "S|7|40135307|2",
@@ -27088,6 +27136,12 @@
    "text": "Stack the Tiles"
   },
   {
+   "key": "S|7|40135308|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
+  },
+  {
    "key": "S|7|40135308|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -27128,6 +27182,12 @@
    "bundle": "table 7",
    "cn": "牌山·起",
    "text": "Stack the Tiles"
+  },
+  {
+   "key": "S|7|40135309|1",
+   "bundle": "table 7",
+   "cn": "来开一局麻将吧！每次使用技能时，四喜会向前方敌人的位置召唤一枚巨大麻将块落下对命中的敌人造成伤害，随后会收回麻将块，在自身周围随机生成一枚麻将块，每一张牌面花色的麻将会给四喜添加不同的增益效果。当持有四枚麻将时，会进入到听牌状态，将会根据当前牌型增强必杀技能。\n听牌规则：①万/条/筒听牌：四张相同或两对不同的万/条/筒牌；②东风听牌：四张东风或一对东风加任意另一对万/条/筒牌；③混色听牌：其余所有不符合上述条件的牌型均可达成。",
+   "text": "Let's play a round of Mahjong!<br>Each time SiXi uses this Skill, she summons a giant Mahjong tile above an enemy ahead. The tile falls, damaging enemies it strikes and again when it lands. She then retrieves the tile and generates a random Mahjong tile around herself. Each tile suit grants SiXi a different buff. Holding four Mahjong tiles puts her in Tenpai (Ready Hand), enhancing her Ultimate Skill based on the current hand.<br><br>Tenpai Rules:<br>1. Characters/Bamboos/Dots: Four identical tiles, or two different pairs from Characters, Bamboos, and Dots.<br>2. East Wind: Four East Wind tiles, or one pair of East Wind tiles and any pair of Characters, Bamboos, or Dots.<br>3. Mixed Suit: Any other four-tile hand."
   },
   {
    "key": "S|7|40135309|2",
@@ -27172,6 +27232,12 @@
    "text": "Seize the Momentum"
   },
   {
+   "key": "S|7|40135410|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
+  },
+  {
    "key": "S|7|40135410|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -27212,6 +27278,12 @@
    "bundle": "table 7",
    "cn": "牌势·碰",
    "text": "Seize the Momentum"
+  },
+  {
+   "key": "S|7|40135411|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
   },
   {
    "key": "S|7|40135411|2",
@@ -27256,6 +27328,12 @@
    "text": "Seize the Momentum"
   },
   {
+   "key": "S|7|40135412|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
+  },
+  {
    "key": "S|7|40135412|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -27296,6 +27374,12 @@
    "bundle": "table 7",
    "cn": "牌势·碰",
    "text": "Seize the Momentum"
+  },
+  {
+   "key": "S|7|40135413|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
   },
   {
    "key": "S|7|40135413|2",
@@ -27340,6 +27424,12 @@
    "text": "Seize the Momentum"
   },
   {
+   "key": "S|7|40135414|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
+  },
+  {
    "key": "S|7|40135414|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -27380,6 +27470,12 @@
    "bundle": "table 7",
    "cn": "牌势·碰",
    "text": "Seize the Momentum"
+  },
+  {
+   "key": "S|7|40135415|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
   },
   {
    "key": "S|7|40135415|2",
@@ -27424,6 +27520,12 @@
    "text": "Seize the Momentum"
   },
   {
+   "key": "S|7|40135416|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
+  },
+  {
    "key": "S|7|40135416|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -27464,6 +27566,12 @@
    "bundle": "table 7",
    "cn": "牌势·碰",
    "text": "Seize the Momentum"
+  },
+  {
+   "key": "S|7|40135417|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
   },
   {
    "key": "S|7|40135417|2",
@@ -27508,6 +27616,12 @@
    "text": "Seize the Momentum"
   },
   {
+   "key": "S|7|40135418|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
+  },
+  {
    "key": "S|7|40135418|2",
    "bundle": "table 7",
    "cn": "技能",
@@ -27548,6 +27662,12 @@
    "bundle": "table 7",
    "cn": "牌势·碰",
    "text": "Seize the Momentum"
+  },
+  {
+   "key": "S|7|40135419|1",
+   "bundle": "table 7",
+   "cn": "搓牌可是必备手法！当四喜不持有麻将时，使用技能将敌人击飞到空中，并召唤出两枚巨大麻将相互撞击爆炸，对爆炸范围内的敌人造成伤害。\n当四喜手持麻将时，她可将最后一张牌如离弦之箭般射向敌人；若已进入听牌状态，则会豪迈地将全部手牌一齐轰出，化作一道绚丽的牌浪，对命中的敌人造成范围伤害。",
+   "text": "A deft shuffle is essential!<br>If SiXi is not holding any Mahjong tiles, she summons a Tile Wall beneath enemies, dealing damage and launching them into the air. She then summons two giant tiles that deal damage when they collide with each other, then explode and deal damage to enemies in the blast area.<br>If SiXi is holding Mahjong tiles, she fires the last tile she obtained as a projectile. If she is already in Tenpai, she instead fires all four tiles in her hand at once. Each fired tile deals damage on impact, then explodes to deal damage in an area."
   },
   {
    "key": "S|7|40135419|2",
@@ -27592,6 +27712,12 @@
    "text": "Claim the Win"
   },
   {
+   "key": "S|7|40135500|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
+  },
+  {
    "key": "S|7|40135500|2",
    "bundle": "table 7",
    "cn": "必杀",
@@ -27626,6 +27752,12 @@
    "bundle": "table 7",
    "cn": "牌局·胡",
    "text": "Claim the Win"
+  },
+  {
+   "key": "S|7|40135501|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
   },
   {
    "key": "S|7|40135501|2",
@@ -27664,6 +27796,12 @@
    "text": "Claim the Win"
   },
   {
+   "key": "S|7|40135502|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
+  },
+  {
    "key": "S|7|40135502|2",
    "bundle": "table 7",
    "cn": "必杀",
@@ -27698,6 +27836,12 @@
    "bundle": "table 7",
    "cn": "牌局·胡",
    "text": "Claim the Win"
+  },
+  {
+   "key": "S|7|40135503|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
   },
   {
    "key": "S|7|40135503|2",
@@ -27736,6 +27880,12 @@
    "text": "Claim the Win"
   },
   {
+   "key": "S|7|40135504|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
+  },
+  {
    "key": "S|7|40135504|2",
    "bundle": "table 7",
    "cn": "必杀",
@@ -27770,6 +27920,12 @@
    "bundle": "table 7",
    "cn": "牌局·胡",
    "text": "Claim the Win"
+  },
+  {
+   "key": "S|7|40135505|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
   },
   {
    "key": "S|7|40135505|2",
@@ -27808,6 +27964,12 @@
    "text": "Claim the Win"
   },
   {
+   "key": "S|7|40135506|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
+  },
+  {
    "key": "S|7|40135506|2",
    "bundle": "table 7",
    "cn": "必杀",
@@ -27842,6 +28004,12 @@
    "bundle": "table 7",
    "cn": "牌局·胡",
    "text": "Claim the Win"
+  },
+  {
+   "key": "S|7|40135507|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
   },
   {
    "key": "S|7|40135507|2",
@@ -27880,6 +28048,12 @@
    "text": "Claim the Win"
   },
   {
+   "key": "S|7|40135508|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
+  },
+  {
    "key": "S|7|40135508|2",
    "bundle": "table 7",
    "cn": "必杀",
@@ -27914,6 +28088,12 @@
    "bundle": "table 7",
    "cn": "牌局·胡",
    "text": "Claim the Win"
+  },
+  {
+   "key": "S|7|40135509|1",
+   "bundle": "table 7",
+   "cn": "这一局，胡啦！四喜展开牌域，召唤四枚巨牌依次砸向战场，对命中的敌人造成伤害，随后运用自身力量驱动所有牌面向前齐射，对命中的敌人造成伤害。\n若在听牌状态下发动，更会依据牌型触发胡牌强化。①达成“混色听牌”时，必杀效果不变；②达成“万/条/筒听牌”时，将额外召唤出“牌山宝库”持续发射数枚麻将攻击敌人，对命中的敌人造成伤害；③达成“东风听牌”时，会进一步强化必杀技能，“牌山宝库”发射的麻将数量增加，火力与压制力全面提升。",
+   "text": "That's a winning hand!<br>SiXi slams four giant tiles down in sequence, damaging enemies hit, then launches them forward in a volley. The tiles deal damage on collision and explode, damaging nearby enemies.<br><br>Activating this Ultimate Skill while in Tenpai grants an effect based on the current hand:<br>1. Mixed-Suit Tenpai: The Ultimate Skill is unchanged.<br>2. Characters/Bamboos/Dots Tenpai: Also summons the Tile Wall Vault, which continuously fires Mahjong tiles at enemies.<br>3. East Wind Tenpai: Further enhances the Ultimate Skill by increasing the number of tiles fired by the Tile Wall Vault."
   },
   {
    "key": "S|7|40135509|2",
@@ -41614,6 +41794,18 @@
    "text": "Life:25000000"
   },
   {
+   "key": "S|67|10011|4",
+   "bundle": "table 67",
+   "cn": "无武器克制\n无属性克制\n图鉴加成，料理加成不生效",
+   "text": "No Weapon Triangle\nNo Attribute Restraint\nDoes not apply to Compendium bonuses or Cooking bonuses."
+  },
+  {
+   "key": "S|67|10011|5",
+   "bundle": "table 67",
+   "cn": "【八方散财】：查理向前方或周围喷射滚动的金币，并在前方创建金币堆。玩家的攻击击中金币堆时，将其向前方推动，并在命中查理时对其累计高额的Break值。\n\n【炸弹喷发】：查理在Break状态下受到攻击时，有几率向四周喷发炸弹并在短暂延迟后爆炸，爆炸命中查理自身时，对其造成大量伤害。\n【危险甜点】：查理在Break状态下受到攻击时，有几率向周围散播甜点水果，拾取时少量回复HP值、行动力值和必杀槽，同时在其前方创建一枚大型炸弹，爆炸命中查理自身时，对其造成巨量伤害。\n\n【被动技能】查理拥有更高的Break值，且Break状态持续时间比一般灰物更长。查理有60%的几率免疫眩晕等控制效果。",
+   "text": "[Spreading Wealth in All Directions]: Charlie sprays rolling gold coins in front or around, and creates a pile of gold coins in front. When the player's attack hits the gold coin pile, it will be pushed forward, and when it hits Charlie, it will accumulate a high Break value.\n\n[Bomb Eruption]: When Charlie is attacked in the Break state, there is a chance that bombs will erupt in all directions and explode after a short delay. When the explosion hits Charlie himself, it will cause a lot of damage to him.\n[Dangerous Dessert]: When Charlie is attacked in the Break state, he has a chance to scatter dessert fruits around. When picked up, a small amount of HP, mobility, and kill gauge will be restored. At the same time, a large bomb will be created in front of him. When the explosion hits Charlie himself, it will cause huge damage to him.\n\n[Passive Skill] Charlie has a higher Break value, and the Break state lasts longer than ordinary gray objects. Charlie has a 60% chance of being immune to control effects such as stun."
+  },
+  {
    "key": "S|67|10012|0",
    "bundle": "table 67",
    "cn": "疯狂的查理-II",
@@ -41636,6 +41828,18 @@
    "bundle": "table 67",
    "cn": "生命:50000000",
    "text": "Life:50000000"
+  },
+  {
+   "key": "S|67|10012|4",
+   "bundle": "table 67",
+   "cn": "无武器克制\n无属性克制\n图鉴加成，料理加成不生效",
+   "text": "No Weapon Triangle\nNo Attribute Restraint\nDoes not apply to Compendium bonuses or Cooking bonuses."
+  },
+  {
+   "key": "S|67|10012|5",
+   "bundle": "table 67",
+   "cn": "【八方散财】：查理向前方或周围喷射滚动的金币，并在前方创建金币堆。玩家的攻击击中金币堆时，将其向前方推动，并在命中查理时对其累计高额的Break值。\n\n【炸弹喷发】：查理在Break状态下受到攻击时，有几率向四周喷发炸弹并在短暂延迟后爆炸，爆炸命中查理自身时，对其造成大量伤害。\n【危险甜点】：查理在Break状态下受到攻击时，有几率向周围散播甜点水果，拾取时少量回复HP值、行动力值和必杀槽，同时在其前方创建一枚大型炸弹，爆炸命中查理自身时，对其造成巨量伤害。\n\n【被动技能】查理拥有更高的Break值，且Break状态持续时间比一般灰物更长。查理有60%的几率免疫眩晕等控制效果。",
+   "text": "[Spreading Wealth in All Directions]: Charlie sprays rolling gold coins in front or around, and creates a pile of gold coins in front. When the player's attack hits the gold coin pile, it will be pushed forward, and when it hits Charlie, it will accumulate a high Break value.\n\n[Bomb Eruption]: When Charlie is attacked in the Break state, there is a chance that bombs will erupt in all directions and explode after a short delay. When the explosion hits Charlie himself, it will cause a lot of damage to him.\n[Dangerous Dessert]: When Charlie is attacked in the Break state, he has a chance to scatter dessert fruits around. When picked up, a small amount of HP, mobility, and kill gauge will be restored. At the same time, a large bomb will be created in front of him. When the explosion hits Charlie himself, it will cause huge damage to him.\n\n[Passive Skill] Charlie has a higher Break value, and the Break state lasts longer than ordinary gray objects. Charlie has a 60% chance of being immune to control effects such as stun."
   },
   {
    "key": "S|67|10013|0",
@@ -41662,6 +41866,18 @@
    "text": "Life:200000000"
   },
   {
+   "key": "S|67|10013|4",
+   "bundle": "table 67",
+   "cn": "无武器克制\n无属性克制\n图鉴加成，料理加成不生效",
+   "text": "No Weapon Triangle\nNo Attribute Restraint\nDoes not apply to Compendium bonuses or Cooking bonuses."
+  },
+  {
+   "key": "S|67|10013|5",
+   "bundle": "table 67",
+   "cn": "【八方散财】：查理向前方或周围喷射滚动的金币，并在前方创建金币堆。玩家的攻击击中金币堆时，将其向前方推动，并在命中查理时对其累计高额的Break值。\n\n【炸弹喷发】：查理在Break状态下受到攻击时，有几率向四周喷发炸弹并在短暂延迟后爆炸，爆炸命中查理自身时，对其造成大量伤害。\n【危险甜点】：查理在Break状态下受到攻击时，有几率向周围散播甜点水果，拾取时少量回复HP值、行动力值和必杀槽，同时在其前方创建一枚大型炸弹，爆炸命中查理自身时，对其造成巨量伤害。\n\n【被动技能】查理拥有更高的Break值，且Break状态持续时间比一般灰物更长。查理有60%的几率免疫眩晕等控制效果。",
+   "text": "[Spreading Wealth in All Directions]: Charlie sprays rolling gold coins in front or around, and creates a pile of gold coins in front. When the player's attack hits the gold coin pile, it will be pushed forward, and when it hits Charlie, it will accumulate a high Break value.\n\n[Bomb Eruption]: When Charlie is attacked in the Break state, there is a chance that bombs will erupt in all directions and explode after a short delay. When the explosion hits Charlie himself, it will cause a lot of damage to him.\n[Dangerous Dessert]: When Charlie is attacked in the Break state, he has a chance to scatter dessert fruits around. When picked up, a small amount of HP, mobility, and kill gauge will be restored. At the same time, a large bomb will be created in front of him. When the explosion hits Charlie himself, it will cause huge damage to him.\n\n[Passive Skill] Charlie has a higher Break value, and the Break state lasts longer than ordinary gray objects. Charlie has a 60% chance of being immune to control effects such as stun."
+  },
+  {
    "key": "S|67|10021|0",
    "bundle": "table 67",
    "cn": "恶灵斩藏-I",
@@ -41684,6 +41900,18 @@
    "bundle": "table 67",
    "cn": "生命:25000000",
    "text": "Life:25000000"
+  },
+  {
+   "key": "S|67|10021|4",
+   "bundle": "table 67",
+   "cn": "无武器克制\n无属性克制\n图鉴加成，料理加成不生效",
+   "text": "No Weapon Triangle\nNo Attribute Restraint\nDoes not apply to Compendium bonuses or Cooking bonuses."
+  },
+  {
+   "key": "S|67|10021|5",
+   "bundle": "table 67",
+   "cn": "【特殊技能】\n[邪恶化身]：恶灵斩藏在生命值低于50%时会解放恶魔之力，短暂蓄力后在周身施放大范围斩击，并提高自身的移动速度和造成的Break值，同时提高自身所受到的伤害值。\n\n[空间撕裂]：恶灵斩藏在生命值低于50%时会追加施放空间撕裂技能，对前方短距离内的命中的目标造成多段高额伤害。\n\n【被动技能】\n恶灵斩藏拥有更高的Break值，且有70%的几率免疫眩晕、睡眠等控制效果，在生命值被削弱后，受到玩家的攻击时会承受更多的伤害。",
+   "text": "[Special Skill]\n[Demon Avatar]: When Eling Zangzang's Health drops below 50%, she unleashes demonic power, briefly Charges, and casts a wide-range Slashing attack around herself, increasing her own movement speed and Break Value dealt, while also increasing the damage received.\n\n[field Tear]: When Eling Zangzang's Health drops below 50%, she additionally casts the field Tear skill, dealing multiple instances of high damage to targets hit within a short range in front.\n\n[Passive Skill]\nEling Zangzang possesses higher Break Value, and has a 70% chance to be immune to Stun, Sleep, and other control effects. After Health is reduced, she takes more damage when attacked by players."
   },
   {
    "key": "S|67|10022|0",
@@ -41710,6 +41938,18 @@
    "text": "Life:50000000"
   },
   {
+   "key": "S|67|10022|4",
+   "bundle": "table 67",
+   "cn": "无武器克制\n无属性克制\n图鉴加成，料理加成不生效",
+   "text": "No Weapon Triangle\nNo Attribute Restraint\nIllustration and Cooking bonuses are not applied"
+  },
+  {
+   "key": "S|67|10022|5",
+   "bundle": "table 67",
+   "cn": "【特殊技能】\n[邪恶化身]：恶灵斩藏在生命值低于50%时会解放恶魔之力，短暂蓄力后在周身施放大范围斩击，并提高自身的移动速度和造成的Break值，同时提高自身所受到的伤害值。\n\n[空间撕裂]：恶灵斩藏在生命值低于50%时会追加施放空间撕裂技能，对前方短距离内的命中的目标造成多段高额伤害。\n\n【被动技能】\n恶灵斩藏拥有更高的Break值，且有70%的几率免疫眩晕、睡眠等控制效果，在生命值被削弱后，受到玩家的攻击时会承受更多的伤害。",
+   "text": "[Special Skill]\n[Demon Avatar]: When Eling Zangzang's Health drops below 50%, she unleashes demonic power, briefly Charges, and casts a wide-range Slashing attack around herself, increasing her own movement speed and Break Value dealt, while also increasing the damage received.\n\n[field Tear]: When Eling Zangzang's Health drops below 50%, she additionally casts the field Tear skill, dealing multiple instances of high damage to targets hit within a short range in front.\n\n[Passive Skill]\nEling Zangzang possesses higher Break Value, and has a 70% chance to be immune to Stun, Sleep, and other control effects. After Health is reduced, she takes more damage when attacked by players."
+  },
+  {
    "key": "S|67|10023|0",
    "bundle": "table 67",
    "cn": "恶灵斩藏-III",
@@ -41732,6 +41972,18 @@
    "bundle": "table 67",
    "cn": "生命:400000000",
    "text": "Life:200000000"
+  },
+  {
+   "key": "S|67|10023|4",
+   "bundle": "table 67",
+   "cn": "无武器克制\n无属性克制\n图鉴加成，料理加成不生效",
+   "text": "No Weapon Triangle\nNo Attribute Restraint\nDex and Cooking bonuses do not apply"
+  },
+  {
+   "key": "S|67|10023|5",
+   "bundle": "table 67",
+   "cn": "【特殊技能】\n[邪恶化身]：恶灵斩藏在生命值低于50%时会解放恶魔之力，短暂蓄力后在周身施放大范围斩击，并提高自身的移动速度和造成的Break值，同时提高自身所受到的伤害值。\n\n[空间撕裂]：恶灵斩藏在生命值低于50%时会追加施放空间撕裂技能，对前方短距离内的命中的目标造成多段高额伤害。\n\n【被动技能】\n恶灵斩藏拥有更高的Break值，且有70%的几率免疫眩晕、睡眠等控制效果，在生命值被削弱后，受到玩家的攻击时会承受更多的伤害。",
+   "text": "[Special Skill]\n[Demon Avatar]: When Eling Zangzang's Health drops below 50%, she unleashes demonic power, briefly Charges, and casts a wide-range Slashing attack around herself, increasing her own movement speed and Break Value dealt, while also increasing the damage received.\n\n[field Tear]: When Eling Zangzang's Health drops below 50%, she additionally casts the field Tear skill, dealing multiple instances of high damage to targets hit within a short range in front.\n\n[Passive Skill]\nEling Zangzang possesses higher Break Value, and has a 70% chance to be immune to Stun, Sleep, and other control effects. After Health is reduced, she takes more damage when attacked by players."
   },
   {
    "key": "S|7|4020100|0",

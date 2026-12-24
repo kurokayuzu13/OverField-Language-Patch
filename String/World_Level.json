@@ -1,13 +1,79 @@
 {
- "tab": "World_Level",
+ "tab": "World Level",
  "language": "English",
- "count": 1,
+ "count": 12,
  "rows": [
   {
    "key": "S|58|1|0",
    "bundle": "table 58",
    "cn": "无",
    "text": "None"
+  },
+  {
+   "key": "S|58|1|1",
+   "bundle": "table 58",
+   "cn": "遭遇战敌人最高等级提升至39级\n地图内宝箱金可获得装备最高等级提升至39级",
+   "text": "Max enemy level in Encounter Battles raised to 39.\nGold chests on the map can now yield gear up to Lv.39."
+  },
+  {
+   "key": "S|58|2|0",
+   "bundle": "table 58",
+   "cn": "主控角色等级40+\n队伍平均等级35+",
+   "text": "Main character reaches Lv.40+\nTeam average level reaches 35+"
+  },
+  {
+   "key": "S|58|2|1",
+   "bundle": "table 58",
+   "cn": "遭遇战敌人最高等级提升至49级\n地图内宝箱金币数量提升25%\n地图内宝箱金可获得装备最高等级提升至49级\n遭遇战、地图宝箱获得装备紫色及以上品质概率提升19%",
+   "text": "Max enemy level in Encounter Battles raised to 49.\nGold in chests on the map increased by 25%.\nGold chests on the map can now yield gear up to Lv.49.\n19% higher chance to obtain Epic or better gear from Encounter Battles and chests on the map."
+  },
+  {
+   "key": "S|58|3|0",
+   "bundle": "table 58",
+   "cn": "主控角色等级50+\n队伍平均等级40+",
+   "text": "Main character reaches Lv.50+\nTeam average level reaches 40+"
+  },
+  {
+   "key": "S|58|3|1",
+   "bundle": "table 58",
+   "cn": "遭遇战敌人最高等级提升至59级\n地图内宝箱金币数量提升50%\n地图内宝箱金可获得装备最高等级提升至59级\n遭遇战、地图宝箱获得装备紫色及以上品质概率提升36%",
+   "text": "Max enemy level in Encounter Battles raised to 59.\nGold in chests on the map increased by 50%.\nGold chests on the map can now yield gear up to Lv.59.\n36% higher chance to obtain Epic or better gear from Encounter Battles and chests on the map."
+  },
+  {
+   "key": "S|58|4|0",
+   "bundle": "table 58",
+   "cn": "主控角色等级60+\n队伍平均等级50+",
+   "text": "Main character reaches Lv.60+\nTeam average level reaches 50+"
+  },
+  {
+   "key": "S|58|4|1",
+   "bundle": "table 58",
+   "cn": "遭遇战敌人最高等级提升至75级\n地图内宝箱金币数量提升75%\n地图内宝箱金可获得装备最高等级提升，玩家等级35-38级时最高为69级，玩家等级39级或以上时最高为79级\n遭遇战、地图宝箱获得装备紫色及以上品质概率提升52%",
+   "text": "Max enemy level in Encounter Battles raised to 75.\nGold in chests on the map increased by 75%.\nMax gear level from gold chests on the map increased: up to 69 for Lv.35–38 players, and up to 79 for Lv.39+ players.\n52% higher chance to obtain Epic or better gear from Encounter Battles and chests on the map."
+  },
+  {
+   "key": "S|58|5|0",
+   "bundle": "table 58",
+   "cn": "主控角色等级70+\n队伍平均等级55+",
+   "text": "Main character reaches Lv.70+\nTeam average level reaches 55+"
+  },
+  {
+   "key": "S|58|5|1",
+   "bundle": "table 58",
+   "cn": "遭遇战敌人最高等级提升至89级\n地图内宝箱金币数量提升100%\n地图内宝箱金可获得装备最高等级提升，玩家等级40-41级时最高为79级，玩家等级42级或以上时最高为89级\n遭遇战、地图宝箱获得装备紫色及以上品质概率提升67%",
+   "text": "Max enemy level in Encounter Battles raised to 89.\nGold in chests on the map increased by 100%.\nMax gear level from gold chests on the map increased: up to 79 for Lv.40–41 players, and up to 89 for Lv.42+ players.\n67% higher chance to obtain Epic or better gear from Encounter Battles and chests on the map."
+  },
+  {
+   "key": "S|58|6|0",
+   "bundle": "table 58",
+   "cn": "主控角色等级80+\n队伍平均等级65+",
+   "text": "Main character reaches Lv.80+\nTeam average level reaches 65+"
+  },
+  {
+   "key": "S|58|6|1",
+   "bundle": "table 58",
+   "cn": "遭遇战敌人最高等级提升至100级\n地图内宝箱金币数量提升125%\n地图内宝箱金可获得装备最高等级提升至100级\n遭遇战、地图宝箱获得装备紫色及以上品质概率提升80%",
+   "text": "Max enemy level in Encounter Battles raised to 100.\nGold in chests on the map increased by 125%.\nGold chests on the map can now yield gear up to Lv.100.\n80% higher chance to obtain Epic or better gear from Encounter Battles and chests on the map."
   }
  ]
 }

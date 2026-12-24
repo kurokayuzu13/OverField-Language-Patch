@@ -1,7 +1,7 @@
 {
  "tab": "PATCH",
  "language": "English",
- "count": 1692,
+ "count": 2339,
  "rows": [
   {
    "key": "-9002250346277403431:GuideName:0",
@@ -10154,6 +10154,3888 @@
    "bundle": "fa3dcb4681f7ab4b21f36ab786b3c7eb",
    "cn": "手工艺",
    "text": "Handicraft"
+  },
+  {
+   "key": "NEW|1694",
+   "bundle": "",
+   "cn": "CN",
+   "text": "EN"
+  },
+  {
+   "key": "NEW|1695",
+   "bundle": "",
+   "cn": "胜利条件",
+   "text": "Victory Condition"
+  },
+  {
+   "key": "NEW|1696",
+   "bundle": "",
+   "cn": "示例文本",
+   "text": "Sample Text"
+  },
+  {
+   "key": "NEW|1697",
+   "bundle": "",
+   "cn": "添加",
+   "text": "Add"
+  },
+  {
+   "key": "NEW|1698",
+   "bundle": "",
+   "cn": "阿达撒旦",
+   "text": "Ada Satan"
+  },
+  {
+   "key": "NEW|1699",
+   "bundle": "",
+   "cn": "挑战 - 限时赛跑",
+   "text": "Challenge - Time Race"
+  },
+  {
+   "key": "NEW|1700",
+   "bundle": "",
+   "cn": "一般宝箱_09",
+   "text": "Normal Chest 09"
+  },
+  {
+   "key": "NEW|1701",
+   "bundle": "",
+   "cn": "一般宝箱_05",
+   "text": "Normal Chest 05"
+  },
+  {
+   "key": "NEW|1702",
+   "bundle": "",
+   "cn": "一般宝箱_08",
+   "text": "Normal Chest 08"
+  },
+  {
+   "key": "NEW|1703",
+   "bundle": "",
+   "cn": "一般宝箱_02",
+   "text": "Normal Chest 02"
+  },
+  {
+   "key": "NEW|1704",
+   "bundle": "",
+   "cn": "小月亮",
+   "text": "Little Moon"
+  },
+  {
+   "key": "NEW|1705",
+   "bundle": "",
+   "cn": "任务名称",
+   "text": "Quest Name"
+  },
+  {
+   "key": "NEW|1706",
+   "bundle": "",
+   "cn": "一次性宝箱",
+   "text": "One-Time Chest"
+  },
+  {
+   "key": "NEW|1707",
+   "bundle": "",
+   "cn": "副本名称",
+   "text": "Dungeon Name"
+  },
+  {
+   "key": "NEW|1708",
+   "bundle": "",
+   "cn": "支线任务",
+   "text": "Side Quest"
+  },
+  {
+   "key": "NEW|1709",
+   "bundle": "",
+   "cn": "日常事件",
+   "text": "Daily Event"
+  },
+  {
+   "key": "NEW|1710",
+   "bundle": "",
+   "cn": "Event1011241_面具",
+   "text": "Event1011241_Mask"
+  },
+  {
+   "key": "NEW|1711",
+   "bundle": "",
+   "cn": "景点",
+   "text": "Scenic Spot"
+  },
+  {
+   "key": "NEW|1712",
+   "bundle": "",
+   "cn": "道具名字",
+   "text": "Item Name"
+  },
+  {
+   "key": "NEW|1713",
+   "bundle": "",
+   "cn": "请从起点开始!",
+   "text": "Please start from the starting point!"
+  },
+  {
+   "key": "NEW|1714",
+   "bundle": "",
+   "cn": "蝴蝶结",
+   "text": "Ribbon"
+  },
+  {
+   "key": "NEW|1715",
+   "bundle": "",
+   "cn": "收集金币",
+   "text": "Collect Coins"
+  },
+  {
+   "key": "NEW|1716",
+   "bundle": "",
+   "cn": "脚底烟雾",
+   "text": "Foot Smoke"
+  },
+  {
+   "key": "NEW|1717",
+   "bundle": "",
+   "cn": "距离终点:",
+   "text": "Distance to Goal:"
+  },
+  {
+   "key": "NEW|1718",
+   "bundle": "",
+   "cn": "从起点出发，抵达终点",
+   "text": "Start from the start and reach the goal"
+  },
+  {
+   "key": "NEW|1719",
+   "bundle": "",
+   "cn": "挑战未触发，经过起点开始",
+   "text": "Challenge not triggered; pass the start point to begin"
+  },
+  {
+   "key": "NEW|1720",
+   "bundle": "",
+   "cn": "副本提示",
+   "text": "Dungeon Tip"
+  },
+  {
+   "key": "NEW|1721",
+   "bundle": "",
+   "cn": "竞速挑战",
+   "text": "Time Race Challenge"
+  },
+  {
+   "key": "NEW|1722",
+   "bundle": "",
+   "cn": "蝴蝶结蝴蝶",
+   "text": "Ribbon Butterfly"
+  },
+  {
+   "key": "NEW|1723",
+   "bundle": "",
+   "cn": "副本区域装置",
+   "text": "Dungeon Area Device"
+  },
+  {
+   "key": "NEW|1724",
+   "bundle": "",
+   "cn": "词条内容",
+   "text": "Affix Content"
+  },
+  {
+   "key": "NEW|1725",
+   "bundle": "",
+   "cn": "法阵还剩：",
+   "text": "Magic Circle Remaining:"
+  },
+  {
+   "key": "NEW|1726",
+   "bundle": "",
+   "cn": "开关",
+   "text": "Switch"
+  },
+  {
+   "key": "NEW|1727",
+   "bundle": "",
+   "cn": "请从七点开始！",
+   "text": "Please start from seven o'clock!"
+  },
+  {
+   "key": "NEW|1728",
+   "bundle": "",
+   "cn": "强度",
+   "text": "Intensity"
+  },
+  {
+   "key": "NEW|1729",
+   "bundle": "",
+   "cn": "杀怪1",
+   "text": "Monster Kills 1"
+  },
+  {
+   "key": "NEW|1730",
+   "bundle": "",
+   "cn": "扫垃圾",
+   "text": "Sweep Trash"
+  },
+  {
+   "key": "NEW|1731",
+   "bundle": "",
+   "cn": "来源说明",
+   "text": "Source Info"
+  },
+  {
+   "key": "NEW|1732",
+   "bundle": "",
+   "cn": "请打破气球！",
+   "text": "Pop the balloons!"
+  },
+  {
+   "key": "NEW|1733",
+   "bundle": "",
+   "cn": "随机月亮",
+   "text": "Random Moon"
+  },
+  {
+   "key": "NEW|1734",
+   "bundle": "",
+   "cn": "月石碎片",
+   "text": "Moonstone Fragment"
+  },
+  {
+   "key": "NEW|1735",
+   "bundle": "",
+   "cn": "音阶收集",
+   "text": "Scale Collection"
+  },
+  {
+   "key": "NEW|1736",
+   "bundle": "",
+   "cn": "传送门",
+   "text": "Portal"
+  },
+  {
+   "key": "NEW|1737",
+   "bundle": "",
+   "cn": "是住在魔法森林中的一位人偶师",
+   "text": "A puppeteer who lives in the magic forest"
+  },
+  {
+   "key": "NEW|1738",
+   "bundle": "",
+   "cn": "动作月亮",
+   "text": "Action Moon"
+  },
+  {
+   "key": "NEW|1739",
+   "bundle": "",
+   "cn": "每日限购  20",
+   "text": "Daily Limit  20"
+  },
+  {
+   "key": "NEW|1740",
+   "bundle": "",
+   "cn": "00天00小时",
+   "text": "00d 00h"
+  },
+  {
+   "key": "NEW|1741",
+   "bundle": "",
+   "cn": "按钮",
+   "text": "Button"
+  },
+  {
+   "key": "NEW|1742",
+   "bundle": "",
+   "cn": "期间限定",
+   "text": "Limited Time"
+  },
+  {
+   "key": "NEW|1743",
+   "bundle": "",
+   "cn": "信号干扰源",
+   "text": "Signal Jammer"
+  },
+  {
+   "key": "NEW|1744",
+   "bundle": "",
+   "cn": "距离",
+   "text": "Distance"
+  },
+  {
+   "key": "NEW|1745",
+   "bundle": "",
+   "cn": "角色攻击力+50%",
+   "text": "Character ATK +50%"
+  },
+  {
+   "key": "NEW|1746",
+   "bundle": "",
+   "cn": "爱丽丝",
+   "text": "Alice"
+  },
+  {
+   "key": "NEW|1747",
+   "bundle": "",
+   "cn": "帮助",
+   "text": "Help"
+  },
+  {
+   "key": "NEW|1748",
+   "bundle": "",
+   "cn": "糖果B",
+   "text": "Candy B"
+  },
+  {
+   "key": "NEW|1749",
+   "bundle": "",
+   "cn": "动画机关",
+   "text": "Animated Mechanism"
+  },
+  {
+   "key": "NEW|1750",
+   "bundle": "",
+   "cn": "- 礼装名字 -",
+   "text": "- Outfit Name -"
+  },
+  {
+   "key": "NEW|1751",
+   "bundle": "",
+   "cn": "连击雪人",
+   "text": "Combo Snowman"
+  },
+  {
+   "key": "NEW|1752",
+   "bundle": "",
+   "cn": "在线",
+   "text": "Online"
+  },
+  {
+   "key": "NEW|1753",
+   "bundle": "",
+   "cn": "5天16小时",
+   "text": "5d 16h"
+  },
+  {
+   "key": "NEW|1754",
+   "bundle": "",
+   "cn": "按顺序为花盆浇水",
+   "text": "Water the flowerpots in order"
+  },
+  {
+   "key": "NEW|1755",
+   "bundle": "",
+   "cn": "道具商店",
+   "text": "Item Shop"
+  },
+  {
+   "key": "NEW|1756",
+   "bundle": "",
+   "cn": "这里显示的是玩家的签名",
+   "text": "The player's signature appears here"
+  },
+  {
+   "key": "NEW|1757",
+   "bundle": "",
+   "cn": "场地战",
+   "text": "Field Battle"
+  },
+  {
+   "key": "NEW|1758",
+   "bundle": "",
+   "cn": "剩余花盆：",
+   "text": "Flowerpots left:"
+  },
+  {
+   "key": "NEW|1759",
+   "bundle": "",
+   "cn": "成功制作什么什么道具！\\n成功制作什么什么道具获得什么什么道具经验加20！\\n成功制作什么什么道具！\\n成功制作什么什么道具！",
+   "text": "Successfully crafted Something!\\nSuccessfully crafted Something and gained 20 Something EXP!\\nSuccessfully crafted Something!\\nSuccessfully crafted Something!"
+  },
+  {
+   "key": "NEW|1760",
+   "bundle": "",
+   "cn": "千刃的叙事诗",
+   "text": "Thousand Blade Saga"
+  },
+  {
+   "key": "NEW|1761",
+   "bundle": "",
+   "cn": "Event1060361_采集点",
+   "text": "Event1060361_Gathering Point"
+  },
+  {
+   "key": "NEW|1762",
+   "bundle": "",
+   "cn": "本月限购：0",
+   "text": "This Month's Limit: 0"
+  },
+  {
+   "key": "NEW|1763",
+   "bundle": "",
+   "cn": "功能描述",
+   "text": "Feature Description"
+  },
+  {
+   "key": "NEW|1764",
+   "bundle": "",
+   "cn": "Event1000891_篝火",
+   "text": "Event1000891_Bonfire"
+  },
+  {
+   "key": "NEW|1765",
+   "bundle": "",
+   "cn": "无法行动的目标收到的伤害提升100%",
+   "text": "Targets that cannot act take 100% more damage"
+  },
+  {
+   "key": "NEW|1766",
+   "bundle": "",
+   "cn": "放生",
+   "text": "Release"
+  },
+  {
+   "key": "NEW|1767",
+   "bundle": "",
+   "cn": "兔的完美算术教师",
+   "text": "Rabbit's Perfect Arithmetic Teacher"
+  },
+  {
+   "key": "NEW|1768",
+   "bundle": "",
+   "cn": "狗",
+   "text": "Dog"
+  },
+  {
+   "key": "NEW|1769",
+   "bundle": "",
+   "cn": "执行",
+   "text": "Execute"
+  },
+  {
+   "key": "NEW|1770",
+   "bundle": "",
+   "cn": "挚友",
+   "text": "Best Friend"
+  },
+  {
+   "key": "NEW|1771",
+   "bundle": "",
+   "cn": "卡珊德拉的世界",
+   "text": "Cassandra's World"
+  },
+  {
+   "key": "NEW|1772",
+   "bundle": "",
+   "cn": "被动效果描述",
+   "text": "Passive Effect Description"
+  },
+  {
+   "key": "NEW|1773",
+   "bundle": "",
+   "cn": "标签1",
+   "text": "Tag 1"
+  },
+  {
+   "key": "NEW|1774",
+   "bundle": "",
+   "cn": "蝴蝶猫猫",
+   "text": "Ribbon Kitty"
+  },
+  {
+   "key": "NEW|1775",
+   "bundle": "",
+   "cn": "道具名称",
+   "text": "Item Name"
+  },
+  {
+   "key": "NEW|1776",
+   "bundle": "",
+   "cn": "任务标题",
+   "text": "Quest Title"
+  },
+  {
+   "key": "NEW|1777",
+   "bundle": "",
+   "cn": "串糖葫芦",
+   "text": "Tanghulu Skewer"
+  },
+  {
+   "key": "NEW|1778",
+   "bundle": "",
+   "cn": "属性名",
+   "text": "Attribute Name"
+  },
+  {
+   "key": "NEW|1779",
+   "bundle": "",
+   "cn": "控制器",
+   "text": "Controller"
+  },
+  {
+   "key": "NEW|1780",
+   "bundle": "",
+   "cn": "铭文效果描述",
+   "text": "Inscription Effect Description"
+  },
+  {
+   "key": "NEW|1781",
+   "bundle": "",
+   "cn": "按排名",
+   "text": "By Rank"
+  },
+  {
+   "key": "NEW|1782",
+   "bundle": "",
+   "cn": "持续命中",
+   "text": "Continuous Hit"
+  },
+  {
+   "key": "NEW|1783",
+   "bundle": "",
+   "cn": "光圈",
+   "text": "Aperture"
+  },
+  {
+   "key": "NEW|1784",
+   "bundle": "",
+   "cn": "叶片旋转",
+   "text": "Leaf Rotation"
+  },
+  {
+   "key": "NEW|1785",
+   "bundle": "",
+   "cn": "引导界面-家具引导五",
+   "text": "Guide Screen - Furniture Guide 5"
+  },
+  {
+   "key": "NEW|1786",
+   "bundle": "",
+   "cn": "引导界面-家具引导八",
+   "text": "Guide Screen - Furniture Guide 8"
+  },
+  {
+   "key": "NEW|1787",
+   "bundle": "",
+   "cn": "适配",
+   "text": "Fit"
+  },
+  {
+   "key": "NEW|1788",
+   "bundle": "",
+   "cn": "精选",
+   "text": "Featured"
+  },
+  {
+   "key": "NEW|1789",
+   "bundle": "",
+   "cn": "温度",
+   "text": "Temperature"
+  },
+  {
+   "key": "NEW|1790",
+   "bundle": "",
+   "cn": "今日热门",
+   "text": "Today's Hot"
+  },
+  {
+   "key": "NEW|1791",
+   "bundle": "",
+   "cn": "采集实验样本",
+   "text": "Collect Experiment Samples"
+  },
+  {
+   "key": "NEW|1792",
+   "bundle": "",
+   "cn": "拟态空间",
+   "text": "Mimic Space"
+  },
+  {
+   "key": "NEW|1793",
+   "bundle": "",
+   "cn": "色相转移",
+   "text": "Hue Shift"
+  },
+  {
+   "key": "NEW|1794",
+   "bundle": "",
+   "cn": "大锤章鱼",
+   "text": "Hammer Octopus"
+  },
+  {
+   "key": "NEW|1795",
+   "bundle": "",
+   "cn": "模糊",
+   "text": "Blur"
+  },
+  {
+   "key": "NEW|1796",
+   "bundle": "",
+   "cn": "稳定器",
+   "text": "Stabilizer"
+  },
+  {
+   "key": "NEW|1797",
+   "bundle": "",
+   "cn": "技能描述",
+   "text": "Skill Description"
+  },
+  {
+   "key": "NEW|1798",
+   "bundle": "",
+   "cn": "色彩调整",
+   "text": "Color Adjustment"
+  },
+  {
+   "key": "NEW|1799",
+   "bundle": "",
+   "cn": "弱魔法",
+   "text": "Weak Magic"
+  },
+  {
+   "key": "NEW|1800",
+   "bundle": "",
+   "cn": "奖励详情",
+   "text": "Reward Details"
+  },
+  {
+   "key": "NEW|1801",
+   "bundle": "",
+   "cn": "战斗宝箱_01",
+   "text": "Battle Chest_01"
+  },
+  {
+   "key": "NEW|1802",
+   "bundle": "",
+   "cn": "偏移",
+   "text": "Offset"
+  },
+  {
+   "key": "NEW|1803",
+   "bundle": "",
+   "cn": "3天17小时36分",
+   "text": "3d 17h 36m"
+  },
+  {
+   "key": "NEW|1804",
+   "bundle": "",
+   "cn": "显示全部",
+   "text": "Show All"
+  },
+  {
+   "key": "NEW|1805",
+   "bundle": "",
+   "cn": "弱射击",
+   "text": "Weak Shot"
+  },
+  {
+   "key": "NEW|1806",
+   "bundle": "",
+   "cn": "瓶中世界",
+   "text": "World in a Bottle"
+  },
+  {
+   "key": "NEW|1807",
+   "bundle": "",
+   "cn": "该装备无法升星",
+   "text": "This equipment cannot be starred up"
+  },
+  {
+   "key": "NEW|1808",
+   "bundle": "",
+   "cn": "我的分享",
+   "text": "My Shares"
+  },
+  {
+   "key": "NEW|1809",
+   "bundle": "",
+   "cn": "扳手开关",
+   "text": "Wrench Switch"
+  },
+  {
+   "key": "NEW|1810",
+   "bundle": "",
+   "cn": "技术支援",
+   "text": "Technical Support"
+  },
+  {
+   "key": "NEW|1811",
+   "bundle": "",
+   "cn": "4位",
+   "text": "4th"
+  },
+  {
+   "key": "NEW|1812",
+   "bundle": "",
+   "cn": "最近制作",
+   "text": "Recently Crafted"
+  },
+  {
+   "key": "NEW|1813",
+   "bundle": "",
+   "cn": "这里显示道具名字",
+   "text": "Item name is shown here"
+  },
+  {
+   "key": "NEW|1814",
+   "bundle": "",
+   "cn": "上层空间[01]",
+   "text": "Upper Space [01]"
+  },
+  {
+   "key": "NEW|1815",
+   "bundle": "",
+   "cn": "畸变倒计时：0天0小时",
+   "text": "Distortion Countdown: 0d 0h"
+  },
+  {
+   "key": "NEW|1816",
+   "bundle": "",
+   "cn": "配件效果",
+   "text": "Accessory Effect"
+  },
+  {
+   "key": "NEW|1817",
+   "bundle": "",
+   "cn": "玩家的名词",
+   "text": "Player's Noun"
+  },
+  {
+   "key": "NEW|1818",
+   "bundle": "",
+   "cn": "队伍名称\\n有两行字",
+   "text": "Team Name\\ntwo lines"
+  },
+  {
+   "key": "NEW|1819",
+   "bundle": "",
+   "cn": "色调",
+   "text": "Tone"
+  },
+  {
+   "key": "NEW|1820",
+   "bundle": "",
+   "cn": "怪物名称",
+   "text": "Monster Name"
+  },
+  {
+   "key": "NEW|1821",
+   "bundle": "",
+   "cn": "叶片数",
+   "text": "Leaf Count"
+  },
+  {
+   "key": "NEW|1822",
+   "bundle": "",
+   "cn": "4~6人",
+   "text": "4-6 Players"
+  },
+  {
+   "key": "NEW|1823",
+   "bundle": "",
+   "cn": "被遗忘的记忆[02]",
+   "text": "Forgotten Memory [02]"
+  },
+  {
+   "key": "NEW|1824",
+   "bundle": "",
+   "cn": "耐久度：300",
+   "text": "Durability: 300"
+  },
+  {
+   "key": "NEW|1825",
+   "bundle": "",
+   "cn": "闪烁",
+   "text": "Flicker"
+  },
+  {
+   "key": "NEW|1826",
+   "bundle": "",
+   "cn": "对比度",
+   "text": "Contrast"
+  },
+  {
+   "key": "NEW|1827",
+   "bundle": "",
+   "cn": "时钟场景-推进战4",
+   "text": "Clock Scene - Push Battle 4"
+  },
+  {
+   "key": "NEW|1828",
+   "bundle": "",
+   "cn": "平滑度",
+   "text": "Smoothness"
+  },
+  {
+   "key": "NEW|1829",
+   "bundle": "",
+   "cn": "色差",
+   "text": "Chromatic Aberration"
+  },
+  {
+   "key": "NEW|1830",
+   "bundle": "",
+   "cn": "灰物图签",
+   "text": "Ashen Encyclopedia"
+  },
+  {
+   "key": "NEW|1831",
+   "bundle": "",
+   "cn": "提示内容",
+   "text": "Hint Content"
+  },
+  {
+   "key": "NEW|1832",
+   "bundle": "",
+   "cn": "按钮子节点",
+   "text": "Button Child Node"
+  },
+  {
+   "key": "NEW|1833",
+   "bundle": "",
+   "cn": "灰物回报",
+   "text": "Ashen Reward"
+  },
+  {
+   "key": "NEW|1834",
+   "bundle": "",
+   "cn": "爱丽丝威震天",
+   "text": "Alice Megatron"
+  },
+  {
+   "key": "NEW|1835",
+   "bundle": "",
+   "cn": "畸变区域全区域探索时间少于300秒",
+   "text": "Explore the entire distortion area in under 300 seconds"
+  },
+  {
+   "key": "NEW|1836",
+   "bundle": "",
+   "cn": "曝光",
+   "text": "Exposure"
+  },
+  {
+   "key": "NEW|1837",
+   "bundle": "",
+   "cn": "饱和度",
+   "text": "Saturation"
+  },
+  {
+   "key": "NEW|1838",
+   "bundle": "",
+   "cn": "240秒内通关",
+   "text": "Clear within 240 seconds"
+  },
+  {
+   "key": "NEW|1839",
+   "bundle": "",
+   "cn": "缩放",
+   "text": "Scale"
+  },
+  {
+   "key": "NEW|1840",
+   "bundle": "",
+   "cn": "阴影高光",
+   "text": "Shadow Highlights"
+  },
+  {
+   "key": "NEW|1841",
+   "bundle": "",
+   "cn": "收集10篇探索笔记",
+   "text": "Collect 10 Exploration Notes"
+  },
+  {
+   "key": "NEW|1842",
+   "bundle": "",
+   "cn": "白平衡",
+   "text": "White Balance"
+  },
+  {
+   "key": "NEW|1843",
+   "bundle": "",
+   "cn": "填写地址",
+   "text": "Enter Address"
+  },
+  {
+   "key": "NEW|1844",
+   "bundle": "",
+   "cn": "总计烹饪料理10次",
+   "text": "Cook 10 dishes in total"
+  },
+  {
+   "key": "NEW|1845",
+   "bundle": "",
+   "cn": "隔热竹制鱼竿E",
+   "text": "Insulated Bamboo Rod E"
+  },
+  {
+   "key": "NEW|1846",
+   "bundle": "",
+   "cn": "频道名称",
+   "text": "Channel Name"
+  },
+  {
+   "key": "NEW|1847",
+   "bundle": "",
+   "cn": "这里显示玩家名字",
+   "text": "Player name is shown here"
+  },
+  {
+   "key": "NEW|1848",
+   "bundle": "",
+   "cn": "阴影颜色",
+   "text": "Shadow Color"
+  },
+  {
+   "key": "NEW|1849",
+   "bundle": "",
+   "cn": "Event1000891_篝火_不在允许时间",
+   "text": "Event1000891_Bonfire_NotAllowedTime"
+  },
+  {
+   "key": "NEW|1850",
+   "bundle": "",
+   "cn": "越多越好",
+   "text": "The More the Better"
+  },
+  {
+   "key": "NEW|1851",
+   "bundle": "",
+   "cn": "0折",
+   "text": "0% Off"
+  },
+  {
+   "key": "NEW|1852",
+   "bundle": "",
+   "cn": "时装大赛",
+   "text": "Fashion Contest"
+  },
+  {
+   "key": "NEW|1853",
+   "bundle": "",
+   "cn": "我的收藏",
+   "text": "My Favorites"
+  },
+  {
+   "key": "NEW|1854",
+   "bundle": "",
+   "cn": "照片广场",
+   "text": "Photo Plaza"
+  },
+  {
+   "key": "NEW|1855",
+   "bundle": "",
+   "cn": "非常常见的用竹竿制成的鱼竿。",
+   "text": "A very common bamboo fishing rod."
+  },
+  {
+   "key": "NEW|1856",
+   "bundle": "",
+   "cn": "发现美丽景点 5/5 （已完成）",
+   "text": "Found Beautiful Scenic Spots 5/5 (Completed)"
+  },
+  {
+   "key": "NEW|1857",
+   "bundle": "",
+   "cn": "传闻中的采集地",
+   "text": "Rumored Gathering Spot"
+  },
+  {
+   "key": "NEW|1858",
+   "bundle": "",
+   "cn": "随便逛逛",
+   "text": "Just Browsing"
+  },
+  {
+   "key": "NEW|1859",
+   "bundle": "",
+   "cn": "内容文字",
+   "text": "Content Text"
+  },
+  {
+   "key": "NEW|1860",
+   "bundle": "",
+   "cn": "未成年人防沉迷公告",
+   "text": "Minor Anti-Addiction Notice"
+  },
+  {
+   "key": "NEW|1861",
+   "bundle": "",
+   "cn": "FF冒险团",
+   "text": "FF Adventure Team"
+  },
+  {
+   "key": "NEW|1862",
+   "bundle": "",
+   "cn": "摆姿势",
+   "text": "Pose"
+  },
+  {
+   "key": "NEW|1863",
+   "bundle": "",
+   "cn": "透视畸变",
+   "text": "Perspective Distortion"
+  },
+  {
+   "key": "NEW|1864",
+   "bundle": "",
+   "cn": "真雪球",
+   "text": "Real Snowball"
+  },
+  {
+   "key": "NEW|1865",
+   "bundle": "",
+   "cn": "四碗茶歌",
+   "text": "Four Bowls of Tea Song"
+  },
+  {
+   "key": "NEW|1866",
+   "bundle": "",
+   "cn": "最新",
+   "text": "Latest"
+  },
+  {
+   "key": "NEW|1867",
+   "bundle": "",
+   "cn": "成就名称",
+   "text": "Achievement Name"
+  },
+  {
+   "key": "NEW|1868",
+   "bundle": "",
+   "cn": "道具概率公示可前往游戏官网查看。",
+   "text": "Item drop rates are published on the official website."
+  },
+  {
+   "key": "NEW|1869",
+   "bundle": "",
+   "cn": "映像的简单介绍",
+   "text": "A brief introduction to the footage"
+  },
+  {
+   "key": "NEW|1870",
+   "bundle": "",
+   "cn": "推进战3",
+   "text": "Push Battle 3"
+  },
+  {
+   "key": "NEW|1871",
+   "bundle": "",
+   "cn": "灰物物质",
+   "text": "Ashen Matter"
+  },
+  {
+   "key": "NEW|1872",
+   "bundle": "",
+   "cn": "本月限购:0",
+   "text": "This Month's Limit: 0"
+  },
+  {
+   "key": "NEW|1873",
+   "bundle": "",
+   "cn": "阴影距离",
+   "text": "Shadow Distance"
+  },
+  {
+   "key": "NEW|1874",
+   "bundle": "",
+   "cn": "上层空间[02]",
+   "text": "Upper Space [02]"
+  },
+  {
+   "key": "NEW|1875",
+   "bundle": "",
+   "cn": "高级经验书",
+   "text": "Advanced EXP Book"
+  },
+  {
+   "key": "NEW|1876",
+   "bundle": "",
+   "cn": "弱斩击",
+   "text": "Weak Slash"
+  },
+  {
+   "key": "NEW|1877",
+   "bundle": "",
+   "cn": "总数量：0",
+   "text": "Total: 0"
+  },
+  {
+   "key": "NEW|1878",
+   "bundle": "",
+   "cn": "今日登录签到",
+   "text": "Today's Login Check-in"
+  },
+  {
+   "key": "NEW|1879",
+   "bundle": "",
+   "cn": "历史排名走势",
+   "text": "Rank History Trend"
+  },
+  {
+   "key": "NEW|1880",
+   "bundle": "",
+   "cn": "时钟场景-推进战2",
+   "text": "Clock Scene - Push Battle 2"
+  },
+  {
+   "key": "NEW|1881",
+   "bundle": "",
+   "cn": "仓库",
+   "text": "Warehouse"
+  },
+  {
+   "key": "NEW|1882",
+   "bundle": "",
+   "cn": "叶片曲率",
+   "text": "Leaf Curvature"
+  },
+  {
+   "key": "NEW|1883",
+   "bundle": "",
+   "cn": "焦距",
+   "text": "Focal Length"
+  },
+  {
+   "key": "NEW|1884",
+   "bundle": "",
+   "cn": "阈值",
+   "text": "Threshold"
+  },
+  {
+   "key": "NEW|1885",
+   "bundle": "",
+   "cn": "采集战4",
+   "text": "Gathering Battle 4"
+  },
+  {
+   "key": "NEW|1886",
+   "bundle": "",
+   "cn": "总计收集50个收藏品",
+   "text": "Collect 50 collectibles in total"
+  },
+  {
+   "key": "NEW|1887",
+   "bundle": "",
+   "cn": "配件名字",
+   "text": "Accessory Name"
+  },
+  {
+   "key": "NEW|1888",
+   "bundle": "",
+   "cn": "通关2-1解锁",
+   "text": "Clear 2-1 to unlock"
+  },
+  {
+   "key": "NEW|1889",
+   "bundle": "",
+   "cn": "弱打击",
+   "text": "Weak Strike"
+  },
+  {
+   "key": "NEW|1890",
+   "bundle": "",
+   "cn": "帕尼尼投影",
+   "text": "Panini Projection"
+  },
+  {
+   "key": "NEW|1891",
+   "bundle": "",
+   "cn": "标签2",
+   "text": "Tag 2"
+  },
+  {
+   "key": "NEW|1892",
+   "bundle": "",
+   "cn": "胶片颗粒",
+   "text": "Film Grain"
+  },
+  {
+   "key": "NEW|1893",
+   "bundle": "",
+   "cn": "好友排名",
+   "text": "Friend Ranking"
+  },
+  {
+   "key": "NEW|1894",
+   "bundle": "",
+   "cn": "0级",
+   "text": "Lv. 0"
+  },
+  {
+   "key": "NEW|1895",
+   "bundle": "",
+   "cn": "阴影中间调",
+   "text": "Shadow Midtones"
+  },
+  {
+   "key": "NEW|1896",
+   "bundle": "",
+   "cn": "死亡",
+   "text": "Death"
+  },
+  {
+   "key": "NEW|1897",
+   "bundle": "",
+   "cn": "质量",
+   "text": "Quality"
+  },
+  {
+   "key": "NEW|1898",
+   "bundle": "",
+   "cn": "生命值：0",
+   "text": "HP: 0"
+  },
+  {
+   "key": "NEW|1899",
+   "bundle": "",
+   "cn": "隔空回收",
+   "text": "Remote Recycle"
+  },
+  {
+   "key": "NEW|1900",
+   "bundle": "",
+   "cn": "带它出去玩",
+   "text": "Take It Out to Play"
+  },
+  {
+   "key": "NEW|1901",
+   "bundle": "",
+   "cn": "距离 米",
+   "text": "Distance m"
+  },
+  {
+   "key": "NEW|1902",
+   "bundle": "",
+   "cn": "Event1050131_采集点",
+   "text": "Event1050131_Gathering Point"
+  },
+  {
+   "key": "NEW|1903",
+   "bundle": "",
+   "cn": "倒计时：30s",
+   "text": "Countdown: 30s"
+  },
+  {
+   "key": "NEW|1904",
+   "bundle": "",
+   "cn": "耐久度  3",
+   "text": "Durability  3"
+  },
+  {
+   "key": "NEW|1905",
+   "bundle": "",
+   "cn": "（星符）庭院之徽",
+   "text": "(Star Charm) Courtyard Emblem"
+  },
+  {
+   "key": "NEW|1906",
+   "bundle": "",
+   "cn": "半径",
+   "text": "Radius"
+  },
+  {
+   "key": "NEW|1907",
+   "bundle": "",
+   "cn": "Event1060341_采集点",
+   "text": "Event1060341_Gathering Point"
+  },
+  {
+   "key": "NEW|1908",
+   "bundle": "",
+   "cn": "往期活动",
+   "text": "Past Events"
+  },
+  {
+   "key": "NEW|1909",
+   "bundle": "",
+   "cn": "Event1040871_朵拉",
+   "text": "Event1040871_Dora"
+  },
+  {
+   "key": "NEW|1910",
+   "bundle": "",
+   "cn": "2025.08.05 10:00 开放",
+   "text": "Opens 2025.08.05 10:00"
+  },
+  {
+   "key": "NEW|1911",
+   "bundle": "",
+   "cn": "分享模式",
+   "text": "Share Mode"
+  },
+  {
+   "key": "NEW|1912",
+   "bundle": "",
+   "cn": "暂无新委托内容",
+   "text": "No new commissions"
+  },
+  {
+   "key": "NEW|1913",
+   "bundle": "",
+   "cn": "引导界面-点击接受任务",
+   "text": "Guide Screen - Tap to Accept Quest"
+  },
+  {
+   "key": "NEW|1914",
+   "bundle": "",
+   "cn": "Event1020241_任务采集",
+   "text": "Event1020241_Quest Gathering"
+  },
+  {
+   "key": "NEW|1915",
+   "bundle": "",
+   "cn": "移入普通相册",
+   "text": "Move to Normal Album"
+  },
+  {
+   "key": "NEW|1916",
+   "bundle": "",
+   "cn": "重命名",
+   "text": "Rename"
+  },
+  {
+   "key": "NEW|1917",
+   "bundle": "",
+   "cn": "季节活动",
+   "text": "Seasonal Event"
+  },
+  {
+   "key": "NEW|1918",
+   "bundle": "",
+   "cn": "隔空搬起",
+   "text": "Remote Lift"
+  },
+  {
+   "key": "NEW|1919",
+   "bundle": "",
+   "cn": "点击拆开贺卡",
+   "text": "Tap to Open the Card"
+  },
+  {
+   "key": "NEW|1920",
+   "bundle": "",
+   "cn": "引导界面-拍照引导三",
+   "text": "Guide Screen - Photo Guide 3"
+  },
+  {
+   "key": "NEW|1921",
+   "bundle": "",
+   "cn": "历史保存方案",
+   "text": "Saved Layout History"
+  },
+  {
+   "key": "NEW|1922",
+   "bundle": "",
+   "cn": "添加道具",
+   "text": "Add Item"
+  },
+  {
+   "key": "NEW|1923",
+   "bundle": "",
+   "cn": "引导界面-点击领取奖励",
+   "text": "Guide Screen - Tap to Claim Reward"
+  },
+  {
+   "key": "NEW|1924",
+   "bundle": "",
+   "cn": "分辨率\\n自动",
+   "text": "Resolution\\nAuto"
+  },
+  {
+   "key": "NEW|1925",
+   "bundle": "",
+   "cn": "引导界面-点击选择第二个角色",
+   "text": "Guide Screen - Tap to Select 2nd Character"
+  },
+  {
+   "key": "NEW|1926",
+   "bundle": "",
+   "cn": "这里显示的是公告的内容",
+   "text": "Announcement content appears here"
+  },
+  {
+   "key": "NEW|1927",
+   "bundle": "",
+   "cn": "Event220041_珂",
+   "text": "Event220041_Ke"
+  },
+  {
+   "key": "NEW|1928",
+   "bundle": "",
+   "cn": "任务类型",
+   "text": "Quest Type"
+  },
+  {
+   "key": "NEW|1929",
+   "bundle": "",
+   "cn": "范围",
+   "text": "Range"
+  },
+  {
+   "key": "NEW|1930",
+   "bundle": "",
+   "cn": "区域完成度 Lv.0",
+   "text": "Area Completion Lv.0"
+  },
+  {
+   "key": "NEW|1931",
+   "bundle": "",
+   "cn": "阴影质量",
+   "text": "Shadow Quality"
+  },
+  {
+   "key": "NEW|1932",
+   "bundle": "",
+   "cn": "怪物名字",
+   "text": "Monster Name"
+  },
+  {
+   "key": "NEW|1933",
+   "bundle": "",
+   "cn": "Event1000831_采集物",
+   "text": "Event1000831_Gatherable"
+  },
+  {
+   "key": "NEW|1934",
+   "bundle": "",
+   "cn": "查看属性",
+   "text": "View Stats"
+  },
+  {
+   "key": "NEW|1935",
+   "bundle": "",
+   "cn": "排名0%~10%",
+   "text": "Rank 0%-10%"
+  },
+  {
+   "key": "NEW|1936",
+   "bundle": "",
+   "cn": "筛选类型",
+   "text": "Filter Type"
+  },
+  {
+   "key": "NEW|1937",
+   "bundle": "",
+   "cn": "フィールドへの第一第二大作戦",
+   "text": "First and Second Major Operation on the Field"
+  },
+  {
+   "key": "NEW|1938",
+   "bundle": "",
+   "cn": "时装大赛专用",
+   "text": "Fashion Contest Only"
+  },
+  {
+   "key": "NEW|1939",
+   "bundle": "",
+   "cn": "边缘对齐",
+   "text": "Edge Alignment"
+  },
+  {
+   "key": "NEW|1940",
+   "bundle": "",
+   "cn": "级联1",
+   "text": "Cascade 1"
+  },
+  {
+   "key": "NEW|1941",
+   "bundle": "",
+   "cn": "单人模式",
+   "text": "Solo Mode"
+  },
+  {
+   "key": "NEW|1942",
+   "bundle": "",
+   "cn": "Event1040811_朵拉",
+   "text": "Event1040811_Dora"
+  },
+  {
+   "key": "NEW|1943",
+   "bundle": "",
+   "cn": "极低",
+   "text": "Very Low"
+  },
+  {
+   "key": "NEW|1944",
+   "bundle": "",
+   "cn": "还记得初遇时的时光吗？转眼间，开放空间和队长已经并肩走过了一整个春秋。现在「岁月流金」签到活动开启。累计签到60天，将解锁专属的周年纪念手机壁纸和限定抽奖卷，那些一起冒险日夜，值得被好好珍藏。",
+   "text": "Do you remember the day we first met? In a blink, Over Field and the Captain have walked through a whole year together. The Golden Days check-in event is now open. Reach 60 total check-ins to unlock an exclusive anniversary phone wallpaper and limited draw tickets. Those days of adventure are worth treasuring."
+  },
+  {
+   "key": "NEW|1945",
+   "bundle": "",
+   "cn": "这里是游戏的剧情文本显示框\\n这里是游戏的剧情文本显示框\\n这里是游戏的剧情文本显示框",
+   "text": "Story text display box\\nStory text display box\\nStory text display box"
+  },
+  {
+   "key": "NEW|1946",
+   "bundle": "",
+   "cn": "30位",
+   "text": "30th"
+  },
+  {
+   "key": "NEW|1947",
+   "bundle": "",
+   "cn": "引导界面-不完全空间引导五",
+   "text": "Guide Screen - Incomplete Space Guide 5"
+  },
+  {
+   "key": "NEW|1948",
+   "bundle": "",
+   "cn": "活动奖励发放",
+   "text": "Event Reward Distribution"
+  },
+  {
+   "key": "NEW|1949",
+   "bundle": "",
+   "cn": "Event1010131_任务目的地",
+   "text": "Event1010131_Quest Destination"
+  },
+  {
+   "key": "NEW|1950",
+   "bundle": "",
+   "cn": "本网络游戏适合满16周岁以上的用户使用:为了您的健康，请合理控制游戏时间。\\n抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。",
+   "text": "This online game is intended for users aged 16 and above. For your health, please moderate your playtime.\\nReject bad games and pirated games. Protect yourself and avoid being scammed. Moderate gaming benefits the mind; addiction harms the body. Manage your time well and enjoy a healthy life."
+  },
+  {
+   "key": "NEW|1951",
+   "bundle": "",
+   "cn": "路人A",
+   "text": "Passerby A"
+  },
+  {
+   "key": "NEW|1952",
+   "bundle": "",
+   "cn": "Graphics 分辨率：1920x1080 | 垂直同步：0 | 帧数：100",
+   "text": "Graphics Resolution: 1920x1080 | V-Sync: 0 | FPS: 100"
+  },
+  {
+   "key": "NEW|1953",
+   "bundle": "",
+   "cn": "照片审核中",
+   "text": "Photo Under Review"
+  },
+  {
+   "key": "NEW|1954",
+   "bundle": "",
+   "cn": "频道状态：\\n频道主人：\\n频道ID：\\n点赞的次数：0\\n被访问的次数：0\\n当前装扮的家具数：0\\n家具的摆放上限：0/0",
+   "text": "Channel Status:\\nChannel Owner:\\nChannel ID:\\nLikes: 0\\nVisits: 0\\nFurniture Placed: 0\\nFurniture Limit: 0/0"
+  },
+  {
+   "key": "NEW|1955",
+   "bundle": "",
+   "cn": "推开",
+   "text": "Push Away"
+  },
+  {
+   "key": "NEW|1956",
+   "bundle": "",
+   "cn": "听说研究部的人要找部长，阴影以为有大事发生很兴奋，房顶说他有点没轻重，她去了研究部。",
+   "text": "Word was the research department wanted the director. Shadow got excited, sure something big had happened; the roof said he had no sense of proportion. She went to the research department."
+  },
+  {
+   "key": "NEW|1957",
+   "bundle": "",
+   "cn": "杂货店",
+   "text": "General Store"
+  },
+  {
+   "key": "NEW|1958",
+   "bundle": "",
+   "cn": "引导界面-点击章节按钮",
+   "text": "Guide Screen - Tap Chapter Button"
+  },
+  {
+   "key": "NEW|1959",
+   "bundle": "",
+   "cn": "角色名称",
+   "text": "Character Name"
+  },
+  {
+   "key": "NEW|1960",
+   "bundle": "",
+   "cn": "连续暴击",
+   "text": "Consecutive Crit"
+  },
+  {
+   "key": "NEW|1961",
+   "bundle": "",
+   "cn": "角色选择",
+   "text": "Character Select"
+  },
+  {
+   "key": "NEW|1962",
+   "bundle": "",
+   "cn": "Event1050251_采集点",
+   "text": "Event1050251_Gathering Point"
+  },
+  {
+   "key": "NEW|1963",
+   "bundle": "",
+   "cn": "少女祈祷中...100%",
+   "text": "Loading... 100%"
+  },
+  {
+   "key": "NEW|1964",
+   "bundle": "",
+   "cn": "引导界面-点击选择第一个角色一次",
+   "text": "Guide Screen - Tap to Select 1st Character Once"
+  },
+  {
+   "key": "NEW|1965",
+   "bundle": "",
+   "cn": "- 光 -",
+   "text": "- Light -"
+  },
+  {
+   "key": "NEW|1966",
+   "bundle": "",
+   "cn": "※这里可以购买各种活动的礼包。",
+   "text": "※ Various event packs can be purchased here."
+  },
+  {
+   "key": "NEW|1967",
+   "bundle": "",
+   "cn": "装备评分：33333",
+   "text": "Gear Score: 33333"
+  },
+  {
+   "key": "NEW|1968",
+   "bundle": "",
+   "cn": "0000年00月",
+   "text": "0000/00"
+  },
+  {
+   "key": "NEW|1969",
+   "bundle": "",
+   "cn": "当前摆放的装饰品数：0",
+   "text": "Decorations Placed: 0"
+  },
+  {
+   "key": "NEW|1970",
+   "bundle": "",
+   "cn": "的标签",
+   "text": "'s Tag"
+  },
+  {
+   "key": "NEW|1971",
+   "bundle": "",
+   "cn": "同款滤镜",
+   "text": "Same Filter"
+  },
+  {
+   "key": "NEW|1972",
+   "bundle": "",
+   "cn": "剩余时间 00h00m",
+   "text": "Time Left 00h00m"
+  },
+  {
+   "key": "NEW|1973",
+   "bundle": "",
+   "cn": "场景解锁",
+   "text": "Scene Unlocked"
+  },
+  {
+   "key": "NEW|1974",
+   "bundle": "",
+   "cn": "玩家体验问卷调查",
+   "text": "Player Experience Survey"
+  },
+  {
+   "key": "NEW|1975",
+   "bundle": "",
+   "cn": "关卡特性",
+   "text": "Stage Feature"
+  },
+  {
+   "key": "NEW|1976",
+   "bundle": "",
+   "cn": "累计签到60天（0/60）",
+   "text": "Total Check-ins 60 Days (0/60)"
+  },
+  {
+   "key": "NEW|1977",
+   "bundle": "",
+   "cn": "请输入1 -9999的频道号",
+   "text": "Enter a channel number 1-9999"
+  },
+  {
+   "key": "NEW|1978",
+   "bundle": "",
+   "cn": "左移",
+   "text": "Move Left"
+  },
+  {
+   "key": "NEW|1979",
+   "bundle": "",
+   "cn": "每\\n日",
+   "text": "Dai\\nly"
+  },
+  {
+   "key": "NEW|1980",
+   "bundle": "",
+   "cn": "新闻报纸F11-1",
+   "text": "Newspaper F11-1"
+  },
+  {
+   "key": "NEW|1981",
+   "bundle": "",
+   "cn": "（文件ST0-0000 000 000）",
+   "text": "(File ST0-0000 000 000)"
+  },
+  {
+   "key": "NEW|1982",
+   "bundle": "",
+   "cn": "Event1040211_朵拉",
+   "text": "Event1040211_Dora"
+  },
+  {
+   "key": "NEW|1983",
+   "bundle": "",
+   "cn": "Event1040511_朵拉",
+   "text": "Event1040511_Dora"
+  },
+  {
+   "key": "NEW|1984",
+   "bundle": "",
+   "cn": "1/4分辨率",
+   "text": "1/4 Resolution"
+  },
+  {
+   "key": "NEW|1985",
+   "bundle": "",
+   "cn": "每日限购  0",
+   "text": "Daily Limit  0"
+  },
+  {
+   "key": "NEW|1986",
+   "bundle": "",
+   "cn": "引导界面-家具引导七",
+   "text": "Guide Screen - Furniture Guide 7"
+  },
+  {
+   "key": "NEW|1987",
+   "bundle": "",
+   "cn": "首次获得该武器后将会在世界探索中掉落",
+   "text": "After first obtaining this weapon, it will drop in world exploration"
+  },
+  {
+   "key": "NEW|1988",
+   "bundle": "",
+   "cn": "能力效果描述+0%",
+   "text": "Ability Effect Description +0%"
+  },
+  {
+   "key": "NEW|1989",
+   "bundle": "",
+   "cn": "总排名前1%玩家",
+   "text": "Top 1% Players Overall"
+  },
+  {
+   "key": "NEW|1990",
+   "bundle": "",
+   "cn": "排名10%",
+   "text": "Rank 10%"
+  },
+  {
+   "key": "NEW|1991",
+   "bundle": "",
+   "cn": "预设装扮",
+   "text": "Preset Outfit"
+  },
+  {
+   "key": "NEW|1992",
+   "bundle": "",
+   "cn": "书籍内容",
+   "text": "Book Content"
+  },
+  {
+   "key": "NEW|1993",
+   "bundle": "",
+   "cn": "引导界面-点击主城按钮",
+   "text": "Guide Screen - Tap Main City Button"
+  },
+  {
+   "key": "NEW|1994",
+   "bundle": "",
+   "cn": "当前亲密度：",
+   "text": "Current Intimacy:"
+  },
+  {
+   "key": "NEW|1995",
+   "bundle": "",
+   "cn": "引导员 菲",
+   "text": "Guide Fei"
+  },
+  {
+   "key": "NEW|1996",
+   "bundle": "",
+   "cn": "跟随",
+   "text": "Follow"
+  },
+  {
+   "key": "NEW|1997",
+   "bundle": "",
+   "cn": "动态骨骼",
+   "text": "Dynamic Bone"
+  },
+  {
+   "key": "NEW|1998",
+   "bundle": "",
+   "cn": "级联分帧",
+   "text": "Cascade Frame Split"
+  },
+  {
+   "key": "NEW|1999",
+   "bundle": "",
+   "cn": "通常招募",
+   "text": "Standard Recruit"
+  },
+  {
+   "key": "NEW|2000",
+   "bundle": "",
+   "cn": "用任何方式攻击气球，将他们击破，消耗的时间越短",
+   "text": "Attack the balloons in any way and pop them; the less time it takes"
+  },
+  {
+   "key": "NEW|2001",
+   "bundle": "",
+   "cn": "下一阶段亲密度需求：",
+   "text": "Next Intimacy Requirement:"
+  },
+  {
+   "key": "NEW|2002",
+   "bundle": "",
+   "cn": "第3天",
+   "text": "Day 3"
+  },
+  {
+   "key": "NEW|2003",
+   "bundle": "",
+   "cn": "摇杆移动",
+   "text": "Joystick Move"
+  },
+  {
+   "key": "NEW|2004",
+   "bundle": "",
+   "cn": "相机属性",
+   "text": "Camera Properties"
+  },
+  {
+   "key": "NEW|2005",
+   "bundle": "",
+   "cn": "账号：10002512",
+   "text": "Account: 10002512"
+  },
+  {
+   "key": "NEW|2006",
+   "bundle": "",
+   "cn": "异步补帧",
+   "text": "Async Frame Interpolation"
+  },
+  {
+   "key": "NEW|2007",
+   "bundle": "",
+   "cn": "·空间信号：在空间探索时，过度地开启探索物资会使稳定器的性能会下降，通过信号传输到队长这边的空间信息就会遗漏，导致观测结果里资源减少（最低至10%）。信号越弱，资源越少，次日恢复。",
+   "text": "·Space Signal: During space exploration, opening too many supply crates degrades the stabilizer's performance; spatial data transmitted to the Captain is lost, reducing resources in the observation results (down to 10%). The weaker the signal, the fewer the resources. Recovers the next day."
+  },
+  {
+   "key": "NEW|2008",
+   "bundle": "",
+   "cn": "总战力 S1",
+   "text": "Total Power S1"
+  },
+  {
+   "key": "NEW|2009",
+   "bundle": "",
+   "cn": "显示位置",
+   "text": "Display Position"
+  },
+  {
+   "key": "NEW|2010",
+   "bundle": "",
+   "cn": "道具背包",
+   "text": "Item Bag"
+  },
+  {
+   "key": "NEW|2011",
+   "bundle": "",
+   "cn": "终止挑战",
+   "text": "End Challenge"
+  },
+  {
+   "key": "NEW|2012",
+   "bundle": "",
+   "cn": "怪物死亡消失",
+   "text": "Monster Disappears on Death"
+  },
+  {
+   "key": "NEW|2013",
+   "bundle": "",
+   "cn": "#角色称号",
+   "text": "#Character Title"
+  },
+  {
+   "key": "NEW|2014",
+   "bundle": "",
+   "cn": "任务的详细描述",
+   "text": "Detailed Quest Description"
+  },
+  {
+   "key": "NEW|2015",
+   "bundle": "",
+   "cn": "制作失败后返还0.00%~25.00%材料",
+   "text": "Refunds 0.00%-25.00% materials on failed crafting"
+  },
+  {
+   "key": "NEW|2016",
+   "bundle": "",
+   "cn": "抗闪烁",
+   "text": "Anti-Flicker"
+  },
+  {
+   "key": "NEW|2017",
+   "bundle": "",
+   "cn": "1/2分辨率",
+   "text": "1/2 Resolution"
+  },
+  {
+   "key": "NEW|2018",
+   "bundle": "",
+   "cn": "下载更新文件",
+   "text": "Download Update Files"
+  },
+  {
+   "key": "NEW|2019",
+   "bundle": "",
+   "cn": "9月26日~10月26日",
+   "text": "Sep 26 - Oct 26"
+  },
+  {
+   "key": "NEW|2020",
+   "bundle": "",
+   "cn": "清空广场",
+   "text": "Clear Plaza"
+  },
+  {
+   "key": "NEW|2021",
+   "bundle": "",
+   "cn": "本周剩余时间：27天14小时",
+   "text": "Time Left This Week: 27d 14h"
+  },
+  {
+   "key": "NEW|2022",
+   "bundle": "",
+   "cn": "执行功能",
+   "text": "Run Function"
+  },
+  {
+   "key": "NEW|2023",
+   "bundle": "",
+   "cn": "剩余3天20时",
+   "text": "3d 20h Left"
+  },
+  {
+   "key": "NEW|2024",
+   "bundle": "",
+   "cn": "失落的遗迹",
+   "text": "Lost Ruins"
+  },
+  {
+   "key": "NEW|2025",
+   "bundle": "",
+   "cn": "关卡的描述信息",
+   "text": "Stage Description"
+  },
+  {
+   "key": "NEW|2026",
+   "bundle": "",
+   "cn": "金币大作战",
+   "text": "Coin Battle"
+  },
+  {
+   "key": "NEW|2027",
+   "bundle": "",
+   "cn": "战斗点",
+   "text": "Battle Point"
+  },
+  {
+   "key": "NEW|2028",
+   "bundle": "",
+   "cn": "街道",
+   "text": "Street"
+  },
+  {
+   "key": "NEW|2029",
+   "bundle": "",
+   "cn": "调试",
+   "text": "Debug"
+  },
+  {
+   "key": "NEW|2030",
+   "bundle": "",
+   "cn": "将当前装扮保存至",
+   "text": "Save Current Outfit to"
+  },
+  {
+   "key": "NEW|2031",
+   "bundle": "",
+   "cn": "被访问的次数：0",
+   "text": "Visits: 0"
+  },
+  {
+   "key": "NEW|2032",
+   "bundle": "",
+   "cn": "LOG日志",
+   "text": "LOG Log"
+  },
+  {
+   "key": "NEW|2033",
+   "bundle": "",
+   "cn": "Event1080611_格",
+   "text": "Event1080611_Grid"
+  },
+  {
+   "key": "NEW|2034",
+   "bundle": "",
+   "cn": "物品收藏专家",
+   "text": "Item Collection Expert"
+  },
+  {
+   "key": "NEW|2035",
+   "bundle": "",
+   "cn": "上期时装活动已经结束，需要移入普通相册或删除才能上传照片参加本期活动。",
+   "text": "The previous fashion event has ended. Move photos to the normal album or delete them to upload for this event."
+  },
+  {
+   "key": "NEW|2036",
+   "bundle": "",
+   "cn": "我想要点这个东西你有吗？",
+   "text": "I want some of this. Do you have any?"
+  },
+  {
+   "key": "NEW|2037",
+   "bundle": "",
+   "cn": "当前频道:0",
+   "text": "Current Channel: 0"
+  },
+  {
+   "key": "NEW|2038",
+   "bundle": "",
+   "cn": "入职测试职测试职测试",
+   "text": "Onboarding Test Test Test"
+  },
+  {
+   "key": "NEW|2039",
+   "bundle": "",
+   "cn": "正在向好友赠送新密度礼物",
+   "text": "Gifting an Intimacy Gift to a Friend"
+  },
+  {
+   "key": "NEW|2040",
+   "bundle": "",
+   "cn": "引导界面-点击回退按钮",
+   "text": "Guide Screen - Tap Back Button"
+  },
+  {
+   "key": "NEW|2041",
+   "bundle": "",
+   "cn": "玩家昵称",
+   "text": "Player Nickname"
+  },
+  {
+   "key": "NEW|2042",
+   "bundle": "",
+   "cn": "切换频道",
+   "text": "Switch Channel"
+  },
+  {
+   "key": "NEW|2043",
+   "bundle": "",
+   "cn": "进入频道",
+   "text": "Enter Channel"
+  },
+  {
+   "key": "NEW|2044",
+   "bundle": "",
+   "cn": "查找内容",
+   "text": "Search Content"
+  },
+  {
+   "key": "NEW|2045",
+   "bundle": "",
+   "cn": "引导界面-点击选择第一个角色",
+   "text": "Guide Screen - Tap to Select 1st Character"
+  },
+  {
+   "key": "NEW|2046",
+   "bundle": "",
+   "cn": "10分钟",
+   "text": "10 minutes"
+  },
+  {
+   "key": "NEW|2047",
+   "bundle": "",
+   "cn": "进度 155/200",
+   "text": "Progress 155/200"
+  },
+  {
+   "key": "NEW|2048",
+   "bundle": "",
+   "cn": "请将错误截图后提交给开发组帮助我们完善游戏\\nBUG反馈群 957635087\\n- 点击关闭当前信息 -",
+   "text": "Please screenshot the error and submit it to the dev team to help us improve the game\\nBUG feedback group 957635087\\n- Tap to close this message -"
+  },
+  {
+   "key": "NEW|2049",
+   "bundle": "",
+   "cn": "保存当前广场装扮",
+   "text": "Save Current Plaza Outfit"
+  },
+  {
+   "key": "NEW|2050",
+   "bundle": "",
+   "cn": "Event1040671_朵拉",
+   "text": "Event1040671_Dora"
+  },
+  {
+   "key": "NEW|2051",
+   "bundle": "",
+   "cn": "关卡条件描述文字",
+   "text": "Stage Condition Description"
+  },
+  {
+   "key": "NEW|2052",
+   "bundle": "",
+   "cn": "剩余：",
+   "text": "Remaining:"
+  },
+  {
+   "key": "NEW|2053",
+   "bundle": "",
+   "cn": "需要道具名字x0",
+   "text": "Requires Item Name x0"
+  },
+  {
+   "key": "NEW|2054",
+   "bundle": "",
+   "cn": "推荐条件\\n推荐条件推荐条件推荐\\n条件推荐条件推荐条件推荐条件推",
+   "text": "Recommended Requirements\\ntext text text\\ntext text text"
+  },
+  {
+   "key": "NEW|2055",
+   "bundle": "",
+   "cn": "刷新剩余时间 2:20:20",
+   "text": "Refresh Time Left 2:20:20"
+  },
+  {
+   "key": "NEW|2056",
+   "bundle": "",
+   "cn": "指令",
+   "text": "Command"
+  },
+  {
+   "key": "NEW|2057",
+   "bundle": "",
+   "cn": "申请发货",
+   "text": "Request Shipping"
+  },
+  {
+   "key": "NEW|2058",
+   "bundle": "",
+   "cn": "给与2个破旧的帽子",
+   "text": "Give 2 Worn Hats"
+  },
+  {
+   "key": "NEW|2059",
+   "bundle": "",
+   "cn": "效果描述",
+   "text": "Effect Description"
+  },
+  {
+   "key": "NEW|2060",
+   "bundle": "",
+   "cn": "Event200003_收集数据",
+   "text": "Event200003_CollectData"
+  },
+  {
+   "key": "NEW|2061",
+   "bundle": "",
+   "cn": "踏出的第一步",
+   "text": "The First Step"
+  },
+  {
+   "key": "NEW|2062",
+   "bundle": "",
+   "cn": "提示说明文字",
+   "text": "Hint Text"
+  },
+  {
+   "key": "NEW|2063",
+   "bundle": "",
+   "cn": "新闻报纸F11-11111111111",
+   "text": "Newspaper F11-11111111111"
+  },
+  {
+   "key": "NEW|2064",
+   "bundle": "",
+   "cn": "消费50金币购买20体力，可购买次数：2/3",
+   "text": "Spend 50 coins to buy 20 stamina. Purchases left: 2/3"
+  },
+  {
+   "key": "NEW|2065",
+   "bundle": "",
+   "cn": "小助手\\n距离获得SSR角色还差10次扭蛋",
+   "text": "Assistant\\n10 more Gacha pulls to get an SSR character"
+  },
+  {
+   "key": "NEW|2066",
+   "bundle": "",
+   "cn": "队长快拆开看看吧~！",
+   "text": "Captain, open it and take a look~!"
+  },
+  {
+   "key": "NEW|2067",
+   "bundle": "",
+   "cn": "2倍产出",
+   "text": "2x Production"
+  },
+  {
+   "key": "NEW|2068",
+   "bundle": "",
+   "cn": "月亮信标",
+   "text": "Moon Beacon"
+  },
+  {
+   "key": "NEW|2069",
+   "bundle": "",
+   "cn": "多倍制作",
+   "text": "Multi Craft"
+  },
+  {
+   "key": "NEW|2070",
+   "bundle": "",
+   "cn": "获得道具",
+   "text": "Item Obtained"
+  },
+  {
+   "key": "NEW|2071",
+   "bundle": "",
+   "cn": "手机号格式错误",
+   "text": "Invalid phone number format"
+  },
+  {
+   "key": "NEW|2072",
+   "bundle": "",
+   "cn": "冬日之雪-",
+   "text": "Winter Snow-"
+  },
+  {
+   "key": "NEW|2073",
+   "bundle": "",
+   "cn": "引导界面-不完全空间引导二",
+   "text": "Guide Screen - Incomplete Space Guide 2"
+  },
+  {
+   "key": "NEW|2074",
+   "bundle": "",
+   "cn": "级联3",
+   "text": "Cascade 3"
+  },
+  {
+   "key": "NEW|2075",
+   "bundle": "",
+   "cn": "距离必定招募还剩",
+   "text": "Pulls Left to Guaranteed Recruit"
+  },
+  {
+   "key": "NEW|2076",
+   "bundle": "",
+   "cn": "晴天",
+   "text": "Sunny"
+  },
+  {
+   "key": "NEW|2077",
+   "bundle": "",
+   "cn": "自选Up",
+   "text": "Pick Up"
+  },
+  {
+   "key": "NEW|2078",
+   "bundle": "",
+   "cn": "准备",
+   "text": "Prepare"
+  },
+  {
+   "key": "NEW|2079",
+   "bundle": "",
+   "cn": "樱庭世界 记忆庭院01",
+   "text": "Sakura Courtyard World - Memory Courtyard 01"
+  },
+  {
+   "key": "NEW|2080",
+   "bundle": "",
+   "cn": "每日剩余：",
+   "text": "Daily Left:"
+  },
+  {
+   "key": "NEW|2081",
+   "bundle": "",
+   "cn": "月卡规则",
+   "text": "Monthly Card Rules"
+  },
+  {
+   "key": "NEW|2082",
+   "bundle": "",
+   "cn": "先手玩家",
+   "text": "First Player"
+  },
+  {
+   "key": "NEW|2083",
+   "bundle": "",
+   "cn": "特定商取引用法",
+   "text": "Specified Commercial Transactions Act"
+  },
+  {
+   "key": "NEW|2084",
+   "bundle": "",
+   "cn": "排名奖励将于结算后通过邮件发放。",
+   "text": "Rank rewards will be sent by mail after settlement."
+  },
+  {
+   "key": "NEW|2085",
+   "bundle": "",
+   "cn": "时间限定",
+   "text": "Limited Time"
+  },
+  {
+   "key": "NEW|2086",
+   "bundle": "",
+   "cn": "相机类型",
+   "text": "Camera Type"
+  },
+  {
+   "key": "NEW|2087",
+   "bundle": "",
+   "cn": "排序",
+   "text": "Sort"
+  },
+  {
+   "key": "NEW|2088",
+   "bundle": "",
+   "cn": "已发现0/0个装饰物件",
+   "text": "Decorations Found 0/0"
+  },
+  {
+   "key": "NEW|2089",
+   "bundle": "",
+   "cn": "表情名称",
+   "text": "Expression Name"
+  },
+  {
+   "key": "NEW|2090",
+   "bundle": "",
+   "cn": "关闭界面",
+   "text": "Close Screen"
+  },
+  {
+   "key": "NEW|2091",
+   "bundle": "",
+   "cn": "添加指令",
+   "text": "Add Command"
+  },
+  {
+   "key": "NEW|2092",
+   "bundle": "",
+   "cn": "新的个人最佳记录！",
+   "text": "New Personal Best!"
+  },
+  {
+   "key": "NEW|2093",
+   "bundle": "",
+   "cn": "审核不通过",
+   "text": "Review Rejected"
+  },
+  {
+   "key": "NEW|2094",
+   "bundle": "",
+   "cn": "解锁进度 23%",
+   "text": "Unlock Progress 23%"
+  },
+  {
+   "key": "NEW|2095",
+   "bundle": "",
+   "cn": "每日任务 每天5:00刷新",
+   "text": "Daily Quests refresh at 5:00 each day"
+  },
+  {
+   "key": "NEW|2096",
+   "bundle": "",
+   "cn": "德雷克的遗迹",
+   "text": "Drake's Ruins"
+  },
+  {
+   "key": "NEW|2097",
+   "bundle": "",
+   "cn": "重载场景",
+   "text": "Reload Scene"
+  },
+  {
+   "key": "NEW|2098",
+   "bundle": "",
+   "cn": "兔的完美算术教师兔的完美算术教师",
+   "text": "Rabbit's Perfect Arithmetic Teacher Rabbit's Perfect Arithmetic Teacher"
+  },
+  {
+   "key": "NEW|2099",
+   "bundle": "",
+   "cn": "木制花纹折扇",
+   "text": "Wooden Patterned Folding Fan"
+  },
+  {
+   "key": "NEW|2100",
+   "bundle": "",
+   "cn": "世界等级1",
+   "text": "World Level 1"
+  },
+  {
+   "key": "NEW|2101",
+   "bundle": "",
+   "cn": "火属性角色对目标造成伤害提升火属性角色对目标造成伤害提升20%",
+   "text": "Fire characters deal 20% more damage to targets Fire characters deal 20% more damage to targets"
+  },
+  {
+   "key": "NEW|2102",
+   "bundle": "",
+   "cn": "数据仓库",
+   "text": "Data Warehouse"
+  },
+  {
+   "key": "NEW|2103",
+   "bundle": "",
+   "cn": "2023年02月01日",
+   "text": "2023-02-01"
+  },
+  {
+   "key": "NEW|2104",
+   "bundle": "",
+   "cn": "玩家的名字",
+   "text": "Player's Name"
+  },
+  {
+   "key": "NEW|2105",
+   "bundle": "",
+   "cn": "任务标题文字",
+   "text": "Quest Title Text"
+  },
+  {
+   "key": "NEW|2106",
+   "bundle": "",
+   "cn": "烘培阴影",
+   "text": "Baked Shadows"
+  },
+  {
+   "key": "NEW|2107",
+   "bundle": "",
+   "cn": "扇形",
+   "text": "Sector"
+  },
+  {
+   "key": "NEW|2108",
+   "bundle": "",
+   "cn": "信息内容",
+   "text": "Message Content"
+  },
+  {
+   "key": "NEW|2109",
+   "bundle": "",
+   "cn": "震动",
+   "text": "Vibration"
+  },
+  {
+   "key": "NEW|2110",
+   "bundle": "",
+   "cn": "感谢队长的陪伴，希望每时每刻都能与君相聚",
+   "text": "Thank you for staying with us, Captain; may we meet again at every moment"
+  },
+  {
+   "key": "NEW|2111",
+   "bundle": "",
+   "cn": "引导界面-点击徽章能力按钮",
+   "text": "Guide Screen - Tap Badge Ability Button"
+  },
+  {
+   "key": "NEW|2112",
+   "bundle": "",
+   "cn": "雪球伤害",
+   "text": "Snowball Damage"
+  },
+  {
+   "key": "NEW|2113",
+   "bundle": "",
+   "cn": "今日还可上传",
+   "text": "Uploads Left Today"
+  },
+  {
+   "key": "NEW|2114",
+   "bundle": "",
+   "cn": "武器描述",
+   "text": "Weapon Description"
+  },
+  {
+   "key": "NEW|2115",
+   "bundle": "",
+   "cn": "引导界面-点击出战按钮",
+   "text": "Guide Screen - Tap Sortie Button"
+  },
+  {
+   "key": "NEW|2116",
+   "bundle": "",
+   "cn": "正在离开战斗区域，战斗即将结束...10",
+   "text": "Leaving the battle area, battle ending soon... 10"
+  },
+  {
+   "key": "NEW|2117",
+   "bundle": "",
+   "cn": "Event1051131_采集水晶",
+   "text": "Event1051131_GatherCrystal"
+  },
+  {
+   "key": "NEW|2118",
+   "bundle": "",
+   "cn": "时钟之剑",
+   "text": "Clock Sword"
+  },
+  {
+   "key": "NEW|2119",
+   "bundle": "",
+   "cn": "点击任意位置继续（3秒后自动关闭）",
+   "text": "Tap anywhere to continue (closes in 3s)"
+  },
+  {
+   "key": "NEW|2120",
+   "bundle": "",
+   "cn": "没有能力可以提升",
+   "text": "No abilities can be upgraded"
+  },
+  {
+   "key": "NEW|2121",
+   "bundle": "",
+   "cn": "审核中",
+   "text": "Under Review"
+  },
+  {
+   "key": "NEW|2122",
+   "bundle": "",
+   "cn": "回复AP",
+   "text": "Restore AP"
+  },
+  {
+   "key": "NEW|2123",
+   "bundle": "",
+   "cn": "景深模式",
+   "text": "Depth of Field Mode"
+  },
+  {
+   "key": "NEW|2124",
+   "bundle": "",
+   "cn": "异步帧率",
+   "text": "Async Frame Rate"
+  },
+  {
+   "key": "NEW|2125",
+   "bundle": "",
+   "cn": "已通关",
+   "text": "Cleared"
+  },
+  {
+   "key": "NEW|2126",
+   "bundle": "",
+   "cn": "平台差异",
+   "text": "Platform Difference"
+  },
+  {
+   "key": "NEW|2127",
+   "bundle": "",
+   "cn": "需要等待到夜晚",
+   "text": "Must wait until night"
+  },
+  {
+   "key": "NEW|2128",
+   "bundle": "",
+   "cn": "有可领取的奖励",
+   "text": "Rewards available to claim"
+  },
+  {
+   "key": "NEW|2129",
+   "bundle": "",
+   "cn": "角色升到4级的特别奖励",
+   "text": "Special reward for raising a character to level 4"
+  },
+  {
+   "key": "NEW|2130",
+   "bundle": "",
+   "cn": "添加新号道具",
+   "text": "Add New Account Item"
+  },
+  {
+   "key": "NEW|2131",
+   "bundle": "",
+   "cn": "级联4",
+   "text": "Cascade 4"
+  },
+  {
+   "key": "NEW|2132",
+   "bundle": "",
+   "cn": "文字内容",
+   "text": "Text Content"
+  },
+  {
+   "key": "NEW|2133",
+   "bundle": "",
+   "cn": "灼烧",
+   "text": "Burn"
+  },
+  {
+   "key": "NEW|2134",
+   "bundle": "",
+   "cn": "微博",
+   "text": "Weibo"
+  },
+  {
+   "key": "NEW|2135",
+   "bundle": "",
+   "cn": "小游戏",
+   "text": "Minigame"
+  },
+  {
+   "key": "NEW|2136",
+   "bundle": "",
+   "cn": "持续伤害判定",
+   "text": "Damage Over Time Check"
+  },
+  {
+   "key": "NEW|2137",
+   "bundle": "",
+   "cn": "使用后角色的攻击力提升100%",
+   "text": "Increases the character's ATK by 100% after use"
+  },
+  {
+   "key": "NEW|2138",
+   "bundle": "",
+   "cn": "5倍奖励",
+   "text": "5x Reward"
+  },
+  {
+   "key": "NEW|2139",
+   "bundle": "",
+   "cn": "推开判定",
+   "text": "Push Check"
+  },
+  {
+   "key": "NEW|2140",
+   "bundle": "",
+   "cn": "Event200005_装置",
+   "text": "Event200005_Device"
+  },
+  {
+   "key": "NEW|2141",
+   "bundle": "",
+   "cn": "字幕内容",
+   "text": "Subtitle Content"
+  },
+  {
+   "key": "NEW|2142",
+   "bundle": "",
+   "cn": "研究部",
+   "text": "Research Department"
+  },
+  {
+   "key": "NEW|2143",
+   "bundle": "",
+   "cn": "战斗效果",
+   "text": "Battle Effect"
+  },
+  {
+   "key": "NEW|2144",
+   "bundle": "",
+   "cn": "任务说明",
+   "text": "Quest Description"
+  },
+  {
+   "key": "NEW|2145",
+   "bundle": "",
+   "cn": "灰物食材仓库",
+   "text": "Ashen Ingredient Storage"
+  },
+  {
+   "key": "NEW|2146",
+   "bundle": "",
+   "cn": "帧数显示",
+   "text": "FPS Display"
+  },
+  {
+   "key": "NEW|2147",
+   "bundle": "",
+   "cn": "比例",
+   "text": "Ratio"
+  },
+  {
+   "key": "NEW|2148",
+   "bundle": "",
+   "cn": "时间轴",
+   "text": "Timeline"
+  },
+  {
+   "key": "NEW|2149",
+   "bundle": "",
+   "cn": "剩余可完成次数0次",
+   "text": "Attempts Left: 0"
+  },
+  {
+   "key": "NEW|2150",
+   "bundle": "",
+   "cn": "装饰品数量 123",
+   "text": "Decorations 123"
+  },
+  {
+   "key": "NEW|2151",
+   "bundle": "",
+   "cn": "任务的详细目标",
+   "text": "Detailed Quest Objective"
+  },
+  {
+   "key": "NEW|2152",
+   "bundle": "",
+   "cn": "显示距离",
+   "text": "Show Distance"
+  },
+  {
+   "key": "NEW|2153",
+   "bundle": "",
+   "cn": "共同经历",
+   "text": "Shared Experience"
+  },
+  {
+   "key": "NEW|2154",
+   "bundle": "",
+   "cn": "中日语言切换",
+   "text": "Chinese/Japanese Language Switch"
+  },
+  {
+   "key": "NEW|2155",
+   "bundle": "",
+   "cn": "Event1030291_直辉",
+   "text": "Event1030291_Naoki"
+  },
+  {
+   "key": "NEW|2156",
+   "bundle": "",
+   "cn": "显示信息",
+   "text": "Show Info"
+  },
+  {
+   "key": "NEW|2157",
+   "bundle": "",
+   "cn": "选择装饰主题",
+   "text": "Select Decoration Theme"
+  },
+  {
+   "key": "NEW|2158",
+   "bundle": "",
+   "cn": "等待中",
+   "text": "Waiting"
+  },
+  {
+   "key": "NEW|2159",
+   "bundle": "",
+   "cn": "圆形",
+   "text": "Circle"
+  },
+  {
+   "key": "NEW|2160",
+   "bundle": "",
+   "cn": "角色",
+   "text": "Character"
+  },
+  {
+   "key": "NEW|2161",
+   "bundle": "",
+   "cn": "当期限定仅支持统一发货，不可分批发货，请于<color=#FF6347>2025.06.27</color>日前填写收获地址",
+   "text": "This period's limited items ship only together, not in batches. Please fill in your shipping address before <color=#FF6347>2025.06.27</color>"
+  },
+  {
+   "key": "NEW|2162",
+   "bundle": "",
+   "cn": "宠物仓库",
+   "text": "Pet Storage"
+  },
+  {
+   "key": "NEW|2163",
+   "bundle": "",
+   "cn": "回复",
+   "text": "Reply"
+  },
+  {
+   "key": "NEW|2164",
+   "bundle": "",
+   "cn": "认输",
+   "text": "Surrender"
+  },
+  {
+   "key": "NEW|2165",
+   "bundle": "",
+   "cn": "Event1010251_咲",
+   "text": "Event1010251_Saki"
+  },
+  {
+   "key": "NEW|2166",
+   "bundle": "",
+   "cn": "等待中...",
+   "text": "Waiting..."
+  },
+  {
+   "key": "NEW|2167",
+   "bundle": "",
+   "cn": "退出演奏",
+   "text": "Exit Performance"
+  },
+  {
+   "key": "NEW|2168",
+   "bundle": "",
+   "cn": "间距",
+   "text": "Spacing"
+  },
+  {
+   "key": "NEW|2169",
+   "bundle": "",
+   "cn": "清理存档",
+   "text": "Clear Save"
+  },
+  {
+   "key": "NEW|2170",
+   "bundle": "",
+   "cn": "难度15",
+   "text": "Difficulty 15"
+  },
+  {
+   "key": "NEW|2171",
+   "bundle": "",
+   "cn": "装饰品的摆放上限：0/0",
+   "text": "Decoration Placement Limit: 0/0"
+  },
+  {
+   "key": "NEW|2172",
+   "bundle": "",
+   "cn": "后处理",
+   "text": "Post Processing"
+  },
+  {
+   "key": "NEW|2173",
+   "bundle": "",
+   "cn": "下一期开启时间：将于3天17小时36分后开启",
+   "text": "Next session opens in 3d 17h 36m"
+  },
+  {
+   "key": "NEW|2174",
+   "bundle": "",
+   "cn": "快手",
+   "text": "Kuaishou"
+  },
+  {
+   "key": "NEW|2175",
+   "bundle": "",
+   "cn": "2号",
+   "text": "No. 2"
+  },
+  {
+   "key": "NEW|2176",
+   "bundle": "",
+   "cn": "文件 0/0",
+   "text": "Files 0/0"
+  },
+  {
+   "key": "NEW|2177",
+   "bundle": "",
+   "cn": "星级提升",
+   "text": "Star Upgrade"
+  },
+  {
+   "key": "NEW|2178",
+   "bundle": "",
+   "cn": "预设方案1",
+   "text": "Preset 1"
+  },
+  {
+   "key": "NEW|2179",
+   "bundle": "",
+   "cn": "锐化",
+   "text": "Sharpen"
+  },
+  {
+   "key": "NEW|2180",
+   "bundle": "",
+   "cn": "抖音",
+   "text": "Douyin"
+  },
+  {
+   "key": "NEW|2181",
+   "bundle": "",
+   "cn": "内部开发版本 严谨外传 0.0.0.0\\n游戏画面经过唯一版本隐形水印处理\\n如发现外传将承担法律责任和所造成的一切损失",
+   "text": "Internal development build. Strictly no redistribution 0.0.0.0\\nGame visuals carry an invisible version watermark\\nLeaking it carries legal liability for all resulting losses"
+  },
+  {
+   "key": "NEW|2182",
+   "bundle": "",
+   "cn": "道具+1",
+   "text": "Item +1"
+  },
+  {
+   "key": "NEW|2183",
+   "bundle": "",
+   "cn": "小红书",
+   "text": "Xiaohongshu"
+  },
+  {
+   "key": "NEW|2184",
+   "bundle": "",
+   "cn": "3号",
+   "text": "No. 3"
+  },
+  {
+   "key": "NEW|2185",
+   "bundle": "",
+   "cn": "运转",
+   "text": "Run"
+  },
+  {
+   "key": "NEW|2186",
+   "bundle": "",
+   "cn": "参赛作品",
+   "text": "Entry"
+  },
+  {
+   "key": "NEW|2187",
+   "bundle": "",
+   "cn": "正面",
+   "text": "Front"
+  },
+  {
+   "key": "NEW|2188",
+   "bundle": "",
+   "cn": "Event1050261_采集点",
+   "text": "Event1050261_Gathering Point"
+  },
+  {
+   "key": "NEW|2189",
+   "bundle": "",
+   "cn": "Event1040561_装置",
+   "text": "Event1040561_Device"
+  },
+  {
+   "key": "NEW|2190",
+   "bundle": "",
+   "cn": "失眠病人",
+   "text": "Insomniac Patient"
+  },
+  {
+   "key": "NEW|2191",
+   "bundle": "",
+   "cn": "这个玩家很懒似乎没有签名",
+   "text": "This player is lazy and has no signature"
+  },
+  {
+   "key": "NEW|2192",
+   "bundle": "",
+   "cn": "引导界面-家具引导二",
+   "text": "Guide Screen - Furniture Guide 2"
+  },
+  {
+   "key": "NEW|2193",
+   "bundle": "",
+   "cn": "方案浏览",
+   "text": "Browse Layouts"
+  },
+  {
+   "key": "NEW|2194",
+   "bundle": "",
+   "cn": "汐",
+   "text": "Xi"
+  },
+  {
+   "key": "NEW|2195",
+   "bundle": "",
+   "cn": "巧克力",
+   "text": "Chocolate"
+  },
+  {
+   "key": "NEW|2196",
+   "bundle": "",
+   "cn": "前移",
+   "text": "Move Forward"
+  },
+  {
+   "key": "NEW|2197",
+   "bundle": "",
+   "cn": "辛亚奈的世界",
+   "text": "Shianai's World"
+  },
+  {
+   "key": "NEW|2198",
+   "bundle": "",
+   "cn": "推荐布局 1",
+   "text": "Recommended Layout 1"
+  },
+  {
+   "key": "NEW|2199",
+   "bundle": "",
+   "cn": "剩余：134天",
+   "text": "Remaining: 134 days"
+  },
+  {
+   "key": "NEW|2200",
+   "bundle": "",
+   "cn": "芳汀的委托",
+   "text": "Fantine's Commission"
+  },
+  {
+   "key": "NEW|2201",
+   "bundle": "",
+   "cn": "武器名字",
+   "text": "Weapon Name"
+  },
+  {
+   "key": "NEW|2202",
+   "bundle": "",
+   "cn": "引导界面-点击二段跳按钮",
+   "text": "Guide Screen - Tap Double Jump Button"
+  },
+  {
+   "key": "NEW|2203",
+   "bundle": "",
+   "cn": "1/8分辨率",
+   "text": "1/8 Resolution"
+  },
+  {
+   "key": "NEW|2204",
+   "bundle": "",
+   "cn": "扫荡",
+   "text": "Sweep"
+  },
+  {
+   "key": "NEW|2205",
+   "bundle": "",
+   "cn": "未通过",
+   "text": "Not Passed"
+  },
+  {
+   "key": "NEW|2206",
+   "bundle": "",
+   "cn": "选择主题",
+   "text": "Select Theme"
+  },
+  {
+   "key": "NEW|2207",
+   "bundle": "",
+   "cn": "玩家名字",
+   "text": "Player Name"
+  },
+  {
+   "key": "NEW|2208",
+   "bundle": "",
+   "cn": "引导界面-点击第二章按钮",
+   "text": "Guide Screen - Tap Chapter 2 Button"
+  },
+  {
+   "key": "NEW|2209",
+   "bundle": "",
+   "cn": "Event1050231_采集点",
+   "text": "Event1050231_Gathering Point"
+  },
+  {
+   "key": "NEW|2210",
+   "bundle": "",
+   "cn": "有指针装饰的华丽金属",
+   "text": "Ornate metal with a pointer ornament"
+  },
+  {
+   "key": "NEW|2211",
+   "bundle": "",
+   "cn": "引导界面-家具引导三",
+   "text": "Guide Screen - Furniture Guide 3"
+  },
+  {
+   "key": "NEW|2212",
+   "bundle": "",
+   "cn": "空间编号P-1",
+   "text": "Space ID P-1"
+  },
+  {
+   "key": "NEW|2213",
+   "bundle": "",
+   "cn": "任务奖励",
+   "text": "Quest Reward"
+  },
+  {
+   "key": "NEW|2214",
+   "bundle": "",
+   "cn": "点赞次数：0",
+   "text": "Likes: 0"
+  },
+  {
+   "key": "NEW|2215",
+   "bundle": "",
+   "cn": "环绕光球",
+   "text": "Orbiting Light Orb"
+  },
+  {
+   "key": "NEW|2216",
+   "bundle": "",
+   "cn": "0阶",
+   "text": "Tier 0"
+  },
+  {
+   "key": "NEW|2217",
+   "bundle": "",
+   "cn": "从者传送特效",
+   "text": "Servant Teleport Effect"
+  },
+  {
+   "key": "NEW|2218",
+   "bundle": "",
+   "cn": "这里显示的是提示信息内容",
+   "text": "Hint message content appears here"
+  },
+  {
+   "key": "NEW|2219",
+   "bundle": "",
+   "cn": "亲密度值：",
+   "text": "Intimacy Value:"
+  },
+  {
+   "key": "NEW|2220",
+   "bundle": "",
+   "cn": "1号",
+   "text": "No. 1"
+  },
+  {
+   "key": "NEW|2221",
+   "bundle": "",
+   "cn": "切换镜头",
+   "text": "Switch Camera"
+  },
+  {
+   "key": "NEW|2222",
+   "bundle": "",
+   "cn": "推荐等级：20",
+   "text": "Recommended Level: 20"
+  },
+  {
+   "key": "NEW|2223",
+   "bundle": "",
+   "cn": "相机FOV",
+   "text": "Camera FOV"
+  },
+  {
+   "key": "NEW|2224",
+   "bundle": "",
+   "cn": "カリスマ性",
+   "text": "Charisma"
+  },
+  {
+   "key": "NEW|2225",
+   "bundle": "",
+   "cn": "进行一个花的浇",
+   "text": "Water a flower"
+  },
+  {
+   "key": "NEW|2226",
+   "bundle": "",
+   "cn": "应用方案1",
+   "text": "Apply Plan 1"
+  },
+  {
+   "key": "NEW|2227",
+   "bundle": "",
+   "cn": "演出模式",
+   "text": "Performance Mode"
+  },
+  {
+   "key": "NEW|2228",
+   "bundle": "",
+   "cn": "引导界面-料理制作引导二",
+   "text": "Guide Screen - Cooking Guide 2"
+  },
+  {
+   "key": "NEW|2229",
+   "bundle": "",
+   "cn": "级联2",
+   "text": "Cascade 2"
+  },
+  {
+   "key": "NEW|2230",
+   "bundle": "",
+   "cn": "每日登入游戏（1/1）",
+   "text": "Daily Login (1/1)"
+  },
+  {
+   "key": "NEW|2231",
+   "bundle": "",
+   "cn": "更换头像",
+   "text": "Change Avatar"
+  },
+  {
+   "key": "NEW|2232",
+   "bundle": "",
+   "cn": "引导界面-点击抽卡按钮",
+   "text": "Guide Screen - Tap Gacha Button"
+  },
+  {
+   "key": "NEW|2233",
+   "bundle": "",
+   "cn": "祈愿树",
+   "text": "Wishing Tree"
+  },
+  {
+   "key": "NEW|2234",
+   "bundle": "",
+   "cn": "引导界面-点击二段跳激活",
+   "text": "Guide Screen - Tap to Activate Double Jump"
+  },
+  {
+   "key": "NEW|2235",
+   "bundle": "",
+   "cn": "视锥剔除",
+   "text": "Frustum Culling"
+  },
+  {
+   "key": "NEW|2236",
+   "bundle": "",
+   "cn": "Unity后处理",
+   "text": "Unity Post Processing"
+  },
+  {
+   "key": "NEW|2237",
+   "bundle": "",
+   "cn": "显示名称",
+   "text": "Display Name"
+  },
+  {
+   "key": "NEW|2238",
+   "bundle": "",
+   "cn": "分辨率\\n缩放",
+   "text": "Resolution\\nScale"
+  },
+  {
+   "key": "NEW|2239",
+   "bundle": "",
+   "cn": "魔法棒棒糖",
+   "text": "Magic Lollipop"
+  },
+  {
+   "key": "NEW|2240",
+   "bundle": "",
+   "cn": "2026希望开放空间越来越好玩",
+   "text": "Here's hoping Over Field keeps getting more fun in 2026"
+  },
+  {
+   "key": "NEW|2241",
+   "bundle": "",
+   "cn": "基础信息",
+   "text": "Basic Info"
+  },
+  {
+   "key": "NEW|2242",
+   "bundle": "",
+   "cn": "时光悄然流逝，开放空间已经陪伴大家走过了一整年。每一段冒险，每一次相遇，都因为有队长的存在而变得意义非凡。在这个特别的日子里，你对开放空间的未来，有着怎样的憧憬与寄语呢？",
+   "text": "Time slips by, and Over Field has been with us for a whole year. Every adventure and every encounter became meaningful because of the Captain. On this special day, what hopes and words do you have for Over Field's future?"
+  },
+  {
+   "key": "NEW|2243",
+   "bundle": "",
+   "cn": "已加入333天",
+   "text": "Joined 333 Days Ago"
+  },
+  {
+   "key": "NEW|2244",
+   "bundle": "",
+   "cn": "请输入一个帅气的名称",
+   "text": "Enter a cool name"
+  },
+  {
+   "key": "NEW|2245",
+   "bundle": "",
+   "cn": "罗塔公司星币",
+   "text": "Rota Corp Star Coin"
+  },
+  {
+   "key": "NEW|2246",
+   "bundle": "",
+   "cn": "道具名字x1000",
+   "text": "Item Name x1000"
+  },
+  {
+   "key": "NEW|2247",
+   "bundle": "",
+   "cn": "聚焦",
+   "text": "Focus"
+  },
+  {
+   "key": "NEW|2248",
+   "bundle": "",
+   "cn": "载入场景",
+   "text": "Load Scene"
+  },
+  {
+   "key": "NEW|2249",
+   "bundle": "",
+   "cn": "进行装扮",
+   "text": "Dress Up"
+  },
+  {
+   "key": "NEW|2250",
+   "bundle": "",
+   "cn": "首充+30",
+   "text": "First Top-Up +30"
+  },
+  {
+   "key": "NEW|2251",
+   "bundle": "",
+   "cn": "Event1040581_朵拉",
+   "text": "Event1040581_Dora"
+  },
+  {
+   "key": "NEW|2252",
+   "bundle": "",
+   "cn": "剩余:20天",
+   "text": "Remaining: 20 days"
+  },
+  {
+   "key": "NEW|2253",
+   "bundle": "",
+   "cn": "空间畸变中，将于3天17小时36分后开启",
+   "text": "Space distorting; opens in 3d 17h 36m"
+  },
+  {
+   "key": "NEW|2254",
+   "bundle": "",
+   "cn": "测试角色UberShader",
+   "text": "Test Character UberShader"
+  },
+  {
+   "key": "NEW|2255",
+   "bundle": "",
+   "cn": "热门频道",
+   "text": "Popular Channels"
+  },
+  {
+   "key": "NEW|2256",
+   "bundle": "",
+   "cn": "编号 : 000000",
+   "text": "ID: 000000"
+  },
+  {
+   "key": "NEW|2257",
+   "bundle": "",
+   "cn": "击败10只果冻狗（7/10）",
+   "text": "Defeat 10 Jelly Dogs (7/10)"
+  },
+  {
+   "key": "NEW|2258",
+   "bundle": "",
+   "cn": "金色糖果",
+   "text": "Golden Candy"
+  },
+  {
+   "key": "NEW|2259",
+   "bundle": "",
+   "cn": "在庭院底图搜集100个水晶",
+   "text": "Collect 100 crystals on the courtyard base map"
+  },
+  {
+   "key": "NEW|2260",
+   "bundle": "",
+   "cn": "右移",
+   "text": "Move Right"
+  },
+  {
+   "key": "NEW|2261",
+   "bundle": "",
+   "cn": "当前尺寸",
+   "text": "Current Size"
+  },
+  {
+   "key": "NEW|2262",
+   "bundle": "",
+   "cn": "标记名字",
+   "text": "Marker Name"
+  },
+  {
+   "key": "NEW|2263",
+   "bundle": "",
+   "cn": "放生获得",
+   "text": "Obtained by Release"
+  },
+  {
+   "key": "NEW|2264",
+   "bundle": "",
+   "cn": "全分辨率",
+   "text": "Full Resolution"
+  },
+  {
+   "key": "NEW|2265",
+   "bundle": "",
+   "cn": "提交",
+   "text": "Submit"
+  },
+  {
+   "key": "NEW|2266",
+   "bundle": "",
+   "cn": "装备的名字 LV.10",
+   "text": "Gear Name LV.10"
+  },
+  {
+   "key": "NEW|2267",
+   "bundle": "",
+   "cn": "获取伐木技巧，装备伐木斧头后可以进行伐木",
+   "text": "Get the Logging skill; equip a logging axe to chop wood"
+  },
+  {
+   "key": "NEW|2268",
+   "bundle": "",
+   "cn": "玩家掉落归位",
+   "text": "Player Drop Reset"
+  },
+  {
+   "key": "NEW|2269",
+   "bundle": "",
+   "cn": "-敬请期待-",
+   "text": "- Stay Tuned -"
+  },
+  {
+   "key": "NEW|2270",
+   "bundle": "",
+   "cn": "无法",
+   "text": "Cannot"
+  },
+  {
+   "key": "NEW|2271",
+   "bundle": "",
+   "cn": "无限精力",
+   "text": "Infinite Stamina"
+  },
+  {
+   "key": "NEW|2272",
+   "bundle": "",
+   "cn": "步进",
+   "text": "Step"
+  },
+  {
+   "key": "NEW|2273",
+   "bundle": "",
+   "cn": "消耗",
+   "text": "Cost"
+  },
+  {
+   "key": "NEW|2274",
+   "bundle": "",
+   "cn": "经验 +0",
+   "text": "EXP +0"
+  },
+  {
+   "key": "NEW|2275",
+   "bundle": "",
+   "cn": "上传照片",
+   "text": "Upload Photo"
+  },
+  {
+   "key": "NEW|2276",
+   "bundle": "",
+   "cn": "自选",
+   "text": "Optional Pick"
+  },
+  {
+   "key": "NEW|2277",
+   "bundle": "",
+   "cn": "周年任务",
+   "text": "Anniversary Quests"
+  },
+  {
+   "key": "NEW|2278",
+   "bundle": "",
+   "cn": "未设置",
+   "text": "Not Set"
+  },
+  {
+   "key": "NEW|2279",
+   "bundle": "",
+   "cn": "协同游戏",
+   "text": "Co-op Play"
+  },
+  {
+   "key": "NEW|2280",
+   "bundle": "",
+   "cn": "爆炸小",
+   "text": "Small Blast"
+  },
+  {
+   "key": "NEW|2281",
+   "bundle": "",
+   "cn": "战斗模拟",
+   "text": "Battle Simulation"
+  },
+  {
+   "key": "NEW|2282",
+   "bundle": "",
+   "cn": "真雪球伤害",
+   "text": "Real Snowball Damage"
+  },
+  {
+   "key": "NEW|2283",
+   "bundle": "",
+   "cn": "渲染帧数",
+   "text": "Render Frames"
+  },
+  {
+   "key": "NEW|2284",
+   "bundle": "",
+   "cn": "引导界面-点击世界按钮",
+   "text": "Guide Screen - Tap World Button"
+  },
+  {
+   "key": "NEW|2285",
+   "bundle": "",
+   "cn": "狗狗狗狗狗",
+   "text": "Dogdogdogdog"
+  },
+  {
+   "key": "NEW|2286",
+   "bundle": "",
+   "cn": "玩家详情",
+   "text": "Player Details"
+  },
+  {
+   "key": "NEW|2287",
+   "bundle": "",
+   "cn": "已发现新地点",
+   "text": "New Location Discovered"
+  },
+  {
+   "key": "NEW|2288",
+   "bundle": "",
+   "cn": "编号F-07时钟世界",
+   "text": "ID F-07 Clock World"
+  },
+  {
+   "key": "NEW|2289",
+   "bundle": "",
+   "cn": "玩家的名称",
+   "text": "Player's Name"
+  },
+  {
+   "key": "NEW|2290",
+   "bundle": "",
+   "cn": "排除所有异化灰物",
+   "text": "Eliminate all mutated Ashen"
+  },
+  {
+   "key": "NEW|2291",
+   "bundle": "",
+   "cn": "世界名字",
+   "text": "World Name"
+  },
+  {
+   "key": "NEW|2292",
+   "bundle": "",
+   "cn": "曲线",
+   "text": "Curve"
+  },
+  {
+   "key": "NEW|2293",
+   "bundle": "",
+   "cn": "乐谱名称",
+   "text": "Score Name"
+  },
+  {
+   "key": "NEW|2294",
+   "bundle": "",
+   "cn": "招募类型",
+   "text": "Recruit Type"
+  },
+  {
+   "key": "NEW|2295",
+   "bundle": "",
+   "cn": "任务内容sssssssssssssssssssdav散打王",
+   "text": "Quest Content sssssssssssssssssssdav Sanda King"
+  },
+  {
+   "key": "NEW|2296",
+   "bundle": "",
+   "cn": "完成率 50%",
+   "text": "Completion 50%"
+  },
+  {
+   "key": "NEW|2297",
+   "bundle": "",
+   "cn": "性格：胆小",
+   "text": "Personality: Timid"
+  },
+  {
+   "key": "NEW|2298",
+   "bundle": "",
+   "cn": "跳过新手",
+   "text": "Skip Tutorial"
+  },
+  {
+   "key": "NEW|2299",
+   "bundle": "",
+   "cn": "一键杀怪",
+   "text": "One-Click Kill Monsters"
+  },
+  {
+   "key": "NEW|2300",
+   "bundle": "",
+   "cn": "游戏帧数",
+   "text": "Game FPS"
+  },
+  {
+   "key": "NEW|2301",
+   "bundle": "",
+   "cn": "生活技巧-伐木",
+   "text": "Life Skill - Logging"
+  },
+  {
+   "key": "NEW|2302",
+   "bundle": "",
+   "cn": "任务内容",
+   "text": "Quest Content"
+  },
+  {
+   "key": "NEW|2303",
+   "bundle": "",
+   "cn": "总力战 S1",
+   "text": "Total Power Battle S1"
+  },
+  {
+   "key": "NEW|2304",
+   "bundle": "",
+   "cn": "环境",
+   "text": "Environment"
+  },
+  {
+   "key": "NEW|2305",
+   "bundle": "",
+   "cn": "★当前频道只能临时摆放1件装饰品\\n★离开当前频道后装饰品会自动回收",
+   "text": "★ Only 1 decoration can be placed temporarily in the current channel\\n★ Decorations are automatically recovered after leaving the channel"
+  },
+  {
+   "key": "NEW|2306",
+   "bundle": "",
+   "cn": "偶像歌手",
+   "text": "Idol Singer"
+  },
+  {
+   "key": "NEW|2307",
+   "bundle": "",
+   "cn": "的心愿单",
+   "text": "'s Wishlist"
+  },
+  {
+   "key": "NEW|2308",
+   "bundle": "",
+   "cn": "Event200006_回收报告",
+   "text": "Event200006_RecycleReport"
+  },
+  {
+   "key": "NEW|2309",
+   "bundle": "",
+   "cn": "当前跟随",
+   "text": "Currently Following"
+  },
+  {
+   "key": "NEW|2310",
+   "bundle": "",
+   "cn": "已探索水转翻车",
+   "text": "Explored Waterwheel"
+  },
+  {
+   "key": "NEW|2311",
+   "bundle": "",
+   "cn": "15天后过期",
+   "text": "Expires in 15 days"
+  },
+  {
+   "key": "NEW|2312",
+   "bundle": "",
+   "cn": "等级提升",
+   "text": "Level Up"
+  },
+  {
+   "key": "NEW|2313",
+   "bundle": "",
+   "cn": "15天后下架",
+   "text": "Removed in 15 days"
+  },
+  {
+   "key": "NEW|2314",
+   "bundle": "",
+   "cn": "耐久度  300",
+   "text": "Durability  300"
+  },
+  {
+   "key": "NEW|2315",
+   "bundle": "",
+   "cn": "引导界面-点击主城按钮一",
+   "text": "Guide Screen - Tap Main City Button 1"
+  },
+  {
+   "key": "NEW|2316",
+   "bundle": "",
+   "cn": "前10%",
+   "text": "Top 10%"
+  },
+  {
+   "key": "NEW|2317",
+   "bundle": "",
+   "cn": "天气",
+   "text": "Weather"
+  },
+  {
+   "key": "NEW|2318",
+   "bundle": "",
+   "cn": "照片描述...",
+   "text": "Photo description..."
+  },
+  {
+   "key": "NEW|2319",
+   "bundle": "",
+   "cn": "味道浓郁的拉面，配有蔬菜味道浓郁的拉面，配有蔬菜味道浓郁的拉面，配有蔬菜味道浓郁的拉面，配有蔬菜",
+   "text": "Rich ramen with vegetables Rich ramen with vegetables Rich ramen with vegetables Rich ramen with vegetables"
+  },
+  {
+   "key": "NEW|2320",
+   "bundle": "",
+   "cn": "00天00时00分",
+   "text": "00d 00h 00m"
+  },
+  {
+   "key": "NEW|2321",
+   "bundle": "",
+   "cn": "等级 100    经验值 0000000/0000000",
+   "text": "Level 100    EXP 0000000/0000000"
+  },
+  {
+   "key": "NEW|2322",
+   "bundle": "",
+   "cn": "头饰",
+   "text": "Headwear"
+  },
+  {
+   "key": "NEW|2323",
+   "bundle": "",
+   "cn": "报酬",
+   "text": "Reward"
+  },
+  {
+   "key": "NEW|2324",
+   "bundle": "",
+   "cn": "增强",
+   "text": "Enhance"
+  },
+  {
+   "key": "NEW|2325",
+   "bundle": "",
+   "cn": "张照片",
+   "text": "photo(s)"
+  },
+  {
+   "key": "NEW|2326",
+   "bundle": "",
+   "cn": "利用規約",
+   "text": "Terms of Service"
+  },
+  {
+   "key": "NEW|2327",
+   "bundle": "",
+   "cn": "画面",
+   "text": "Screen"
+  },
+  {
+   "key": "NEW|2328",
+   "bundle": "",
+   "cn": "完全",
+   "text": "Complete"
+  },
+  {
+   "key": "NEW|2329",
+   "bundle": "",
+   "cn": "天",
+   "text": "Day"
+  },
+  {
+   "key": "NEW|2330",
+   "bundle": "",
+   "cn": "收回",
+   "text": "Take Back"
+  },
+  {
+   "key": "NEW|2331",
+   "bundle": "",
+   "cn": "雨天",
+   "text": "Rainy"
+  },
+  {
+   "key": "NEW|2332",
+   "bundle": "",
+   "cn": "`~!@#$%^&*()_+-=,./;'[]\\<>?:{}|·！￥…（）—，。、；‘’【】《》？：“”ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789\"",
+   "text": "`~!@#$%^&*()_+-=,./;'[]\\<>?:{}|·！￥…（）—，。、；‘’【】《》？：“”ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789\""
+  },
+  {
+   "key": "NEW|2333",
+   "bundle": "",
+   "cn": "著作权人:四川星期零信息科技有限公司 出版单位:重庆聚购科技发展有限公司 运营单位:四川星期零信息科技有限公司 \\n审批文号:国新出审〔2024】1948号  ISBN 978-7-498-13977-1\\n软著登记号：2026SR0544320\\nICP备案号:京ICP备2025134909号-5A",
+   "text": "Copyright holder: Sichuan Xingqiling Information Technology Co., Ltd.  Publisher: Chongqing Jugou Technology Development Co., Ltd.  Operator: Sichuan Xingqiling Information Technology Co., Ltd. \\nApproval No.: Guoxin Chushen [2024] 1948  ISBN 978-7-498-13977-1\\nSoftware Copyright Reg. No.: 2026SR0544320\\nICP Filing No.: Jing ICP Bei 2025134909-5A"
+  },
+  {
+   "key": "NEW|2334",
+   "bundle": "",
+   "cn": "1、本游戏是一款开放世界探索类游戏，适用于年满16周岁以上用户，建议未成年人在家长监护下使用游戏产品。\\n\\n2、游戏中没有玩家竞技对抗内容、没有基于语音的社交系统。\\n\\n3、游戏中有用户实名认证系统，认证为未成年人的用户将接受以下管理:\\n\\n未成年人在线时长限制(根据2021年8月通知调整)\\n仅在周五，周六，周日和法定节假日每日20时至21时，向未成年人提供1小时游戏服务。其余时间未成年人将无法登录游戏。\\n\\n不向未实名注册的登录用户以及未满16周岁的未成年用户提供任何形式的游戏服务。\\n\\n对未成年人用户付费服务实行以下限制:16周岁以上未满18周岁的用户，单次充值金额不得超过100元人民币，每月充值金额累计不得超过400元人民币。\\n\\n本游戏以开放世界探索为核心玩法，有助于玩家提升探索欲和求知欲。游戏玩法简单易懂，关卡设计巧妙，画风可爱，致力于以出色的视听和游玩效果带给玩家积极愉悦的情绪体验，增加玩家的自信心。",
+   "text": "1. This game is an open-world exploration game intended for users aged 16 and above; minors are advised to play under parental supervision.\\n\\n2. The game contains no player-versus-player competitive content and no voice-based social system.\\n\\n3. The game has a real-name authentication system. Users authenticated as minors are subject to the following management:\\n\\nOnline time limit for minors (adjusted per the August 2021 notice)\\nMinors may only access the game for 1 hour per day from 20:00 to 21:00 on Fridays, Saturdays, Sundays and statutory holidays. At other times minors cannot log in to the game.\\n\\nNo form of game service is provided to users who have not registered with real names, or to minors under 16.\\n\\nPayment limits for minors: users aged 16 to under 18 may not spend more than 100 CNY per single top-up, and no more than 400 CNY per month in total.\\n\\nThis game centres on open-world exploration, encouraging curiosity and a desire to explore. The gameplay is simple and easy to understand, the stage design is clever, and the art style is cute; it aims to bring players a positive and joyful experience through great visuals and gameplay, and to boost their confidence."
+  },
+  {
+   "key": "NEW|2335",
+   "bundle": "",
+   "cn": "<b>活动概述：</b> ",
+   "text": "<b>Event Overview:</b> "
+  },
+  {
+   "key": "NEW|2336",
+   "bundle": "",
+   "cn": "通常情况下我们通过Rect Transform对UI元素的位置大小进行设置，然而我们希望自动进行适配UI元素，这个问题可以通过添加Content Size Fitter解决\\n\\nFit to size of Text\\n为了使Text组件与文本内容大小进行适配，使用Content Size Fitter组件进行控制\\n原理：\\ntext组件作为layout element提供信息它minimum的大小和preferred的大小。Content Size Fitter是一个Layout Controller，使用Layout element的信息对Rect Transform的大小进行控制\\n注意中心：\\n当文本框进行大小重新布局的时候，中心的位置将影响layout element的缩放扩大的方向，需要额外注意pivot的位置\\n\\nFit to size of UI element with child Text\\nButton一般是由Image和Text组成，我们希望让Image中的大小通过Text的大小来决定。\\n在Image组件下添加Horizontal Layout Group组件，都选Child Controls Size下的Width和Height。添加Content Size Fitter，将Horizontal Fit 和 Vertical Fit进行设置。\\n原理：\\nHorizontal Layout Group同时提供了LayoutController和LayoutElement，它将接收children的layout information，之后它通过全部的children来决定group的大小，之后它作为Layout Element提供了它的minimum和preferred size\\nContent Size",
+   "text": "Normally we set a UI element's position and size with Rect Transform, but we want elements to adapt automatically. This can be solved by adding a Content Size Fitter.\\n\\nFit to size of Text\\nTo fit the Text component to its content size, use a Content Size Fitter component to control it.\\nHow it works:\\nThe Text component, as a layout element, reports its minimum and preferred size. Content Size Fitter is a Layout Controller that uses the Layout Element information to control the Rect Transform size.\\nNote:\\nWhen a text box is re-laid out, the centre position affects the direction in which the layout element scales; watch the pivot position carefully.\\n\\nFit to size of UI element with child Text\\nA Button is generally made of an Image and a Text. We want the Image size to be decided by the Text size.\\nAdd a Horizontal Layout Group under the Image component and tick Width and Height under Child Controls Size. Add a Content Size Fitter and set Horizontal Fit and Vertical Fit.\\nHow it works:\\nHorizontal Layout Group provides both a Layout Controller and a Layout Element. It receives the children's layout information, uses all children to decide the group size, and then reports its minimum and preferred size as a Layout Element.\\nContent Size"
+  },
+  {
+   "key": "NEW|2337",
+   "bundle": "",
+   "cn": "火属性角色对目标造成伤害提升火属性角色对目标造成伤害提升2",
+   "text": "Fire characters deal more damage to targets Fire characters deal more damage to targets 2"
+  },
+  {
+   "key": "NEW|2338",
+   "bundle": "",
+   "cn": "恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您恭喜您11111111111111111111111111111111111111111111111",
+   "text": "CongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulations恭CongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulationsCongratulations11111111111111111111111111111111111111111111111"
+  },
+  {
+   "key": "NEW|2339",
+   "bundle": "",
+   "cn": "为了感谢队长一直以来的支持，开放空间决定在周年庆期间放出锦鲤抽奖活动！\\n【活动期间】 3月26日至4月10日\\n每充值满20元即可获得一张「锦鲤召唤卷」，刮一刮即可获得兑奖码用于后续抽奖，每人最多可抱走30张召唤卷。预祝队长们欧皇BUFF叠满！\\n【直播抽奖】 4月11日开放空间官方直播间，我们将在所有兑奖码中抽取5位幸运锦鲤，他们将获得锦鲤大奖！愿好运常伴你我左右，队长不见不散！",
+   "text": "To thank the Captain for the continued support, Over Field is releasing a Koi Lottery event during the anniversary!\\n[Event Period] March 26 to April 10\\nFor every 20 CNY recharged you get one Koi Summon Ticket; scratch it to get a prize code for the draw. Each person can take up to 30 tickets. Wishing all Captains a full stack of lucky BUFFs!\\n[Live Draw] The official Over Field live room opens on April 11. We will draw 5 lucky Koi from all the prize codes, and they will win the Koi Grand Prize! May good luck always follow us, Captain - see you there!"
+  },
+  {
+   "key": "NEW|2340",
+   "bundle": "",
+   "cn": "本网络游戏适合满16周岁以上的用户使用:为了您的健康，请合理控制游戏时间。\\n抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。\\n著作权人:上海叽喱喵网络科技有限公司 出版单位:重庆聚购科技发展有限公司 运营单位:四川星期零信息科技有限公司 \\n审批文号:国新出审〔2024】1948号  ISBN 978-7-498-13977-1\\nICP备案号:沪ICP备18042302号-4A",
+   "text": "This online game is intended for users aged 16 and above. For your health, please moderate your playtime.\\nReject bad games and pirated games. Protect yourself and avoid being scammed. Moderate gaming benefits the mind; addiction harms the body. Manage your time well and enjoy a healthy life.\\nCopyright holder: Shanghai Jilimiao Network Technology Co., Ltd.  Publisher: Chongqing Jugou Technology Development Co., Ltd.  Operator: Sichuan Xingqiling Information Technology Co., Ltd. \\nApproval No.: Guoxin Chushen [2024] 1948  ISBN 978-7-498-13977-1\\nICP Filing No.: Hu ICP Bei 18042302-4A"
   }
  ]
 }

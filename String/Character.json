@@ -1,7 +1,7 @@
 {
  "tab": "Character",
  "language": "English",
- "count": 906,
+ "count": 1069,
  "rows": [
   {
    "key": "S|6|101001|0",
@@ -70,10 +70,40 @@
    "text": "Do not inquire about her origins."
   },
   {
+   "key": "S|6|101001|12",
+   "bundle": "table 6",
+   "cn": "天然却又十分认真，这种性格在工作上很有必要。\n但有时候也挺冒失的，幸好冒失得恰到好处。\n在自说自话方面有着出乎意料的才能，能很好地胜任引导员一职。偶尔会搞错重点。最近喜欢画涂鸦和唱歌，似乎想开发自己的才能。",
+   "text": "Natural yet extremely earnest, this personality is essential for work. Though sometimes quite clumsy, fortunately just clumsy enough. Possesses unexpected talent for monologues, making her well-suited as a Guide. Occasionally misses the point. Recently enjoys drawing Graffiti and singing, seemingly wanting to develop her talents."
+  },
+  {
+   "key": "S|6|101001|13",
+   "bundle": "table 6",
+   "cn": "原本是研究部的实验对象，后被托尔纳教授推荐入探索部。\n担当过新型海伦稳定器的最终测试员，之后成为探索助理向导。\n此外也有派遣到档案部的经历。",
+   "text": "Originally an experimental subject in the Research Department, later recommended by Professor Thorne to join the Exploration Department. Served as the final tester for the New Halorn Stabilizer, then became an Exploration Assistant Guide. Also had experience being dispatched to the Archive Department."
+  },
+  {
+   "key": "S|6|101001|15",
+   "bundle": "table 6",
+   "cn": "·2020年空间群项目正式启动后，菲成为了新探索部的指定引导员。她是探索员们公认的优秀向导，对各种设备性能了如指掌，并且擅长整理报告书。\n只是有时候喜欢在非正式文件上画点涂鸦，让探索员们哭笑不得。但听说有人也很喜欢她的涂鸦，为此收集着旧文件上她的“大作”。",
+   "text": "·After the official launch of Project FIELDS in 2020, Fei became the designated Guide of the New Exploration Department. Recognized by Salvagers as an excellent guide, she has thorough knowledge of various equipment and excels at organizing Reports. Though sometimes she enjoys doodling Graffiti on informal Documents, much to the Salvagers' amusement. Rumor has it some even collect her masterpieces on old Documents."
+  },
+  {
    "key": "S|6|101001|16",
    "bundle": "table 6",
    "cn": "·2012年，在新型稳定器的测试期间，菲就通过了稳定测试，成为新设备的主要测试员。她对新系统十分熟悉，这也是之后被选为引导员的原因之一。菲的测试期的编号是A，但很少有人知道。菲最早记住的工号也是博士的4号，她对博士十分信赖。",
    "text": "·In 2012, during the testing of the New Helen Stabilizer, Fei passed the Stability Test and became the primary tester for the new equipment. She was highly familiar with the System, which was one of the reasons she was later selected as Guide. Fei's test period number was A, though few knew this. The earliest work number she remembered was Doctor's number 4, and she trusted Doctor completely."
+  },
+  {
+   "key": "S|6|101001|17",
+   "bundle": "table 6",
+   "cn": "·在测试期间似乎曾发生过事故，菲失去了过去的记忆，以“菲”的名字开始重新认知现代世界，最后选择为探索员和管理组长进行引导的幕后工作。当然同时身为探索员的她也会亲自上阵。",
+   "text": "·An accident seemed to occur during the Test, causing Fei to lose her past memories. Starting anew with the name \"Fei\", she relearned the modern world and ultimately chose Behind the Scenes work providing Guidance as both a Salvager and governor module. Of course, being a Salvager herself, she also participates in frontline operations."
+  },
+  {
+   "key": "S|6|101001|18",
+   "bundle": "table 6",
+   "cn": "·关于过去，即使问菲也得不到答案，不过本人并不回避这个问题。菲的日常生活就像随处可见的女孩那样，她有着探索部的朋友们，长年合作的上下级，还有信赖的组长。她对目前的生活很满意。\n由于引导员的工时与探索员有所不同，菲没有太多和大家一起出门游玩的机会。但在公司园区内，经常能看到她的身影。",
+   "text": "·Asking Fei about the past won't yield answers, yet she doesn't evade the question herself. Fei's daily life resembles that of any ordinary girl—she has friends in the Exploration Department, long-time colleagues both senior and junior, and a trusted team leader. She's quite content with her current life. Due to differing work schedules between Guides and Salvagers, Fei rarely gets chances to go out with everyone. But within the Corporation's premises, her presence is often seen."
   },
   {
    "key": "S|6|101002|0",
@@ -148,6 +178,42 @@
    "text": "You might see roses she brought in the office, those with pollen allergies should be careful."
   },
   {
+   "key": "S|6|101002|12",
+   "bundle": "table 6",
+   "cn": "芙生活在被玫瑰环绕的地方，可见她对玫瑰花非同一般的喜爱。\n凡事讲究优雅，虽然显得程序繁复，但芙喜欢这种仪式感。\n因为对花朵的爱惜，让她对美丽的事物也充满怜爱，包括人。\n似乎这世上没有什么能打扰到她优雅有序的生活。",
+   "text": "Flavoure lives surrounded by Roses, showing her extraordinary fondness for them. She values elegance in all things, and though it may seem overly elaborate, she enjoys this sense of ceremony. Her care for Flowers extends to a tender affection for all beautiful things, including people. It seems nothing in this world can disturb her elegant and orderly life."
+  },
+  {
+   "key": "S|6|101002|13",
+   "bundle": "table 6",
+   "cn": "在乡下别墅过着衣食无忧的生活，凭喜好做着一些植物学研究。在此之前没有工作经验，由于参与了一项与蓝色永生玫瑰有关的研究项目，进入公司，后被邀请入探索部。",
+   "text": "She lived a carefree life in a countryside villa, conducting botanical research as a hobby. Before this, she had no work experience. After participating in a research project related to Unfading Blue Roses, she joined the Corporation and was later invited into the Exploration Department."
+  },
+  {
+   "key": "S|6|101002|15",
+   "bundle": "table 6",
+   "cn": "·玫瑰是一种很有魅力的花，无论是哪种颜色，哪种品种。人们通常会更喜欢常见的红色与白色玫瑰，不过近年来，橙色与黄色，紫色与黑色也被更多人发现了它们的美。\n这些在芙看来都是同等的美，她喜欢所有的玫瑰。同样，她也喜爱蔷薇、月季，总之，她喜欢所有美丽的事物。对人也是一样。",
+   "text": "·Rose is a charming flower, regardless of color or variety. People usually prefer the common red and white roses, but in recent years, orange and yellow, purple and black roses have also been discovered for their beauty by more people. To Flavoure, all these are equally beautiful—she loves every kind of rose. Likewise, she adores wild roses and Chinese roses; in short, she loves all beautiful things. The same goes for people."
+  },
+  {
+   "key": "S|6|101002|16",
+   "bundle": "table 6",
+   "cn": "·虽说是喜爱美丽的事物，但并不意味着她对这世界的评价以美丑来区分。在芙的眼中，大部分事物都是美丽的，也许是因为她有那样一双美丽的眼睛，才能把这个世界都映射得这么美丽吧。\n当有人对芙如此赞美时，芙却十分谦虚地摇了摇头：“是因为世界如此美丽，才让发现这份美丽的眼睛也沾了光而已。”她眯上了那双迷人的蓝瞳，这样的笑容无论对谁而言都无疑是最美丽的。",
+   "text": "·Though she adores beautiful things, it doesn't mean she judges this World merely by aesthetics. In Flavoure's eyes, most things are beautiful—perhaps it's because she possesses such lovely eyes that she can reflect this World in such radiant splendor.\nWhen praised thus, Flavoure would humbly shake her head: \"It's this World's inherent beauty that allows eyes discovering it to reflect its glory.\" She'd narrow those mesmerizing azure eyes, and such a smile would undoubtedly be the most beautiful sight to anyone."
+  },
+  {
+   "key": "S|6|101002|17",
+   "bundle": "table 6",
+   "cn": "·芙经常作为服装配饰的蓝玫瑰似乎是人工制品。当然芙并不反对花朵的采摘，只是作为饰品可能会让玫瑰遭遇危险，芙并不希望美丽遭到破坏。于是她珍视着每一朵采摘下来的玫瑰，向芥请教保养花朵的知识。当然，自己也会努力保护它们不遭受损坏。\n若是举起手中的剑就能守护花朵，她会欣然接受。若是必须放下剑才能守护花朵，她也会照做。这就是芙的准则。",
+   "text": "·The blue Roses Flavoure often wears as clothing accessories appear to be artifacts. Of course Flavoure doesn't oppose picking flowers, but wearing them as ornaments might expose the Roses to danger - she wouldn't want such beauty to be harmed. Thus she treasures every picked Rose, learning flower preservation from Sagel. Naturally, she also strives to protect them from damage herself.\nIf raising her sword could protect the flowers, she'd gladly do so. If laying down her sword was necessary to guard them, she'd comply without hesitation. Such are Flavoure's principles."
+  },
+  {
+   "key": "S|6|101002|18",
+   "bundle": "table 6",
+   "cn": "·探索的工作伴随着危险，芙很清楚这件事。因此每一次的工作她都会做好热身准备，这是应有的对工作和同僚的尊重与礼仪。与生俱来的爱心让她以守护同伴为己任，但她也不介意别人帮助她，她很好地理解着这个世界的平等与平衡。\n不过芙为什么想做这样的工作呢？“因为那样能邂逅更多的美丽啊。”芙那简单的入职理由至今不变，无论何时都是如此优雅而浪漫。",
+   "text": "·Explore work comes with dangers, and Flavoure knows this well. That's why she always warms up properly before each assignment—it's a matter of respect and etiquette toward both the work and her colleagues. Born with a caring heart, she takes protecting her companions as her duty, yet she doesn't mind receiving help from others, understanding perfectly the equality and balance of this World.\nBut why does Flavoure choose such work? \"Because that way I can encounter more beauty,\" she says. Her simple reason for joining remains unchanged to this day, ever elegant and romantic."
+  },
+  {
    "key": "S|6|101003|0",
    "bundle": "table 6",
    "cn": "光海石榴",
@@ -220,10 +286,40 @@
    "text": "Be careful not to hurt her body."
   },
   {
+   "key": "S|6|101003|12",
+   "bundle": "table 6",
+   "cn": "因为某种疾病，身体大部分呈现灰黑状，依赖药物生存。\n有些神经质，靠近她的时候会害怕，此外她看上去严重失眠。\n和名字完全相反的阴暗性格，容易陷入自我厌恶，不停道歉。\n虽然她总是一个人，但其实大家很关心她的，希望她有一天能明白。",
+   "text": "Afflicted by a certain disease, most of her body has turned ashen gray. She relies on medication to survive. Quite neurotic, she gets frightened when others approach, and appears severely sleep-deprived. Her personality is darkly contrary to her name, prone to self-loathing and constant apologies. Though she's always alone, everyone actually cares deeply about her—we hope one day she'll realize this."
+  },
+  {
    "key": "S|6|101003|13",
    "bundle": "table 6",
    "cn": "光因某种疾病在公司接受治疗，由于稳定测试中发现她的身体极度适合探索，便加入了探索部。",
    "text": "Hikari received treatment at the Corporation due to an illness. After the Stability Test revealed her body was exceptionally suited for exploration, she joined the Exploration Department."
+  },
+  {
+   "key": "S|6|101003|15",
+   "bundle": "table 6",
+   "cn": "·光有着严重的失眠问题。以至于她的脸上出现了很重的黑眼圈。黑眼圈与她苍白的皮肤形成对比，让她看上去仿佛是一具僵尸。\n曾经发生过有孩子误以为她是实验僵尸而吓哭的情况。光因此十分自责，为了不再让别人害怕，她开始尝试不同的服装，以抵消她不祥的外貌。有同事表示，她适合带点红色的装扮。",
+   "text": "·Hikari suffers from severe insomnia. Dark circles have formed prominently under her eyes, contrasting sharply with her pale skin and giving her a zombie-like appearance. There was even an incident where a child mistook her for an experimental zombie and burst into tears. Deeply distressed by this, Hikari began trying different Clothing to counteract her ominous looks. Some colleagues suggested she looks good in reddish outfits."
+  },
+  {
+   "key": "S|6|101003|16",
+   "bundle": "table 6",
+   "cn": "·光身体上的黑色部分是一种皮肤病症状，原本还在逐渐蔓延到头部和右腿，但如今依靠注射药物控制住了。因此她需要每天去研究部进行治疗。因为嫌麻烦，她有时候穿着病号服行动，就是缺少一件保暖的外套。后来大家集思广益，收集光喜欢的元素，还请丹小姐帮忙缝制了一件外套，也就是光现在最常穿的衣服。",
+   "text": "· Hikari's black body parts are a symptom of a skin disease. Originally, they were gradually spreading to her head and right leg, but now they are controlled through medication injections. Therefore, she needs to go to the Research Department every day for Heal. Because she finds it troublesome, she sometimes moves around in her hospital gown, just lacking a warm coat. Later, everyone brainstormed, collected the Elements that Hikari likes, and even asked Ms. Deningha to help sew a coat, which is now Hikari's most frequently worn garment."
+  },
+  {
+   "key": "S|6|101003|17",
+   "bundle": "table 6",
+   "cn": "·虽然光趁手的武器是刀剑，但她并不擅长战斗。考虑到她的身体状况，探索部的也一直未有强制她训练。但她私下里会进行一个人的练习，为了不拖累团队行动。\n她的这份努力大家看在眼里，也逐渐获得了认可。为了不惊扰到她，大家默契地给她预留了训练场地和时间，并且谁也不会去打扰她。希望她在未来的某一天能和大家一起训练。",
+   "text": "·Although Hikari's preferred weapon is a sword, she isn't skilled in combat. Considering her physical condition, the Exploration Department never forced her to train. But she practices alone in private, striving not to hold the team back.\nHer efforts haven't gone unnoticed, and she's gradually earned recognition. To avoid disturbing her, everyone silently reserves training space and time for her, never interrupting. We hope one day she'll be able to train alongside everyone."
+  },
+  {
+   "key": "S|6|101003|18",
+   "bundle": "table 6",
+   "cn": "·光之所以会失眠，全是因为噩梦。只要她睡下，噩梦便会反复侵扰她，这也许是她对自身身体状况的不安反应在了潜意识里。为了保障她的睡眠，她的上司委托研究部在每次的治疗注射中加入一点安眠成分。\n光的睡眠状态似乎改善了，总有一天，她不会再受到噩梦困扰。",
+   "text": "·Hikari suffers from insomnia entirely due to nightmares. Whenever she falls asleep, nightmares repeatedly haunt her, perhaps reflecting her subconscious anxiety about her physical condition. To ensure her rest, her superior commissioned the Research Department to add a mild sedative component to each Heal injection. Hikari's sleep seems to have improved. One day, she will no longer be troubled by nightmares."
   },
   {
    "key": "S|6|101004|0",
@@ -290,6 +386,42 @@
    "bundle": "table 6",
    "cn": "最好不要在她面前说谎。",
    "text": "You'd better not lie in front of her."
+  },
+  {
+   "key": "S|6|101004|12",
+   "bundle": "table 6",
+   "cn": "随身携带美工刀的怪笑女孩，“咯咯咯”的笑声就像她的名字一样。\n经常突然插入对话并滔滔不绝，可仔细听会发现她在拆解话语，拆穿他人的谎言。\n但是在她说谎的时候，也需要有个人来指出她的谎言。",
+   "text": "A grinning girl who always carries a Craft Knife, her \"Keke\" laughter echoing her name. She often abruptly interrupts conversations and rambles on, but listen closely and you'll find her dissecting words, exposing others' lies. Yet when she lies herself, she needs someone to point it out."
+  },
+  {
+   "key": "S|6|101004|13",
+   "bundle": "table 6",
+   "cn": "格的监护人及其他医生认为她患有精神疾病，大脑出现了损伤，使她无法理解周围人的话，具有暴力倾向，还出现了自残行为。\n但罗格斯的医生发现，她其实患有空间接触后遗症。先前错误的治疗对她造成了很深的伤害，好在经过罗格斯和罗塔的治疗，已经开始好转。",
+   "text": "Gazetter's guardian and other doctors believed she suffered from mental illness, with brain damage that prevented her from understanding others' words, exhibiting violent tendencies and self-harm behaviors. However, Logos doctors discovered she actually had Field Contact Sequela. Previous incorrect treatments had deeply harmed her, but fortunately, after therapy from Logos and Rota, her condition began to improve."
+  },
+  {
+   "key": "S|6|101004|15",
+   "bundle": "table 6",
+   "cn": "·格的笑声简直就像某种未知生物发出的怪笑——这种形容显然是不礼貌的，但她本人却很喜欢。“竟然被你发现了我是未知的生物。”“咯咯咯……你也不相信我的话吗？”格的谎话没有人信，更没有人喜欢——她应该是知道的。那她为什么要说那样显而易见的谎话呢？\n“随你们信不信，我又不在乎你们的想法，谁像你们那么在乎我呢……”",
+   "text": "·Gazetter's laughter sounded almost like the eerie chuckle of some Unknown creature—though admittedly rude to say, she herself quite liked the description. \"So you've discovered I'm an Unknown creature after all.\" \"Keke... Don't you believe me either?\" Nobody believed Gazetter's lies, much less liked them—she must have known that. So why did she keep telling such obvious falsehoods? \"Believe what you will, I couldn't care less about your opinions. It's not like any of you care about me anyway...\""
+  },
+  {
+   "key": "S|6|101004|16",
+   "bundle": "table 6",
+   "cn": "·格来自于一个谎言和虚伪的环境。她的家人不相信她的话，把她送去各种医疗机构，告诉别人她得了怪病来博得同情。她一直与书本报纸为友，后来意识到那之上也全是谎言，她试图用美工刀将这些撕碎，仍没法找到真实。\n“这个世界是谎言做成的啊！”——多年来这些话让格忘记了如何去信任，她总是怪笑着，质疑着周遭的一切。",
+   "text": "·Gazetter came from an environment of lies and hypocrisy. Her family didn't believe her words, sending her to various medical institutions and telling others she had a strange illness to gain sympathy. She kept company with books and newspapers, only to later realize they too were full of lies. She tried to tear them apart with her Craft Knife, yet still couldn't find truth.\n\"this World is made of lies!\"—These words over the years made Gazetter forget how to trust. She always sneered cynically, questioning everything around her."
+  },
+  {
+   "key": "S|6|101004|17",
+   "bundle": "table 6",
+   "cn": "·在尝试和格沟通后，他们允许格留下了那把小小的美工刀，因为格已经承诺不会造成伤害。这次她没有说谎——尽管她还是会控制不住划破纸张，但她从未再把刀刃对向任何人，包括自己。\n另外，这把小小的美工刀还救过一个新来的女孩。那个女孩被胶带捆住了，没办法挣脱。格从没想过会有人遇到这种事。",
+   "text": "·After attempting to communicate with Gazetter, they allowed Gazetter to keep that Little Craft Knife, as she had promised not to cause harm. This time she didn't lie—though she still couldn't resist cutting paper, she never turned the blade toward anyone again, including herself.\nAdditionally, that Little Craft Knife once saved a newly arrived Female. That Female was tied up with Adhesive Tape and couldn't break free. Gazetter had never imagined someone would encounter such a thing."
+  },
+  {
+   "key": "S|6|101004|18",
+   "bundle": "table 6",
+   "cn": "·根据后期调查，格曾于儿童图书馆中遭遇地震，被书架压倒数小时才获救，她就是在那个时候进入了空间。“我真的在另一个世界看到了魔女”——重复着真相的格却被当做说谎的孩子，她的家人把这当做怪病，试图纠正她。\n被送到罗格斯后，医生发现她的眼睛里有水晶碎片，一度想取出来，但却被格当做和之前一样的治疗，反应激烈，最后只能放弃。\n（笔者祝愿她能尽早康复。）",
+   "text": "·According to later investigations, Gazetter once experienced an earthquake in the children's library, pinned under bookshelves for hours before being rescued. It was then that she entered the field. 'I really saw a Witch in Another World'—repeating this truth, Gazetter was dismissed as a lying child. Her family treated it as a strange illness, attempting to correct her.\nAfter being sent to Logos, doctors discovered crystal fragments in her eyes and initially tried to remove them. However, Gazetter reacted violently, mistaking it for the same kind of 'treatment' as before, forcing them to abandon the procedure.\n(The author wishes her a speedy recovery.)"
   },
   {
    "key": "S|6|102001|0",
@@ -364,6 +496,42 @@
    "text": "Keep an eye on her most important Pocket Watch, don't lose it."
   },
   {
+   "key": "S|6|102001|12",
+   "bundle": "table 6",
+   "cn": "对新鲜事物感到好奇，古道热肠，传统又现代的女孩。\n诗乐于助人，在不同部门都能听到她的事迹，这点令人尊敬。\n据说是因为向往世界开始到处旅行，这样的心态同样适用于探索。\n此外，她很珍惜随身携带的怀表，经常能看到她在养护怀表。",
+   "text": "Curious about new things, warm-hearted yet traditional and modern. Shiika is always ready to help, and her deeds are well-known across different departments, earning her respect. It's said her Journey began out of admiration for World, and this mindset serves her well in Explore. Additionally, she treasures the Pocket Watch she carries, often seen maintaining it with care."
+  },
+  {
+   "key": "S|6|102001|13",
+   "bundle": "table 6",
+   "cn": "诗拥有多种工作经验，包括不限于武术道场指导，钟表店店员，漫画助理，护士，私塾教师等。\n她是直接应聘的探索员岗位，并顺利通过了稳定器的适应测试，各项数值极其优秀。也经常主动申请去其他部门做临时工。",
+   "text": "Shiika has diverse work experience including but not limited to Martial Arts dojo instructor, watch shop clerk, manga assistant, Nurse, and private tutor. She applied directly for the Salvager position and smoothly passed the stabilizer adaptation Test with exceptionally high Values. She also frequently volunteers for temporary work in other departments."
+  },
+  {
+   "key": "S|6|102001|15",
+   "bundle": "table 6",
+   "cn": "·诗成为探索员的时间较晚，按照她自己的说法是，想看看自己更适合做哪些工作，于是她尝试了许多其他职业。\n最后她还是选择了探索员的工作，她认为这份工作能看到更多的世界，而她希望帮助到更多的人，这份面向未来的探索工作也恰好能做到。既能遇到不同的人，又能发现新奇的玩意儿，她沉浸在工作里获得快乐。如果公司有加班制度，那她一定一马当先。",
+   "text": "·Shiika became a Salvager relatively late. By her own account, she wanted to see which jobs suited her better, so she tried many other professions. In the end, she still chose the Salvager's work, believing it would let her see more of the World, and she wished to help more people—this future-oriented exploration work happened to fulfill that. It allowed her to meet different people and discover fascinating things, immersing herself in the joy of the job. If the Corporation had overtime policies, she'd undoubtedly be the first to volunteer."
+  },
+  {
+   "key": "S|6|102001|16",
+   "bundle": "table 6",
+   "cn": "·她有一枚珍视的怀表，那似乎是一块古董表，同事们偶尔会看到她对着怀表发呆。有人问她，那枚怀表是很重要的人送的吗？或者说价值很贵重？却都得到了否定的回答。\n“这是我在野外捡到的怀表，我并不是它的主人。”诗似乎只是因为喜欢这块怀表所以会经常欣赏它。她对世界的喜爱亦是如此。",
+   "text": "·She treasured a Pocket Watch, which appeared to be an antique. Colleagues would occasionally see her gazing at it blankly. When asked if the Pocket Watch was a gift from someone important or perhaps extremely valuable, she always denied it.\n\"This is a Pocket Watch I found in the wilderness. I'm not its Master.\" Shiika seemed to admire it simply because she liked it. Her affection for World was much the same."
+  },
+  {
+   "key": "S|6|102001|17",
+   "bundle": "table 6",
+   "cn": "·诗在公司里是有名的热心肠。几乎可以在所有部门里听说她帮忙的事迹，包括承包给外部公司的保安岗位。据说她在临时担当保安期间，曾经成功阻止了超过10只野猫进入公司大楼，这些野猫之后被公司职员收养，有几只甚至成为了各自办公室的宠儿。\n据说诗也尝试过领养一只，但因为每只猫都十分喜欢她，让她无法取舍，最后便不了了之了。",
+   "text": "·Shiika is well-known for her kindness in the Corporation. Stories of her helping out can be heard across almost all departments, even including security positions outsourced to external companies. It's said that during her temporary stint as security, she successfully prevented over 10 stray cats from entering the Corporation building. These cats were later adopted by Corporation staff, with several even becoming office pets.\nThey say Shiika also tried adopting one herself, but since every cat adored her equally, she couldn't choose—and in the end, nothing came of it."
+  },
+  {
+   "key": "S|6|102001|18",
+   "bundle": "table 6",
+   "cn": "·最近听说诗养了一只猫，但打听下来，发现没有人见过她的屋子里有猫。这到底是怎么回事？\n诗亲自回答了这个问题：“那是一只受伤的猫，为了让它好好养伤，我让它在屋里暂时住了一段时间。如今它已经去旅行了。”喜爱旅游的诗似乎也很向往的样子。\n据说那只旅行的猫偶尔会回来找她玩，如果哪一天的休息时间哪里都看不到诗的人影，也许她就在和那只猫玩吧。",
+   "text": "·Recently I heard Shiika kept a cat, but upon asking around, no one had ever seen a cat in her room. What's going on with that?\nShiika personally answered the question: \"That was a Hurt cat. To let it recover properly, I let it stay in my room temporarily. Now it has gone on a Journey.\" Shiika, who loves traveling, seemed quite wistful about it.\nThey say the Journeying cat occasionally comes back to play with her. If one day during break time you can't find Shiika where, perhaps she's playing with that cat."
+  },
+  {
    "key": "S|6|102002|0",
    "bundle": "table 6",
    "cn": "艾美·可可",
@@ -436,10 +604,40 @@
    "text": "One free drink is enough—any more would just be craving their craftsmanship."
   },
   {
+   "key": "S|6|102002|12",
+   "bundle": "table 6",
+   "cn": "在外面的咖啡店还有一份兼职，但不会影响现在的工作。\n开朗大方，能记住每个人的需求和爱好，是十分厉害的业务能力。\n喜欢与人交流，无论是讲故事还是听故事，但这也让她像个旁观者。\n即使不愿向她倾诉，也可以尝尝她的手艺，不会后悔的。",
+   "text": "She has a part-time job at the Café outside, but it doesn't affect her current work. Cheerful and generous, she remembers everyone's needs and preferences—truly impressive professional skills. She loves interacting with people, whether telling stories or listening to them, though this also makes her seem like an observer. Even if you're reluctant to confide in her, you should try her cooking—you won't regret it."
+  },
+  {
    "key": "S|6|102002|13",
    "bundle": "table 6",
    "cn": "曾在多家咖啡店任职，有咖啡师和糕点师的执照。在公司附近咖啡店做兼职的时候，出于好奇参加了公司的一场模拟面试，不小心就应聘成功了。美在后勤部的餐饮区工作，之后看到了探索部的招募便主动报名加入。",
    "text": "Worked at multiple Cafés with barista and pastry chef licenses. While doing Part-time at a Café near the Corporation, out of curiosity attended a mock interview and accidentally got hired. Worked in the Logistics Department's dining area, then proactively joined after seeing the Exploration Department's Recruit notice."
+  },
+  {
+   "key": "S|6|102002|15",
+   "bundle": "table 6",
+   "cn": "·可可有着非常优秀的记忆力，能记住每个听到的故事，每个故事的主人和每一处细节。她称这是店员的业务能力。许多店里的客人都叫她“可可姐”，她本人也很满意这个昵称。\n她至今仍记得第一次做兼职时遇到的第一位客人点的餐，“甜甜圈和热可可，加两个棉花糖。”这是可可最喜欢的菜单。",
+   "text": "·Cacao possesses an exceptional memory, able to recall every story she hears, each story's Master, and every detail. She calls this a clerk's professional Ability. Many customers affectionately call her \"Sis Cacao\", a nickname she takes great pride in.\nShe still remembers the first order from her initial Part-time job - \"Doughnut and hot cocoa with two Marshmallows.\" This remains Cacao's favorite menu."
+  },
+  {
+   "key": "S|6|102002|16",
+   "bundle": "table 6",
+   "cn": "·休息日的时候去咖啡店说不定会遇到可可。有时候是作为店员做着兼职，有时候则是客人。她喜欢一整天泡在饮食店里。\n“和客人聊天，或是听客人们之间的聊天，特别有意思。”她把听来的故事当作书本一样用心看待，“当然，因为那些都是个人隐私，我不能随便告诉你，抱歉啦。”以此为由，她拒绝了综合部社刊的采访。",
+   "text": "·On Days Off, you might run into Cacao at the Café. Sometimes she's working there Part-time, other times she's a customer. She loves spending entire days at eateries.\n\"Chatting with customers or listening to their conversations is really fun,\" she says, treating these stories like precious books. \"Of course, since those are personal matters, I can't just tell you about them. Sorry about that.\" With this excuse, she declined an interview for the General Affairs Department's Club Publication."
+  },
+  {
+   "key": "S|6|102002|17",
+   "bundle": "table 6",
+   "cn": "·有人认为她这样属于窥探隐私，因而在某些人群里，可可的风评并不好。她受到过那些人言语上的骚扰与讥讽，但她并没有反击或抱怨。\n“这也是一种故事。”对任何发生在自己身上的事她都能坦然面对。这种过于豁达的态度也让许多人对她产生了距离感，她就像是一个故事的旁观者，让人很难触及她的真心。",
+   "text": "·Some consider her behavior an invasion of privacy, so among certain groups, Cacao's reputation isn't great. She endured verbal harassment and mockery from them, yet never retaliated or complained.\n\"This too is a story.\" She faces everything that happens to her with remarkable composure. This overly philosophical attitude creates distance between her and others, making her seem like an observer of stories—her true heart remaining elusive."
+  },
+  {
+   "key": "S|6|102002|18",
+   "bundle": "table 6",
+   "cn": "·某方面来说，可可也很喜欢逛街。与同样喜欢逛街但却在住处与伙伴们聚会的妙不同，她喜欢在街上偶遇故事的感觉。很少听到她与谁约好去往什么地方，也很少有人邀请她。这是否意味着她并不像表面看上去那么擅长社交呢？\n“我会很慎重使用朋友这个词，如果不能为对方做些什么，我不愿自称为朋友。所以我一直没能成为别人的朋友。”她曾这样说过，语气颇为遗憾。",
+   "text": "·In a way, Cacao also enjoys shopping. Unlike Miao, who shares the same fondness for shopping but prefers gathering with companions at home, she loves the feeling of encountering stories on the streets. It's rare to hear her make plans with anyone to go somewhere, and equally rare for others to invite her. Does this mean she's not as socially adept as she appears?\n\"I use the word 'friend' very carefully. If I can't do something for someone, I don't want to call myself their friend. That's why I've never managed to become anyone's friend,\" she once said, her tone tinged with regret."
   },
   {
    "key": "S|6|102003|0",
@@ -514,6 +712,12 @@
    "text": "Be careful with every word he says."
   },
   {
+   "key": "S|6|102003|12",
+   "bundle": "table 6",
+   "cn": "威尔的工作经历无从查证，疑点众多，让人捉摸不透。\n就目前来看，他能力优秀，与任何员工都能进行合作。但要小心他说的每一句话，一不留神就会被其操纵，产生动摇。\n应当尽量避免他和孩子们单独相处。",
+   "text": "Vel's work history is unverifiable, filled with numerous questionable points that remain elusive. Currently, he demonstrates excellent capabilities and collaborates well with any staff member. However, be cautious with his every word - a momentary lapse may lead to manipulation and wavering. He should be strictly prevented from being alone with children."
+  },
+  {
    "key": "S|6|102003|13",
    "bundle": "table 6",
    "cn": "背景调查找不到确切的工作经历，据其自述，自己从小在各个城市里流浪，因此社会阅历丰富，人脉很广，由于工作性质与各个阶层的人都有往来。",
@@ -530,6 +734,12 @@
    "bundle": "table 6",
    "cn": "·威尔总是面带微笑，漫不经心地说着骇人听闻的话，令听者脊背发凉。在空间里，他总会笑着提起某某探索员再也没能回老家结婚的可怕事故，队员们于是变得更加小心谨慎。不知道是不是威尔有意“提醒”他们的缘故，只要有他在，就几乎没有伤员和探索事故。",
    "text": "·Vel always wears a smile while casually dropping bone-chilling remarks that send shivers down listeners' spines. In the field, he'd cheerfully mention terrifying incidents like how certain Salvager never made it back home for marriage, making teammates extra cautious. Whether intentionally or not, his 'reminders' seemed effective—with him around, injuries and exploration accidents became almost nonexistent."
+  },
+  {
+   "key": "S|6|102003|17",
+   "bundle": "table 6",
+   "cn": "·威尔和任何人都能侃侃而谈，但他的话总是真假难辨。他曾经说自己参演过大电影《永恒乐园》，后来笔者才发现，参演名单上根本就没有威尔的名字。听医护人员说，这样的威尔很容易教坏小孩，尤其是像格那样的孩子。\n“你好啊，小朋友，让我来教你怎么说谎吧？”威尔蹲下来和格这么说时，一名医护人员恰好路过，连忙带走了格。",
+   "text": "·Vel can chat with anyone effortlessly, but his words are always a mix of truth and lies. He once claimed to have starred in the blockbuster Eternal Paradise, but later this writer discovered Vel's name was nowhere to be found in the cast list. Medical staff say this kind of behavior from Vel could easily corrupt children, especially kids like Gazetter.\n\"Hello there, little one, let me teach you how to lie?\" When Vel crouched down and said this to Gazetter, a passing medical staff member promptly took Gazetter away."
   },
   {
    "key": "S|6|102003|18",
@@ -604,6 +814,36 @@
    "text": "Agrees to any request with an expressionless face, as if it's a habit?"
   },
   {
+   "key": "S|6|102004|12",
+   "bundle": "table 6",
+   "cn": "给人第一印象冷淡木讷，却是个挺热心的人。\n总是习惯一声不吭地帮助身边的人，又总是保持低调，默默无闻，似乎任何场合都很难记住他的存在。\n但是能记住他的同事都对他评价良好。",
+   "text": "He gives off a cold and dull first impression, but is actually quite warm-hearted. Always helping those around him quietly and staying low-key, he seems easily forgotten in any situation. But colleagues who do remember him speak highly of Bo Liang."
+  },
+  {
+   "key": "S|6|102004|13",
+   "bundle": "table 6",
+   "cn": "曾经是研究部的一名研究员，同时也是警方派到罗塔的卧底。\n熟练掌握各种职业能力，虽然每种都称不上优秀，但完全够用。",
+   "text": "Formerly a Researcher in the Research Department, also an undercover agent sent by the police to Rota. Proficient in various professional abilities—while not excelling in any particular one, all prove entirely sufficient."
+  },
+  {
+   "key": "S|6|102004|15",
+   "bundle": "table 6",
+   "cn": "·小潘，熊猫，P先生……这位神秘的探索员之前就有好多种昵称，很少有人真的记得他叫什么。他总是一个人默默地拿着本子和笔，站在所有人身后，手速飞快地记笔记。\n据说任何人拜托他帮忙做任何事，他都会默默无闻地答应下来——除了看他的笔记。面对这样的请求，他总会拒绝。言辞委婉但态度果断，看来他真的非常在乎他的笔记啊。",
+   "text": "·Pan, Panda, Mr. P... This mysterious Salvager has had many nicknames before, few truly remember his real name. He always stands silently behind everyone, holding a notebook and pen, taking notes at lightning speed. It's said he'll quietly agree to any request for help—except showing his notes. To such requests, he always declines. His words may be tactful but his stance is firm, showing how dearly he treasures those notes."
+  },
+  {
+   "key": "S|6|102004|16",
+   "bundle": "table 6",
+   "cn": "·研究部前辈透露：“小潘在刚来罗塔的时候，总是一声不吭，有点严肃，但其实是个非常老实的小伙子。他常常帮我们搬运仪器，实验的时候也会被叫去帮忙，甚至会陪一些人做有点危险的实验……”\n说着，笔者看到两名研究员被小潘扛在肩上走出了实验室。",
+   "text": "·A senior from the Research Department revealed: \"When Pan first came to Rota, he was always silent and a bit serious, but actually he's a very honest young man. He often helped us carry Instruments, was called to assist during experiments, and even accompanied some people in conducting slightly dangerous experiments...\"\nAs they spoke, the writer saw two Researchers being carried out of the lab on Pan's shoulders."
+  },
+  {
+   "key": "S|6|102004|17",
+   "bundle": "table 6",
+   "cn": "·（公开！）潘恩先生竟然是警方安排在罗塔的调查人员！\n难道是公司有什么非法实验？（开玩笑）其实是在调查和空间有关的案子，所以现在和罗塔正式开始合作了！",
+   "text": "·(Public!) Mr. Panen turns out to be an investigator placed in Rota by the police! Could it be the Corporation is conducting illegal experiments? (Just kidding) Actually investigating cases related to the field, so now officially collaborating with Rota!"
+  },
+  {
    "key": "S|6|102004|18",
    "bundle": "table 6",
    "cn": "·今天又看到警队二人组出警罗塔公司了，先是在海边捡垃圾，然后去了咖啡店做黑暗料理，最后在空间里帮探索小队的队长打下手。警方的兼职工作就这么结束了，今天又是和平的一天~",
@@ -674,6 +914,18 @@
    "bundle": "table 6",
    "cn": "打扰他画画会被怨恨的……比如被画成抽象画什么的。",
    "text": "Disturbing his painting will earn you resentment... like being turned into an abstract portrait or something."
+  },
+  {
+   "key": "S|6|103001|12",
+   "bundle": "table 6",
+   "cn": "帕不擅长和人相处，很容易陷入内疚自卑的负面情绪，变得紧张。不过这也是他真性情的体现。\n敏感的他容易受到各种各样的影响，变好变坏都很容易。\n帕的画一直无法被人接受，这使他对自己渐渐产生了怀疑。他其实是很有想法的孩子，希望他有一天能找回自我。",
+   "text": "Parsifal struggles with social interactions and easily falls into negative emotions of guilt and inferiority, becoming tense. Yet this also reflects his genuine nature. Being sensitive, he's easily influenced in various ways, for better or worse. His paintings have never gained acceptance, which gradually sowed self-doubt in him. He's actually quite an imaginative child—may he rediscover himself someday."
+  },
+  {
+   "key": "S|6|103001|13",
+   "bundle": "table 6",
+   "cn": "帕为了实现画家梦离家出走，在城市里租到了非常便宜的房子。由于某种空间现象，在那间屋子里画的画都会发生某种变化。部分存放在画廊仓库里的画因此被当做了灵异事件，以此为卖点最近开始销路走俏。\n公司参与调查后，决定邀请帕成为探索员。",
+   "text": "Parsifal ran away from home to pursue his dream of becoming a painter and rented an extremely cheap apartment in the city. Due to a certain field Phenomenon, paintings created in that room would undergo peculiar transformations. Some artworks stored in the Gallery Warehouse were consequently regarded as supernatural Events, becoming a selling point that recently gained popularity. After the Corporation joined the investigation, they decided to invite Parsifal to become a Salvager."
   },
   {
    "key": "S|6|103001|15",
@@ -766,6 +1018,42 @@
    "text": "His writings display a worldly wisdom beyond his years, making one doubt if he truly penned them."
   },
   {
+   "key": "S|6|103002|12",
+   "bundle": "table 6",
+   "cn": "对一切温和相待的白鸽，好像对一切都漠不关心。\n成为探索员，似乎只是为了寻找写作素材。\n白鸽只是他的笔名，他坚持让别人这么称呼自己，似乎另有原因。他一直在写作中寻找自己的风格和方向，也许某天他找到后也会找到一个真正属于自己的名字。",
+   "text": "Dove treats everything with gentle indifference.\nBecoming a Salvager seems only to seek writing materials.\nDove is merely his pen name. He insists on being addressed this way, as if harboring hidden reasons. Through writing, he searches for his own style and direction—perhaps one day he'll find both, along with a name truly his own."
+  },
+  {
+   "key": "S|6|103002|13",
+   "bundle": "table 6",
+   "cn": "本市大学生，同时也是校内的文学部的图书管理员，阅读量惊人。最喜欢白鸽的作品，是他的书迷。他从中学起就在向报刊和出版社投稿文章，似乎小有名气。",
+   "text": "A university student in this city, also a librarian in the school's literature club, with an astonishing reading volume. His favorite works are those of Dove, and he is a fan of his books. He has been submitting articles to newspapers and publishing houses since middle school, and seems to have gained some fame."
+  },
+  {
+   "key": "S|6|103002|15",
+   "bundle": "table 6",
+   "cn": "·白鸽在刚进入公司时很受欢迎，他性情温和，对任何人都彬彬有礼，似乎是一位很好相处的人。如果看到同事之间出现矛盾，他都会走上前调解。许多女性员工都无法抗拒他的微笑。他虽然性格很好，但却给人一种微妙的距离感，提到过去的经历时也总会搪塞过去。",
+   "text": "When Dove first joined the Corporation, he was quite popular. With his gentle nature and courteous manners to everyone, he seemed easy to get along with. If a conflict arose between colleagues, he would step forward to mediate. Many female employees couldn't resist his smile. Despite his pleasant personality, he gave off a subtle sense of distance, and whenever his past experiences came up, he would always brush them off."
+  },
+  {
+   "key": "S|6|103002|16",
+   "bundle": "table 6",
+   "cn": "·每个周末，白鸽都会把头发染成蓝色，有时候自己染，有时候去理发店，用同都是一牌子的同一种颜色，是他特意挑选的，似乎对这种染发膏非常专一。",
+   "text": "·Every weekend, Dove dyes his hair blue. Sometimes he does it himself, sometimes at the salon, always using the same brand and shade—his deliberate choice, showing remarkable loyalty to this particular hair dye."
+  },
+  {
+   "key": "S|6|103002|17",
+   "bundle": "table 6",
+   "cn": "·性格完美的白鸽有时也会有些小迷糊，尤其在他在他构思一篇文章的时候。他常常用咖啡机忘记放杯子，吃饭忘记拿筷子，钥匙忘在宿舍里。这时和他说话，他总会慢悠悠地看过来，露出抱歉和困惑的微笑：“不好意思，你刚才说了什么？”\n如果他在探索时进入了这种状态，那可不太妙。",
+   "text": "·The perfectly composed Dove sometimes gets a little absent-minded, especially when he's conceiving an article. He often forgets to put a cup under the coffee machine, neglects to bring Chopsticks for meals, and leaves his Key in the dorm. When spoken to in these moments, he'll slowly turn his head with an apologetic and confused smile: \"Sorry, what did you just say?\"\nIf he enters this state while Exploring, that could be quite problematic."
+  },
+  {
+   "key": "S|6|103002|18",
+   "bundle": "table 6",
+   "cn": "·有传言说，我们身边的这位“白鸽”，并不是那位疯咖网络上赫赫有名的作家白鸽，甚至有人说他故意写伪作，只是为了蹭这个名字的热度。白鸽对这些流言不予理睬，甚至根本没有放在心上。他坐在咖啡厅里静心写作的样子，很难让人相信他是为了赚流量才这么做的。",
+   "text": "·Rumors say that the 'Dove' beside us is not the renowned writer Dove from the FormCup Network, and some even claim he deliberately writes fake works just to ride on the popularity of this name. Dove pays no attention to these rumors, not even bothering with them at all. The sight of him writing quietly in the Café makes it hard to believe he's doing this just for clout."
+  },
+  {
    "key": "S|6|201001|0",
    "bundle": "table 6",
    "cn": "结小伏",
@@ -836,6 +1124,42 @@
    "bundle": "table 6",
    "cn": "如果希望小伏发挥全力，最好让她吃饱。",
    "text": "If you want Kobushi to go all out, better keep her well-fed."
+  },
+  {
+   "key": "S|6|201001|12",
+   "bundle": "table 6",
+   "cn": "大家都说她的脑袋像个“饭团”，是个静不下来想锻炼的孩子。\n因为经常受伤，身上的绷带是家常便饭，但她讨厌打针。\n力气大胃口也大，饿了就吃，吃饱了再努力，是这样单纯的孩子。\n但即使如此也有女孩子的一面，她很喜欢蝴蝶结相关的东西。",
+   "text": "Everyone says her head looks like an \"Onigiri\", she's a restless child who always wants to train. \nFrequently getting hurt, bandages are commonplace for her, but she hates injections. \nStrong and with a big appetite, she eats when hungry and works hard when full - such a simple child. \nYet she still has her girly side, loving anything related to Bows."
+  },
+  {
+   "key": "S|6|201001|13",
+   "bundle": "table 6",
+   "cn": "在世界各地进行武术修行的小伏，某日因过于饥饿在街上晕倒，被公司员工救入医务室。公司提供餐饮并进行体检后发现其数值与稳定器的适配性，遂向她发出邀请。\n在确认了食堂餐厅提供白米饭后加入探索部。",
+   "text": "Kobushi, who had been practicing Martial Arts and Cultivation around the World, one day fainted on the street from extreme hunger and was rescued by Corporation staff into the Infirmary. After providing meals and conducting physical examinations, the Corporation discovered her compatibility with the stabilizer's Value and extended an invitation to her. She joined the Exploration Department after confirming the cafeteria served Rice."
+  },
+  {
+   "key": "S|6|201001|15",
+   "bundle": "table 6",
+   "cn": "·小伏被叫作“饭团”是因为她的马尾总是翘成一个饭团的形状。但她总以为那是她吃太多饭团才有的外号。\n“我没有很喜欢吃饭团，我只是饿而已。”一边咬着饭团，小伏一边如此说道，“为什么大家都觉得我喜欢吃饭团啊？”她不太明白这点。",
+   "text": "·Kobushi was called \"Onigiri\" because her ponytail always stuck up like an onigiri. But she always thought it was a nickname she got from eating too many onigiri.\n\"I don't particularly like eating onigiri, I'm just hungry,\" Kobushi said while munching on an onigiri. \"Why does everyone think I love eating onigiri?\" She couldn't quite understand this."
+  },
+  {
+   "key": "S|6|201001|16",
+   "bundle": "table 6",
+   "cn": "·根据食堂阿姨的说法，小伏一顿饭要吃12个饭团，换算成满碗的白米饭大约是5碗。“小饭团吃饭的样子可真是豪迈啊！”阿姨似乎很喜欢看她吃饭的样子。\n小伏也很喜欢食堂餐厅，因为只有这里有提供白米饭。“可可姐打工的店里完全没有吃得饱的东西！”怪不得有人说她完全不懂食物的好。",
+   "text": "·According to the cafeteria lady, Kobushi eats 12 Onigiri in one meal, which is about 5 full bowls of Rice. \"Little Kobushi eats so heartily!\" The lady seems to love watching her eat. Kobushi also adores the cafeteria because it's the only place Here that serves Rice. \"Sis Cacao's part-time shop has nothing filling at all!\" No wonder some say she completely doesn't understand the goodness of Food."
+  },
+  {
+   "key": "S|6|201001|17",
+   "bundle": "table 6",
+   "cn": "·小伏的力气很大，也许和她吃得多有关。公司内有传闻她曾经扛起过一台叉车机，也有说那是一台无人驾驶车。她自己是这么回答的：“我那时候看到保安大哥很烦恼的样子，就帮他挪了个车。”\n虽然不明真假，但小伏总是受伤是肉眼可见的，绷带和创可贴是她的标配。她似乎缺少疼痛的神经，根本无所谓这些。只不过很怕打针。“不疼但我不要！”她大声喊叫的样子非常孩子气。",
+   "text": "·Kobushi possesses remarkable strength, perhaps related to her hearty appetite. Rumors circulate within the Corporation that she once lifted a forklift—or was it an autonomous Vehicle? Her own explanation goes: \"I saw the security guard looking troubled, so I helped him move a Vehicle.\"\nThough the truth remains unclear, Kobushi's frequent injuries are plain to see. Bandages and plasters are her standard equipment. She seems to lack pain receptors, completely unfazed by such things. Except when it comes to injections. \"It doesn't hurt but I don't want to!\" Her loud protests are utterly childish."
+  },
+  {
+   "key": "S|6|201001|18",
+   "bundle": "table 6",
+   "cn": "·小伏喜欢带有蝴蝶结的东西。她清楚自己不像女孩子的地方，所以希望靠蝴蝶结来提升自己的可爱。因此，许多朋友都喜欢送她带有蝴蝶结设计的物品。她总是把那些东西毫无章法地戴在全身。\n其中特别受小伏喜爱的是一盒蝴蝶结花纹的创可贴。小伏经常用这款创可贴，已经到了让人怀疑她屯了十箱的地步。这不可能是别人送的吧？",
+   "text": "·Kobushi loves things with bows. Aware of her un-girlish traits, she hopes bows will make her cuter. So many friends enjoy giving her bow-designed items. She always wears those bows haphazardly all over her body.\nAmong them, Kobushi particularly adores a box of bow-patterned band-aids. She uses them so frequently that people suspect she's stockpiled ten cartons. Could these really be gifts from others?"
   },
   {
    "key": "S|6|201002|0",
@@ -910,6 +1234,42 @@
    "text": "Eating too many sweets causes cavities, we should remind Yin more often."
   },
   {
+   "key": "S|6|201002|12",
+   "bundle": "table 6",
+   "cn": "闲散惯了，不喜欢循规蹈矩，调皮爱开玩笑，最热闹的地方都有她的身影。\n总是在吃甜食，最喜欢的是冰糖葫芦。\n经常爬到高处表演一些危险动作，不用担心，她可能比猫还要灵活一些。",
+   "text": "Accustomed to idleness, she dislikes following rules and loves playing jokes—Mischievous by nature, you'll always find her where the action is. She's constantly snacking on sweets, with Bingtanghulu being her favorite. Often Crawling to high places to perform daring stunts, but don't worry—she's probably more agile than a cat."
+  },
+  {
+   "key": "S|6|201002|13",
+   "bundle": "table 6",
+   "cn": "追着舞狮队旅行的少女。练过舞狮，但没有真正学习过。她小名叫阿虎，从小跟着舞狮队在各地表演，常年锻炼而练就了一身飞檐走壁的本领，深受孩子们的喜爱。",
+   "text": "A young girl who journeys with the Lion Dance Team. She has practiced Lion Dance, but never formally learned it. Her nickname is Tiger. Since childhood, she has performed with the Lion Dance Team in various places, and through years of training, she has mastered the skill of scaling walls and leaping over rooftops, deeply loved by children."
+  },
+  {
+   "key": "S|6|201002|15",
+   "bundle": "table 6",
+   "cn": "·阿虎非常喜欢吃甜食，尤其喜欢吃糖葫芦。因为小时候没人管，拿了零花钱就去买糖葫芦吃，结果长了蛀牙，有时候牙疼到脸肿起来也不想去医务室。原来是和小伏一样怕看医生。\n一天刚好是索值班，有人路过医务室门口，碰巧听见了阿虎和小伏此起彼伏的哀嚎声，冲进去一看，原来她们只是一个在打针，另一个在看牙。",
+   "text": "·Tiger has a huge sweet tooth, especially for Tanghulu. As a neglected child, she'd spend all her pocket money on Tanghulu, which led to cavities. Sometimes her face would swell from toothaches, yet she'd still avoid the Infirmary—turns out she's just as doctor-phobic as Kobushi. One day when Suo was on duty, passersby heard alternating wails from Tiger and Kobushi outside the Infirmary. Rushing in, they found one getting a shot while the other was having dental work done."
+  },
+  {
+   "key": "S|6|201002|16",
+   "bundle": "table 6",
+   "cn": "·阿虎的童年总是追着镇上的舞狮队到处跑，跟着他们偷偷练习舞狮，舞狮表演只学到了一点皮毛，人却变得越来越灵活。听阿虎说，那时她就喜欢照葫芦画瓢地给街坊邻里的小孩表演舞狮，结果有一天，被舞狮队的队长抓了个正着。从此阿虎便和舞狮队离开了镇子，到处巡演。",
+   "text": "·Tiger's childhood was always spent chasing the town's Lion Dance Team around, secretly practicing Lion Dance with them. She only learned a smattering of lion dance performance, but became increasingly agile. According to Tiger, back then she loved to copy blindly and perform Lion Dance for the children in the neighborhood. Then one day, she was caught red-handed by the Captain of the Lion Dance Team. From then on, Tiger left town with the Lion Dance Team and toured everywhere."
+  },
+  {
+   "key": "S|6|201002|17",
+   "bundle": "table 6",
+   "cn": "·舞狮队的队长说，阿虎个子小，还没有长大，没法和其他的队员们搭档舞狮，做个灵动活泼的引狮员却正合适。当时一听能参加真正的舞狮表演，阿虎可开心了，但她心里还是盼着有朝一日能做狮首，和大家伙一起舞狮。",
+   "text": "·The Captain of the Lion Dance Team said that Tiger was small and hadn't grown up yet, so she couldn't partner with other team members for Lion Dance, but she'd make a perfect Lively Lion Guide. When she heard she could join a real Lion Dance Performance, Tiger was so Happy, but deep down she still dreamed of becoming Lion Head one day and dancing with everyone."
+  },
+  {
+   "key": "S|6|201002|18",
+   "bundle": "table 6",
+   "cn": "·时过境迁，渐渐地没那么多人喜欢看舞狮了，舞狮表演和比赛越来越少，舞狮队也由于资金不足解散了，队里的朋友们都选择去做其他工作来维持生计，阿虎却想不出要做什么。为了重建舞狮队，阿虎暂时选择了一份新工作。",
+   "text": "· As time passed, fewer and fewer people enjoyed watching Lion Dance. Lion Dance Performances and competitions became increasingly rare. The Lion Dance Team also disbanded due to insufficient funds. The friends in the team all chose to take up other jobs to make a living, but Tiger couldn’t figure out what to do. In order to rebuild the Lion Dance Team, Tiger temporarily chose a new job."
+  },
+  {
    "key": "S|6|201003|0",
    "bundle": "table 6",
    "cn": "程橙橙",
@@ -982,10 +1342,28 @@
    "text": "That CC girl only knows how to play! But kids should go out and have fun!"
   },
   {
+   "key": "S|6|201003|12",
+   "bundle": "table 6",
+   "cn": "橙总是穿着一双溜冰鞋，是个风一样的孩子。\n作为冒险团的一员，橙对天气十分了解，也因此被卷入了某种自然灾害，但这反而激发了她的好奇心。经过测试，橙满怀期待地加入了探索部。",
+   "text": "CC always wears a pair of roller skates, she's a child like Wind. As a member of the adventure group, CC knows weather very well, which also got her involved in a natural disaster. But this only fueled her curiosity. After passing the Test, CC joined the Exploration Department with great expectations."
+  },
+  {
    "key": "S|6|201003|13",
    "bundle": "table 6",
    "cn": "橙从小擅长各种运动，是绝对的户外爱好者。她总是穿着一双轮滑鞋飞驰而过，和街上的孩子打成一片，几乎成了街头的孩子王。她通过网络参加了“瞅瞅的奇妙冒险团”中的许多活动，是其中最年轻也是最有活力的成员之一。",
    "text": "CC has been good at all kinds of sports since childhood and is an absolute outdoor enthusiast. She always zooms by wearing roller skates, getting along with kids on the street and almost becoming their leader. She participated in many Events of Chouchou's Wonderful Adventure Group online, being one of the youngest and most energetic members."
+  },
+  {
+   "key": "S|6|201003|15",
+   "bundle": "table 6",
+   "cn": "·就算在公司里，橙也穿着溜冰鞋。她经过的时候总能感到一阵甜甜的清风扑面而来，一转眼就消失不见了。来无影去无踪的她在探索时令大家伤透了脑筋，生怕她跑太远了，一个人遇到了危险。不过后来大家就没那么担心了，因为她总是跑得最快的那个。",
+   "text": "·Even in the Corporation, CC wears roller skates. When she passes by, you can always feel a sweet breeze brush past your face, then she'd Vanish in the blink of an eye. Her elusive nature gave everyone headaches during Explore, fearing she'd go too far and encounter danger alone. But later they stopped worrying so much, because she was always the fastest That."
+  },
+  {
+   "key": "S|6|201003|16",
+   "bundle": "table 6",
+   "cn": "·橙是“瞅瞅的奇妙冒险团”中的一员。刚上中学的时候，她就会独自背上书包，在网上吵着要和大家一起去冒险，最后是珊瑚说自己负责照顾橙，大家才答应带上她的。\n对橙来说，珊瑚就像一位可靠的大姐姐，同样作为冒险团的成员，她们去过许多稀奇古怪的地方——传说中的神秘村落，发生灵异事件的深山，这些她都去过。不知道她爬山的时候有没有脱下那双溜冰鞋。",
+   "text": "·CC is a member of Chouchou's Wonderful Adventure Group. When she first entered middle school, she would carry her backpack alone and clamor online to go on adventures with everyone. It wasn't until Coral said she'd take care of CC that the group agreed to bring her along. To CC, Coral is like a reliable Big Sis. As fellow adventurers, they've visited many bizarre places together—legendary mysterious villages, mountains haunted by paranormal events—she's been to them all. Wonder if she took off those roller skates when climbing mountains."
   },
   {
    "key": "S|6|201003|17",
@@ -1066,10 +1444,40 @@
    "text": "A word from her is worth ten books."
   },
   {
+   "key": "S|6|202001|12",
+   "bundle": "table 6",
+   "cn": "见识广博，好学问，对公司技术的原理非常感兴趣。\n冷静的学者，但并不会炫耀学问，也许是把汲取知识当作兴趣了。\n对理论的兴趣高于对他人的兴趣，所以经常一个人自得其乐。\n熟知公司内部大部分研究资料，“百科珂”的名号当之无愧。",
+   "text": "Extremely knowledgeable and scholarly, showing great interest in the principles of Corporation technology. A calm scholar who never flaunts knowledge, perhaps treating learning as pure pleasure. More interested in theories than people, often enjoying solitude. Familiar with most research Archives within the Corporation, truly deserving the title \"Encyclopedia Cho\"."
+  },
+  {
+   "key": "S|6|202001|13",
+   "bundle": "table 6",
+   "cn": "在世界各处旅行的珂，因对托尔纳博士和丘康博教授的研究充满兴趣，而来到公司。之后受博士邀请加入公司研究部。\n珂的优秀不仅在于知识丰富，她各方面的测试成绩都很优秀。\n成为探索员则是这之后与诗重逢才决定的。",
+   "text": "Cho, who traveled across the World, came to the Corporation out of interest in Dr. Torna and Professor Qiu Cumber's research. Later, she joined the Research Department at the doctor's invitation. Cho excelled not only in knowledge but also achieved outstanding results in all aspects of the Test. Becoming a Salvager was decided after reuniting with Shiika."
+  },
+  {
    "key": "S|6|202001|15",
    "bundle": "table 6",
    "cn": "·珂掌握了几乎全部的空间理论知识，她甚至能背出托尔纳博士与丘康博教授的大部分论文，这一点即使在研究部门也无人能及。也因此总是有研究员跑来想拉她调职过去，可这些都被她本人拒绝了。“研究的前线在这里。”她说出了了不得的话。",
    "text": "·Cho mastered almost all theoretical knowledge of the field. She could even recite most papers by Dr. Torna and Professor Qiu Cumber—a feat unmatched even in the Research Department. Hence, Researchers often came trying to recruit her, but she refused them all. \"The frontline of research is Here,\" she declared boldly."
+  },
+  {
+   "key": "S|6|202001|16",
+   "bundle": "table 6",
+   "cn": "·珂自认没什么朋友，可在别人看来却不是这样。\n无论是芙还是格，都经常向她请教一些问题。芙欣赏她的学识，而格则是出于好奇心：“珂一定比看上去的年龄要大许多。”这是多么失礼的猜测，但珂却没有否认：“毕竟年龄也好，生日也罢，都是我们自己填写的数据，数据并不代表真相，只是显现的表象。”“所以我才想知道真相啊，咯咯。”格似乎很喜欢找她聊天。",
+   "text": "·Cho considers herself friendless, but others see it differently. Both Flavoure and Gazetter often seek her advice. Flavoure admires her knowledge, while Gazetter is driven by curiosity: \"Cho must be much older than she looks.\" What a rude assumption, yet Cho doesn't deny it: \"After all, age and birthdays are just Data we fill in ourselves. Data doesn't represent truth, only superficial appearances.\" \"That's exactly why I want to know the truth, Keke.\" Gazetter seems to enjoy chatting with her."
+  },
+  {
+   "key": "S|6|202001|17",
+   "bundle": "table 6",
+   "cn": "·珂进入探索部的时间相较其他人更晚，但因知性冷静的性格，使她看起来像一位经验丰富的前辈。\n尽管珂与大家之间都有距离感，但其中有一人除外，那就是诗。珂和诗似乎因为旅行而结缘，她们早就认识了，假日的时候常常能看到两人在街角的咖啡店里聊天。从这点来看，珂果然还是个普通的女孩子啊。",
+   "text": "·Cho joined the Exploration Department later than others, but her intellectual and calm demeanor makes her seem like an experienced senior. Although Cho maintains a certain distance from everyone, there's one exception - Shiika. It seems Cho and Shiika were brought together by Journey, having known each other long before. On holidays, they can often be seen chatting at the corner Café. From this perspective, Cho is indeed just an ordinary girl after all."
+  },
+  {
+   "key": "S|6|202001|18",
+   "bundle": "table 6",
+   "cn": "·有人想通过诗去了解珂，就问诗，珂喜欢什么。热心的诗毫无保留地告诉他：“珂喜欢书，还有空间——因为她一聊起空间话就会变多！”果然，说到空间理论，珂的话就多了起来……不过还是很难听懂啊！",
+   "text": "·Someone wanted to know Cho through Shiika, so they asked Shiika what Cho likes. The warmhearted Shiika told them without reservation: \"Cho likes books, and field—because she talks more when field is mentioned!\" Sure enough, when it came to field theories, Cho started talking more...but it's still hard to understand!"
   },
   {
    "key": "S|6|202002|0",
@@ -1240,10 +1648,40 @@
    "text": "Don't take it to heart if she ignores you, she treats everyone like that."
   },
   {
+   "key": "S|6|202003|12",
+   "bundle": "table 6",
+   "cn": "沉默寡言，在温室和绿化区这些无人问津的地方容易找到她。\n虽然都传闻她不爱说话，但事实上说话很有条理，非常礼貌。\n很少主动开口，说话时有些多余的断句，可能是在纠结措辞吧。\n最大的问题是不爱惜自己的身体，让人忍不住担心她的安危……",
+   "text": "She's reticent and can often be found in quiet places like the Greenhouse and greening areas. Though rumored to be taciturn, she actually speaks quite logically and politely. Rarely initiates conversations, with occasional hesitant pauses—perhaps struggling with wording. The biggest concern is her tendency to neglect her own well-being, making others worry..."
+  },
+  {
    "key": "S|6|202003|13",
    "bundle": "table 6",
    "cn": "在公司的某次测试中发生意外被卷入的社外人员，救治后数月才痊愈。由于测试时的技术造成的影响，芥失去了部分记忆与情感机制，必须留在这里继续接受后续治疗。经协商后本人同意在公司后勤部就职，同时成为了探索员。",
    "text": "An outsider accidentally involved in a Corporation Test incident, who took months to recover after being Healed. Due to effects from the Test technology, Sagel lost partial memories and emotional functions, requiring continued treatment Here. After negotiations, she agreed to work in the Logistics Department while also becoming a Salvager."
+  },
+  {
+   "key": "S|6|202003|15",
+   "bundle": "table 6",
+   "cn": "·芥出现的时候几乎没有声音。如果不是她身上总伴有花香与草和泥土混合的清新味道，很多人可能都没发现她的存在。但这并不是说她毫无存在感，恰恰相反，在公司里有着她摘下眼镜是个大美人的传闻。一旦对她产生了好奇心，大家便会时时关注她的出现。\n芥似乎察觉到了这一点，开始减少在部门、温室、园区绿化带以外的地方活动。但只要经常在这些地方蹲点，总能看到她的出现。",
+   "text": "·Sagel appears almost soundlessly. Were it not for the fresh scent of flowers, grass and Soil that always accompanies her, many might never notice her presence. Yet this doesn't mean she lacks presence—quite the opposite, rumors circulate through the Corporation that she's strikingly beautiful without her glasses. Once curiosity about her takes hold, people begin watching intently for her appearances.\nSagel seems to have noticed this, and started limiting her movements to departments, the Greenhouse, and Green Belt areas. But stake out these places regularly, and you're bound to catch sight of her."
+  },
+  {
+   "key": "S|6|202003|16",
+   "bundle": "table 6",
+   "cn": "·许多人都没听过芥的说话声，基于摘下眼镜就是美人的传言，人人都以为她的声音会是怎样的天籁之音。但根据听过的人描述，那是很普通的女孩子的声音，只是语速缓慢，语调起结较弱。\n或许是对植物的兴趣让她养成了一种慢悠悠的性子，她的情绪很少有变化。说不定私下里还是个小可爱呢！——很可惜，并不是这样。",
+   "text": "·Many have never heard Sagel's voice. Based on the rumor that she's a beauty when taking off her glasses, everyone imagined how angelic her voice would be. But according to those who've heard it, it's just an ordinary girl's voice, only spoken slowly with weak intonation at the start and end.\nPerhaps her interest in plants cultivated this leisurely temperament, as her emotions rarely fluctuate. Maybe she's secretly quite adorable!—Unfortunately, that's not the case."
+  },
+  {
+   "key": "S|6|202003|17",
+   "bundle": "table 6",
+   "cn": "·芥并不注重食物品质，让人怀疑她的舌头或是味觉感官是否出现了问题。她还曾食用过变质食品。有人因此对她恶作剧，在她的套餐里加入了芥末或是大量的盐，但她却面不改色地吃了下去。\n尽管如此，她的身体却会出现反应，也发生过过敏与腹痛的事件，尽管她本人并未抱怨过。这件事曾让一部分员工十分生气，据说保安部出面训诫了那位恶作剧的员工，之后就再无此类事件发生了。",
+   "text": "·Sagel pays little attention to food quality, making people wonder if her tongue or taste buds have problems. She has even eaten spoiled food. Some played pranks on her by adding mustard or large amounts of Salt to her meal, but she ate it without batting an eye. Nevertheless, her body would react, and there have been cases of allergies and stomachaches - though she never complained. This incident once angered some staff members, and reportedly the Security Department intervened to reprimand the prankster. No such Events have occurred since."
+  },
+  {
+   "key": "S|6|202003|18",
+   "bundle": "table 6",
+   "cn": "·芥在刚到公司时濒临死亡，经过医治才恢复到现在的状态。但她似乎因此看淡了自己的生死，也对一切来自他人的情感淡漠起来。只有植物能引起她的注意。\n“植物很温柔，我见证它生，它见证我死。毫无感情就是，最大的温柔。”她对植物的温柔并非是爱惜，而是无感情地养殖，采摘，让植物绽放后折下。这一点让部分植物保护人士诟病。",
+   "text": "·When Sagel first arrived at the Corporation, she was on the verge of death and only recovered to her current state after treatment. Yet this seems to have made her indifferent to her own life and death, as well as to all emotions from others. Only plants can capture her attention.\n\"Plants are gentle. I witness their birth, they witness my death. The absence of emotion is the greatest gentleness.\" Her tenderness toward plants isn't born of cherishment, but rather an emotionless cultivation—growing them only to pluck their blooms. This has drawn criticism from some plant conservationists."
   },
   {
    "key": "S|6|202004|0",
@@ -1310,6 +1748,42 @@
    "bundle": "table 6",
    "cn": "她一直相信杯子里的药剂是特质番茄汁，也许这是件好事。",
    "text": "She always believed the Potion in the cup was special Tomato juice, perhaps that was a good thing."
+  },
+  {
+   "key": "S|6|202004|12",
+   "bundle": "table 6",
+   "cn": "乌娜是个喜欢吓唬人的小孩，她通常的恶作剧都很可爱——看起来很努力，却吓不到任何人。\n但偶尔，乌娜会突然展现出非常诡异的一面，这也许和她所患的空间接触后遗症有关。",
+   "text": "Unna is a child who likes to scare people. Her usual pranks are cute—she seems to try hard, but she can't scare anyone. But occasionally, Unna suddenly shows a very eerie side, which might be related to the Field Contact Sequela she suffers from."
+  },
+  {
+   "key": "S|6|202004|13",
+   "bundle": "table 6",
+   "cn": "乌娜对空间有很强的适应力，她高分通过了稳定测试。这也意味着她患有较为严重的空间接触后遗症。\n她曾经在七月制药接受治疗，后来被转到罗格斯医疗机构进行长期疗养。现在她仍需要定期服用斯坦因素药剂。",
+   "text": "Unna has a strong adaptability to the field, and she passed the Stability Test with high scores. This also means she suffers from relatively severe Field Contact Sequela.\nShe once received treatment at July Pharmaceutical Co., Ltd, and was later transferred to Logos Clinic for long-term recuperation. She still needs to take Steinium Potion regularly."
+  },
+  {
+   "key": "S|6|202004|15",
+   "bundle": "table 6",
+   "cn": "·乌娜似乎很不喜欢晒太阳，但是罗格斯的医生说，阳光对她的健康没有坏处。“正相反，她应该多在阳光下跑跑，就像和她同龄的那些孩子们一样。”\n现在乌娜的状况有所好转，她在来罗塔治疗后，也能和大家一起愉快地玩耍了。",
+   "text": "·Unna seems to dislike being in the sun, but the doctor at Logos says that sunlight won’t harm her health. \"On the contrary, she should run about in the sun more, just like other children her age.\"\nUnna’s condition has improved; after coming to Rota for treatment, she can now play happily with everyone."
+  },
+  {
+   "key": "S|6|202004|16",
+   "bundle": "table 6",
+   "cn": "·乌娜曾经就读于莫斯学院的学前班，并在七月制药接受治疗，转到罗格斯医疗机构后，她看起来比之前更有精神了。“因为可以去空间探索！”乌娜兴奋地说，“我身体里的血液充满了渴望……呜嗷！”\n乌娜又开始用奇怪的话吓人了，不过小编觉得她一点也不吓人。",
+   "text": "· Unna used to attend the preschool at Moonth College, and she received treatment at July Pharmaceutical Co., Ltd. After transferring to Logos Clinic, she looks more spirited than before. \"Because I can go Explore the field!\" Unna said excitedly, \"My blood is filled with desire... Woohoo!\" Unna is frightening people again with strange words, but the editor here thinks she's not scary at all."
+  },
+  {
+   "key": "S|6|202004|17",
+   "bundle": "table 6",
+   "cn": "·“告诉你一个秘密，我其实是一只很吓人的吸血鬼哦……”\n乌娜说出这句话时总会张开小手，露出剪得尖尖的指甲和两颗小虎牙，似乎真的想吓人一跳。\n乌娜是听着吸血鬼的故事长大的小孩。“从前有一个大哥哥，总和我讲过吸血鬼的故事，后来，后来……”她的记忆似乎受到空间接触后遗症的影响缺失了。（小编也不忍心多问，这方面还是交给专业的医生和看护员吧……）",
+   "text": "·\"Let me tell you a secret, I'm actually a very scary Vampire...\"\nUnna would always spread her little hands when saying this, showing her sharply trimmed nails and two small canine teeth, as if genuinely trying to startle someone.\nUnna was a child who grew up listening to Vampire stories. \"Once upon a time, there was a big brother who always told me Vampire stories, and then, and then...\" Her memory seems to have gaps due to Field Contact Sequela. (Our editor couldn't bear to ask more, let's leave this aspect to professional doctors and caretakers...)"
+  },
+  {
+   "key": "S|6|202004|18",
+   "bundle": "table 6",
+   "cn": "·关于乌娜的突然会变成另一个人的传闻，小编也有所耳闻，于是在采访时故意问了这件事，不过不管小编怎么问，传说中的第二人格都没有出现——难道是只有面对特定的某人才会出现的吗？\n小编虽然很好奇，但也不想问太多奇怪的问题，毕竟小乌娜还是保持现在的样子比较可爱。",
+   "text": "· I’ve also heard the rumors about Unna suddenly transforming into someone else, so I deliberately asked about it during the interview. But no matter how I asked, the legendary second personality never appeared—does it only manifest before a specific person?\nThough I’m curious, I didn’t want to ask too many strange questions; after all, little Unna is cuter staying just as she is now."
   },
   {
    "key": "S|6|301002|0",
@@ -1396,6 +1870,30 @@
    "text": "Lynn is an international student at a nearby university who happened to see the job posting and wanted to experience the Salvager's work. She quickly passed all the Tests and smoothly became a Salvager. She herself also loves the Salvager's work."
   },
   {
+   "key": "S|6|301002|15",
+   "bundle": "table 6",
+   "cn": "·“开心就好！”这是琳常常挂在嘴边的一句话，也成了她一直以来的生活方式。只要有一阵律动的音乐，她就能随时随地跳上一支舞。她不怎么在意别人的看法，来到公司边留学边打工也是自己的主意。\n直到今天，她仍旧喜欢现在这个热闹的城市。",
+   "text": "·\"Happy is all that matters!\" This is Lynn's favorite saying, which has become her lifelong motto. With just a beat of Music, she'll start dancing anywhere, anytime. She cares little about others' opinions - even coming to the Corporation to study while working was her own idea. To this day, she still loves this bustling city."
+  },
+  {
+   "key": "S|6|301002|16",
+   "bundle": "table 6",
+   "cn": "·伴随着一阵愉快的笑声，就能看见琳骑着她亲自改装的小电摩风风火火地赶到公司门口，迅速冲上电梯。\n琳在高中时期就参加过许多各种各样的派对，据说还被大家成为“派对女王”。有了这样的经历，琳能很快打入各种圈子，和每个人的关系都不错。",
+   "text": "·Amidst cheerful laughter, Lynn can be seen riding her personally modified electric scooter, arriving at the Corporation entrance in a whirlwind before dashing into the elevator. During her high school years, Lynn attended countless parties of all kinds, earning her the nickname 'Party Queen'. With such experience, she quickly integrates into any social circle and maintains good relationships with everyone."
+  },
+  {
+   "key": "S|6|301002|17",
+   "bundle": "table 6",
+   "cn": "·以前的琳是一名运动健将，经常参加学校的运动会，还学过拉丁舞，街舞之类的好几种舞蹈。每次公司活动，琳充满活力的笑声和舞蹈都会带动全场的气氛。笔者看得也忍不住想跟着跳舞了！",
+   "text": "·In the past, Lynn was an outstanding athlete who frequently participated in school sports meets and learned several dance styles like Latin and street dance. During Corporation Events, Lynn's energetic laughter and dancing always livened up the whole venue. Even this writer couldn't help but feel like dancing along!"
+  },
+  {
+   "key": "S|6|301002|18",
+   "bundle": "table 6",
+   "cn": "·琳和丽菈是同一所大学的校友，也是一起来公司实习的。琳说过，刚来公司的时候，她决定要和丽菈相互照应。我们经常能看见琳一个劲地说个不停，丽菈一个字也没听进去，但她俩好像都很开心。两个志趣完全不同的人同时喜欢上了探索工作，真是一件奇妙的事。",
+   "text": "· Lynn and Rele are alumni from the same university, and they came to the Corporation for internships together. Lynn said that when she first came to the Corporation, she decided to look out for each other with Rele. We often see Lynn talking non-stop, while Rele doesn't listen to a word, but they both seem happy. Two people with completely different interests both came to like Explore work, which is truly a wonderful thing."
+  },
+  {
    "key": "S|6|301003|0",
    "bundle": "table 6",
    "cn": "丹宁雅",
@@ -1460,6 +1958,42 @@
    "bundle": "table 6",
    "cn": "她可会做衣服了，有空可以去看看她的店。",
    "text": "She's a real whiz at making clothes. Stop by her shop when you get a chance."
+  },
+  {
+   "key": "S|6|301003|12",
+   "bundle": "table 6",
+   "cn": "丹不管在公司还是外面，只要闲下来就会开始做针线活。\n看得出来她是真的很喜欢自己原来的工作，幸好现在还能兼职。\n在她做手艺的时候可以向她搭话，她很厉害，可以边聊边动手。\n她也对这里的孩子很亲切，经常会送自己做的小玩偶。",
+   "text": "Whether she's at the Corporation or out and about, Deningha picks up her needlework the moment she has a spare minute.\n\nIt's obvious how much she loves tailoring, and luckily she can still keep it up on the side.\n\nFeel free to chat with her while she sews—she's so skilled she can hold a conversation without missing a stitch.\n\nShe's also very sweet to the kids around here and often gives them little dolls she's made herself."
+  },
+  {
+   "key": "S|6|301003|13",
+   "bundle": "table 6",
+   "cn": "自其他国家来到这里的裁缝，很谦虚地自称“学徒”，梦想是拥有属于自己的服装店。原本在公司附近的定制服装店工作，后来开了自己的网店。来给罗塔公司送货的时候被莫名其妙拉去测了稳定测试，公司邀请丹成为探索员，她非常好说话便答应了。",
+   "text": "A tailor who came here from another country. She modestly calls herself an \"apprentice\" and dreams of one day opening a boutique of her own. She used to work at a custom tailoring shop near Rota Corporation and later started her own online store. While making a delivery to the Corporation one day, she somehow got roped into taking a Stability Test—after which she was invited to become a Salvager. Being the easygoing type, she readily agreed."
+  },
+  {
+   "key": "S|6|301003|15",
+   "bundle": "table 6",
+   "cn": "·丹总是谦虚地告诉大家，自己只是一介裁缝学徒，但她之前工作过的那家定制服装店是本市赫赫有名的女装名店，她能在这样的店里工作，绝对是相当有本事的。我们采访了曾在那家店消费过的同事：“我记得去年她就在那里工作了。店里的设计师都很推荐她，那手艺完全看不出是新来的——话说她真的只是学徒吗？”连商务部之花艾玲·克莱蒙都大加称赞，您还在怀疑什么呢？",
+   "text": "·Deningha always modestly tells everyone she's just a tailor's apprentice, but the custom tailoring shop she used to work at happens to be one of the most famous women's fashion boutiques in the city. Landing a job at a place like that is no small feat. We interviewed a colleague who's been a customer there: \"I remember she was already working there last year. The designers at the shop all spoke highly of her, and her work didn't look like a newcomer's at all—come to think of it, is she really just an apprentice?\" Even Eileen Clemens, the belle of the Business Department, can't stop singing her praises. Still not convinced?"
+  },
+  {
+   "key": "S|6|301003|16",
+   "bundle": "table 6",
+   "cn": "·如果以为丹做的都是女装成衣这样的大件货，那就大错特错了。\n她除了手工制衣外还有很多其他技能，比如珠串饰品。虽然珠串并非是布料，但在拼布上搭配珠串，就能变成漂亮的小饰品。\n我们平时看到她休息时坐在角落做的东西，大多就是这类手工布艺。不过，探索部以外的人可能不知道，丹做完的这些小东西，大多当天就转手送给部里的同事了。女孩子们，特别是小女孩们收到就别在身上带一天，真是可爱啊。\n不过可惜……笔者不是探索部的。唉！太亏了！",
+   "text": "·If you think Deningha only makes big pieces like women's clothing, think again.\n\nBesides handmade clothes, she has plenty of other talents—beaded accessories, for one. Beads may not be fabric, but pair them with patchwork and you get the prettiest little trinkets.\n\nThe things we see her making in a corner during breaks? Mostly handmade fabric crafts like these. What those outside the Exploration Department might not know, though, is that Deningha usually gives these little creations away to her department colleagues the very same day she finishes them. The girls—especially the little ones—pin them on and wear them all day long. It's just too adorable.\n\nSadly... this writer isn't in the Exploration Department. Sigh! Talk about missing out!"
+  },
+  {
+   "key": "S|6|301003|17",
+   "bundle": "table 6",
+   "cn": "·似乎看到了上次笔者哀叹的那期，丹小姐竟然！竟然！！送来了她手工制作的新作品！！！我真是太赚赚啦！！！\n谢谢你，丹小姐！我要一辈子做丹小姐的粉丝！！！",
+   "text": "·Miss Deningha must have read the last issue, where this writer lamented missing out—because she actually! ACTUALLY!! sent me one of her brand-new handmade creations!!! I've hit the jackpot!!!\n\nThank you, Miss Deningha! I'll be a Miss Deningha fan for life!!!"
+  },
+  {
+   "key": "S|6|301003|18",
+   "bundle": "table 6",
+   "cn": "·不过，即使是完美的丹小姐，身上多少也会有一点可爱的小失误。老天爷就是这么公平。\n丹小姐很喜欢做一点布制或是毛绒的玩偶送给公司里的孩子，那些玩偶无论是版型还是工艺都毋容置疑，唯独脸有点“小问题”。\n那些脸长得太过抽象，以至于收到的孩子们无法大喊出“好可爱”——只有一个人除外：格。",
+   "text": "·That said, even the perfect Miss Deningha has one or two adorable little flaws. Life has a way of evening things out.\n\nMiss Deningha loves making little cloth dolls and plushies for the kids at the Corporation. Their patterns and craftsmanship are beyond reproach—it's just the faces that have a \"slight problem.\"\n\nThe faces are so abstract that the kids who receive them can't quite bring themselves to squeal \"So cute!\"—with one exception: Gazetter."
   },
   {
    "key": "S|6|301004|0",
@@ -1534,6 +2068,42 @@
    "text": "He gets along with everyone instantly and enjoys initiating conversations."
   },
   {
+   "key": "S|6|301004|12",
+   "bundle": "table 6",
+   "cn": "直辉是一个很让人放心的孩子，活力四射，热情洋溢的笑容总能感染身边的人，有他在，任何工作都不会感到无聊。\n和任何人都能愉快地交流，就是有些过于健谈了，一聊开了就滔滔不绝什么都说，不过这也是他率真的一点。",
+   "text": "Naoki is a very reliable kid, full of energy and enthusiasm. His radiant smile always brightens up those around him. With him around, no work ever feels dull. He gets along well with everyone, though he can be a bit too talkative—once he starts chatting, he'll go on and on about anything. But that's just part of his genuine nature."
+  },
+  {
+   "key": "S|6|301004|13",
+   "bundle": "table 6",
+   "cn": "高中毕业的实习生，假期期间通过在疯咖网络发表视频成为了一名小网红，之后一直在网络上更新远足探险的视频。\n与公司联系后顺利通过了测试，对空间探索很感兴趣，于是成为了一名实习探索员。",
+   "text": "A high school graduate intern who became a minor internet celebrity by posting videos on FormCup Network during holidays, and continued updating hiking adventure videos online. After contacting the Corporation and passing the Test smoothly, showing great interest in field exploration, became a trainee Salvager."
+  },
+  {
+   "key": "S|6|301004|15",
+   "bundle": "table 6",
+   "cn": "·活泼率真的直辉和每个人都能做朋友，一聊天就停不下来。一听说笔者来采访，他就抓着我滔滔不绝地讲了一个半小时，话题还不重样，这也算是一种才能吧？\n他感兴趣的话题包括不限于探索、爬山，还有自己过往的家庭与校园生活，他很乐于分享自己的小小幸福。虽然听下来他的故事和一般人没什么不同，但他似乎挺开心的。",
+   "text": "·The lively and straightforward Naoki makes friends with everyone, chatting nonstop once he starts. When he heard I came for an interview, he grabbed me and talked enthusiastically for an hour and a half without repeating topics - quite a talent indeed? His interests range from Explore and mountain climbing to his past family and school life, always eager to share his Little joys. Though his stories sound quite ordinary, he seems genuinely Happy about them."
+  },
+  {
+   "key": "S|6|301004|16",
+   "bundle": "table 6",
+   "cn": "·作为一名网络博主，他经常在疯咖网络上发布登山视频，有不少人关注，荧荧就是他的粉丝之一。不过，他的粉丝数量并不多，可能因为他的登山视频大多是与同学、朋友、家人一起的远足露营，并非是挑战极限的类型。但也有人就是喜欢他在视频里一边聊天，一边诉说一些趣事的生活感，他把每一个看视频的人都当作自己的朋友。",
+   "text": "· As a Blogger, he often posts mountain climbing videos on the FormCup Network, and he has a fair number of followers. Irene is one of his fans. However, the number of his followers isn't large, possibly because most of his mountain climbing videos are about hiking and camping with classmates, friends, and family—they're not the type that pushes the limits. But some people just like the sense of life in his videos, where he chats and shares interesting stories. He treats every viewer as his friend."
+  },
+  {
+   "key": "S|6|301004|17",
+   "bundle": "table 6",
+   "cn": "·直辉家里兄弟姐妹很多，一讲起家人的话题，他就像打开了什么开关一样完全停不下来，“我爷爷常说”，这是他的经典开头，如果听到这句话，之后你可能会听到很多他家乡的琐碎往事。据他本人所说，他的爷爷已经过世了。不过，他总是充满笑容地提到爷爷，一定有很棒的回忆吧。",
+   "text": "·Naoki comes from a large family, and once he starts talking about them, it's like flipping a switch—he just can't stop. \"My grandpa used to say\" is his classic opener. If you hear this phrase, be prepared for countless trivial stories about his hometown. According to him, his grandfather has passed away. Yet he always mentions him with a smile—must be wonderful memories."
+  },
+  {
+   "key": "S|6|301004|18",
+   "bundle": "table 6",
+   "cn": "·直辉是弓道部的明星成员，但他也有自己的偶像——射箭比赛冠军，奈赛琪·托尔纳！\n“前辈拉弓的样子好酷啊，她是我最憧憬的选手！”直辉在看奈赛琪的录像时经常这样感叹，他一直希望能在比赛现场要个签名。",
+   "text": "·Naoki is a star member of the kyudo club, but he also has his own idol—the archery champion, Netsage Torna! \n\"The way senior draws her bow is so cool, she's the player I aspire to most!\" Naoki often exclaims while watching Netsage's videos, always hoping to get an autograph at a live match."
+  },
+  {
    "key": "S|6|302001|0",
    "bundle": "table 6",
    "cn": "卡特里娜",
@@ -1600,6 +2170,12 @@
    "text": "She doesn't mind your offense, but she does mind offenses against her friends."
   },
   {
+   "key": "S|6|302001|12",
+   "bundle": "table 6",
+   "cn": "卡特里娜装束干练，总是和身形巨大的宠物狗形影不离\n外表看上去难以接近，其实很重视身边的伙伴，尤其是她的宠物狗。\n不少人认为她有领袖气质，是可靠的工作伙伴。\n她喜欢和人打赌，但好像并不以获胜为乐。",
+   "text": "Catherine dresses sharply and is always shadowed by her gigantic Pet dog.\nHer aloof exterior belies a deep care for those around her, especially her Pet dog.\nMany see her as a natural leader and a reliable partner at work.\nShe enjoys making bets with people, though she doesn't seem to take pleasure in winning."
+  },
+  {
    "key": "S|6|302001|13",
    "bundle": "table 6",
    "cn": "船运大亨之女，为调查一起诡异的船运事故代表家族与公司合作。听说那艘遇难的船另有别的用途，而她本人对传言态度不明。",
@@ -1616,6 +2192,12 @@
    "bundle": "table 6",
    "cn": "·卡特里娜小姐作为航运大亨的独生女，从未想要刻意隐瞒自己的身份，也绝没有炫耀的意思。但每当她说出：“我让手下人把整栋楼都包下来吧，这样方便一点。”“游艇只是交通工具而已。”这类的话，也会在不经意间引起别人的不适。",
    "text": "·As the only daughter of a shipping tycoon, Miss Catherine never intended to deliberately conceal her identity, nor did she mean to show off. But whenever she said things like, 'I'll have my people rent out the entire building—it'll be more convenient that way,' or 'A yacht is just a means of transportation,' she would inadvertently make others uncomfortable."
+  },
+  {
+   "key": "S|6|302001|17",
+   "bundle": "table 6",
+   "cn": "·航运大亨比安奇先生来公司参观过一次，说想看看女儿工作的地方。其实采访这位先生的时候，我也被吓得差点报警，因为他不仅高大壮实，说起话来也粗声粗气，就像电影里的大怪兽。可当我们遇见卡特里娜的时候，他又像变了一个人，憨憨笑着张开双臂喊着：“卡特里娜！我亲爱的女儿！你在这里过得还好吗？！”\n看来这对表里不一的父女也有她们的可爱之处。",
+   "text": "·Shipping tycoon Mr. Bianchi once visited the Corporation, saying he wanted to see where his daughter worked. Honestly, when interviewing this gentleman, I was so frightened I almost called the police—not only was he tall and burly, but he also spoke in a gruff voice, just like a giant monster from the movies. But when we met Catherine, he transformed into a completely different person, grinning foolishly as he spread his arms and shouted: 'Catherine! My dear daughter! Are you doing well here?!'\nIt seems this father-daughter duo with contrasting personalities have their own adorable charm."
   },
   {
    "key": "S|6|302001|18",
@@ -1696,10 +2278,22 @@
    "text": "Don't judge him by that face and what he says—when it comes to action, he's surprisingly reliable."
   },
   {
+   "key": "S|6|302002|12",
+   "bundle": "table 6",
+   "cn": "行事张扬，说话轻佻，自命不凡的警探先生，却不怎么提起自己的身世。比起财富和权势，他更希望、也更相信能靠自己来解决问题。\n听说他之前一直在轻松混日子，对待工作不怎么上心，但是其实很喜欢破解谜题。他享受这份工作，甚至有点过于“沉迷”了。",
+   "text": "Detective is flamboyant in his actions and flippant in speech, with an air of self-importance, yet rarely speaks of his origins. Rather than relying on wealth or power, he prefers—and believes—in solving problems through his own means. It's said he used to live a Relaxed life, showing little dedication to his work, but secretly harbored a love for solving World Puzzles. He enjoys his job—perhaps a bit too much, bordering on 'obsession'."
+  },
+  {
    "key": "S|6|302002|13",
    "bundle": "table 6",
    "cn": "来自本市警局的明星警探，同时也是戴德蒙集团董事之一的独生子，轻松考上了警校并以高分毕业，由于调配的警局人手紧缺，意外捞到了一个警探队长的职位。",
    "text": "Star Police from the city police department, also the only son of one of Diamond Group's directors, easily passed the police academy with top grades and unexpectedly landed the position of Captain due to staffing shortages at the assigned precinct."
+  },
+  {
+   "key": "S|6|302002|15",
+   "bundle": "table 6",
+   "cn": "·笔者或许永远都无法理解，警探先生莱克西·布朗温为什么要把得到的所有勋章都别在身上——警局有许多比他获得的荣誉勋章还要多的警探，但如此张扬，毫不收敛的，恐怕只此一人。\n人人都知道警探先生来公司是为了调查某个案子，因为他在入职信息表上明明白白写着“潜入调查”四个大字。用他的话来说，这就是他的“办案风格”。",
+   "text": "·Perhaps the author will never understand why Detective Lexy Bronwen insists on wearing all his medals—while there are many officers in the precinct with more commendations than him, none flaunt them quite as brazenly as he does. Everyone knows Detective came to the Corporation to investigate a certain case, as he boldly wrote \"Covert Investigation\" on his employment form. In his own words, that's just his \"investigative style.\""
   },
   {
    "key": "S|6|302002|16",
@@ -1712,6 +2306,12 @@
    "bundle": "table 6",
    "cn": "·警探先生虽然在一开始给笔者留下了一无是处的印象，但除了性格问题，他作为探索员的能力还是无可挑剔的。不论是战斗还是现场勘查，警探先生都表现出了一个警探该有的水平。",
    "text": "·Although the Detective initially left the impression of being useless, aside from personality issues, his ability as a Salvager is impeccable. Whether in Combat or at the crime scene, the Detective has demonstrated the level expected of a detective."
+  },
+  {
+   "key": "S|6|302002|18",
+   "bundle": "table 6",
+   "cn": "·警探先生极易察觉别人的心思，这一点还是挺令人佩服的。和任何人相处他都显得游刃有余，他可以轻易地激怒别人，也懂得如何取得别人的认同和原谅。介于他送来了“苏打汽水”的限量版专辑，笔者就只能原谅他了。\n虽然警探先生和任何人都能好好相处，但好像并没有亲近的朋友。虽然他能很快地了解任何人，却没有人真正了解他。笔者至今也不知道他要调查的案子究竟是什么，在这一点上，他倒是守口如瓶。",
+   "text": "·Detective has an uncanny ability to read people's minds, which is quite admirable. He gets along effortlessly with anyone—he can easily provoke others, yet also knows how to gain their approval and forgiveness. Considering he gifted me Soda Pop's limited edition album, I suppose I'll have to forgive him.\nThough Detective gets along well with everyone, he doesn't seem to have any close friends. While he quickly understands others, no one truly understands him. To this day, I still don't know what case he's investigating—on this matter, he remains tight-lipped."
   },
   {
    "key": "S|6|302003|0",
@@ -1786,6 +2386,42 @@
    "text": "It's best not to deny the existence of the Witch to her face, after all she's still a child."
   },
   {
+   "key": "S|6|302003|12",
+   "bundle": "table 6",
+   "cn": "自称是魔女的牛仔女孩，把手枪当作自己的魔法杖。\n她喜欢英雄故事，非常喜欢牛仔警长（动画角色）。\n有些小性子，一旦遇事不决就先掏枪，认为力量能解决一切。\n幸好她随身的手枪里是没有子弹的，应该不用担心出事了吧。",
+   "text": "A cowgirl who calls herself a Witch, treating her Handgun as a magic staff. She adores hero stories and is especially fond of Cowboy Sheriff (an animated character). A bit temperamental, she draws her gun at every dilemma, believing power solves everything. Fortunately, her Handgun isn't loaded—guess there's nothing to worry about."
+  },
+  {
+   "key": "S|6|302003|13",
+   "bundle": "table 6",
+   "cn": "莉的家人在一起野兽袭击露营地的事故中过世了，她被当时救治的医院收留，之后移交至本公司研究部门。她在这里长大，并加入了探索部。",
+   "text": "Millia's family perished in a beast attack at a campsite. She was taken in by the hospital that treated her and later transferred to the Corporation's Research Department. She grew up Here and joined the Exploration Department."
+  },
+  {
+   "key": "S|6|302003|15",
+   "bundle": "table 6",
+   "cn": "·莉有着这个年纪的孩子大多信仰的朴素正义。她最喜欢的动画角色是超人警长系列《大警长00》里的牛仔警长莉莉。莉莉最后的牺牲让她感动，为了继承偶像的遗志，她选择了手枪作为自己的称手武器。\n莉并非完全盲从正义，她偶尔也会思考：“如果他们能放下武器，我就不用开枪了。”但根据她同队的伙伴所言，她总是先动手的那个。",
+   "text": "·Millia holds the simple justice most children her age believe in. Her favorite animated character is Cowboy Sheriff Lily from Super Sheriff series' Chief Sheriff 00. Lily's final sacrifice moved her deeply, and to carry on her idol's legacy, she chose Handgun as her weapon of choice.\nMillia doesn't blindly follow justice—she sometimes wonders, 'If they could just put down their weapons, I wouldn't have to shoot.' But according to her teammates, she's always the one to draw first."
+  },
+  {
+   "key": "S|6|302003|16",
+   "bundle": "table 6",
+   "cn": "·儿童时期的莉似乎患有一种非常罕见的疾病，在公司医疗研究组多年的努力下控制了病情，并以此为契机成功与稳定器适配，因而加入了探索部。为了成为优秀的探索员，她她想象着动画中英雄消灭怪物的样子，觉得自己离梦想的警长又近了一步。\n如今，她把自己信赖与仰慕的人称为“警长”。",
+   "text": "·In her childhood, Millia seemed to suffer from a very rare disease. After years of efforts by the Corporation's medical research Team, her condition was controlled, and this became the opportunity for her to successfully adapt to the stabilizer, thus joining the Exploration Department. To become an outstanding Salvager, she imagined heroes defeating Monsters in animations, feeling she was one step closer to her dream of becoming a Sheriff.\nNow, she calls those she trusts and admires \"Sheriff\"."
+  },
+  {
+   "key": "S|6|302003|17",
+   "bundle": "table 6",
+   "cn": "·但不能被莉可爱的外表骗了，由于自信与天真，她往往遇事不决就先掏枪求得话语权。这是十分危险的，因为她可能对他人具有威胁——万幸的是，莉不会真的扣下扳机，至少在工作时间以外是如此。\n另一方面，这也是她从小受到的教育所形成的习惯。公司虽然会限制她的许多行为，但员工们实在太喜欢可爱的莉了，不知不觉把她养成了稍微有点任性的孩子，幸好只有一点点而已。",
+   "text": "·But don't be fooled by Millia is cute's appearance. Due to her confidence and naivety, she often resorts to drawing her gun first when indecisive, seeking dominance in conversation. This is highly dangerous as she could pose a Menace to others—fortunately, Millia never actually pulls the trigger, at least not during working hours. On the other hand, this habit stems from her upbringing. Although the Corporation restricts many of her behaviors, the employees adore cute Millia so much that they've unwittingly spoiled her into becoming slightly willful—thankfully just a tiny bit."
+  },
+  {
+   "key": "S|6|302003|18",
+   "bundle": "table 6",
+   "cn": "·“你是误入森林的魔女，所以才会遇到危险。不过，到这里就没事了，你还可以做个可爱的小魔女。”当初把莉带到公司的人这么告诉她。\n矮小的她戴上了魔女帽，如今帽子有了补丁。而她小小的“魔法”，藏在她喜欢的武器中。她是一个现代的魔女。\n尽管全世界的报纸上都没有提到魔女，莉至今仍相信着魔女的存在。",
+   "text": "·\"You're a witch who strayed into the forest, that's why you met with danger. But Here, you'll be safe, and you can still be a cute little witch.\" That's what the person who brought Millia to the Corporation told her. The petite girl put on a witch's Hat, now patched with age. And her little \"Magic\" hides within her favorite Weapon. She is a modern-day Witch. Though no newspaper in the World mentions witches, Millia still believes in their existence to this day."
+  },
+  {
    "key": "S|6|302004|0",
    "bundle": "table 6",
    "cn": "康妮·艾蕾塔",
@@ -1858,10 +2494,40 @@
    "text": "No secret can be kept from her."
   },
   {
+   "key": "S|6|302004|12",
+   "bundle": "table 6",
+   "cn": "与人相处时总是面带微笑，十分健谈。\n可能是出于职业习惯，她偶尔会提出一针见血的问题。\n拥有很强的工作能力，不论是调查还是战斗都能胜任。她的经验会在许多场合派上用场。",
+   "text": "Always smiling and very talkative when interacting with others.\nPerhaps out of professional habit, she occasionally asks piercing questions.\nPossesses strong working ability, adept at both investigation and Combat. Her experience will come in handy in many situations."
+  },
+  {
    "key": "S|6|302004|13",
    "bundle": "table 6",
    "cn": "自由记者，曾有过战地调查的经验，似乎知道很多常人不知道的秘密。她依靠自己的情报联系上麦塔研究中心的熟人，与公司进行接触，并轻松通过了测试。据她所说应聘探索员只是出于好奇。",
    "text": "A freelance journalist with field investigation experience in war zones, she seems to know many secrets unknown to ordinary people. Leveraging her Intelligence, she contacted an acquaintance at the Matter Research Center, engaged with the Corporation, and easily passed the Test. According to her, she applied to be a Salvager purely out of curiosity."
+  },
+  {
+   "key": "S|6|302004|15",
+   "bundle": "table 6",
+   "cn": "·优雅，干练，潇洒，神秘的女记者，艾蕾塔小姐竟然也成为了探索员！其实在之前的专访，艾蕾塔小姐就作为麦塔的派遣人员来我们《星物质》担当我的助手采访探索员们！\nP.S.不过更多时候我更像助手（笑）。",
+   "text": "·Elegant, competent, dashing, and mysterious—the female reporter, Miss Aileita, has actually become a Salvager too! In fact, during previous exclusive interviews, Miss Aileita came to our Pentacle Materia as a Matter dispatch staffer to assist me in interviewing the Salvagers!\nP.S. But most of the time I was more like the assistant (laughs)."
+  },
+  {
+   "key": "S|6|302004|16",
+   "bundle": "table 6",
+   "cn": "·艾蕾塔小姐在采访别人时非常厉害，提出的问题非常巧妙，我在旁边也学到了很多。但是每次我想采访她，就发现什么也没学到——她竟然与自己相关的一个字也不愿意说！但是我从小学开始的经历她都问出来了……",
+   "text": "·Miss Aileita is amazing at interviewing others. She asks incredibly clever questions, and I learn a lot just by watching from the sidelines. But whenever I try to interview her, I find I've learned nothing—she won't say a single word about herself! Yet she managed to ask everything about my experiences all the way back to elementary school..."
+  },
+  {
+   "key": "S|6|302004|17",
+   "bundle": "table 6",
+   "cn": "·目击情报称在服装店里见到过艾蕾塔小姐，发现她和老板竟然是旧识！难道这就是多年在外取材的大记者的人脉？据说她和罗塔、灵会的高层也都认识，甚至有传闻她认识戴蒙德集团的某某总裁？！",
+   "text": "·Sighting intelligence claims Miss Aileita was seen in a clothing store, and it turns out she and the owner are old acquaintances! Could this be the network of a big reporter who's spent years gathering stories out in the field? Word is she also knows the higher-ups at Rota and the Pneuma Institute, and there are even rumors she knows some CEO at the Diamond Group?!"
+  },
+  {
+   "key": "S|6|302004|18",
+   "bundle": "table 6",
+   "cn": "·竟然有同事说从没在各大刊物上见过艾蕾塔小姐的文章，我要说你们真是读书太少了！你们有所不知，艾蕾塔小姐作为记者活跃在世界各处，有时被不同组织雇佣，有时作为自由记者，她处于各种不同立场发表的文章，自然不会署名自己的名字。\nP.S.太好了！我终于写了条有用的情报！\nP.S.又P.S.艾蕾塔小姐看了我这篇后说用不同笔名只是她的兴趣，没有客观因素……好的！这下又有新的情报了！",
+   "text": "·I can't believe some colleagues said they've never seen Miss Aileita's articles in major publications. I have to say, you really haven't read enough! What you don't know is that Miss Aileita has been active all over the world as a journalist. Sometimes hired by different organizations, sometimes as a freelance reporter, the articles she publishes from various different stances naturally wouldn't be signed under her own name.\nP.S. Great! I finally wrote a piece of useful Intelligence!\nP.S. And P.S. After reading this, Miss Aileita said using different pen names is just her hobby, with no objective factors... Alright! Now I have new Intelligence again!"
   },
   {
    "key": "S|6|401001|0",
@@ -1936,6 +2602,42 @@
    "text": "Don't treat maids as nannies, Miao will get angry."
   },
   {
+   "key": "S|6|401001|12",
+   "bundle": "table 6",
+   "cn": "虽然看上去是女仆，但那只是她方便随时举办茶会的装束。\n在工作之外也有自己的生活，对时尚很有自信，自称是可爱的酷。\n会有女生跑去问她时尚的话题，妙总是会给出犀利的回答。",
+   "text": "Though she appears to be a maid, it's merely an outfit convenient for hosting tea parties anytime. Outside work, she lives her own life with great confidence in fashion, calling herself adorably cool. Girls often come seeking her fashion advice, and Miao always delivers sharp responses."
+  },
+  {
+   "key": "S|6|401001|13",
+   "bundle": "table 6",
+   "cn": "妙有一年以上的社会工作经验，最初是被芙推荐入职到了后勤部。\n之后因为想工作时间自由、能随时进行茶会，而申请加入探索部。",
+   "text": "Miao had over a year of work experience in society. She was initially recommended by Flavoure to join the Logistics Department. Later, wanting more flexible working hours and the ability to have tea parties anytime, she applied to transfer to the Exploration Department."
+  },
+  {
+   "key": "S|6|401001|15",
+   "bundle": "table 6",
+   "cn": "·“比起制服，我更想要只属于我的制服。”这就是妙的服装总是如此与众不同的理由。\n如果因为妙的女仆打扮就把她当作是传统的人，那就大错特错了。她是探索员里特别追赶潮流的那批人，她会看时尚杂志，周末逛街购物，她享受着她喜欢的生活并为此努力工作。\n“当然啦~好好工作就是为了快乐的生活。有快乐的生活就可以好好工作了，这可是最完美的循环！”",
+   "text": "·\"Rather than Uniforms, I prefer Uniforms that belong solely to me.\" That's why Miao's Clothing always stands out so much. It would be a huge mistake to assume she's traditional just because of her maid outfit. She's one of those Salvagers who particularly keeps up with trends—reading fashion magazines, shopping on weekends—enjoying the life she loves and working hard for it. \"Of course~ Working hard is all about living happily. And living happily fuels good work—it's the most perfect cycle!\""
+  },
+  {
+   "key": "S|6|401001|16",
+   "bundle": "table 6",
+   "cn": "·有同事私下说，妙的泪痣非常妩媚。但她其实更喜欢别人夸她可爱。尽管穿着凸显身材的衣服，但这只是她喜欢的服装款式，并非是故意塑造的性感。她反而更想炫耀自己的娃娃脸。\n可要是看她长得可爱就夸她，又会惹她生气。“可爱，关键是还很酷！可不能漏一样！”真是搞不懂她的逻辑。不过她伸出的漂亮手指上，指甲油的颜色总让人感到心情愉快。这就是甜酷的魔力吗？",
+   "text": "·Some colleagues whisper that Miao's beauty mark is utterly captivating. But she actually prefers being called cute. Though she wears figure-hugging outfits, it's simply her preferred Clothing style, not intentional seduction. She'd rather show off her doll-like face. Compliment her cuteness alone, though, and she'll get mad. 'Cute, but crucially cool! Can't leave either out!' Her logic baffles. Yet the nail polish on her delicate fingers always lifts spirits. Is this the Mana of sweet-and-cool?"
+  },
+  {
+   "key": "S|6|401001|17",
+   "bundle": "table 6",
+   "cn": "·因为妙的时尚度与她干练的性格，她也成为了许多女孩姐姐般的存在。有人会向她学习时尚穿搭，有人会邀请她一起逛街，还有人在她的照顾下生活。这样的姐姐谁不爱呢？\n事实上，妙也很会照顾人，她对家务和泡茶技术有十足的自信。也因此，她和爱喝红茶的芙每天都会进行茶会，有时是午休，有时是夜晚。",
+   "text": "·With Miao's fashion sense and capable personality, she has become a Sis-like figure to many girls. Some learn fashion styling from her, some invite her shopping, and others live under her care. Who wouldn't love such a Sis? In fact, Miao excels at caring for others and takes great pride in her housekeeping and tea brewing skills. This is why she holds daily tea parties with Flavoure who loves black tea - sometimes during lunch breaks, sometimes at night."
+  },
+  {
+   "key": "S|6|401001|18",
+   "bundle": "table 6",
+   "cn": "·如果有一天受到妙的茶会邀请，请记住你只要享受就行，她会为你准备好一切。若是对她倾诉空虚的赞美，则是不礼貌的。\n妙想要别人认可她先天与后天的一切。当然，先天的美貌固然是她的骄傲，但那也是她后天努力与磨练品位的结果。她长得是很可爱，但性格和行事则是帅气，她认为这两点才构成了她这个人。真是酷啊。",
+   "text": "·If one day you receive Miao's tea party invitation, remember you just need to enjoy it—she'll prepare everything for you. Offering her empty compliments would be impolite.\nMiao wants others to recognize everything about her, both innate and acquired. Of course, her natural beauty is her pride, but it's also the result of her acquired efforts and refined taste. She may look adorable, but her personality and actions are downright cool—she believes these two aspects define who she is. How badass."
+  },
+  {
    "key": "S|6|401002|0",
    "bundle": "table 6",
    "cn": "梦纱",
@@ -2000,6 +2702,42 @@
    "bundle": "table 6",
    "cn": "不要靠近梦，会变得想……睡jia……",
    "text": "Don't get close to Moon, or you'll feel...sleepy..."
+  },
+  {
+   "key": "S|6|401002|12",
+   "bundle": "table 6",
+   "cn": "大部分时候都在睡眠，但清醒的时候思绪十分有条理。\n也许是因为病症，人有些懒散，工作时间也敢倒头就睡。\n听说收集极度舒适的寝具是她的兴趣，因此在家具店能见到她。\n偶尔会在服装店遇到她，难道她也喜欢收集睡衣吗？",
+   "text": "Most of the time she is asleep, but when awake, her thoughts are very organized. Perhaps due to her condition, she exhibits Languor and even dares to fall asleep during work hours. It is said that collecting extremely comfortable bedding is her hobby, so she can be seen in the Furniture Store. Occasionally, she is encountered in the Clothing Store. Could it be that she also likes collecting pajamas?"
+  },
+  {
+   "key": "S|6|401002|13",
+   "bundle": "table 6",
+   "cn": "约在三年前开始参于研究部的测试，一开始被安置在档案部，之后出于自愿来到了探索部。\n资料显示其有原发性嗜睡症，不受环境影响马上就能睡着。不知为何，醒来后说出的话语之后都会应验。",
+   "text": "Approximately three years ago, they began participating in the Research Department's Tests. Initially assigned to the Archive Department, they later voluntarily transferred to the Exploration Department. Archive records indicate they suffer from Primary Somnolence, falling asleep immediately regardless of environmental conditions. For unknown reasons, their utterances upon waking invariably come to pass."
+  },
+  {
+   "key": "S|6|401002|15",
+   "bundle": "table 6",
+   "cn": "·在梦睡觉的时候，出于安全，最好与她保持3米以上的距离。因为凡是接近她的人都会昏昏欲睡，不自主地陷入困倦状态打起了呵欠。要是大家都睡着就不好了！所以——警惕瞌睡传染！\n此外，研究部和医务室希望通过我们编辑部向各位员工发出提醒：睡眠过多与睡眠不足同样会影响认知功能！\n为了各位的健康着想，请务必不要模仿梦的行为。",
+   "text": "·When Moon is asleep, for safety reasons, it's best to maintain a distance of over 3 meters from her. Anyone who gets close will feel drowsy and involuntarily start yawning. It wouldn't be good if everyone fell asleep! So—beware of contagious sleepiness!\nAdditionally, the Research Department and Infirmary wish to remind all staff through our editorial department: excessive sleep can impair cognitive function just as much as sleep deprivation!\nFor everyone's health, please refrain from imitating Moon's behavior."
+  },
+  {
+   "key": "S|6|401002|16",
+   "bundle": "table 6",
+   "cn": "·梦的工资全部用来买寝具了。特别是枕头，已经多到几乎每周都能换一个的程度，一旦工作结束就会抱着枕头倒头就睡。但奇怪的是，每天大家都早早地看她下班休息，第二天来到公司她依然在睡觉——你是住在公司里了吗？！\n关于这一点，社刊编辑部还在继续调查中，如有知情人士欢迎向本刊提供情报。",
+   "text": "·Moon spends all her salary on bedding. Especially pillows - she has so many she could change one almost every week. The moment work ends, she hugs a pillow and falls asleep instantly. But strangely, even though everyone sees her leave early every day to rest, she's still sleeping when they arrive at the Corporation the next morning - do you live at the Corporation or something?! Regarding this matter, the Club Publication editorial department is still investigating. Anyone with relevant information is welcome to provide Intelligence to our publication."
+  },
+  {
+   "key": "S|6|401002|17",
+   "bundle": "table 6",
+   "cn": "·梦在2020年项目启动数月后正式成为探索员。正是因为她每次工作结束后都未能及时提交报告书，才导致之后的报告书都集中交由引导员提交。对于加重了引导员工作这件事，梦没有任何表示。\n因为她工作之外几乎都在睡觉，大家即使想和她交流也无从入手。不过，光是看着梦如天使般的睡脸就足够了，谁也不舍得吵醒这张脸的主人，就让梦继续做梦去吧。",
+   "text": "·Moon officially became a Salvager several months after the project launched in 2020. It was her consistent failure to submit Reports after each mission that eventually led to all Reports being collectively submitted by the Guide. Moon showed no remorse for increasing the Guide's workload.\nSince she spent almost all her non-working hours asleep, no one could find an opportunity to interact with her. But simply gazing at Moon's angelic sleeping face was enough—no one had the heart to wake its Master. So let Moon keep dreaming."
+  },
+  {
+   "key": "S|6|401002|18",
+   "bundle": "table 6",
+   "cn": "·要想和梦说上一句话可不容易。大部分时候梦都在睡觉，而即使醒着，她也很少主动开口，于是至今都很少有人能和她说上话。\n这点让她的新上司有些烦恼。“好不容易看到她醒着却想不到和她聊什么，反而被她的话题带跑了。猜不透梦在想什么啊……”\n这是多么让人羡慕的烦恼啊……！",
+   "text": "·Getting Moon to say even a word is no easy task. Most of the time she's asleep, and even when awake, she rarely initiates conversation—so few have ever managed to talk with her.\nThis troubles her new superior. \"When I finally see her awake, I can't think of anything to say, and end up getting swept along by her topics instead. I just can't figure out what Moon's thinking...\"\nWhat an enviable problem to have...!"
   },
   {
    "key": "S|6|401003|0",
@@ -2074,16 +2812,40 @@
    "text": "She seems afraid of being alone. Stay with her more."
   },
   {
+   "key": "S|6|401003|12",
+   "bundle": "table 6",
+   "cn": "由于受空间影响，蓝说话慢吞吞的，有些迟钝。过去的事对她而言只是混乱的画面。她隐约意识到自己被某人带到了这里，就像被抛弃的孩子，所以一直渴望被别人需要。\n她会变魔术来安慰人，逗别人开心，我们也让她开心起来吧。",
+   "text": "Affected by the field, Lacy speaks slowly and seems somewhat dull. Past events are just chaotic images to her. She faintly realizes someone brought her Here, like an abandoned child, so she constantly longs to be needed by others. She uses Magic to comfort people and make them Happy—let's make her Happy too."
+  },
+  {
    "key": "S|6|401003|13",
    "bundle": "table 6",
    "cn": "在游乐园里迷路的孩子，当时受到了惊吓，年纪太小，无法提供有效信息，警方也无法找到她的家人。日后被罗格斯医疗机构收留，慢慢长大。她似乎患有空间接触后遗症，正在罗塔和罗格斯接受治疗。",
    "text": "A child who got lost in the amusement park was frightened at the time and too young to provide useful information, so the police couldn't find her family. She was later taken in by Logos Clinic and grew up slowly. She seems to suffer from Field Contact Sequela and is currently receiving treatment at Rota and Logos."
   },
   {
+   "key": "S|6|401003|15",
+   "bundle": "table 6",
+   "cn": "·蓝是个不擅长和人交流的孩子，刚来这里时总是一个人。但在别人独自陷入沉默，或者变得消沉的时候，她却会忽然出现在他们的身边，用魔术变出各式各样的小礼物逗人开心——虽然大部分都是别人给她的糖果和小玩具，但她是真心想用魔术把自己快乐分给大家。\n（没人知道她的魔术是和谁学的，也许她就是魔术小天才？）",
+   "text": "·Lacy is a child who struggles with social interactions, always keeping to herself when she first came Here. But whenever someone falls silent or becomes despondent alone, she would suddenly appear by their side, using Magic to conjure all sorts of little gifts to Tease them Happy—though most are just candies and toys others gave her, she genuinely wants to share her joy through Magic. (No one knows who taught her Magic—maybe she's just a magical prodigy?)"
+  },
+  {
    "key": "S|6|401003|16",
    "bundle": "table 6",
    "cn": "·作为罗格斯最小的孩子，蓝受到周围许多人的照顾，兔和格会讲有趣的故事给她听，莉将她的魔术也当成了一种魔法，把她当做新来的小魔女。就这样，来罗塔体检的孩子们又多了一个，变得更热闹了。",
    "text": "·As the youngest at Logos, Lacy is doted on by many around her; Tutu and Gazetter tell her amusing stories, while Millia treats her Magic as a form of Magic, regarding her as a new little Witch. And so, among the children coming to Rota for check-ups, there is one more, making things livelier."
+  },
+  {
+   "key": "S|6|401003|17",
+   "bundle": "table 6",
+   "cn": "·没人知道蓝之前的经历。据说她当时年纪太小，无法提供自己父母的信息——她先是在七月医疗中心，然后是欧尼慈善育儿所，最后被送到了罗格斯医疗机构，辗转多地之后，蓝的行李只剩下一个小小的红蛙背包，来自她唯一熟悉的红蛙主题乐园。",
+   "text": "No one knows Blue's past before that. It's said she was too young at the time to provide any information about her parents—she was first at July Medical Center, then at the OPF Charity Orphanage, and finally sent to Logos Clinic. After moving through so many places, Blue's only remaining luggage was a little Red Frog backpack, from the only place she ever knew: Red Frog Theme Park."
+  },
+  {
+   "key": "S|6|401003|18",
+   "bundle": "table 6",
+   "cn": "·蓝来到罗塔的这天，广场上举办了许多游戏和活动，根据可靠消息：所有的活动都是由某人匿名出资举办的，也是这个人承担了罗格斯的全部费用，还给她寄了许多新奇的魔术小道具。\n看来蓝并不是一个人，也没有被抛弃——有一位好心人一直在资助她，就像会突然出现又突然消失的魔术师。",
+   "text": "·On the day Lacy came to Rota, many games and events were held at the Plaza. According to reliable sources: all the events were anonymously funded by someone, who also covered all expenses for Logos and sent her many novel magic items. It seems Lacy wasn't alone, nor abandoned—a kind soul had been supporting her all along, like a magician who appears and vanishes suddenly."
   },
   {
    "key": "S|6|401004|0",
@@ -2152,6 +2914,12 @@
    "text": "She's not asleep, just spacing out... or maybe it's imagination time?"
   },
   {
+   "key": "S|6|401004|12",
+   "bundle": "table 6",
+   "cn": "平时总是在发呆，沉浸在自己的幻想世界里。会自动屏蔽自己不感兴趣的话题，如果和她谈论小说或漫画，她就会变得很健谈。\n探索的时候会把自己想象成故事里的主人公，从而表现出超常的能力和毅力，令人吃惊。",
+   "text": "Usually lost in thought, immersed in her own fantasy world. She automatically tunes out topics she finds uninteresting, but becomes quite talkative when discussing novels or comics. During Explore, she imagines herself as the protagonist of a story, displaying extraordinary ability and perseverance that never fails to amaze."
+  },
+  {
    "key": "S|6|401004|13",
    "bundle": "table 6",
    "cn": "大学生，总是沉浸在自己的世界里，比起三次元更喜欢漫画、小说中的人物，会把现实里的人和事都当作小说漫画似的故事。是个幻想少女，会幻想自己在漫画小说里的冒险和恋爱，甚至创作同人作品。她的穿着也是为了表现自己是故事的主人公。",
@@ -2162,6 +2930,18 @@
    "bundle": "table 6",
    "cn": "·丽菈是一个很安静的女孩。平时总是静静坐在桌边，拿着粉色的本子和粉色的笔，一边在纸上写写画画，一边像在思考着什么。如果她注意到你走过去，就会藏起自己的小本子，有点害羞地走掉。所以如果碰到她在发呆，还是不要打扰她比较好。",
    "text": "·Rele is a very quiet girl. She usually sits quietly by the table, holding her pink notebook and pink pen, scribbling on paper while seemingly deep in thought. If she notices you approaching, she'll hide her little notebook and walk away somewhat shyly. So if you see her spacing out, it's better not to disturb her."
+  },
+  {
+   "key": "S|6|401004|16",
+   "bundle": "table 6",
+   "cn": "·刚开始的时候，要和丽菈正常交流真的有点难度。因为她无时无刻不沉浸在自己的小世界里，每句话都像剧本和小说里的台词。不过有些话用丽菈甜甜的声音轻轻念出来，好像又有点可爱——难道这就是传说中的电波系美少女吗？",
+   "text": "·At first, it was quite challenging to have a normal conversation with Rele. She was always immersed in her own little world, and every word she said sounded like lines from scripts or novels. But hearing some phrases softly spoken in Rele's sweet voice somehow felt rather endearing—could this be the legendary eccentric beauty?"
+  },
+  {
+   "key": "S|6|401004|17",
+   "bundle": "table 6",
+   "cn": "·笔者无意中发现，丽菈在疯咖上的账号竟然有好几万粉丝！她竟然就是我以前关注的画手！\n几年前，笔者在疯咖同人区刷到了一篇超有爱的漫画，好几个晚上我怀着激动地心情，热泪盈眶地看了一遍又一遍。后来就一直在关注她，没想到！太太竟在我身边！",
+   "text": "·To my surprise, Rele actually has tens of thousands of followers on FormCup! She turns out to be the artist I've been following for years!\nA few years ago, I stumbled upon an incredibly heartwarming doujinshi in FormCup's fanworks section. For several nights, I read it over and over with tears in my eyes and excitement in my heart. I've been following her ever since, but who would've thought! The legendary artist was right beside me all along!"
   },
   {
    "key": "S|6|401004|18",
@@ -2234,6 +3014,24 @@
    "bundle": "table 6",
    "cn": "她似乎能看见命运的形状。",
    "text": "She seems to be able to see the shape of Fate."
+  },
+  {
+   "key": "S|6|401005|12",
+   "bundle": "table 6",
+   "cn": "因为见过了许多怪奇事件，所以总是一副见怪不怪的样子。\n非常擅长，也很喜欢打麻将，把麻将桌上的游刃有余的感觉也带到探索中来了。\n虽然人看上去有些懒散，却能熟练地背出古物相关的知识和典故。甚至还能说出一些不为人知的细节。",
+   "text": "Having witnessed many bizarre events, they always maintain an unfazed demeanor. Extremely skilled and fond of playing Mahjong, they bring the composure from the Mahjong table into Explore. Although they seem somewhat affected by Languor, they can fluently recite knowledge and anecdotes about antiquities, even revealing obscure details."
+  },
+  {
+   "key": "S|6|401005|13",
+   "bundle": "table 6",
+   "cn": "来自江中洲的古董店，日常生活除了看店就是打麻将。\n家中世代收藏古物，古董店和灵会也有合作，因此对空间也有一定的了解。",
+   "text": "From the antique shop in Jiangzhong Islet, daily life consists of watching the shop and playing Mahjong. The family has been collecting antiques for generations, and the antique shop also collaborates with the Pneuma Institute, so they have some understanding of field."
+  },
+  {
+   "key": "S|6|401005|15",
+   "bundle": "table 6",
+   "cn": "·刚到罗塔的四喜有着奇怪的拖延症——做什么要紧事之前，总要坐下来打两局麻将。探索前，开会前，和灰物开战前都毫不例外。（这种遇事不决就打麻将的拖延症总觉得在哪见过？）最近她似乎和小吃店的爷爷成了麻将搭子，有事没事就会拉上路过的探索小队打上两局，不会打也没关系，只要凑够人数就行。",
+   "text": "·Shortly after arriving in Rota, Sixi developed a strange procrastination habit—before doing anything important, she must play two rounds of Mahjong. This includes before explorations, meetings, and even before battles with the Ashen Creatures. (Haven't I seen this kind of 'play Mahjong first, deal with crisis later' procrastination somewhere before?)"
   },
   {
    "key": "S|6|401005|16",
@@ -2326,10 +3124,22 @@
    "text": "Being old-fashioned doesn't mean being rigid—he actually has some dry humor."
   },
   {
+   "key": "S|6|402001|12",
+   "bundle": "table 6",
+   "cn": "良泊是一位令人放心的合作伙伴。\n从小习武，又习惯用经商的头脑理性思考，是一名可靠的探索队员。\n生活在茶楼的他交际能力很强，为人处世得体，讲究分寸，喜欢和他一样彬彬有礼的人相处。",
+   "text": "Bo Liang is a reassuring partner. Trained in martial arts from childhood and accustomed to rational thinking with a business mindset, he is a reliable Explore team member. Living in the teahouse, he possesses strong social skills, handles affairs appropriately with tact, and enjoys interacting with equally courteous people."
+  },
+  {
    "key": "S|6|402001|13",
    "bundle": "table 6",
    "cn": "出生在大城市，家里一直在经营茶叶生意。少年时期为强身健体学过武术。成年后继承了家里的一栋古老茶楼尝试经营。",
    "text": "Born in a big city, his family had been running a tea business. In his youth, he studied Martial Arts to strengthen his body. As an adult, he inherited an ancient teahouse from his family and attempted to run it."
+  },
+  {
+   "key": "S|6|402001|15",
+   "bundle": "table 6",
+   "cn": "·良泊和其他人的相处时很注意分寸，他喜欢和博学的人交谈，但也仅限于喝茶闲聊而已。他喜欢一个人安静地坐在角落里喝茶看书，但其实身边路过什么人说过什么话，早已被他一一记在心里了。\n有时，良泊会主动邀请珂坐下来喝一杯茶。“和珂交谈总令人受益匪浅。”这样说着，良泊又拿起一本书翻看起来，却总是不说他究竟学到了什么。",
+   "text": "·Bo Liang maintains proper boundaries when interacting with others. He enjoys conversing with knowledgeable people, but only over casual tea chats. He prefers sitting quietly alone in a corner, drinking tea and reading books—yet he remembers every passerby's words and actions.\nSometimes, Bo Liang would proactively invite Cho to sit down for tea. \"Conversing with Cho is always enlightening,\" he'd say while picking up another book to read, never revealing exactly what he learned."
   },
   {
    "key": "S|6|402001|16",
@@ -2416,10 +3226,34 @@
    "text": "She's like a totally different person online versus in real life. Better keep her as an internet friend."
   },
   {
+   "key": "S|6|402002|12",
+   "bundle": "table 6",
+   "cn": "洛在公司没什么朋友，自顾自做着探索员的工作，大家都觉得她很神秘。比起面对面聊天，洛更习惯与在网上与人对话。\n洛遇到不太熟的同事可能会有点害羞，比起待在人多的地方，她更习惯独自行动。",
+   "text": "Lolomay doesn't have many friends at the Corporation, quietly doing her Salvager's work alone. Everyone finds her quite mysterious. Rather than face-to-face conversations, she prefers talking to people online.\nWhen encountering unfamiliar colleagues, Lolomay might get a bit shy. She's more accustomed to acting alone than staying in crowded places."
+  },
+  {
    "key": "S|6|402002|13",
    "bundle": "table 6",
    "cn": "疯咖网站上的资深用户，不知道从哪里听说了公司的研究内容，自己找来了公司并顺利通过稳定性测试。在网上是个每天坚持更新占卜内容的网络占卜师。",
    "text": "A senior user on FormCup who somehow heard about the Corporation's research and came on their own, passing the stability test with ease. Online, they're a Cyber Diviner who updates Divination content daily."
+  },
+  {
+   "key": "S|6|402002|15",
+   "bundle": "table 6",
+   "cn": "·如果有不确定的事，都可以请洛洛莓帮忙占卜。洛洛莓在疯咖上有一间“占卜小铺”。她和客人通常在网上联系，占卜有时会在自己的小房间里进行，有时会进入空间——用洛洛莓的话来说，这就是“借助异世界的力量”来进行占卜。\n而由于自带有些奇怪的电波和神秘感，洛洛莓的“占卜小铺”似乎很受欢迎，只是她的占卜结果通常有一点点难以理解……",
+   "text": "·If you're unsure about anything, you can always ask Lolomay for divination. Lolomay runs a 'Divination Boutique' on FormCup. She usually contacts clients online, conducting divinations sometimes in her little room, sometimes entering field—as Lolomay puts it, this means 'harnessing the power of Otherworld' for divination.\nDue to her naturally peculiar Denpa aura and mystique, Lolomay's 'Divination Boutique' seems quite popular, though her divination results are usually a bit hard to comprehend..."
+  },
+  {
+   "key": "S|6|402002|16",
+   "bundle": "table 6",
+   "cn": "·洛洛莓虽然顺利通过了稳定性测试，但是体能测试的成绩并不理想。刚来的时候，人事部建议她去技术部工作，洛洛莓却坚持想成为一名探索员。也许她和她的朋友们一样，也爱上了这份工作。",
+   "text": "·Although Lolomay passed the stability test smoothly, her physical fitness test results were unsatisfactory. When she first arrived, the HR Department suggested she work in the Technology Department, but Lolomay insisted on becoming a Salvager. Perhaps, like her friends, she has fallen in love with this job."
+  },
+  {
+   "key": "S|6|402002|17",
+   "bundle": "table 6",
+   "cn": "·爱奥丽菈和琳是洛洛莓的朋友，也是她的大学室友。爱奥丽菈总能和洛洛莓奇妙地“对上电波”，琳也总是能恰到好处地理解她们想说的话。三个朋友之间虽然兴趣爱好各不相同，却总有一种奇妙的默契。可能这就是女大学生友谊的魅力吧！",
+   "text": "·Aurele and Lynn are Lolomay's friends and also her college roommates. Aurele always manages to 'sync up on Denpa' with Lolomay in a magical way, while Lynn unfailingly understands exactly what they mean to say. Though the three friends have different hobbies and interests, they share a peculiar kind of chemistry. Perhaps this is the charm of female college friendships!"
   },
   {
    "key": "S|6|402002|18",
@@ -2494,6 +3328,12 @@
    "text": "Be careful when borrowing from her, the interest... sob, the interest..."
   },
   {
+   "key": "S|6|402003|12",
+   "bundle": "table 6",
+   "cn": "明明家族财力丰厚却仍然贪财，一切都以金钱来衡量，工作价值，劳动力，劳烦她还需要另外付费。按照她本人的说法，财富是从日常中累计下来的，她喜欢把生活明码标价，但生活品质却不能打折。\n事实上她工作后就再也没花过家里一分钱，如今的生活品质都是靠自己努力得来的。",
+   "text": "Despite the Clan's abundant wealth, she remains money-grubbing, measuring everything in monetary terms—work value, labor, even bothering her requires extra payment. As she puts it, fortune accumulates from daily life; she enjoys putting price tags on living, yet refuses to compromise on life quality. In truth, she hasn't spent a single family coin since starting work—her current living standards are entirely self-earned."
+  },
+  {
    "key": "S|6|402003|13",
    "bundle": "table 6",
    "cn": "某集团财阀的富家子女，通过招聘网站提交了入职申请，经过测试后顺利成为了一名探索员。除了公司里的工作，还在自己做生意投资，从而积累了不少储蓄，保持着现在的生活品质。",
@@ -2510,6 +3350,12 @@
    "bundle": "table 6",
    "cn": "·和奈茜她聊一会天，就能了解到许多平时注意不到的理财小技巧。只要在“当日额度”的范围内，奈茜也会大大方方地向身边的人伸出援手，当然，也要在本子上记下一笔。“任何一件小事都有它的价值。”这就是奈茜的想法。",
    "text": "·Chatting with Nicy for a while reveals many overlooked money management tips. As long as it's within the Daily Limit, she'll generously lend a hand to those around her—though she'll be sure to jot it down in her notebook. \"Every little thing has its value.\" That's Nicy's philosophy."
+  },
+  {
+   "key": "S|6|402003|17",
+   "bundle": "table 6",
+   "cn": "·奈茜把自己的每分每秒都安排得恰当好处，不论是公司会议还是朋友聚会，奈茜总是最准时的那个人。但如果聚会和会议因为别人不准时而推迟了，奈茜就会毫不留情地提前离开。\n笔者就曾经在一次全体大会上看见过她当众离席。写出来好像有点怪——那天奈茜小姐无情离去的背影真的很帅，有点像电影里从不回头看爆炸的女主角……",
+   "text": "·Nicy schedules every minute of her day perfectly, whether it's a Corporation meeting or a gathering with friends. She's always the most punctual one. But if the event gets delayed due to others' tardiness, Nicy will mercilessly leave early. This writer once witnessed her walk out publicly during a general assembly. It sounds strange when written down—but Miss Nicy's ruthless departure that day looked incredibly cool, somewhat like those female protagonists in movies who never look back at explosions..."
   },
   {
    "key": "S|6|402003|18",
@@ -2590,6 +3436,42 @@
    "text": "Sometimes just let her take a break."
   },
   {
+   "key": "S|6|403001|12",
+   "bundle": "table 6",
+   "cn": "偶像组合“苏打汽水”成员之一，爱称是“桃桃”。\n无论是在公司还是网络上都很有名，是名副其实的偶像明星。\n努力向目标的偶像之路前进的桃桃，天真烂漫，活力满满。\n桃能让大家充满干劲和热情，这么说她也算是公司的偶像了吧。",
+   "text": "A member of the idol group \"Soda Pop\", nicknamed \"Momo\". Famous both in the Corporation and online, she's a true idol star. Momo, who strives diligently towards her idol goals, is innocent and full of energy. With her ability to inspire passion and motivation in everyone, you could say she's the Corporation's very own idol."
+  },
+  {
+   "key": "S|6|403001|13",
+   "bundle": "table 6",
+   "cn": "“苏打汽水”受邀参加了一场市里举办的大型产业交流活动。那之后，桃就对我们的探索工作充满兴趣，并主动参加了稳定测试。\n将本职工作安排妥当后，她与同伴以兼职的身份加入了探索部。",
+   "text": "\"Soda Pop\" was invited to participate in a large-scale industrial exchange event held by the city. After that, Momo became very interested in our exploration work and voluntarily took part in the Stability Test. After arranging her main job properly, she and her companions joined the Exploration Department as Part-time members."
+  },
+  {
+   "key": "S|6|403001|15",
+   "bundle": "table 6",
+   "cn": "·桃桃第一次来到公司的时候，还没有被多少人发现她的身份。但当她成为探索员后，她的偶像身份却不胫而走。\n“桃桃好可爱啊我死了！”“看到桃桃我上班都有动力了！”“苏打汽水天下第一！”这天，周围也此起彼伏地响起这样的声音。\n“今天桃桃也会跟大家一起探索！准备好了吗？”就像在舞台上那样，她瞬间引爆了所有人的情绪。“好了！”笔者差点把笔扔了出去。",
+   "text": "·When Momo first came to the Corporation, few knew her true identity. But after becoming a Salvager, her status as an Idol quickly spread. \"Momo is so cute I'm dying!\" \"Seeing Momo gives me motivation to work!\" \"Soda Pop is the best!\" Such voices rose one after another that day. \"Today Momo will Explore with everyone! Are you ready?\" Just like on Stage, she instantly ignited everyone's excitement. \"Ready!\" The writer almost threw their pen."
+  },
+  {
+   "key": "S|6|403001|16",
+   "bundle": "table 6",
+   "cn": "·——苏打汽水是个什么样的组合？\n像夏天的汽水一样，泡泡们咻咻啪！地敲打着大家的心。像夏天一样热情，像苏打一样清爽！一定会让大家开心的！\n——桃桃总是充满活力，看起来没有压力，是有什么秘诀吗？\n我觉得压力就像是用力摇动苏打那样，你不打开瓶盖就不能解压，可是打开了就会冒出大量泡泡弄脏衣服……很多人会担心弄脏别人的衣服，选择关着，但是打开不是更快乐吗？喷喷喷~的！",
+   "text": "·——What kind of group is Soda Pop?\nLike summer soda, bubbles go whoosh whoosh pop! striking everyone's hearts. Passionate like summer, refreshing like soda! We'll definitely make everyone Happy!\n——Momo is always full of energy and seems stress-free. What's your secret?\nI think stress is like shaking soda really hard—you can't relieve it unless you open the Bottle Cap, but when you do, lots of bubbles will spill and stain clothes... Many people worry about staining others' clothes and choose to keep it closed, but isn't it more fun to open it? Splish splash sploosh~!"
+  },
+  {
+   "key": "S|6|403001|17",
+   "bundle": "table 6",
+   "cn": "·——能谈谈你的搭档，苏打汽水的另一位成员吗？\n我超喜欢听宁宁唱歌！就算我们是组合我也要说，我是宁宁的头号粉啦。你不觉得宁宁的歌声超棒的吗？就像是充满生命力一样，我的心里也被带动起了对唱歌的热情。好想让大家都听到我们的歌啊！",
+   "text": "·——Can you talk about your partner, the other member of Soda Pop? I absolutely love listening to Nini sing! Even though we're in the same team, I gotta say I'm Nini's number one fan. Don't you think Nini's voice is amazing? It's so full of life, it really ignites my passion for singing too. I want everyone to hear our songs!"
+  },
+  {
+   "key": "S|6|403001|18",
+   "bundle": "table 6",
+   "cn": "·接受完采访后，桃桃在休息室前遇到了她的上级，她略显疲惫的脸瞬间又光彩熠熠：“到探索时间了吗？太好了，我马上就去！”她竟然异常热衷于这份探索工作。\n——我想从世界上获得更多活力。如果我的世界还不够大，就要去探索更广阔的世界，这样，我就会有越来越多的活力分享给更多的人！\n她把压力转化为了动力，这就是我们的偶像。",
+   "text": "·After finishing the interview, Momo met her superior in front of the lounge. Her slightly tired face instantly became radiant again: \"Is it time to Explore? Wonderful, I'll go right away!\" She's abnormally enthusiastic about this exploration work.\n—I want to gain more vitality from the world. If my world isn't big enough, I'll Explore wider worlds! That way, I'll have more and more vitality to share with more people!\nShe turns pressure into motivation—that's our Idol."
+  },
+  {
    "key": "S|6|403002|0",
    "bundle": "table 6",
    "cn": "安兔兔",
@@ -2660,6 +3542,42 @@
    "bundle": "table 6",
    "cn": "兔要是迟到的话多半是因为迷路了，快去找她吧。",
    "text": "If Tutu is late, she's probably lost. Go find her quickly."
+  },
+  {
+   "key": "S|6|403002|12",
+   "bundle": "table 6",
+   "cn": "喜欢月亮和兔子的女孩，也喜欢童话与传说。\n平时会给更小的孩子讲故事，也很会倾听别人的话。\n善良贴心，心思比一般孩子细腻，会注意到别人的心情。\n只是对方向不太敏感，容易迷路，但本人似乎没意识到这个问题。",
+   "text": "A girl who loves the moon and rabbits, also fond of fairy tales and legends.\nShe often tells stories to younger children and is a good listener.\nKind and considerate, more sensitive than most kids, always noticing others' feelings.\nJust not very good with directions, tends to get lost, though she doesn't seem aware of it."
+  },
+  {
+   "key": "S|6|403002|13",
+   "bundle": "table 6",
+   "cn": "在兔的故乡有一种古老的信仰——月兔信仰，那里的人们认为月亮上生活着一只兔子，这只兔子保佑着族人生活安乐。兔也从小受到大人们的影响，对月亮和兔子怀有感恩之心。",
+   "text": "In Tutu's homeland there exists an ancient belief—the Moon Rabbit Faith. The people there believe a rabbit lives on The Moon, blessing the tribe with peace and prosperity. Influenced by adults since childhood, Tutu also holds gratitude toward The Moon and rabbits."
+  },
+  {
+   "key": "S|6|403002|15",
+   "bundle": "table 6",
+   "cn": "·在公司常规检查的儿童群体里，兔是很受欢迎的。因为她除了是个温柔的小姐姐外，还会给孩子们讲故事。兔的故事有些是古代传说，有些是童话，她将自己听过看过的故事诉说给了更多人。\n要问她为什么喜欢讲故事，她反而会腼腆起来：“因为突然想到了故事，大家好像很想听就忍不住……”原来讲故事还会忍不住啊。",
+   "text": "·Among the children groups during routine Corporation inspections, Tutu is quite popular. Besides being a gentle Sis, she also tells stories to the kids. Some of Tutu's tales are ancient legends, others are fairy tales - she shares all the stories she's heard and read with more people.\nWhen asked why she enjoys storytelling, she'd actually get shy: \"Because stories suddenly come to mind, and everyone seems so eager to listen that I just can't help it...\" So storytelling can be irresistible too."
+  },
+  {
+   "key": "S|6|403002|16",
+   "bundle": "table 6",
+   "cn": "·兔有一盏提灯，她似乎认为有了那盏灯就不会找不到路了，就像是月亮和星星那样有指示方向的作用。\n“我见过这种灯，这是有导航功能的那种吧，咯咯……”\n“哇，那这样就不用靠月亮辨别方向了，好厉害啊。”\n我们不知是否该告诉她，她那位朋友是在胡说八道。同时，我们建议研发部门赶紧开发这种功能的灯，好孩子不值得一盏灯吗？",
+   "text": "·Tutu carries a Lantern, believing it can guide her way just like The Moon and The Star.\n\"I've seen this kind of lamp before. It's got navigation functions, right? Keke...\"\n\"Wow, then we won't need The Moon to find our way anymore. That's amazing!\"\nWe weren't sure whether to tell her her friend was talking nonsense. Meanwhile, we suggested the R&D department hurry up with Development of such lamps - don't good kids deserve a Lantern?"
+  },
+  {
+   "key": "S|6|403002|17",
+   "bundle": "table 6",
+   "cn": "·兔很少会说让孩子们害怕的故事，但并不意味着她不会讲鬼故事。只是无论兔在说还是听鬼故事的时候，她都完全不会被吓到，这与她平日给人的柔弱印象有所偏差。\n“这是我听保安部叔叔说的。”她平静地说道，“上上周的时候，夜里的医务室传出了——的声音……”“够了别再说了兔兔……！”但有人会怕的啊！",
+   "text": "·Tutu rarely tells stories that scare children, but that doesn't mean she won't share ghost stories. It's just that whether telling or listening to ghost stories, she remains completely unfazed—a stark contrast to her usual delicate Impression.\n\"This is what I heard from the Security Department uncle,\" she said calmly. \"Two weeks ago, there was a—sound coming from the Infirmary at night...\"\n\"Stop it Tutu...!\" But someone might get scared!"
+  },
+  {
+   "key": "S|6|403002|18",
+   "bundle": "table 6",
+   "cn": "·如大家所见，兔也很受同事们的喜爱。听说她会参加妙的茶会，也会和梦一起午睡，菲也有时候会“兔”长“兔”短的。但她最亲近的人却是格，这是许多人想不到的。\n兔和格之间奇妙的友情源于格曾帮她切开过困住她的胶带。至于兔为什么会被打包货物的胶带捆住，当时在仓库的人表示，她为了避开拖车让开了位置，结果飘飘的衣服被一旁装箱的胶带缠住了。这显然是员工的疏忽，但兔却一点都不生气，只是说着“胶带真厉害啊”。",
+   "text": "·As you can see, Tutu is also well-liked by her colleagues. It's said she attends Miao's tea parties, takes afternoon naps with Moon, and Fei sometimes calls her 'Tutu this, Tutu that.' But her closest relationship is with Gazetter, which surprises many. The peculiar friendship between Tutu and Gazetter began when Gazetter helped cut her free from Adhesive Tape that had trapped her. As for why Tutu got wrapped up in packing tape, witnesses in the warehouse said she moved Position to avoid a Vehicle, only for her flowing clothes to get tangled in nearby packing Adhesive Tape. While clearly an employee oversight, Tutu wasn't angry at all, simply remarking, 'Adhesive Tape is really something.'"
   },
   {
    "key": "S|6|403003|0",
@@ -2734,10 +3652,34 @@
    "text": "Qiqi can carry a conversation all by herself—you can't even get a word in, oh my!"
   },
   {
+   "key": "S|6|403003|12",
+   "bundle": "table 6",
+   "cn": "工作之余在网上兼职网红博主。\n性格活泼外向，如果跟她聊起来，对话就难以结束。\n平时大大咧咧的，好像不太擅长保守秘密。\n对时尚服饰和潮玩有着自己的独特见解，总能第一时间入手最新的款式。",
+   "text": "Works as an online influencer blogger in her spare time. With her lively and outgoing personality, conversations with her tend to go on endlessly. Usually quite careless, she doesn't seem very good at keeping secrets. Has unique insights into fashion and trendy collectibles, always being the first to get her hands on the latest styles."
+  },
+  {
    "key": "S|6|403003|13",
    "bundle": "table 6",
    "cn": "是在网上有一定粉丝量的生活类小网红博主“琪琪买买买”，平时会在疯咖网上发一些购物分享、生活记录，时尚和流行的意见表达者。总是网购过多的东西，收集了很多盲盒，走到哪里都吵吵闹闹的，什么情绪都写在脸上。似乎很有钱。",
    "text": "She's Qiqi's Shopping Spree, a lifestyle micro-influencer with a decent online following. Usually posting shopping hauls and life logs on FormCup, she's a trendsetter expressing views on fashion and pop culture. Always ordering way too much online, collecting tons of Blind Boxes, making noise wherever she goes with every emotion written on her face. Seems to be loaded."
+  },
+  {
+   "key": "S|6|403003|15",
+   "bundle": "table 6",
+   "cn": "·琪琪刚来到公司的那几天，见到一个人就拿出手机，热情地扑上去说：“这是我的博客“琪琪买买买”！拿出手机关注琪琪！就可以和我拍张合照！”\n接着琪琪摆出招牌的WINK动作——笔者就这样成为了她的粉丝。",
+   "text": "·When Qiqi first arrived at the Corporation, she would pull out her phone upon meeting anyone, enthusiastically rushing forward saying: \"This is my blog 'Qiqi's Shopping Spree'! Take out your phone and follow Qiqi! Then we can take a photo together!\"\nThen Qiqi would strike her signature WINK pose—and thus did this author become her fan."
+  },
+  {
+   "key": "S|6|403003|16",
+   "bundle": "table 6",
+   "cn": "·——琪琪成为网红博主的契机是什么呢？\n我那次去逛街，一时没忍住买了三十二件衣服，累得拎不回去，就在街边的蛋糕店休息。不过还是很开心的！就录了个小视频上传到疯咖，没想到有那么多人点赞评论，于是就开始做博主了！",
+   "text": "·——What was the opportunity that made Qiqi become an Influencer Girl? I went shopping that day and couldn't resist buying thirty-two pieces of clothing. I was so tired carrying them that I rested at a Cake shop by the street. But I was still Happy! So I recorded a little video and uploaded it to FormCup. Never expected so many people would like and comment! That's how I started being a Blogger!"
+  },
+  {
+   "key": "S|6|403003|17",
+   "bundle": "table 6",
+   "cn": "·——入职公司以后，琪琪还会继续做博主吗？\n那是当然——不不不，不会在影响工作的情况下直播的！不过下班后我就又是“琪琪买买买”的琪琪了！因为能看到大家的评论真的让琪琪很开心，每一位粉丝都是琪琪的朋友，为了朋友也会一直做下去的！",
+   "text": "·——After joining the Corporation, will Qiqi continue being a Blogger?\nOf course—no no no, I won't stream if it affects my work! But after work, I'll be Qiqi from \"Qiqi's Shopping Spree\" again! Because reading everyone's comments really makes Qiqi Happy. Every fan is Qiqi's friend, and I'll keep doing this for my friends!"
   },
   {
    "key": "S|6|403003|18",
@@ -2816,6 +3758,42 @@
    "bundle": "table 6",
    "cn": "要注意时常提醒她休息与放松",
    "text": "Remember to remind her to take breaks and relax regularly"
+  },
+  {
+   "key": "S|6|403004|12",
+   "bundle": "table 6",
+   "cn": "偶像组合“苏打汽水”成员之一，被粉丝称为“宁宁”。\n不仅是组合，个人在音乐圈也小有名气，是名副其实的歌手。\n内心热爱音乐的宁宁渴望歌唱，想让更多人听到她的音乐。\n但另一方面，她的歌声却因为特殊原因无法传达给人们。",
+   "text": "A member of the idol group Soda Pop, known affectionately by fans as Nini. Not only popular within the group, she's also made a name for herself in the music scene as a true singer. Nini's heart burns with passion for music, longing to sing and share her songs with more people. Yet ironically, her voice remains unheard by the world due to peculiar circumstances."
+  },
+  {
+   "key": "S|6|403004|13",
+   "bundle": "table 6",
+   "cn": "自几年前开始受到空间接触后遗症影响，差点失去原本视之为一生追求的歌唱梦想，后在与桃相遇后再次开始唱歌并结成了偶像组合“苏打汽水”。如今受到桃的邀请来到探索部，也成为了一名兼职探索员。",
+   "text": "Affected by Field Contact Sequela several years ago, she nearly lost her lifelong dream of singing. After meeting Momo, she started singing again and formed the idol group \"Soda Pop\". Now invited by Momo to join the Exploration Department, she has also become a Part-time Salvager."
+  },
+  {
+   "key": "S|6|403004|15",
+   "bundle": "table 6",
+   "cn": "·与“苏打汽水”组合的另一位偶像不同，很少有人注意到宁宁加入了公司。她实在低调过头了。\n平时的情况是这样的：“刚才那个是谁，新来的？”“不认识。”“虽然看不清脸但好像很可爱……”\n可如果与她擦肩而过时听到她轻轻哼唱的声音，你绝对会像笔者一样灵魂被击穿——啊，这歌声！难以形容！你听过就会明白！",
+   "text": "·Unlike her counterpart in the \"Soda Pop\" duo, few noticed when Nini joined the Corporation. She's simply too low-key.\nNormally it goes like this: \"Who was That just now, a newcomer?\" \"No idea.\" \"Can't see her face clearly but she seems cute...\"\nBut if you pass by and catch her soft humming, your soul will be pierced just like mine—ah, that voice! Indescribable! You'll understand once you hear it!"
+  },
+  {
+   "key": "S|6|403004|16",
+   "bundle": "table 6",
+   "cn": "·——苏打汽水是个什么样的组合？\n汽水……对嗓子和身体不好，但是，破碎的气泡哪怕只有一瞬的快乐，也能让人忘记烦恼和痛苦。\n——说得好像有些沉重啊……根据网上的评论来看，大家都觉得宁宁比起热热闹闹的唱跳更适合唱歌？\n我想唱歌……但桃桃说，舞蹈和表演可以锻炼气息，提升歌声的表现力。所以，我会努力学，让它们和唱歌一样成为我的证明。",
+   "text": "·——What kind of group is Soda Pop?\nSoda...it's bad for your throat and health, but even shattered bubbles can bring fleeting joy, making people forget their worries and pain.\n——That sounds a bit heavy...According to online comments, everyone thinks Nini is more suited for singing than lively dance performances?\nI want to sing...but Momo said dancing and Performance can train my breathing and enhance vocal expression. So I'll work hard to master them, making them my proof just like singing."
+  },
+  {
+   "key": "S|6|403004|17",
+   "bundle": "table 6",
+   "cn": "·——听说你是因为苏打汽水另一位成员才决定成为偶像的，是真的吗？\n因为有她的歌声，我才能继续唱歌。她的歌声会让大家都露出笑容，所以，我想和她一起唱。\n——这样啊……好短！还能再说一些吗？我们有字数要求的。\n……希望有一天，我自己也能唱出这样的歌。\n——这是要单飞的意思吗？！\n不，不是这样……只是想要证明，我一个人也可以……组合还是会持续下去，应该是这样。",
+   "text": "·——I heard you decided to become an Idol because of another member of Soda Pop. Is that true?\nIt's because of her singing that I can keep singing. Her voice makes everyone smile, so I want to sing with her.\n——I see... That's too short! Can you say more? We have a word count requirement.\n...I hope one day I can sing songs like that on my own.\n——Does that mean you're going solo?!\nNo, that's not it... I just want to prove that I can do it alone... The Team will continue, that's how it should be."
+  },
+  {
+   "key": "S|6|403004|18",
+   "bundle": "table 6",
+   "cn": "·接受完采访，宁的上级把她叫了过去，我们难得听到她主动发出的请求：“想在空间里唱歌，现在能去吗？”看来她真的很喜欢唱歌。\n——音乐是我的世界，唱歌是我的生命。\n她还给我们社刊留了言。听听她的歌吧，这就是我们的偶像。",
+   "text": "·After finishing the interview, Ning's superior called her over. We rarely heard her make an active request: \"I want to sing in the field, can I go now?\" It seems she really loves singing.\n—Music is my World, singing is my Life.\nShe also left a message in our Club Publication. Listen to her songs, this is our Idol."
   },
   {
    "key": "S|54|41101|0",

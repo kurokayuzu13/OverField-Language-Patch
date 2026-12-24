@@ -1,7 +1,7 @@
 {
  "tab": "Events",
  "language": "English",
- "count": 1557,
+ "count": 1590,
  "rows": [
   {
    "key": "S|27|1|0",
@@ -2614,6 +2614,12 @@
    "text": "ILFE"
   },
   {
+   "key": "S|27|100111|3",
+   "bundle": "table 27",
+   "cn": "获得[伐木斧]x1\n有了它，可以砍伐部分树木了",
+   "text": "Gain [Lumber Axe] x1\nThis tool allows you to fell certain types of trees."
+  },
+  {
    "key": "S|27|100112|0",
    "bundle": "table 27",
    "cn": "树木观察",
@@ -2654,6 +2660,12 @@
    "bundle": "table 27",
    "cn": "ILFE",
    "text": "ILFE"
+  },
+  {
+   "key": "S|27|100121|3",
+   "bundle": "table 27",
+   "cn": "获得[矿镐]x1\n有了它，可以挖掘部分矿石了",
+   "text": "Gain [Mining Pick] x1\nThis tool allows you to dig for certain types of ore."
   },
   {
    "key": "S|27|100122|0",
@@ -3106,6 +3118,12 @@
    "text": "SYSTEM"
   },
   {
+   "key": "S|27|100411|3",
+   "bundle": "table 27",
+   "cn": "解锁功能[二段跳]\n角色在跳跃一次后可以再次跳跃",
+   "text": "Unlocks the [Double Jump] feature\nIt allows your character to jump again during a jump"
+  },
+  {
    "key": "S|27|100412|0",
    "bundle": "table 27",
    "cn": "开伞·花园",
@@ -3292,6 +3310,12 @@
    "text": "ILFE"
   },
   {
+   "key": "S|27|200111|3",
+   "bundle": "table 27",
+   "cn": "获得[捕虫网]x1\n让我们用它收集更多昆虫吧！",
+   "text": "Gain [Bug Net] x1\nLet's use this tool to catch more insects!"
+  },
+  {
    "key": "S|27|200112|0",
    "bundle": "table 27",
    "cn": "昆虫观察",
@@ -3332,6 +3356,12 @@
    "bundle": "table 27",
    "cn": "ILFE",
    "text": "ILFE"
+  },
+  {
+   "key": "S|27|200121|3",
+   "bundle": "table 27",
+   "cn": "获得[采集手套]x1\n有了它，可以采集场景中的某些花朵了",
+   "text": "Gain [Harvest Gloves] x1\nThis tool allows you to gather some of the flowers in certain areas."
   },
   {
    "key": "S|27|200122|0",
@@ -9028,10 +9058,22 @@
    "text": "Cake Witch"
   },
   {
+   "key": "S|65|7001|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n蛋糕魔女小帽x1  3%\n蛋糕魔女双马尾x1  3%\n蛋糕魔女裙装x1  3%\n蛋糕魔女拐杖糖x1  3%\n蛋糕魔女棒棒糖x1  3%\n蛋糕奶油团[3]x1  3%\n限定券x1  3%\n星石x120  3%\n星石x60  10%\n星石x30  10%\n浓情巧克力x1  16%\n染色剂x1  20%\n金币x10000  20%\n\n\n\n",
+   "text": "〓Gashapon Rules〓\n※Each pull in this period requires 1 Gacha Coin. First single pull enjoys a 90% discount.\n※This Gacha contains 13 item types, totaling 45 items. Among them, 3 are Themed Items, and the remaining 10 are Regular Items.\n※Each time an item is pulled, the total quantity of that item decreases by 1. When the total reaches 0, that item can no longer be pulled.\n※After all Themed Items are pulled, the remaining items will be given as a bonus.\n※If a 10-Draw exhausts all items or the remaining Themed Items reach 0 during the process, the unused Gacha Coins for that 10-Draw will be refunded.\n※After all items and bonuses are obtained, this Gashapon Machine will no longer be available for pulls.\n※Unused Gacha Coins when the event ends will not be recovered and can be used in future Gashapon Machines.\n\n〓Gashapon Base Probability Announcement〓\nCake Witch Cap x1 3%\nCraft Cake Witch Twin Tails x1 3%\nCake Witch Dress x1 3%\nCake Demoness Candy Cane x1 3%\nCake Demoness Lollipop x1 3%\nCake Cream Puff [3] x1 3%\nExclusive Ticket x1 3%\nStarstones x120 3%\nStarstones x60 10%\nStarstones x30 10%\nHeartfelt Chocolate x1 16%\nDye x1 20%\ngold x10000 20%"
+  },
+  {
    "key": "S|65|7002|0",
    "bundle": "table 65",
    "cn": "纸意",
    "text": "Papercraft"
+  },
+  {
+   "key": "S|65|7002|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n纸艺发箍x1  3%\n纸艺发辫x1  3%\n纸艺套装x1  3%\n纸艺千纸鹤x1  3%\n纸艺眼罩x1  3%\n蛋糕金餐叉x1  3%\n限定券x1  3%\n星石x120  3%\n星石x60  10%\n星石x30  10%\n浓情巧克力x1  16%\n染色剂x1  20%\n金币x10000  20%\n\n\n\n",
+   "text": "〓Gashapon Rules〓\n※Each pull in this round requires 1 Gacha Coin. First single pull enjoys a 90% discount.\n※This round's Gacha contains 13 different items, with a total of 45 items available. 3 items are Themed Items, and the remaining 10 are Regular Items.\n※Each time an item is pulled, the total quantity of that item decreases by 1. When the total quantity reaches 0, that item can no longer be pulled.\n※Once all Themed Items have been pulled, the remaining Gacha items will be given as a bonus reward.\n※If, during a 10-Draw, all items in the Gashapon Machine are pulled or the remaining quantity of Themed Items reaches 0, the unused Gacha Coins from that 10-Draw will be refunded.\n※After all Gacha items and bonus rewards have been obtained, this Gashapon Machine will no longer be available for pulls.\n※Unused Gacha Coins when the event ends will not be removed and can be used for future Gashapon Machines.\n\n〓Gashapon Base Probability Announcement〓\nPapercraft Headbandx1  3%\nPapercraft Braidsx1  3%\nPapercraft Outfitx1  3%\nOrigami Cranex1  3%\nPaper Oculusx1  3%\nCake Gold Forkx1  3%\nExclusive Ticketx1  3%\nStarstonesx120  3%\nStarstonesx60  10%\nStarstonesx30  10%\nHeartfelt Chocolatesx1  16%\nDyex1  20%\ngoldx10000  20%"
   },
   {
    "key": "S|65|7003|0",
@@ -9040,10 +9082,22 @@
    "text": "Starlight"
   },
   {
+   "key": "S|65|7003|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数25个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n唱歌的啾啾x1  3%\n夹心饼干坐垫x1  3%\n校园麦克风x1  3%\n海边头像框x1  3%\n牛奶猫挂坠x1  3%\n限定券x1  3%\n普通券x1  14%\n星石x60  10%\n浓情巧克力x1  14%\n染色剂x1  14%\n金币x20000  10%\n祈愿石x2  10%\n星石x100 10%\n\n\n\n",
+   "text": "〓Gashapon Rules〓\n※Each pull in this period consumes 1 Gacha Coin. First Gacha Pull at 90% Off.\n※This period's Gacha pool contains 13 different items, with a Total: 25. Among them, 3 are Themed Items, and the remaining 10 are Regular Items.\n※Each time an item is drawn, its total quantity decreases by 1. When an item's total quantity reaches 0, it can no longer be drawn.\n※After all Themed Items have been drawn, the remaining Gacha items will be given as a bonus reward.\n※If during a 10-Draw, all items in the Gacha machine are drawn or the remaining quantity of Themed Items reaches 0 partway through, the unused Gacha Coins for that 10-Draw will be refunded.\n※After all Gacha items and bonus rewards have been obtained, this Gacha machine will no longer be available for pulls.\n※Any unused Gacha Coins when the Event ends will not be recovered and can be used in future Gacha machines.\n\n〓Gashapon Base Probability Announcement〓\nSinging Chirpers x1 3%\nCream-Filled Biscuit Cushion x1 3%\nSchool Microphone x1 3%\nSeaside Avatar Frame x1 3%\nMilket Pendant x1 3%\nExclusive Ticket x1 3%\nCommon Ticket x1 14%\nStarstones x60 10%\nHeartfelt Chocolate x1 14%\nDye x1 14%\ngold x20000 10%\nOrison Stone x2 10%\nStarstones x100 10%"
+  },
+  {
    "key": "S|65|7004|0",
    "bundle": "table 65",
    "cn": "友情",
    "text": "Friendship"
+  },
+  {
+   "key": "S|65|7004|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n友情纪念贝雷帽x1  3%\n友情纪念造型x1  3%\n友情纪念套装x1  3%\n友情纪念剑袋x1  3%\n友情纪念口香糖x1  3%\n水晶球礼物盒[1]x1  3%\n限定券x1  3%\n星石x120  3%\n星石x60  10%\n星石x30  10%\n浓情巧克力x1  16%\n染色剂x1  20%\n金币x10000  20%\n\n\n\n",
+   "text": "〓Gashapon Rules〓\n※Each Gacha pull in this event requires 1 Gacha Coin. First single pull enjoys a 90% discount.\n※This Gacha contains 13 types of items, totaling 45 items. Among them, 3 types are Themed Items, and the remaining 10 types are Regular Items.\n※Each time an item is pulled, the total quantity of that item decreases by 1. When the total quantity reaches 0, that item can no longer be pulled.\n※After all Themed Items have been pulled, all remaining Gacha items will be given as a bonus.\n※If during a 10-Draw, all items in the Gacha or the remaining Themed Items are exhausted, the unused Gacha Coins for that 10-Draw will be refunded.\n※After all Gacha items and bonuses have been obtained, this Gacha machine will no longer be available for pulls.\n※Unused Gacha Coins when the event ends will not be removed and can be used in future Gacha machines.\n\n〓Gashapon Base Probability Announcement〓\nFriendship Commemorative Beret x1  3%\nFriendship Memorial Style x1  3%\nFriendship Memorial Outfit x1  3%\nFriendship Sword Bag x1  3%\nFriendship Memento Gum x1  3%\nCrystal Ball Gift Box [1] x1  3%\nExclusive Ticket x1  3%\nStarstones x120  3%\nStarstones x60  10%\nStarstones x30  10%\nHeartfelt Chocolate x1  16%\nDye x1  20%\nGold x10000  20%"
   },
   {
    "key": "S|65|7005|0",
@@ -9052,10 +9106,22 @@
    "text": "Blooming Momo"
   },
   {
+   "key": "S|65|7005|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n绽放桃桃头饰x1  3%\n绽放桃桃造型x1  3%\n绽放桃桃制服x1  3%\n绽放桃桃缎带x1  3%\n绽放桃桃墨镜x1  3%\n星石x120 3%\n金币x10000 20%\n涂鸦彩虹立牌x1 3%\n星石x30 10%\n浓情巧克力x1 16%\n星石x60 10%\n限定券x1 3%\n染色剂x1 20%",
+   "text": "〓Gashapon Rules〓\n※Each pull in this period consumes 1 Gacha Coin. First single pull is available at 90% off.\n※This period's Gacha contains 13 types of items, totaling 45 items. Among them, 3 types are Themed Items, and the remaining 10 types are Regular Items.\n※Each time an item is drawn, the total quantity of that item decreases by 1. When the total quantity reaches 0, that item can no longer be drawn.\n※After all Themed Items have been drawn, the remaining Gacha items will be given as a bonus.\n※If, during a 10-Draw, all items in the Gashapon Machine are drawn or the remaining quantity of Themed Items reaches 0, the unused Gacha Coins from that 10-Draw will be refunded.\n※After all Gacha items and bonuses have been obtained, this Gashapon Machine will no longer be available for pulls.\n※Unused Gacha Coins when the event ends will not be recovered and can be used for future Gashapon Machines.\n\n〓Gashapon Base Probability Announcement〓\nMomo Bloom Headwear x1 3%\nMomo Bloom Style x1 3%\nMomo Bloom Uniform x1 3%\nMomo Bloom Ribbon x1 3%\nMomo Bloom Sunglasses x1 3%\nStarstones x120 3%\ngold x10000 20%\nGraffiti Rainbow Cutout x1 3%\nStarstones x30 10%\nHeartfelt Chocolate x1 16%\nStarstones x60 10%\nExclusive Ticket x1 3%\nDye x1 20%"
+  },
+  {
    "key": "S|65|7006|0",
    "bundle": "table 65",
    "cn": "桃心舞台",
    "text": "Momo Stage"
+  },
+  {
+   "key": "S|65|7006|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数25个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n桃心麦克风x1  3%\n闪耀舞台·粉x1  3%\n金色的星环x1  3%\n绿意野餐头像框x1  3%\n粉红心形挂坠x1  3%\n限定券x1  3%\n普通券x1  14%\n星石x60  10%\n浓情巧克力x1  14%\n染色剂x1  14%\n金币x20000  10%\n祈愿石x2  10%\n星石x100 10%",
+   "text": "〓Gashapon Rules〓\n※Each pull in this round requires 1 Gacha Coin. First Gacha Pull at 90% Off.\n※This round's Gacha pool contains 13 different items, with a total of 25 items. Among them, 3 are Themed Items, and the remaining 10 are Regular Items.\n※Each time an item is drawn, its total quantity decreases by 1. When an item's quantity reaches 0, it can no longer be drawn.\n※After all Themed Items have been drawn, the remaining Gacha items will be given as a bonus.\n※If a 10-Draw is performed and all items in the Gacha machine are drawn, or the remaining quantity of Themed Items reaches 0 during the process, the unused Gacha Coins for that 10-Draw will be refunded.\n※After all Gacha items and bonuses have been obtained, this Gacha machine will no longer be available for pulls.\n※Unused Gacha Coins when the event ends will not be recovered and can be used in future Gacha machines.\n\n〓Gashapon Base Probability Announcement〓\nMomo Heart Microphone x1 3%\nShining Stage: Pink x1 3%\nGolden Star Ring x1 3%\nVerdant Picnic Avatar Frame x1 3%\nPink Heart Pendant x1 3%\nExclusive Ticket x1 3%\nCommon Ticket x1 14%\nStarstones x60 10%\nHeartfelt Chocolate x1 14%\nDye x1 14%\nGold x20000 10%\nOrison Stone x2 10%\nStarstones x100 10%"
   },
   {
    "key": "S|65|7007|0",
@@ -9064,10 +9130,22 @@
    "text": "Lemon Star Stage"
   },
   {
+   "key": "S|65|7007|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数25个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n柠星麦克风x1  3%\n闪耀舞台·蓝x1  3%\n漆黑的星环x1  3%\n柠檬酪酪头像框x1  3%\n蓝色心形挂坠x1  3%\n限定券x1  3%\n普通券x1  14%\n星石x60  10%\n浓情巧克力x1  14%\n染色剂x1  14%\n金币x20000  10%\n祈愿石x2  10%\n星石x100 10%",
+   "text": "〓Gashapon Rules〓\n※Each pull in this period consumes 1 Gacha Coin. First Gacha Pull at 90% Off.\n※This Gacha pool contains 13 types of items, with a Total: 25. Among them, 3 are Themed Items, and the remaining 10 are Regular Items.\n※Each time an item is drawn, its total quantity decreases by 1. When the quantity reaches 0, that item can no longer be drawn.\n※Once all Themed Items have been drawn, the remaining items in the Gacha will be given as a bonus reward.\n※If during a 10-Draw, all items in the Gacha are drawn or the remaining Themed Items reach 0 partway through, the unused Gacha Coins for that 10-Draw will be refunded.\n※After all Gacha items and bonus rewards have been obtained, this Gacha Machine will no longer be available for pulls.\n※Any unused Gacha Coins when the Event ends will not be recovered and can be used in future Gacha Machines.\n\n〓Gashapon Base Probability Announcement〓\nLemon Star Microphone x1 3%\nShining Stage: Lacy x1 3%\nBlack Star Ring x1 3%\nLemon Cream Cheese Avatar Frame x1 3%\nBlue Heart Pendant x1 3%\nExclusive Ticket x1 3%\nCommon Ticket x1 14%\nStarstones x60 10%\nHeartfelt Chocolate x1 14%\nDye x1 14%\ngold x20000 10%\nOrison Stone x2 10%\nStarstones x100 10%"
+  },
+  {
    "key": "S|65|7008|0",
    "bundle": "table 65",
    "cn": "占梦人",
    "text": "Dream Interpreter"
+  },
+  {
+   "key": "S|65|7008|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n占梦人发饰x1  3%\n占梦人发辫x1  3%\n占梦人长裙x1  3%\n占梦人蝶翼x1  3%\n占梦人面饰x1  3%\n星石x120  3%\n金币x10000 20%\n星石x30  10%\n浓情巧克力x1  16%\n星石x60  10%\n限定券x1  3%\n染色剂x1  20%\n祈愿石x2 3%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin, with the first single Gacha draw at 10% off.\n※This Gashapon contains 13 types of items totaling 45 pieces, including 3 Themed Items and 10 Regular Items.\n※Each time an item is drawn, its total count decreases by 1. When the count reaches 0, that item can no longer be drawn.\n※Once all Themed Items are drawn, the remaining Gashapon items will be given as rewards.\n※If during a 10-Draw, all items or Themed Items are exhausted, unused Gacha Coins from that 10-Draw will be refunded.\n※When all Gashapon items and rewards are obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins at the end of the Event will not be salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nLemon Star Microphone x1  3%\nRadiant Stage·Blue x1  3%\nBlack Star Ring x1  3%\nLemon Cream Cheese Avatar Frame x1  3%\nBlue Heart Pendant x1  3%\nExclusive Ticket x1  3%\nCommon Ticket x1  14%\nStarstones x60  10%\nHeartfelt Chocolate x1  14%\nDye x1  14%\ngold x20000  10%\nWish Stone x2  10%\nStarstones x100  10%"
   },
   {
    "key": "S|65|7009|0",
@@ -9076,10 +9154,22 @@
    "text": "Stella Wisp"
   },
   {
+   "key": "S|65|7009|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类15款，总数120个，其中5款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n星愿精灵头纱x1  1.5%\n星愿精灵长发x1  1.5%\n星愿精灵礼服x1  1.5%\n星愿精灵晶羽x1  1.5%\n星愿精灵面饰x1  1.5%\n星愿精灵左翅x1 3%\n星愿精灵右翅x1 3%\n星愿精灵头像框x1 3.5%\n限定券x1 3.5%\n普通券x1 3.5%\n星石x60 12%\n祈愿石x2 12%\n金币x10000 16%\n浓情巧克力x1 18%\n染色剂x1 18%\n\n",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin, with the first single Gacha draw at 10% off.\n※This Gashapon Machine contains 15 types of items totaling 120 pieces, including 5 Themed Items and 10 Regular Items.\n※After each successful draw, the total count of that item decreases by 1. When the count reaches 0, that item can no longer be drawn.\n※When all Themed Items have been drawn, the remaining items will be given as rewards.\n※If during a 10-Draw, all items in the Gashapon Machine or Themed Items are exhausted, unused Gacha Coins from this 10-Draw will be refunded.\n※Once all items and rewards have been obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins at the end of the Event will not be salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nStar Wish Sprite veil x1  1.5%\nStar Wish Sprite long hair x1  1.5%\nStella Wisp Dress x1  1.5%\nStarlight Sprite Crystal Feather x1  1.5%\nStar Wish Sprite Mask x1  1.5%\nStar Wish Sprite Left Wing x1 3%\nStar Wish Sprite right wing x1 3%\nStellar Wish Avatar Frame x1 3.5%\nExclusive Ticket x1 3.5%\nCommon Ticket x1 3.5%\nStarstones x60 12%\nWish Stone x2 12%\ngold x10000 16%\nHeartfelt Chocolate x1 18%\nDye x1 18%"
+  },
+  {
    "key": "S|65|7010|0",
    "bundle": "table 65",
    "cn": "小恶魔",
    "text": "Machina Shiika"
+  },
+  {
+   "key": "S|65|7010|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n小恶魔光环x1  3%\n小恶魔造型x1  3%\n小恶魔套装x1  3%\n小恶魔三叉戟x1  3%\n小恶魔面饰x1  3%\n星石x120  3%\n金币x10000 20%\n星石x30  10%\n浓情巧克力x1  16%\n星石x60  10%\n限定券x1  3%\n染色剂x1  20%\n祈愿石x2 3%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin, with the first single Gacha draw at 10% off.\n※This Gashapon contains 13 types of items totaling 45 pieces, including 3 Themed Items and 10 Regular Items.\n※After each successful draw, the total quantity of that item decreases by 1. When the quantity reaches 0, that item will no longer be available.\n※When all Themed Items are drawn, the remaining Gashapon items will be awarded as bonuses.\n※If during a 10-Draw, all items or Themed Items are exhausted, unused Gacha Coins from that 10-Draw will be refunded.\n※When all items and bonuses are obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins when the Event ends will not be salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nMachina Shiika Hat x1  3%\nMachina Shiika Hairpin x1  3%\nMachina Shiika Outfit x1  3%\nMachina Shiika Wings x1  3%\nMachina Shiika Monocle x1  3%\nStarstones x120 3%\ngold x10000 20%\nGraffiti Rainbow Cutout x1 30%\nStarstones x30 10%\nHeartfelt Chocolate x1 16%\nStarstones x60 10%\nExclusive Ticket x1 3%\nDye x1 20%"
   },
   {
    "key": "S|65|7011|0",
@@ -9088,10 +9178,22 @@
    "text": "Little Devil"
   },
   {
+   "key": "S|65|7011|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n机械诗小帽x1  3%\n机械诗盘发x1  3%\n机械诗套装x1  3%\n机械诗之翼x1  3%\n机械诗单片镜x1  3%\n星石x120 3%\n金币x10000 20%\n猫咪牌子[1]x1 3%\n星石x30 10%\n浓情巧克力x1 16%\n星石x60 10%\n限定券x1 3%\n染色剂x1 20%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin, with the first single Gacha draw at 10% off.\n※This Gacha contains 13 types of items totaling 45 pieces, including 3 Themed Items and 10 Regular Items.\n※After each successful draw, the total count of that item decreases by 1. When the count reaches 0, that item can no longer be drawn.\n※When all Themed Items are drawn, the remaining Gacha items will be given as bonus rewards.\n※If during a 10-Draw, all items are drawn or Themed Items are exhausted, unused Gacha Coins from that 10-Draw will be refunded.\n※When all Gacha items and rewards are obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins when the Event ends will not be Salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nLittle Devil halo x1  3%\nLittle Devil Outfit x1  3%\nLittle Devil Set x1  3%\nLittle Devil Trident x1  3%\nLittle Devil Mask x1  3%\nStarstones x120  3%\ngold x10000 20%\nStarstones x30  10%\nHeartfelt Chocolate x1  16%\nStarstones x60  10%\nExclusive Ticket x1  3%\nDye x1  20%\nWish Stone x2 3%"
+  },
+  {
    "key": "S|65|7012|0",
    "bundle": "table 65",
    "cn": "童趣乐园",
    "text": "Whimsical Paradise"
+  },
+  {
+   "key": "S|65|7012|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数25个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n童趣机器人滑滑梯x1  3%\n童趣小鳄鱼跷跷板x1  3%\n童趣旋转小木马x1  3%\n童趣蹦床x1  3%\n童趣摇摇车x1  3%\n出窍的灵魂x1  3%\n普通券x1  14%\n星石x60  10%\n浓情巧克力x1  14%\n染色剂x1  14%\n金币x20000  10%\n祈愿石x2  10%\n星石x100 10%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this session consumes 1 Gacha Coin. First single Gacha draw at 10% off.\n※There are 13 types of items in this Gacha session, Total: 25, including 3 Themed Items and 10 Regular Items.\n※After each draw, the quantity of that item decreases by 1. When the quantity reaches 0, that item will no longer be obtainable.\n※After all Themed Items are drawn, the remaining Gacha items will be given as rewards.\n※If during a 10-Draw, all items or Themed Items are drawn before completion, unused Gacha Coins from this 10-Draw will be returned.\n※When all Gacha items and rewards are obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins after the Event ends will not be Salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nWhimsical Robot Slide x1  3%\nWhimsical Crocodile Seesaw x1  3%\nWhimsical Carousel x1  3%\nWhimsical Trampoline x1  3%\nWhimsical Rocking Car x1  3%\nUnbodied Spirit x1  3%\nCommon Ticket x1  14%\nStarstones x60  10%\nHeartfelt Chocolate x1  14%\nDye x1  14%\ngold x20000  10%\nWish Stone x2  10%\nStarstones x100 10%"
   },
   {
    "key": "S|65|7013|0",
@@ -9100,10 +9202,22 @@
    "text": "Thawing Snow Elk"
   },
   {
+   "key": "S|65|7013|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类15款，总数120个，其中5款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n融雪麋鹿耳x1  1.5%\n融雪麋鹿长发x1  1.5%\n融雪麋鹿裙装x1  1.5%\n融雪麋鹿角x1  1.5%\n融雪麋鹿双翼x1  1.5%\n左脚融雪x1 3%\n右脚融雪x1 3%\n圣诞狂欢头像框x1 3.5%\n限定券x1 3.5%\n普通券x1 3.5%\n星石x60 12%\n祈愿石x2 12%\n金币x10000 16%\n浓情巧克力x1 18%\n染色剂x1 18%\n\n",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin, with the first single Gacha draw at 10% off.\n※This Gashapon Machine contains 15 types of items totaling 120 pieces, including 5 Themed Items and 10 Regular Items.\n※After each successful draw, the total count of that item decreases by 1. When the count reaches 0, that item can no longer be drawn.\n※When all Themed Items have been drawn, the remaining items will be given as bonus rewards.\n※If during a 10-Draw, all items in the Gashapon Machine are exhausted or Themed Items reach 0 count, unused Gacha Coins from that 10-Draw will be refunded.\n※When all items and rewards have been obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins when the Event ends will not be salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nMelting Snow Reindeer Ears x1  1.5%\nMelting Snow Reindeer Long Hair x1  1.5%\nMelting Snow Reindeer Dress x1  1.5%\nMelting Snow Reindeer Antlers x1  1.5%\nMelting Snow Reindeer Wings x1  1.5%\nLeft Foot Melting Snow x1 3%\nRight Foot Melting Snow x1 3%\nChristmas Carnival Avatar Frame x1 3.5%\nExclusive Ticket x1 3.5%\nCommon Ticket x1 3.5%\nStarstones x60 12%\nWish Stone x2 12%\ngold x10000 16%\nHeartfelt Chocolate x1 18%\nDye x1 18%"
+  },
+  {
    "key": "S|65|7014|0",
    "bundle": "table 65",
    "cn": "圣诞快乐",
    "text": "Merry Christmas"
+  },
+  {
+   "key": "S|65|7014|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n圣诞帽x1  3%\n圣诞发辫x1  3%\n圣诞裙装x1  3%\n圣诞雪人背饰x1  3%\n圣诞星星面饰x1  3%\n星石x120  3%\n金币x10000 20%\n星石x30  10%\n浓情巧克力x1  16%\n星石x60  10%\n限定券x1  3%\n染色剂x1  20%\n祈愿石x2 3%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin, with the first single Gacha draw at 10% off.\n※This Gashapon contains 13 types of items totaling 45 pieces, including 3 Themed Items and 10 Regular Items.\n※After each successful draw, the total quantity of that item decreases by 1. When reduced to 0, that item can no longer be drawn.\n※When all Themed Items are drawn, the remaining Gashapon items will be given as rewards.\n※If during a 10-Draw, all items or Themed Items are exhausted, unused Gacha Coins from that 10-Draw will be refunded.\n※When all Gashapon items and rewards are obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins at the end of the Event will not be salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nChristmas Hat x1  3%\nChristmas Braids x1  3%\nChristmas Dress x1  3%\nChristmas Snowman Back Accessory x1  3%\nThe Star Face Accessory x1  3%\nStarstones x120  3%\ngold x10000 20%\nStarstones x30  10%\nHeartfelt Chocolate x1  16%\nStarstones x60  10%\nExclusive Ticket x1  3%\nDye x1  20%\nWish Stone x2 3%"
   },
   {
    "key": "S|65|7016|0",
@@ -9112,10 +9226,22 @@
    "text": "Sunflower"
   },
   {
+   "key": "S|65|7016|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n向日葵小帽x1  3%\n向日葵短发x1  3%\n向日葵长裙x1  3%\n向日葵背饰x1  3%\n向日葵面饰x1  3%\n格纹蓝星挂坠  3%\n星石x120  3%\n金币x10000 20%\n星石x30  10%\n浓情巧克力x1  16%\n星石x60  10%\n限定券x1  3%\n染色剂x1  20%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin. First single Gacha draw at 10% off.\n※There are 13 types of Gacha items in this period, totaling 45. Among them, 3 are Themed Items, and the remaining 10 are Regular Items.\n※Whenever an item is drawn, its total count decreases by 1. When the count reaches 0, that item will no longer be drawn.\n※After all Themed Items have been drawn, the remaining items will be given as rewards.\n※If during a 10-Draw all items or Themed Items are exhausted, unused Gacha Coins from this 10-Draw will be returned.\n※Once all items and rewards have been obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins after the Event ends will not be recycled and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nSunflower Hat x1  3%\nSunflower Bob x1  3%\nSunflower Maxi Dress x1  3%\nSunflower Back Accessory x1  3%\nSunflower Face Accessory x1  3%\nPlaid blue star pendant  3%\nStarstones x120  3%\ngold x10000 20%\nStarstones x30  10%\nHeartfelt Chocolate x1  16%\nStarstones x60  10%\nExclusive Ticket x1  3%\nDye x1  20%"
+  },
+  {
    "key": "S|65|7017|0",
    "bundle": "table 65",
    "cn": "可爱女仆",
    "text": "Cute Maid"
+  },
+  {
+   "key": "S|65|7017|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n可爱女仆发带x1  3%\n可爱女仆发辫x1  3%\n可爱女仆短裙x1  3%\n左脚粉红蝴蝶结x1  3%\n右脚粉红蝴蝶结x1  3%\n蓝粉星星挂坠  3%\n星石x120  3%\n金币x10000 20%\n星石x30  10%\n浓情巧克力x1  16%\n星石x60  10%\n限定券x1  3%\n染色剂x1  20%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period consumes 1 Gacha Coin. First single Gacha draw at 10% off.\n※There are a total of 13 types of Gacha items in this period, with a total count of 45. Among them, 3 are Themed Items, and the remaining 10 are Regular Items.\n※Every time a Gacha item is drawn, the total count of that item decreases by 1. When the total count drops to 0, that item will no longer be drawn.\n※After all Themed Items are drawn, all remaining Gacha items will be given away as rewards.\n※If during a 10-Draw, all items in the Gashapon Machine are drawn in advance or the remaining quantity of Themed Items is 0, unused Gacha Coins from this 10-Draw will be returned.\n※Once all Gacha items and rewards have been obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins remaining at the end of the Event will not be Salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nCute Maid Headbandx1  3%\nCute Maid Braidx1  3%\nCute Maid Skirtx1  3%\nLeft Foot Pink Bowx1  3%\nRight Foot Pink Bowx1  3%\nBlue-Pink Star Pendant  3%\nStarstonesx120  3%\ngoldx10000 20%\nStarstonesx30  10%\nHeartfelt Chocolatex1  16%\nStarstonesx60  10%\nExclusive Ticketx1  3%\nDyex1  20%"
   },
   {
    "key": "S|65|7018|0",
@@ -9124,16 +9250,88 @@
    "text": "Cloud-Treading Steed"
   },
   {
+   "key": "S|65|7018|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类15款，总数118个，其中18款为高级奖励，会获得较多的【追风结】。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n追风结x350  1.5%\n追风结x350  1.5%\n追风结x350  1.5%\n追风结x1000  1.5%\n追风结x150  1.5%\n追风结x150 3%\n追风结x150 3%\n追风结x150 3.5%\n追风结x100 3.5%\n追风结x100 3.5%\n追风结x30 12%\n追风结x30 12%\n追风结x10 16%\n追风结x10 18%\n追风结x10 18%\n\n",
+   "text": "〓Gashapon Rules〓\n※For this period, each Gacha draw requires 1 Gacha Coin. First single Gacha draw at 10% off.\n※This period's Gacha items include 15 types with a total of 118 items, 18 of which are premium rewards that grant more 【Windchaser Knots】.\n※Each time a Gacha item is drawn, the total count of that type decreases by 1. When the count reaches 0, that type will no longer be available in draws.\n※If all items are drawn during a 10-Draw, any unused Gacha Coins from that 10-Draw will be refunded.\n※Once all Gacha items and rewards have been obtained, this Gashapon Machine can no longer be used for draws.\n※Gacha Coins unused at the end of the Event will not be reclaimed and can be used for future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nWindchaser Knots x350  1.5%\nWindchaser Knots x350  1.5%\nWindchaser Knots x350  1.5%\nWindchaser Knots x1000  1.5%\nWindchaser Knots x150  1.5%\nWindchaser Knots x150 3%\nWindchaser Knots x150 3%\nWindchaser Knots x150 3.5%\nWindchaser Knots x100 3.5%\nWindchaser Knots x100 3.5%\nWindchaser Knots x30 12%\nWindchaser Knots x30 12%\nWindchaser Knots x10 16%\nWindchaser Knots x10 18%\nWindchaser Knots x10 18%"
+  },
+  {
    "key": "S|65|7019|0",
    "bundle": "table 65",
    "cn": "贺新年",
    "text": "Happy New Year"
   },
   {
+   "key": "S|65|7019|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类15款，总数120个，其中5款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n贺新年马耳x1  1.5%\n贺新年如意发髻x1  1.5%\n贺新年红火礼服x1  1.5%\n贺新年步步高升x1  1.5%\n贺新年展翅高飞x1  1.5%\n贺新年马到功成x1 3%\n贺新年梅印脸饰x1 3%\n富贵头像框x1 3.5%\n限定券x1 3.5%\n普通券x1 3.5%\n星石x60 12%\n祈愿石x2 12%\n金币x10000 16%\n浓情巧克力x1 18%\n染色剂x1 18%\n\n",
+   "text": "〓Gashapon Rules〓\n※ Each Gacha draw in this period costs 1 Gacha Coin. First single Gacha draw at 10% off.\n※ There are 15 types of Gacha items in total, amounting to 120 items. Among them, 5 types are Themed Items, and the remaining 10 types are Regular Items.\n※ Each time a Gacha item is drawn, the total count of that type decreases by 1. When the count reaches 0, that type will no longer be drawn.\n※ After all Themed Items are drawn, the remaining Gacha items will be given as rewards in full.\n※ If during a 10-Draw, all items in the Gashapon Machine are drawn or the remaining Themed Items count reaches 0, the unused Gacha Coins for this 10-Draw will be refunded.\n※ After all Gacha items and rewards are obtained, this Gashapon Machine will no longer be available for purchase and drawing.\n※ Unused Gacha Coins at the end of the Event will not be salvaged and can be used for future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nNew Year Horse Ears x1  1.5%\nNew Year Ruyi Hairpin x1  1.5%\nNew Year Red Fire Dress x1  1.5%\nNew Year Step-by-Step Ascension x1  1.5%\nNew Year Soaring Wings x1  1.5%\nNew Year Immediate Success x1  3%\nNew Year Plum Mark Face Accessory x1  3%\nLuxury Avatar Frame x1  3.5%\nExclusive Ticket x1  3.5%\nCommon Ticket x1  3.5%\nStarstones x60  12%\nWish Stone x2  12%\ngold x10000  16%\nHeartfelt Chocolate x1  18%\nDye x1  18%"
+  },
+  {
    "key": "S|65|7020|0",
    "bundle": "table 65",
    "cn": "闹元宵",
    "text": "Lantern Festival Revelry"
+  },
+  {
+   "key": "S|65|7020|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n闹元宵发髻x1  3%\n闹元宵小棉袄x1  3%\n闹元宵亮灯笼x1  3%\n闹元宵高升小翅膀x1  3%\n闹元宵溜小马灯x1  3%\n白猫挂坠  3%\n星石x120  3%\n金币x10000 20%\n星石x30  10%\n浓情巧克力x1  16%\n星石x60  10%\n限定券x1  3%\n染色剂x1  20%",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this period requires 1 Gacha Coin, with the first single Gacha draw at 10% off.\n※There are 13 types of Gacha items in this period, totaling 45 items, including 3 Themed Items and the other 10 Regular Items.\n※After each Gacha draw, the total count of that Gacha item decreases by 1. When the total reaches 0, that Gacha item will no longer be drawn.\n※Once all Themed Items are drawn, the remaining Gacha items will be given as rewards in full.\n※If during a 10-Draw, all items in the Gashapon Machine are drawn early or the Themed Items remaining reach 0, the unused Gacha Coins from this 10-Draw will be refunded.\n※After all Gacha items and rewards are obtained, this Gashapon Machine will no longer be available for purchase and draws.\n※Any unused Gacha Coins at the end of the Event will not be Salvage and can be used for future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nLantern Festival Hairbun x1  3%\nLantern Festival Cotton Jacket x1  3%\nLantern Festival Bright Lantern x1  3%\nLantern Festival Soaring Small Wings x1  3%\nLantern Festival Running Pony Lamp x1  3%\nWhite Cat Pendant  3%\nStarstones x120  3%\ngold x10000 20%\nStarstones x30  10%\nHeartfelt Chocolate x1  16%\nStarstones x60  10%\nExclusive Ticket x1  3%\nDye x1  20%"
+  },
+  {
+   "key": "S|65|7021|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类15款，总数120个，其中5款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n流金蝶翼屏x1  1.5%\n雪绒月兔x1  1.5%\n雪顶金盏冠x1  1.5%\n雾茶云丝发x1  1.5%\n青萝星纱裙x1  1.5%\n星芒蝶足饰（左）x1 3%\n星芒蝶足饰（右）x1 3%\n樱落归期头像框x1 3.5%\n限定券x1 3.5%\n普通券x1 3.5%\n星石x60 12%\n祈愿石x2 12%\n金币x10000 16%\n浓情巧克力x1 18%\n染色剂x1 18%\n\n",
+   "text": "〓Gashapon Rules〓\n※Each Gacha draw in this round consumes 1 Gacha Coin. First single Gacha draw at 10% off.\n※There are 15 types of items in this Gacha, totaling 120. Among them, 5 are Themed Items, and the remaining 10 are Regular Items.\n※Each time a Gacha is drawn, the total count for that item decreases by 1. When the total count reaches 0, that item will no longer be drawn.\n※After all Themed Items have been drawn, the remaining Gachas will be given away as rewards.\n※If during a 10-Draw all items or the remaining Themed Items are drawn early, the unused Gacha Coins for this 10-Draw will be returned.\n※Once all Gachas and rewards have been obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins at the end of the Event will not be Salvaged and can be used in future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nGilded Butterfly Wing Screen x1  1.5%\nEdelweiss Moon Rabbit x1  1.5%\nSnow-Topped Marigold Crown x1  1.5%\nMisty Tea Cloud-Silk Hair x1  1.5%\nGreen Vine Star Gauze Dress x1  1.5%\nStarlight Butterfly Footwear (Left) x1 3%\nStarlight Butterfly Footwear (Right) x1 3%\nSakura Return Avatar Frame x1 3.5%\nExclusive Ticket x1 3.5%\nCommon Ticket x1 3.5%\nStarstones x60 12%\nWish Stone x2 12%\ngold x10000 16%\nHeartfelt Chocolate x1 18%\nDye x1 18%"
+  },
+  {
+   "key": "S|65|7022|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n墨影绯边x1  3%\n霜雪环云髻x1  3%\n绯梅墨影x1  3%\n绯樱结穗（左）x1  3%\n绯樱结穗（右）x1  3%\n黑白心形挂坠  3%\n星石x120  3%\n金币x10000 20%\n星石x30  10%\n浓情巧克力x1  16%\n星石x60  10%\n限定券x1  3%\n染色剂x1  20%",
+   "text": "〓Gashapon Rules〓\n※During this Event, each Gacha draw requires 1 Gacha Coin. First single Gacha draw at 10% off.\n※This Event's Gacha items consist of 13 types, 45 items in total, of which 3 are Themed Items and the remaining 10 are Regular Items.\n※After each Gacha item is drawn, the total count of that type decreases by 1. When the total reaches 0, that type can no longer be drawn.\n※Once all Themed Items have been drawn, the remaining Gacha items will all be granted as rewards.\n※If during a 10-Draw, all items in the Gashapon Machine are drawn in advance or the remaining Themed Items reach 0, the unused Gacha Coins for this 10-Draw will be refunded.\n※Once all Gacha items and rewards have been obtained, this Gashapon Machine can no longer be used for draws.\n※Gacha Coins that remain unused when the Event ends will not be salvaged and can be used for subsequently released Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nInkshadow Crimson Edge x1  3%\nFrost and Snow Cloud-Ring Chignon x1  3%\nCrimson Plum Ink Shadow x1  3%\nCrimson Sakura Tassel (Left) x1  3%\nCrimson Sakura Tassel (Right) x1  3%\nBlack and White Heart Pendant  3%\nStarstones x120  3%\ngold x10000 20%\nStarstones x30  10%\nHeartfelt Chocolate x1  16%\nStarstones x60  10%\nExclusive Ticket x1  3%\nDye x1  20%"
+  },
+  {
+   "key": "S|65|7023|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类15款，总数120个，其中5款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n鎏金圣冠x1  1.5%\n棕檀祈愿卷x1  1.5%\n荣光礼赞裙x1  1.5%\n星芒十字垂饰x1  1.5%\n圣徽垂饰x1  1.5%\n微光圣烛（左）x1 3%\n微光圣烛（右）x1 3%\n大钻戒头像框x1 3.5%\n限定券x1 3.5%\n普通券x1 3.5%\n星石x60 12%\n祈愿石x2 12%\n金币x10000 16%\n浓情巧克力x1 18%\n染色剂x1 18%\n\n",
+   "text": "〓Gashapon Rules〓\n※Each gacha draw this period costs 1 Gacha Coin. First single Gacha draw at 10% off.\n※This period features 15 types of gacha items, 120 in total, of which 5 are Themed Items and the remaining 10 are Regular Items.\n※Each time an item is drawn, its total count decreases by 1. When the count reaches 0, that item can no longer be drawn.\n※After all Themed Items have been drawn, the remaining gacha items will be given as bonuses.\n※If during a 10-Draw, all items in the machine are drawn or all Themed Items run out, the unused Gacha Coins for that 10-Draw will be refunded.\n※Once all gacha items and bonuses have been obtained, this Gashapon Machine will no longer be available for draws.\n※Unused Gacha Coins at the end of the Event will not be salvaged and can be used for future Gashapon Machines.\n\n〓Gacha Initial Probability Announcement〓\nGilded Sacred Crown x1  1.5%\nSandalwood Wish Scroll x1  1.5%\nGlory's Praise Skirt x1  1.5%\nStarlight Cross Pendant x1  1.5%\nHoly Crest Pendant x1  1.5%\nGlimmer Holy Candle (Left) x1 3%\nGlimmer Holy Candle (Right) x1 3%\nLarge Ring Avatar Frame x1 3.5%\nExclusive Ticket x1 3.5%\nCommon Ticket x1 3.5%\nStarstones x60 12%\nWish Stone x2 12%\ngold x10000 16%\nHeartfelt Chocolate x1 18%\nDye x1 18%"
+  },
+  {
+   "key": "S|65|7024|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数32个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n粽情高马尾x1  3%\n粽情时尚套装x1  3%\n暹罗猫猫伞x1  3%\n紧急下班手机壳x1  3%\n浓情巧克力x1  16%\n星石x60 10%\n染色剂x1 20%\n普通券x1 14%\n祈愿石x2 10%\n祈愿石x5 10%\n金币x10000 20%\n金币x20000 20%\n限定券x1 3%",
+   "text": "〓Gashapon Machine Rules〓\n※Every time you draw a gashapon in this period, you will need to consume 1 gashapon coin, and you can enjoy a 10% discount when you draw a single gashapon for the first time.\n※There are 13 types of gashapon items in this issue, with a total of 32 items, of which 3 are themed items and the remaining 10 are ordinary items.\n※Each time a gashapon is drawn, the total number of that gashapon is reduced by 1. When the total is reduced to 0, it means that the gashapon will no longer be drawn.\n※After all the themed items have been drawn, all remaining gashapon will be given away as rewards.\n※If during the 10-consecutive drawing process, all items in the gashapon machine are drawn in advance or the remaining amount of the theme items is 0, the unused gashapon coins in this 10-consecutive draw will be returned.\n※After all the gashapon and rewards are obtained, this gashapon machine can no longer be sold and drawn.\n※Unused gashapon coins at the end of the event will not be recycled and can be used in future gashapon machines.\n\n〓Announcement of initial probability of gashapon〓\nZongqing high ponytail x1 3%\nZongqing fashion set x1 3%\nSiamese cat umbrella x1 3%\nEmergency off-duty phone case x1 3%\nPassionate Chocolate x1 16%\nStar Stone x60 10%\nDye x1 20%\nOrdinary coupon x1 14%\nPrayer Stone x2 10%\nPrayer Stone x5 10%\nGold coins x10000 20%\nGold coins x20000 20%\nLimited coupon x1 3%"
+  },
+  {
+   "key": "S|65|7025|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n气球派对礼帽x1 3%\n气球派对卷辫x1 3%\n气球派对裙x1 3%\n气球小翅膀x1 3%\n星石x60 3%\n星石x120 3%\n金币x10000 20%\n蓝白郁金香挂坠x1 3%\n染色剂x2 10%\n浓情巧克力x1 16%\n祈愿石x3 10%\n招募券x1 3%\n染色剂x1 20%",
+   "text": "〓Gashapon Machine Rules〓\n※Every time you draw a gashapon in this period, you will need to consume 1 gashapon coin, and you can enjoy a 10% discount when you draw a single gashapon for the first time.\n※There are 13 types of gashapon items in this issue, with a total of 45 items, of which 3 are themed items and the remaining 10 are ordinary items.\n※Each time a gashapon is drawn, the total number of that gashapon is reduced by 1. When the total is reduced to 0, it means that the gashapon will no longer be drawn.\n※After all the themed items have been drawn, all remaining gashapon will be given away as rewards.\n※If during the 10-consecutive drawing process, all items in the gashapon machine are drawn in advance or the remaining amount of the theme items is 0, the unused gashapon coins in this 10-consecutive draw will be returned.\n※After all the gashapon and rewards are obtained, this gashapon machine can no longer be sold and drawn.\n※Unused gashapon coins at the end of the event will not be recycled and can be used in future gashapon machines.\n\n〓Announcement of initial probability of gashapon〓\nBalloon Party Topper x1 3%\nBalloon Party Curly Braid x1 3%\nBalloon Party Dress x1 3%\nBalloon Wings x1 3%\nStar Stone x60 3%\nStar Stone x120 3%\nGold coins x10000 20%\nBlue and white tulip pendant x1 3%\nColorant x2 10%\nPassionate Chocolate x1 16%\nPrayer Stone x3 10%\nRecruitment coupon x1 3%\nDye x1 20%"
+  },
+  {
+   "key": "S|65|7026|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类15款，总数121个，其中5款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n咖啡之翼贝雷帽x1 1.5%\n咖啡之翼短发x1 1.5%\n咖啡之翼马甲裙x1 1.5%\n咖啡之翼x1 1.5%\n咖啡之尾羽 1.5%\n咖啡花簇（左） 3%\n咖啡花簇（右） 3%\n星石x120 3.5%\n限定券x1 3.5%\n招募券x1 3.5%\n星石x30 12.6%\n祈愿石x2 12.6%\n金币x10000 16%\n浓情巧克力x1 18%\n染色剂x1 18%",
+   "text": "〓Gashapon Machine Rules〓\n※Every time you draw a gashapon in this period, you will need to consume 1 gashapon coin, and you can enjoy a 10% discount when you draw a single gashapon for the first time.\n※There are 15 types of gashapon items in this issue, with a total of 121 items, of which 5 are themed items and the remaining 10 are ordinary items.\n※Each time a gashapon is drawn, the total number of that gashapon is reduced by 1. When the total is reduced to 0, it means that the gashapon will no longer be drawn.\n※After all the themed items have been drawn, all remaining gashapon will be given away as rewards.\n※If during the 10-consecutive drawing process, all items in the gashapon machine are drawn in advance or the remaining amount of the theme items is 0, the unused gashapon coins in this 10-consecutive draw will be returned.\n※After all the gashapon and rewards are obtained, this gashapon machine can no longer be sold and drawn.\n※Unused gashapon coins at the end of the event will not be recycled and can be used in future gashapon machines.\n\n〓Announcement of initial probability of gashapon〓\nCoffee Wings Beret x1 1.5%\nCoffee Wings Short Hair x1 1.5%\nCoffee Wings Vest Skirt x1 1.5%\nCoffee Wings x1 1.5%\nCoffee Tail Feather 1.5%\nCoffee flower cluster (left) 3%\nCoffee flower cluster (right) 3%\nStar Stone x120 3.5%\nLimited coupon x1 3.5%\nRecruitment coupon x1 3.5%\nStar Stone x30 12.6%\nPrayer Stone x2 12.6%\nGold coins x10000 16%\nPassionate Chocolate x1 18%\nDye x1 18%"
+  },
+  {
+   "key": "S|65|7027|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n樱草初绽头饰x1 3%\n樱草初绽发辫x1 3%\n樱草初绽裙装x1 3%\n星石x60 3%\n星石x120 3%\n金币x10000 20%\n格纹绿星挂坠x1 3%\n染色剂x2 10%\n浓情巧克力x1 16%\n祈愿石x3 10%\n招募券x1 3%\n染色剂x1 20%\n心意糖果x10 3%",
+   "text": "〓Gashapon Machine Rules〓\n※Every time you draw a gashapon in this period, you will need to consume 1 gashapon coin, and you can enjoy a 10% discount when you draw a single gashapon for the first time.\n※There are 13 types of gashapon items in this issue, with a total of 45 items, of which 3 are themed items and the remaining 10 are ordinary items.\n※Each time a gashapon is drawn, the total number of that gashapon is reduced by 1. When the total is reduced to 0, it means that the gashapon will no longer be drawn.\n※After all the themed items have been drawn, all remaining gashapon will be given away as rewards.\n※If during the 10-consecutive drawing process, all items in the gashapon machine are drawn in advance or the remaining amount of the theme items is 0, the unused gashapon coins in this 10-consecutive draw will be returned.\n※After all the gashapon and rewards are obtained, this gashapon machine can no longer be sold and drawn.\n※Unused gashapon coins at the end of the event will not be recycled and can be used in future gashapon machines.\n\n〓Announcement of initial probability of gashapon〓\nPrimrose Headdress x1 3%\nPrimrose Braid x1 3%\nPrimrose Dress x1 3%\nStar Stone x60 3%\nStar Stone x120 3%\nGold coins x10000 20%\nPlaid Green Star Pendant x1 3%\nColorant x2 10%\nPassionate Chocolate x1 16%\nPrayer Stone x3 10%\nRecruitment coupon x1 3%\nDye x1 20%\nCandy x10 3%"
+  },
+  {
+   "key": "S|65|7028|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n暗夜哥特发辫x1 3%\n暗夜哥特裙装x1 3%\n暗夜哥特小翅膀x1 3%\n星石x60 3%\n星石x120 3%\n金币x10000 20%\n暗夜哥特洋伞x1 3%\n染色剂x2 10%\n浓情巧克力x1 16%\n祈愿石x3 10%\n招募券x1 3%\n染色剂x1 20%\n心意糖果x10 3%",
+   "text": "〓Gashapon Machine Rules〓\n※Every time you draw a gashapon in this period, you will need to consume 1 gashapon coin, and you can enjoy a 10% discount when you draw a single gashapon for the first time.\n※There are 13 types of gashapon items in this issue, with a total of 45 items, of which 3 are themed items and the remaining 10 are ordinary items.\n※Each time a gashapon is drawn, the total number of that gashapon is reduced by 1. When the total is reduced to 0, it means that the gashapon will no longer be drawn.\n※After all the themed items have been drawn, all remaining gashapon will be given away as rewards.\n※If during the 10-consecutive drawing process, all items in the gashapon machine are drawn in advance or the remaining amount of the theme items is 0, the unused gashapon coins in this 10-consecutive draw will be returned.\n※After all the gashapon and rewards are obtained, this gashapon machine can no longer be sold and drawn.\n※Unused gashapon coins at the end of the event will not be recycled and can be used in future gashapon machines.\n\n〓Announcement of initial probability of gashapon〓\nDark Night Gothic Braid x1 3%\nDark Night Gothic Dress x1 3%\nDark Night Gothic Small Wings x1 3%\nStar Stone x60 3%\nStar Stone x120 3%\nGold coins x10000 20%\nDark Night Gothic Umbrella x1 3%\nColorant x2 10%\nPassionate Chocolate x1 16%\nPrayer Stone x3 10%\nRecruitment coupon x1 3%\nDye x1 20%\nCandy x10 3%"
+  },
+  {
+   "key": "S|65|7029|1",
+   "bundle": "table 65",
+   "cn": "〓扭蛋机规则〓\n※本期每次抽取扭蛋需消耗1枚扭蛋币，首次单抽扭蛋可享1折。\n※本期扭蛋物品共有种类13款，总数45个，其中3款为主题款物品，其余10款为普通款物品。\n※每次抽中扭蛋后，该款扭蛋总数减少1，当总数减少至0时表示该款扭蛋不再会被抽中。\n※所有主题款物品都被抽出后，剩余扭蛋将作为奖励全部赠送。\n※若在10连抽取过程中，提前抽完扭蛋机中所有物品或主题款余量为0，会归还本次10连中未使用的扭蛋币。\n※当所有扭蛋及奖励都获取后，本扭蛋机不可再进行贩售抽取。\n※活动结束时尚未使用的扭蛋币不会回收，可通用于之后推出的扭蛋机。\n\n〓扭蛋初始概率公示〓\n盛夏沙滩遮阳帽x1 3%\n盛夏沙滩长发x1 3%\n盛夏沙滩露肩装x1 3%\n星石x60 3%\n星石x120 3%\n金币x10000 20%\n盛夏沙滩墨镜x1 3%\n染色剂x2 10%\n浓情巧克力x1 16%\n祈愿石x3 10%\n招募券x1 3%\n染色剂x1 20%\n心意糖果x10 3%",
+   "text": "〓Gashapon Machine Rules〓\n※Every time you draw a gashapon in this period, you will need to consume 1 gashapon coin, and you can enjoy a 10% discount when you draw a single gashapon for the first time.\n※There are 13 types of gashapon items in this issue, with a total of 45 items, of which 3 are themed items and the remaining 10 are ordinary items.\n※Each time a gashapon is drawn, the total number of that gashapon is reduced by 1. When the total is reduced to 0, it means that the gashapon will no longer be drawn.\n※After all the themed items have been drawn, all remaining gashapon will be given away as rewards.\n※If during the 10-consecutive drawing process, all items in the gashapon machine are drawn in advance or the remaining amount of the theme items is 0, the unused gashapon coins in this 10-consecutive draw will be returned.\n※After all the gashapon and rewards are obtained, this gashapon machine can no longer be sold and drawn.\n※Unused gashapon coins at the end of the event will not be recycled and can be used in future gashapon machines.\n\n〓Announcement of initial probability of gashapon〓\nMidsummer Beach Sun Hat x1 3%\nMidsummer Beach Long Hair x1 3%\nMidsummer beach strapless dress x1 3%\nStar Stone x60 3%\nStar Stone x120 3%\nGold coins x10000 20%\nMidsummer beach sunglasses x1 3%\nColorant x2 10%\nPassionate Chocolate x1 16%\nPrayer Stone x3 10%\nRecruitment coupon x1 3%\nDye x1 20%\nCandy x10 3%"
   },
   {
    "key": "S|27|100311|0",

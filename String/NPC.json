@@ -1,7 +1,7 @@
 {
  "tab": "NPC",
  "language": "English",
- "count": 45,
+ "count": 227,
  "rows": [
   {
    "key": "S|8|1152|0",
@@ -232,6 +232,678 @@
    "text": "The <color=blue>Exploration Dept. Director</color>'s Commission is complete. Head to the Company to claim your reward!"
   },
   {
+   "key": "S|8|115201|0",
+   "bundle": "table 8",
+   "cn": "{52}\n我也不知道说什么",
+   "text": "{52}\n\nI don't really know what to say either."
+  },
+  {
+   "key": "S|8|115201|1",
+   "bundle": "table 8",
+   "cn": "{52}\n听说你是来做任务的，和我说完话就行",
+   "text": "{52}\n\nYou're here for a quest, right? Just talk to me and it's done."
+  },
+  {
+   "key": "S|8|115201|2",
+   "bundle": "table 8",
+   "cn": "{52}\n就算你完成了吧",
+   "text": "{52}\n\nThere, consider it complete."
+  },
+  {
+   "key": "S|8|1000101|0",
+   "bundle": "table 8",
+   "cn": "{小绫}\n欢迎光临！",
+   "text": "{Evelyn}\n\nWelcome~!"
+  },
+  {
+   "key": "S|8|1000101|1",
+   "bundle": "table 8",
+   "cn": "{小绫}\n这里是Star Buster咖啡厅！",
+   "text": "{Evelyn}\n\nWelcome to Cafe Star Burst~!"
+  },
+  {
+   "key": "S|8|1000102|0",
+   "bundle": "table 8",
+   "cn": "{小绫}\n未成年人不能喝酒！",
+   "text": "{Evelyn}\n\nUnderage guests aren't allowed to drink alcohol!"
+  },
+  {
+   "key": "S|8|1000103|0",
+   "bundle": "table 8",
+   "cn": "{小绫}\n卡布奇诺还是摩卡?",
+   "text": "{Evelyn}\n\nCappuccino, or mocha?"
+  },
+  {
+   "key": "S|8|1000103|1",
+   "bundle": "table 8",
+   "cn": "{小绫}\n很难选择吧!？",
+   "text": "{Evelyn}\n\nHard to choose, right~?"
+  },
+  {
+   "key": "S|8|1000103|2",
+   "bundle": "table 8",
+   "cn": "{小绫}\n我推荐新出品的抹茶拿铁！",
+   "text": "{Evelyn}\n\nI recommend our new matcha latte~!"
+  },
+  {
+   "key": "S|8|1000104|0",
+   "bundle": "table 8",
+   "cn": "{小绫}\n不知道咖啡和蛋糕怎么搭才好吃……?",
+   "text": "{Evelyn}\n\nYou want to know the tastiest coffee and cake pairing...?"
+  },
+  {
+   "key": "S|8|1000104|1",
+   "bundle": "table 8",
+   "cn": "{小绫}\n那要不把每种咖啡和蛋糕都点一遍!",
+   "text": "{Evelyn}\n\nWhy not just order every combination and try them all!"
+  },
+  {
+   "key": "S|8|1000105|0",
+   "bundle": "table 8",
+   "cn": "{小绫}\n我是服务生小绫，在这里做兼职。",
+   "text": "{Evelyn}\n\nI'm Evelyn, the part-timer here!"
+  },
+  {
+   "key": "S|8|1000105|1",
+   "bundle": "table 8",
+   "cn": "{小绫}\n站在柜台后面的“看板娘”是不是很可爱？",
+   "text": "{Evelyn}\n\nSee our \"poster girl\" behind the counter? Isn't she cute?"
+  },
+  {
+   "key": "S|8|1000105|2",
+   "bundle": "table 8",
+   "cn": "{小绫}\n嘿嘿……她是我姐小梓！",
+   "text": "{Evelyn}\n\nHehe... She's actually my big sister, Zoe!"
+  },
+  {
+   "key": "S|8|1000106|0",
+   "bundle": "table 8",
+   "cn": "{小绫}\n其实我之前去隔壁服装店逛了一圈……",
+   "text": "{Evelyn}\n\nActually, I dropped by the clothing store next door the other day..."
+  },
+  {
+   "key": "S|8|1000106|1",
+   "bundle": "table 8",
+   "cn": "{小绫}\n然后就在这里做兼职了，不然就没有生活费了。",
+   "text": "{Evelyn}\n\nAnd right after, I started working here because otherwise I'd have no money left to live on."
+  },
+  {
+   "key": "S|8|1000106|2",
+   "bundle": "table 8",
+   "cn": "{小绫}\n你、你不要告诉小梓啊！",
+   "text": "{Evelyn}\n\nPlease don't tell Zoe, okay?!"
+  },
+  {
+   "key": "S|8|1000107|0",
+   "bundle": "table 8",
+   "cn": "{小绫}\n我喜欢在咖啡店打工，有空就来",
+   "text": "{Evelyn}\n\nI love working at the cafe. Whenever I have free time, I just end up coming in!"
+  },
+  {
+   "key": "S|8|1000107|1",
+   "bundle": "table 8",
+   "cn": "{小绫}\n这里能碰到很多好玩的人，还能经常和苏苏一起玩!",
+   "text": "{Evelyn}\n\nI get to meet all kinds of fun people, and I can hang out with Susu a lot!"
+  },
+  {
+   "key": "S|8|1000107|2",
+   "bundle": "table 8",
+   "cn": "{小绫}\n哦，苏苏在小吃店打工，她是我同学。",
+   "text": "{Evelyn}\n\nOh, Susu works part-time at the Beach Hut. She's my classmate."
+  },
+  {
+   "key": "S|8|1000201|0",
+   "bundle": "table 8",
+   "cn": "{小梓}\n欢迎光临Star Buster咖啡厅，请问有什么需要吗？",
+   "text": "{Zoe}\n\nWelcome to Cafe Star Burst! Have you decided on your order?"
+  },
+  {
+   "key": "S|8|1000202|0",
+   "bundle": "table 8",
+   "cn": "{小梓}\n请问需要…",
+   "text": "{Xiaozi}\\nMay I ask what you need…"
+  },
+  {
+   "key": "S|8|1000202|1",
+   "bundle": "table 8",
+   "cn": "{小梓}\n……",
+   "text": "{Zoe}\n\n..."
+  },
+  {
+   "key": "S|8|1000202|2",
+   "bundle": "table 8",
+   "cn": "{小梓}\n你！的！眼！睛！在！看！哪！里！",
+   "text": "{Zoe}\n\nWhere. Exactly. Are. You. Looking?!"
+  },
+  {
+   "key": "S|8|1000203|0",
+   "bundle": "table 8",
+   "cn": "{小梓}\n请坐在那边稍稍休息一会吧。",
+   "text": "{Zoe}\n\nPlease have a seat over there and rest a moment."
+  },
+  {
+   "key": "S|8|1000203|1",
+   "bundle": "table 8",
+   "cn": "{小梓}\n那里还有空位，可以一边喝咖啡，一边欣赏海景。",
+   "text": "{Zoe}\n\nThere are still open seats there, so you can enjoy the sea view with your coffee."
+  },
+  {
+   "key": "S|8|1000204|0",
+   "bundle": "table 8",
+   "cn": "{小梓}\n欢迎光临，今天想喝什么口味的咖啡？",
+   "text": "{Xiao Zi}\\nWelcome! What flavor of coffee would you like today?"
+  },
+  {
+   "key": "S|8|1000204|1",
+   "bundle": "table 8",
+   "cn": "{小梓}\n糖和牛奶都在这边，可以随意取用。",
+   "text": "{Zoe}\n\nSugar and milk are over here for you to help yourself."
+  },
+  {
+   "key": "S|8|1000205|0",
+   "bundle": "table 8",
+   "cn": "{小梓}\n我叫小梓，是这里的店长。",
+   "text": "{Zoe}\n\nI'm Zoe, the manager here."
+  },
+  {
+   "key": "S|8|1000205|1",
+   "bundle": "table 8",
+   "cn": "{小梓}\n那边的服务员是我的妹妹小绫。",
+   "text": "{Zoe}\n\nThe waitress over there is my little sister, Evelyn."
+  },
+  {
+   "key": "S|8|1000205|2",
+   "bundle": "table 8",
+   "cn": "{小梓}\n她可能有点吵，不好意思啊",
+   "text": "{Zoe}\n\nShe can get a bit noisy, so please bear with her."
+  },
+  {
+   "key": "S|8|1000206|0",
+   "bundle": "table 8",
+   "cn": "{小梓}\n布丁150大卡…奶茶160卡…巧克力120卡…",
+   "text": "{Zoe}\n\nCalories... pudding, 150... milk tea, 160... chocolate, 120..."
+  },
+  {
+   "key": "S|8|1000206|1",
+   "bundle": "table 8",
+   "cn": "{小梓}\n......好像不对..?",
+   "text": "{Zoe}\n\n...Wait, that's not right...?"
+  },
+  {
+   "key": "S|8|1000206|2",
+   "bundle": "table 8",
+   "cn": "{小梓}\n！？",
+   "text": "{Zoe}\n\n?!"
+  },
+  {
+   "key": "S|8|1000206|3",
+   "bundle": "table 8",
+   "cn": "{小梓}\n我只是在统计店里的食材！！",
+   "text": "{Zoe}\n\nI-I'm just taking inventory of the shop's ingredients!!"
+  },
+  {
+   "key": "S|8|1000207|0",
+   "bundle": "table 8",
+   "cn": "{小梓}\n刚才客人有点多，今天带的饭还没来得及吃。",
+   "text": "{Zoe}\n\nIt was busy just now, so I haven't had a chance to eat the lunch I packed today."
+  },
+  {
+   "key": "S|8|1000207|1",
+   "bundle": "table 8",
+   "cn": "{小梓}\n我平时都是自己做饭的……嗯？",
+   "text": "{Zoe}\n\nI usually cook for myself... Hm?"
+  },
+  {
+   "key": "S|8|1000207|2",
+   "bundle": "table 8",
+   "cn": "{小梓}\n不好意思，因为咖啡厅是不提供主食的~",
+   "text": "{Zoe}\n\nSorry, but the cafe doesn't serve main dishes~"
+  },
+  {
+   "key": "S|8|1000301|0",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n这里出售各种奇怪的小道具！",
+   "text": "{Sherry}\n\nWe sell all sorts of quirky little trinkets here."
+  },
+  {
+   "key": "S|8|1000301|1",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n例如……额……",
+   "text": "{Sherry}\n\nFor example... umm..."
+  },
+  {
+   "key": "S|8|1000301|2",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n嘛~自己看就知道了~",
+   "text": "{Sherry}\n\nWell~ just see for yourself~"
+  },
+  {
+   "key": "S|8|1000302|0",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n天气真好啊~",
+   "text": "{Sherry}\n\nWhat lovely weather~"
+  },
+  {
+   "key": "S|8|1000302|1",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n这个姿势好舒服，不想动……",
+   "text": "{Sherry}\n\nThis pose is so comfy that I don't want to move..."
+  },
+  {
+   "key": "S|8|1000302|2",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n啊（打哈欠）……你想买什么？",
+   "text": "{Sherry}\n\n*Yawn*... So, what would you like to buy?"
+  },
+  {
+   "key": "S|8|1000303|0",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n啊~好闲~~",
+   "text": "{Sherry}\n\nUgh~ so bored~~"
+  },
+  {
+   "key": "S|8|1000303|1",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n好想吃零食~~~",
+   "text": "{Sherry}\n\nI really want some snacks~~~"
+  },
+  {
+   "key": "S|8|1000304|0",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n今天干点什么好呢？",
+   "text": "{Sherry}\n\nWhat should I do today...?"
+  },
+  {
+   "key": "S|8|1000304|1",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n嗯……先睡一觉再决定吧。",
+   "text": "{Sherry}\n\nMmm... I'll take a nap first and decide after."
+  },
+  {
+   "key": "S|8|1000305|0",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n我是雪莉，是这间杂货店的老板",
+   "text": "{Sherry}\n\nI'm Sherry, the owner of this general store."
+  },
+  {
+   "key": "S|8|1000305|1",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n我很久以前就在这里开杂货店了",
+   "text": "{Sherry}\n\nI've been running it here for quite a while now."
+  },
+  {
+   "key": "S|8|1000305|2",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n多久以前……额，我也记不得了。",
+   "text": "{Sherry}\n\nHow long ago? Umm... I don't really remember anymore."
+  },
+  {
+   "key": "S|8|1000306|0",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n嗯？我没啥特别想做的事……",
+   "text": "{Sherry}\n\nHm? There's nothing in particular I want to do..."
+  },
+  {
+   "key": "S|8|1000306|1",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n坐在这里，困了就睡觉，有太阳就晒太阳，感觉也很不错呀。",
+   "text": "{Sherry}\n\nSitting here, napping when I'm sleepy, and soaking up the sun when it's out is plenty for me."
+  },
+  {
+   "key": "S|8|1000307|0",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n……",
+   "text": "{Sherry}\n\n..."
+  },
+  {
+   "key": "S|8|1000307|1",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n啊？不好意思，我又睡着了。",
+   "text": "{Sherry}\n\nHnn? Oh, sorry... I dozed off again."
+  },
+  {
+   "key": "S|8|1000307|2",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n不知道为啥，坐着坐着就会犯困……",
+   "text": "{Sherry}\n\nFor some reason, I get sleepy the moment I sit down..."
+  },
+  {
+   "key": "S|8|1000307|3",
+   "bundle": "table 8",
+   "cn": "{雪莉}\n（打哈欠）下次有客人来的时候，只能让小夕喊我了。",
+   "text": "{Sherry}\n\n*Yawn*... Next time a customer comes, I'll just have to ask Yuzuki to wake me up..."
+  },
+  {
+   "key": "S|8|1000401|0",
+   "bundle": "table 8",
+   "cn": "{理查德}\n欢迎光临Lyrical服装店",
+   "text": "{Richard}\n\nWelcome to Lyrical Apparel."
+  },
+  {
+   "key": "S|8|1000401|1",
+   "bundle": "table 8",
+   "cn": "{理查德}\n需要我推荐最适合你的一款吗？",
+   "text": "{Richard}\n\nShall I suggest an outfit that suits you best?"
+  },
+  {
+   "key": "S|8|1000402|0",
+   "bundle": "table 8",
+   "cn": "{理查德}\n那边是最新款，那边是换季的衣服，那边是折扣区",
+   "text": "{Richard}\n\nOver there are the new arrivals, the seasonal items, and the clearance section."
+  },
+  {
+   "key": "S|8|1000402|1",
+   "bundle": "table 8",
+   "cn": "{理查德}\n衣服穿在身上才能看出真正的效果",
+   "text": "{Richard}\n\nYou can only see how clothes really look once you try them on."
+  },
+  {
+   "key": "S|8|1000402|2",
+   "bundle": "table 8",
+   "cn": "{理查德}\n如果有喜欢的，可以去试衣间试试看。",
+   "text": "{Richard}\n\nIf something catches your eye, feel free to try it in the fitting room."
+  },
+  {
+   "key": "S|8|1000403|0",
+   "bundle": "table 8",
+   "cn": "{理查德}\n你的衣着……",
+   "text": "{Richard}\n\nThat outfit of yours..."
+  },
+  {
+   "key": "S|8|1000403|1",
+   "bundle": "table 8",
+   "cn": "{理查德}\n嗯……",
+   "text": "{Richard}\n\nHmm..."
+  },
+  {
+   "key": "S|8|1000403|2",
+   "bundle": "table 8",
+   "cn": "{理查德}\n不如来看看我们这的最新款？",
+   "text": "{Richard}\n\nWhy not take a look at our latest arrivals?"
+  },
+  {
+   "key": "S|8|1000404|0",
+   "bundle": "table 8",
+   "cn": "{理查德}\n不好意思，请不要在店里吃东西，衣服上会留下味道的。",
+   "text": "{Richard}\n\nSorry, please don't eat in the store as the food smells will get into the clothes."
+  },
+  {
+   "key": "S|8|1000405|0",
+   "bundle": "table 8",
+   "cn": "{理查德}\n我是理查德，这家服装店的老板",
+   "text": "{Richard}\n\nI'm Richard, the owner of this clothing store."
+  },
+  {
+   "key": "S|8|1000405|1",
+   "bundle": "table 8",
+   "cn": "{理查德}\n同时也是店员、搬运工和设计师……",
+   "text": "{Richard}\n\nI'm also the shop clerk, the stock hauler, and the designer..."
+  },
+  {
+   "key": "S|8|1000405|2",
+   "bundle": "table 8",
+   "cn": "{理查德}\n呵呵，换季的时候当然会很忙",
+   "text": "{Richard}\n\nHeh, the change of seasons is always busy, of course."
+  },
+  {
+   "key": "S|8|1000405|3",
+   "bundle": "table 8",
+   "cn": "{理查德}\n身为一个设计师，再忙也不能丢掉衣品和风度。",
+   "text": "{Richard}\n\nAs a designer, no matter how busy one gets, one must never lose one's taste and poise."
+  },
+  {
+   "key": "S|8|1000406|0",
+   "bundle": "table 8",
+   "cn": "{理查德}\n不谦虚地说，我收到过几封大公司的邀请函，最后都回绝了。",
+   "text": "{Richard}\n\nNot to boast, but I've received invitations from several major companies and turned them all down."
+  },
+  {
+   "key": "S|8|1000406|1",
+   "bundle": "table 8",
+   "cn": "{理查德}\n开一家自己的服装店，全由自己经营，不是一件很有趣的事吗？",
+   "text": "{Richard}\n\nDon't you think running your own clothing store entirely by yourself is rather fun?"
+  },
+  {
+   "key": "S|8|1000407|0",
+   "bundle": "table 8",
+   "cn": "{理查德}\n我也想雇一两个裁缝和售货员",
+   "text": "{Richard}\n\nI've thought about hiring a tailor or two and a salesclerk."
+  },
+  {
+   "key": "S|8|1000407|1",
+   "bundle": "table 8",
+   "cn": "{理查德}\n但不论是气质、衣着、审美都必须达到我的标准，而且还要熟知各大品牌，各种衣料和工艺……",
+   "text": "{Richard}\n\nBut whoever I hire must meet my standards in bearing, dress, and taste, while also being well-versed in the major brands, all kinds of fabrics, and tailoring techniques..."
+  },
+  {
+   "key": "S|8|1000407|2",
+   "bundle": "table 8",
+   "cn": "{理查德}\n除了我之外，应该很难找到第二个人了吧？",
+   "text": "{Richard}\n\nApart from myself, I doubt I'd find a second such person."
+  },
+  {
+   "key": "S|8|1000501|0",
+   "bundle": "table 8",
+   "cn": "{芳汀}\n……",
+   "text": "{Fantine}\n\nOh my, hit a snag? I'm not great with the technical stuff either... I was about to take a break anyway, so how about we slack off together?"
+  },
+  {
+   "key": "S|8|1000601|0",
+   "bundle": "table 8",
+   "cn": "{荧荧}\n嗯？",
+   "text": "{Irene}\nHuh? N-No!? I wasn't slacking off—... Wait, look at the time?!"
+  },
+  {
+   "key": "S|8|1000701|0",
+   "bundle": "table 8",
+   "cn": "{夕月}\n商品都在这里，请随意。",
+   "text": "{Yuzuki}\n\nThe goods are all here. Please take your time."
+  },
+  {
+   "key": "S|8|1000702|0",
+   "bundle": "table 8",
+   "cn": "{夕月}\n嗯？我的书签呢……?",
+   "text": "{Yuzuki}\n\nHm? Where's my bookmark...?"
+  },
+  {
+   "key": "S|8|1000702|1",
+   "bundle": "table 8",
+   "cn": "{夕月}\n原来掉在这了。",
+   "text": "{Yuzuki}\n\nAh, so it fell here."
+  },
+  {
+   "key": "S|8|1000703|0",
+   "bundle": "table 8",
+   "cn": "{夕月}\n你好，请问需要什么？",
+   "text": "{Yuzuki}\n\nHello. What can I get for you?"
+  },
+  {
+   "key": "S|8|1000704|0",
+   "bundle": "table 8",
+   "cn": "{夕月}\n不好意思，我刚刚在看书，走神了……",
+   "text": "{Yuzuki}\n\nSorry, I was reading and got distracted..."
+  },
+  {
+   "key": "S|8|1000704|1",
+   "bundle": "table 8",
+   "cn": "{夕月}\n你想买什么？",
+   "text": "{Yuzuki}\n\nIs there something you'd like?"
+  },
+  {
+   "key": "S|8|1000705|0",
+   "bundle": "table 8",
+   "cn": "{夕月}\n我的名字是夕月。",
+   "text": "{Yuzuki}\n\nMy name is Yuzuki."
+  },
+  {
+   "key": "S|8|1000705|1",
+   "bundle": "table 8",
+   "cn": "{夕月}\n……",
+   "text": "{Yuzuki}\n\n..."
+  },
+  {
+   "key": "S|8|1000705|2",
+   "bundle": "table 8",
+   "cn": "{夕月}\n……",
+   "text": "{Yuzuki}\n\n..."
+  },
+  {
+   "key": "S|8|1000705|3",
+   "bundle": "table 8",
+   "cn": "{夕月}\n你在等什么吗？",
+   "text": "{Yuzuki}\n\nAre you waiting for something?"
+  },
+  {
+   "key": "S|8|1000706|0",
+   "bundle": "table 8",
+   "cn": "{夕月}\n我不太擅长聊天，请见谅。",
+   "text": "{Yuzuki}\n\nI'm not very good at small talk. My apologies."
+  },
+  {
+   "key": "S|8|1000707|0",
+   "bundle": "table 8",
+   "cn": "{夕月}\n我不是本地人。现在住在这里，也在这里开店。",
+   "text": "{Yuzuki}\n\nI'm not from around here. I just happen to live and run my shop here now."
+  },
+  {
+   "key": "S|8|1000801|0",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n年轻人，今天想吃点什么呀？",
+   "text": "{Chang Taishi}\n\nAh, young'un! What do you feel like eating today?"
+  },
+  {
+   "key": "S|8|1000802|0",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n给你多加几块肉，多吃点肉长身体！",
+   "text": "{Chang Taishi}\n\nI've piled on some extra meat for you! Eat plenty and grow big and strong!"
+  },
+  {
+   "key": "S|8|1000803|0",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n我跟你讲，我最拿手的是铁板鱿鱼炒面",
+   "text": "{Chang Taishi}\n\nLet me tell you, my specialty is teppanyaki squid yakisoba!"
+  },
+  {
+   "key": "S|8|1000803|1",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n服装店的小理吃了都说好，要不要来一大份？",
+   "text": "{Chang Taishi}\n\nEven young Richard from the clothing store raves about it! Care to try a big plate?"
+  },
+  {
+   "key": "S|8|1000804|0",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n今天想吃什么味的？",
+   "text": "{Chang Taishi}\n\nWhat flavor do you want today?"
+  },
+  {
+   "key": "S|8|1000804|1",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n酸辣、甜辣、还是麻辣？",
+   "text": "{Chang Taishi}\n\nHot and sour, sweet and spicy, or mouth-numbing spicy?"
+  },
+  {
+   "key": "S|8|1000804|2",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n我跟你讲，这东西辣点好吃！",
+   "text": "{Chang Taishi}\n\nTrust me, this stuff tastes better with a good kick of spice!"
+  },
+  {
+   "key": "S|8|1000805|0",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n最近游客越来越多，我寻思在这里摆个小吃摊应该比打渔挣得多",
+   "text": "{Chang Taishi}\n\nWe've had more and more tourists lately. I figured a food stall here would earn more than fishing."
+  },
+  {
+   "key": "S|8|1000805|1",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n后来发现啊，果然，人都喜欢直接吃",
+   "text": "{Chang Taishi}\n\nAnd sure enough, just as I reckoned, folks all prefer something they can eat right away."
+  },
+  {
+   "key": "S|8|1000805|2",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n能直接吃谁愿意自己做啊？",
+   "text": "{Chang Taishi}\n\nWhy cook for yourself when you can just dig in? Wahaha!"
+  },
+  {
+   "key": "S|8|1000806|0",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n我以前是附近打渔的，有时候带几个游客到海上跑跑。",
+   "text": "{Chang Taishi}\n\nI used to fish these waters and sometimes I'd take tourists out to sea."
+  },
+  {
+   "key": "S|8|1000806|1",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n后来老了，跑不动船了，就在这里摆摊",
+   "text": "{Chang Taishi}\n\nBut I'm an old man now. Once I gave up the boat, I set up shop here."
+  },
+  {
+   "key": "S|8|1000806|2",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n结果挣得比年轻的时候多多了！",
+   "text": "{Chang Taishi}\n\nAnd I'm making more than I ever did in my youth! Wahaha!"
+  },
+  {
+   "key": "S|8|1000807|0",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n我外孙和外孙女经常来给我做个伴",
+   "text": "{Chang Taishi}\n\nMy grandson and granddaughter come by to keep me company now and then..."
+  },
+  {
+   "key": "S|8|1000807|1",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n他们添的麻烦比帮的忙还多……",
+   "text": "{Chang Taishi}\n\nThey honestly cause more trouble than help..."
+  },
+  {
+   "key": "S|8|1000807|2",
+   "bundle": "table 8",
+   "cn": "{常苔石}\n人老了，本来就干啥都麻烦，我可不嫌麻烦，麻烦越多才越好玩！",
+   "text": "{Chang Taishi}\n\nBut when you're old, everything is a hassle anyway. I don't mind a bit of trouble though, the more the merrier, I say!"
+  },
+  {
+   "key": "S|8|1000901|0",
+   "bundle": "table 8",
+   "cn": "{部长}\n…?",
+   "text": "{Director}\n\n...?"
+  },
+  {
+   "key": "S|8|1001001|0",
+   "bundle": "table 8",
+   "cn": "{公告板}\n公告板上满贴满了宣传单和兼职招聘信息。",
+   "text": "The notice board is covered with flyers and part-time job postings."
+  },
+  {
+   "key": "S|8|1001101|0",
+   "bundle": "table 8",
+   "cn": "{售货机}\n售货机里面摆放着各种各样的商品。",
+   "text": "{Vending Machine}\\nVarious items are displayed inside the vending machine."
+  },
+  {
+   "key": "S|8|1020101|0",
+   "bundle": "table 8",
+   "cn": "{蓝}\n好多人都在聊菇菇的事情，它们最近很流行。",
+   "text": "{Lacy}\n\nEveryone's talking about the Shroomies. They're really popular lately, it seems."
+  },
+  {
+   "key": "S|8|1020102|0",
+   "bundle": "table 8",
+   "cn": "{蓝}\n嗯，菇菇很可爱，蓝喜欢。蓝想扮成菇菇，和它们交朋友。",
+   "text": "{Lacy}\n\nMm. The Shroomies are cute... I like them. I want to be friends with the Shroomies."
+  },
+  {
+   "key": "S|8|1020103|0",
+   "bundle": "table 8",
+   "cn": "{蓝}\n前几天这里还没有菇菇，突然间就冒出来了……它们也在找朋友吗？",
+   "text": "{Lacy}\n\nThe Shroomies appeared all of a sudden, didn't they? Maybe they're looking for friends too?"
+  },
+  {
+   "key": "S|8|1020104|0",
+   "bundle": "table 8",
+   "cn": "{蓝}\n菇菇们会不会也害怕孤单？就像蓝一样……",
+   "text": "{Lacy}\n\nMaybe the Shroomies are scared of being lonely too. Just... like me…"
+  },
+  {
    "key": "S|8|1021101|0",
    "bundle": "table 8",
    "cn": "富有万圣节气息的风车路牌，指引着前往某处破败庭院的方向。",
@@ -244,10 +916,196 @@
    "text": "A large cauldron full of some unknown liquid bubbles and gurgles away."
   },
   {
+   "key": "S|8|1022101|0",
+   "bundle": "table 8",
+   "cn": "{爱}\n命运的邂逅就是现在，樱花绽放的季节……",
+   "text": "{Aurele}\n\nThe fateful encounter is now, in the season when cherry blossoms bloom..."
+  },
+  {
+   "key": "S|8|1022301|0",
+   "bundle": "table 8",
+   "cn": "{爱}\n命运的邂逅就是现在，樱花绽放的季节……",
+   "text": "{Aurele}\n\nThe fateful encounter is now, in the season when cherry blossoms bloom..."
+  },
+  {
+   "key": "S|8|1023101|0",
+   "bundle": "table 8",
+   "cn": "{寅}\n从这里就能去到新发现的衍生空间里面了！那里好像可热闹了，我们一起过去看看！",
+   "text": "{Yin}\n\nFrom here you can reach the newly discovered derivative Field! It looks super lively over there, so let's go check it out together!"
+  },
+  {
+   "key": "S|8|1024101|0",
+   "bundle": "table 8",
+   "cn": "{洛}\n占卜说，隐藏魔法的魔盒会显示命运的力量……",
+   "text": "{Lolomay}\n\nThe divination says the box of hidden magic will reveal the power of fate..."
+  },
+  {
+   "key": "S|8|1025101|0",
+   "bundle": "table 8",
+   "cn": "{直辉}\n认不出我了吧？我是直辉！正在给新款服装做宣传——",
+   "text": "{Naoki}\n\nDon't recognize me, huh? I'm Naoki! I'm out promoting the new outfits!"
+  },
+  {
+   "key": "S|8|1026101|0",
+   "bundle": "table 8",
+   "cn": "{常苏}\n我叫常苏，我爷爷叫我来这里帮忙。——",
+   "text": "{Chang Su}\n\nI'm Chang Su. My grandpa told me to come help out here."
+  },
+  {
    "key": "S|8|1027101|0",
    "bundle": "table 8",
    "cn": "雪人手中的风车哗啦啦转着，不见一点要融化的迹象。",
    "text": "Snowman The pinwheel in hand spins with a clatter, showing no sign of melting at all."
+  },
+  {
+   "key": "S|8|1029101|0",
+   "bundle": "table 8",
+   "cn": "{坨坨}\n元宵节快乐坨！",
+   "text": "{Roly}\n\nHappy Lantern Festival, plop!"
+  },
+  {
+   "key": "S|8|1029101|1",
+   "bundle": "table 8",
+   "cn": "{坨坨}\n……",
+   "text": "{Roly}\n\n..."
+  },
+  {
+   "key": "S|8|1029101|2",
+   "bundle": "table 8",
+   "cn": "{坨坨}\n你为什么用这种眼神看我坨……？",
+   "text": "{Roly}\n\nWhy are you looking at me like that, plop...?"
+  },
+  {
+   "key": "S|8|1029101|3",
+   "bundle": "table 8",
+   "cn": "{坨坨}\n坨坨虽然是元宵，但吃掉会消化不良坨！你不要过来坨！",
+   "text": "{Roly}\n\nI'm a sweet rice dumpling, sure, but bite me and you'll just get a tummyache, plop! Don't come any closer, plop!"
+  },
+  {
+   "key": "S|8|120111101|0",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n呃……没想到那么可爱的晴天娃娃居然是灰物。",
+   "text": "{Shy Researcher}\n\nUgh... I never imagined such a cute Sunshine Doll could actually be an Ashen Creature."
+  },
+  {
+   "key": "S|8|120111101|1",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n返回路线上出现了好多只，我不敢去区域装置那边。",
+   "text": "{Shy Researcher}\n\nA whole bunch of them showed up on my route back, so I don't dare go near the Area Terminal."
+  },
+  {
+   "key": "S|8|120111101|2",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n对了，你们是新来的探索员吧，可以帮帮我吗？",
+   "text": "{Shy Researcher}\n\nOh right, you're the new Salvagers, aren't you? Could you help me out?"
+  },
+  {
+   "key": "S|8|120111201|0",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n（小声）晴天娃娃那么可爱，你们居然一点也没手软……",
+   "text": "{Shy Researcher}\n\n(under his breath) The Sunshine Dolls were so cute, yet you didn't hold back one bit..."
+  },
+  {
+   "key": "S|8|120111201|1",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n呃，我先回公司了，这次谢谢你们。",
+   "text": "{Shy Researcher}\n\nUm, I'll head back to the Company now. Thanks for your help this time."
+  },
+  {
+   "key": "S|8|120112101|0",
+   "bundle": "table 8",
+   "cn": "{探索员}\n前方出现的怪物危险级别较高，可能会妨碍之后的工作。",
+   "text": "{Salvager}\n\nThe monsters up ahead are fairly high-danger and could get in the way of our future work."
+  },
+  {
+   "key": "S|8|120112101|1",
+   "bundle": "table 8",
+   "cn": "{探索员}\n我本来想清理掉它，可惜失败了。",
+   "text": "{Salvager}\n\nI meant to clear them out myself, but I'm afraid I failed."
+  },
+  {
+   "key": "S|8|120112101|2",
+   "bundle": "table 8",
+   "cn": "{探索员}\n你们人数较多，应该没问题，可以请你们帮我这个忙吗？",
+   "text": "{Salvager}\n\nThere are more of you, so you should be fine... Could I ask you this favor?"
+  },
+  {
+   "key": "S|8|120112201|0",
+   "bundle": "table 8",
+   "cn": "{探索员}\n清理工作一切顺利吗？没出什么事就好……",
+   "text": "{Salvager}\n\nDid the cleanup go smoothly? I hope nothing went wrong..."
+  },
+  {
+   "key": "S|8|120112201|1",
+   "bundle": "table 8",
+   "cn": "{探索员}\n总之，十分感谢你们的帮助，我会向部长说明情况的。",
+   "text": "{Salvager}\n\nIn any case, thank you so much for your help. I'll explain the situation to the Director."
+  },
+  {
+   "key": "S|8|120121101|0",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n可恶，垃圾怎么丢得到处都是？！一定是哪个探索员干的",
+   "text": "{Logistics Staff}\n\nUgh, garbage tossed everywhere?! This has to be some Salvager's doing!"
+  },
+  {
+   "key": "S|8|120121101|1",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n啊，被我抓到了，就是你们丢的吧？",
+   "text": "{Logistics Staff}\n\nAh, caught you! You're the ones who dumped it, aren't you?"
+  },
+  {
+   "key": "S|8|120121101|2",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n空间不是垃圾场，快去把那里的垃圾扫一下！",
+   "text": "{Logistics Staff}\n\nThe Field is not a dump! Go clean that mess up right now!"
+  },
+  {
+   "key": "S|8|120121201|0",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n打扫完了吗？那就好",
+   "text": "{Logistics Staff}\n\nAll cleaned up? Good."
+  },
+  {
+   "key": "S|8|120121201|1",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n什么？不、不是你的丢的？不好意思，是我误会了……",
+   "text": "{Logistics Staff}\n\nHuh? So it wasn't you who dumped it...? I'm sorry... looks like I got it wrong."
+  },
+  {
+   "key": "S|8|120121201|2",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n可能是别的探索员丢的吧，下次让我抓到了，一定好好说说他们。",
+   "text": "{Logistics Staff}\n\nIt must have been some other Salvager. Next time I catch them, I'll give them a proper talking-to."
+  },
+  {
+   "key": "S|8|120131101|0",
+   "bundle": "table 8",
+   "cn": "{研究员}\n实验好麻烦啊，为什么研究员要冒险到空间里来啊……",
+   "text": "{Researcher}\n\nExperiments are such a pain... Why do we researchers have to risk our necks going into the Field...?"
+  },
+  {
+   "key": "S|8|120131101|1",
+   "bundle": "table 8",
+   "cn": "{研究员}\n哦，你们是探索员吧？",
+   "text": "{Researcher}\n\nOh! You're the Salvagers, right?"
+  },
+  {
+   "key": "S|8|120131101|2",
+   "bundle": "table 8",
+   "cn": "{研究员}\n来得正好。我们组的植物需要浇水，你们帮忙去一趟吧？",
+   "text": "{Researcher}\n\nPerfect timing. My team's plants need watering. Could you make the trip for me?"
+  },
+  {
+   "key": "S|8|120131201|0",
+   "bundle": "table 8",
+   "cn": "{研究员}\n谢谢，这下我就轻松了。",
+   "text": "{Researcher}\n\nThanks, now I can finally catch a breather."
+  },
+  {
+   "key": "S|8|120131201|1",
+   "bundle": "table 8",
+   "cn": "{研究员}\n（嘀咕）实验什么时候结束啊……",
+   "text": "{Researcher}\n\n(muttering) When is this experiment ever going to end...?"
   },
   {
    "key": "S|8|120141101|0",
@@ -256,10 +1114,190 @@
    "text": "REN-41"
   },
   {
+   "key": "S|8|120141101|1",
+   "bundle": "table 8",
+   "cn": "{REN-41}\n12141101",
+   "text": "{REN-41}\n\n12141101"
+  },
+  {
    "key": "S|8|120141201|0",
    "bundle": "table 8",
    "cn": "REN-41",
    "text": "REN-41"
+  },
+  {
+   "key": "S|8|120141201|1",
+   "bundle": "table 8",
+   "cn": "{REN-41}\n12141201",
+   "text": "{REN-41}\n\n12141201"
+  },
+  {
+   "key": "S|8|120151101|0",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n光进入F11已经五小时了。",
+   "text": "{Guide Fei}\n\nIt's been five whole hours since Hikari entered F11."
+  },
+  {
+   "key": "S|8|120151101|1",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n虽然医护人员说，进入空间其实对她有好处，但是……",
+   "text": "{Guide Fei}\n\nThe medics did say that being in the Field is actually good for her health, but..."
+  },
+  {
+   "key": "S|8|120151101|2",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n一个人在空间里其实挺危险的，可以帮我找找她吗？",
+   "text": "{Guide Fei}\n\nStill, it's dangerous for her to be in the Field all alone. Could you help me look for her?"
+  },
+  {
+   "key": "S|8|120151201|0",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n真的十分感谢！",
+   "text": "{Guide Fei}\n\nReally? Thank you so much!"
+  },
+  {
+   "key": "S|8|120152101|0",
+   "bundle": "table 8",
+   "cn": "{光}\n你怎么在这里？难道在找我吗？",
+   "text": "{Hikari}\n\n...Why are you here? Don't tell me you were looking for me...?"
+  },
+  {
+   "key": "S|8|120152101|1",
+   "bundle": "table 8",
+   "cn": "{光}\n我刚刚在收集材料，不知道梦喜不喜欢和风织物的抱枕……",
+   "text": "{Hikari}\n\nI was gathering materials... I wonder if Moon would like a body pillow made from Japanese-style fabric..."
+  },
+  {
+   "key": "S|8|120152101|2",
+   "bundle": "table 8",
+   "cn": "{光}\n对不起，让你担心了，我们一起回去吧。",
+   "text": "{Hikari}\n\nI'm sorry for worrying you... Shall we head back together?"
+  },
+  {
+   "key": "S|8|320111101|0",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n呃……没想到那么可爱的晴天娃娃居然是灰物。",
+   "text": "{Shy Researcher}\n\nUgh... I never imagined such a cute Sunshine Doll could actually be an Ashen Creature."
+  },
+  {
+   "key": "S|8|320111101|1",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n返回路线上出现了好多只，我不敢去区域装置那边。",
+   "text": "{Shy Researcher}\n\nA whole bunch of them showed up on my route back, so I don't dare go near the Area Terminal."
+  },
+  {
+   "key": "S|8|320111101|2",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n对了，你们是新来的探索员吧，可以帮帮我吗？",
+   "text": "{Shy Researcher}\n\nOh right, you're the new Salvagers, aren't you? Could you help me out?"
+  },
+  {
+   "key": "S|8|320111201|0",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n（小声）晴天娃娃那么可爱，你们居然一点也没手软……",
+   "text": "{Shy Researcher}\n\n(under his breath) The Sunshine Dolls were so cute, yet you didn't hold back one bit..."
+  },
+  {
+   "key": "S|8|320111201|1",
+   "bundle": "table 8",
+   "cn": "{腼腆的研究员}\n呃，我先回公司了，这次谢谢你们。",
+   "text": "{Shy Researcher}\n\nUm, I'll head back to the Company now. Thanks for your help this time."
+  },
+  {
+   "key": "S|8|320112101|0",
+   "bundle": "table 8",
+   "cn": "{探索员}\n前方出现的怪物危险级别较高，可能会妨碍之后的工作。",
+   "text": "{Salvager}\n\nThe monsters up ahead are fairly high-danger and could get in the way of our future work."
+  },
+  {
+   "key": "S|8|320112101|1",
+   "bundle": "table 8",
+   "cn": "{探索员}\n我本来想清理掉它，可惜失败了。",
+   "text": "{Salvager}\n\nI meant to clear them out myself, but I'm afraid I failed."
+  },
+  {
+   "key": "S|8|320112101|2",
+   "bundle": "table 8",
+   "cn": "{探索员}\n你们人数较多，应该没问题，可以请你们帮我这个忙吗？",
+   "text": "{Salvager}\n\nThere are more of you, so you should be fine... Could I ask you this favor?"
+  },
+  {
+   "key": "S|8|320112201|0",
+   "bundle": "table 8",
+   "cn": "{探索员}\n清理工作一切顺利吗？没出什么事就好……",
+   "text": "{Salvager}\n\nDid the cleanup go smoothly? I hope nothing went wrong..."
+  },
+  {
+   "key": "S|8|320112201|1",
+   "bundle": "table 8",
+   "cn": "{探索员}\n总之，十分感谢你们的帮助，我会向部长说明情况的。",
+   "text": "{Salvager}\n\nIn any case, thank you so much for your help. I'll explain the situation to the Director."
+  },
+  {
+   "key": "S|8|320121101|0",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n可恶，垃圾怎么丢得到处都是？！一定是哪个探索员干的",
+   "text": "{Logistics Staff}\n\nUgh, garbage tossed everywhere?! This has to be some Salvager's doing!"
+  },
+  {
+   "key": "S|8|320121101|1",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n啊，被我抓到了，就是你们丢的吧？",
+   "text": "{Logistics Staff}\n\nAh, caught you! You're the ones who dumped it, aren't you?"
+  },
+  {
+   "key": "S|8|320121101|2",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n空间不是垃圾场，快去把那里的垃圾扫一下！",
+   "text": "{Logistics Staff}\n\nThe Field is not a dump! Go clean that mess up right now!"
+  },
+  {
+   "key": "S|8|320121201|0",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n打扫完了吗？那就好",
+   "text": "{Logistics Staff}\n\nAll cleaned up? Good."
+  },
+  {
+   "key": "S|8|320121201|1",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n什么？不、不是你的丢的？不好意思，是我误会了……",
+   "text": "{Logistics Staff}\n\nHuh? So it wasn't you who dumped it...? I'm sorry... looks like I got it wrong."
+  },
+  {
+   "key": "S|8|320121201|2",
+   "bundle": "table 8",
+   "cn": "{后勤人员}\n可能是别的探索员丢的吧，下次让我抓到了，一定好好说说他们。",
+   "text": "{Logistics Staff}\n\nIt must have been some other Salvager. Next time I catch them, I'll give them a proper talking-to."
+  },
+  {
+   "key": "S|8|320131101|0",
+   "bundle": "table 8",
+   "cn": "{研究员}\n实验好麻烦啊，为什么研究员要冒险到空间里来啊……",
+   "text": "{Researcher}\n\nExperiments are such a pain... Why do we researchers have to risk our necks going into the Field...?"
+  },
+  {
+   "key": "S|8|320131101|1",
+   "bundle": "table 8",
+   "cn": "{研究员}\n哦，你们是探索员吧？",
+   "text": "{Researcher}\n\nOh! You're the Salvagers, right?"
+  },
+  {
+   "key": "S|8|320131101|2",
+   "bundle": "table 8",
+   "cn": "{研究员}\n来得正好。我们组的植物需要浇水，你们帮忙去一趟吧？",
+   "text": "{Researcher}\n\nPerfect timing. My team's plants need watering. Could you make the trip for me?"
+  },
+  {
+   "key": "S|8|320131201|0",
+   "bundle": "table 8",
+   "cn": "{研究员}\n谢谢，这下我就轻松了。",
+   "text": "{Researcher}\n\nThanks, now I can finally catch a breather."
+  },
+  {
+   "key": "S|8|320131201|1",
+   "bundle": "table 8",
+   "cn": "{研究员}\n（嘀咕）实验什么时候结束啊……",
+   "text": "{Researcher}\n\n(muttering) When is this experiment ever going to end...?"
   },
   {
    "key": "S|8|320141101|0",
@@ -268,10 +1306,64 @@
    "text": "REN-41"
   },
   {
+   "key": "S|8|320141101|1",
+   "bundle": "table 8",
+   "cn": "{REN-41}\n12141101",
+   "text": "{REN-41}\n\n12141101"
+  },
+  {
    "key": "S|8|320141201|0",
    "bundle": "table 8",
    "cn": "REN-41",
    "text": "REN-41"
+  },
+  {
+   "key": "S|8|320141201|1",
+   "bundle": "table 8",
+   "cn": "{REN-41}\n12141201",
+   "text": "{REN-41}\n\n12141201"
+  },
+  {
+   "key": "S|8|320151101|0",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n光进入F11已经五小时了。",
+   "text": "{Guide Fei}\n\nIt's been five whole hours since Hikari entered F11."
+  },
+  {
+   "key": "S|8|320151101|1",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n虽然医护人员说，进入空间其实对她有好处，但是……",
+   "text": "{Guide Fei}\n\nThe medics did say that being in the Field is actually good for her health, but..."
+  },
+  {
+   "key": "S|8|320151101|2",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n一个人在空间里其实挺危险的，可以帮我找找她吗？",
+   "text": "{Guide Fei}\n\nStill, it's dangerous for her to be in the Field all alone. Could you help me look for her?"
+  },
+  {
+   "key": "S|8|320151201|0",
+   "bundle": "table 8",
+   "cn": "{引导员-菲}\n真的十分感谢！",
+   "text": "{Guide Fei}\n\nReally? Thank you so much!"
+  },
+  {
+   "key": "S|8|320152101|0",
+   "bundle": "table 8",
+   "cn": "{光}\n你怎么在这里？难道在找我吗？",
+   "text": "{Hikari}\n\n...Why are you here? Don't tell me you were looking for me...?"
+  },
+  {
+   "key": "S|8|320152101|1",
+   "bundle": "table 8",
+   "cn": "{光}\n我刚刚在收集材料，不知道梦喜不喜欢和风织物的抱枕……",
+   "text": "{Hikari}\n\nI was gathering materials... I wonder if Moon would like a body pillow made from Japanese-style fabric..."
+  },
+  {
+   "key": "S|8|320152101|2",
+   "bundle": "table 8",
+   "cn": "{光}\n对不起，让你担心了，我们一起回去吧。",
+   "text": "{Hikari}\n\nI'm sorry for worrying you... Shall we head back together?"
   }
  ]
 }

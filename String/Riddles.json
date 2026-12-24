@@ -1,8 +1,14 @@
 {
  "tab": "Riddles",
  "language": "English",
- "count": 82,
+ "count": 103,
  "rows": [
+  {
+   "key": "S|34|1|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n当石头命中<color=red>鼓面</color>时，会翻转它，同时带动其<u><color=red>上下左右的全部鼓面</color></u>一并翻转。\n当<color=red>所有鼓面不再打×</color>时，宝箱便会出现。",
+   "text": "<color=red>Pick up a stone</color>, drag the screen to <color=red>aim</color>, and tap again to <color=red>throw</color> it.\n\nHit a <color=red>drum</color> to flip it and its <u><color=red>adjacent ones (up, down, left, right)</color></u>.\nThere will be a chest for you once you clear <color=red>all X marks</color>."
+  },
   {
    "key": "S|34|1|1",
    "bundle": "table 34",
@@ -22,6 +28,12 @@
    "text": "Drum Flip"
   },
   {
+   "key": "S|34|2|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n木板上<color=red>正确的乐谱</color>与铃铛的排列有些许不同。\n找到位置<color=red>错误的铃铛</color>，用<u><color=red>石头敲击来纠正它</color></u>的位置。\n<color=red>所有铃铛位置正确</color>后，便能按照乐谱演奏。",
+   "text": "<color=red>Pick up a stone</color>, drag the screen to <color=red>aim</color>, and tap again to <color=red>throw</color> it.\n\nThe bells' layout differs slightly from the <color=red>correct musical score</color> on the board.\nFind the <color=red>misplaced bells</color> and <u><color=red>hit them with stones to correct their positions</color></u>.\n<color=red>Align all bells</color> to begin the performance."
+  },
+  {
    "key": "S|34|2|1",
    "bundle": "table 34",
    "cn": "修正铃铛乐谱",
@@ -38,6 +50,12 @@
    "bundle": "table 34",
    "cn": "音乐铃铛",
    "text": "Musical Bells"
+  },
+  {
+   "key": "S|34|3|0",
+   "bundle": "table 34",
+   "cn": "附近的某处存在一个<color=red>球网符文</color>，屏幕上的<color=red>箭头</color>能够帮你找到它。\n将面前的绣球<color=red>踢入远处符文范围</color>中，宝箱自会出现。\n\n<u><color=red>攻击绣球，就能将它打飞得更远。</color></u>",
+   "text": "A <color=red>ball net rune</color> lies somewhere nearby. Follow the on-screen <color=red>arrow</color> to locate it.\nKick the embroidered ball into <color=red>the rune's range</color> to make a chest appear.\n\n<u><color=red>Hit the embroidered ball to launch it farther.</color></u>"
   },
   {
    "key": "S|34|3|1",
@@ -64,6 +82,12 @@
    "text": "Ball Launch"
   },
   {
+   "key": "S|34|4|0",
+   "bundle": "table 34",
+   "cn": "<color=red>石像灵</color>很害羞，初次碰到时它会<color=red>逃走</color>。\n<u><color=red>跟随追踪器的指示</color></u>，再次<color=red>抓住</color>它。\n\n再次抓住石像灵时，它会给你一个宝箱。",
+   "text": "The timid <color=red>Statue Sprite</color> <color=red>bolts</color> when first approached by strangers.\n<u><color=red>Follow the tracker</color></u> to <color=red>catch</color> it again.\n\nThe Statue Sprite will hand you a chest when caught again."
+  },
+  {
    "key": "S|34|4|1",
    "bundle": "table 34",
    "cn": "寻找猫猫雕像",
@@ -86,6 +110,12 @@
    "bundle": "table 34",
    "cn": "寻找玩偶",
    "text": "Find the Doll"
+  },
+  {
+   "key": "S|34|5|0",
+   "bundle": "table 34",
+   "cn": "为<color=red>空花盆</color>浇花，使其长出<color=red>花朵</color>。\n花盆形状的<color=red>边数</color>由小到大决定了浇花的顺序。\n<u><color=red>从小到大按顺序浇花</color></u>，可以让它们长出越来越鲜艳的花朵。\n若是选错了浇花顺序，花朵就会<color=red>逃回土中</color>。\n\n为<color=red>最后的大花盆</color>浇花后，宝箱会作为奖励出现。",
+   "text": "Water the <color=red>empty flowerpots</color> to help the flowers <color=red>bud</color>.\nThe <color=red>number of sides</color> on each pot indicates the watering order—<u><color=red>from fewest to most</color></u>.\nWater the flowers in the correct order to make them bloom—\nOr watch them <color=red>wither back into the soil</color> if you mess up the order.\n\nOnce the <color=red>last large flowerpot</color> is watered, a chest will appear as your reward."
   },
   {
    "key": "S|34|5|1",
@@ -112,6 +142,12 @@
    "text": "Water in Order"
   },
   {
+   "key": "S|34|6|0",
+   "bundle": "table 34",
+   "cn": "控制旋转<color=red>射线发射台</color>，用射线命中<color=red>被封印的宝箱</color>。\n<u><color=red>你可以用射线激活其他发射台</color></u>，从而绕过障碍物，或调整射线的高度。\n\n用射线<color=red>破坏封印</color>后，里面的宝箱就是你的奖励。",
+   "text": "Control and rotate the <color=red>laser launcher</color> to hit the <color=red>sealed chest</color>.\n<u><color=red>You can also use the laser to activate other launchers</color></u> to bypass obstacles or adjust the beam's height.\n\n<color=red>Break the seal</color> with the laser and the chest inside will be your reward."
+  },
+  {
    "key": "S|34|6|1",
    "bundle": "table 34",
    "cn": "用射线解锁封印",
@@ -128,6 +164,12 @@
    "bundle": "table 34",
    "cn": "射线连接",
    "text": "Laser Connected"
+  },
+  {
+   "key": "S|34|7|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n当石头一次穿过<u><color=red>所有圆环</color></u>，宝箱便会出现。",
+   "text": "<color=red>Pick up a stone</color>, drag the screen to <color=red>aim</color>, and tap again to <color=red>throw</color> it.\n\nThere will be a chest for you once the stone makes it through <u><color=red>all the rings</color></u> in one go."
   },
   {
    "key": "S|34|7|1",
@@ -148,6 +190,12 @@
    "text": "Stone Throwing Challenge"
   },
   {
+   "key": "S|34|8|0",
+   "bundle": "table 34",
+   "cn": "虽然宝箱就在眼前，但<color=red>魔法锁</color>会阻挡你靠近它。幸运的是，用来解开魔法锁的<color=red>钥匙</color>就在附近。\n\n找到并<u><color=red>拾取钥匙</color></u>，就可以拿到宝箱内的奖励了。",
+   "text": "The chest is in plain sight, but there's a <color=red>magic lock</color> in your way. Luckily, the <color=red>key</color> to unlock it is nearby.\n\nFind and <u><color=red>pick up the key</color></u> to claim the treasure inside the chest."
+  },
+  {
    "key": "S|34|8|1",
    "bundle": "table 34",
    "cn": "找到钥匙来开锁",
@@ -164,6 +212,12 @@
    "bundle": "table 34",
    "cn": "寻找钥匙",
    "text": "Find the Key"
+  },
+  {
+   "key": "S|34|9|0",
+   "bundle": "table 34",
+   "cn": "眼前的星图需要被<color=red>点亮</color>，与上面代表星星的圆点交互即可点亮相应的星星。<color=red>点亮较大的星星</color>，可以带动其附近较小的星星一并被点亮。\n\n当整张星图的<u><color=red>星星全部被点亮</color></u>时，宝箱便会出现。",
+   "text": "The star chart ahead awaits <color=red>activation</color>. Interact with the dots representing stars to light them up. When you <color=red>light up larger stars</color>, the smaller ones nearby will also start to shine.\n\nThere will be a chest for you once <u><color=red>all stars on the star chart are lit</color></u>."
   },
   {
    "key": "S|34|9|1",
@@ -190,6 +244,12 @@
    "text": "Constellation Projection"
   },
   {
+   "key": "S|34|10|0",
+   "bundle": "table 34",
+   "cn": "将面前的光球<color=red>抓住</color>吧。不过光球可不会乖乖被你抓住，靠近它就会<color=red>逃跑</color>。持续追踪它，直到它疲惫为止吧。\n\n将疲惫的光球<u><color=red>抓住</color></u>时，宝箱便会出现。",
+   "text": "<color=red>Catch</color> the light orb in front of you! But it won't go down easily—the light orb will <color=red>flee</color> when approached. Keep tracking it until it tires out.\n\nThere will be a chest for you once you <u><color=red>catch</color></u> the exhausted orb."
+  },
+  {
    "key": "S|34|10|1",
    "bundle": "table 34",
    "cn": "追踪逃走的光球",
@@ -212,6 +272,12 @@
    "bundle": "table 34",
    "cn": "追踪光球",
    "text": "Track the Orb"
+  },
+  {
+   "key": "S|34|11|0",
+   "bundle": "table 34",
+   "cn": "踩上灯台，将全部平台<color=red>点亮</color>吧。灯台会随着你的靠近，逐渐变得<color=red>透明</color>。\n不用担心，<u><color=red>踩上透明的灯台，就能将它们彻底点亮了</color></u>。\n\n点亮全部的灯台后，宝箱便会出现。",
+   "text": "Step on the light platforms to <color=red>light them all up</color>. They'll become <color=red>transparent as you approach</color>.\nBut don't worry, <u><color=red>they'll be lit up for good once you step on them</color></u>.\n\nThere will be a chest for you once all platforms are lit."
   },
   {
    "key": "S|34|11|1",
@@ -238,6 +304,12 @@
    "text": "Light Up the Platforms"
   },
   {
+   "key": "S|34|12|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n投掷石头<u><color=red>命中空中的风铃</color></u>，宝箱便会出现。",
+   "text": "<color=red>Pick up a stone</color>, drag the screen to <color=red>aim</color>, and tap again to <color=red>throw</color> it.\n\nThere will be a chest for you once you <u><color=red>hit the wind chime in the air</color></u> with a stone."
+  },
+  {
    "key": "S|34|12|1",
    "bundle": "table 34",
    "cn": "丢出石头命中风铃",
@@ -260,6 +332,12 @@
    "bundle": "table 34",
    "cn": "瞄准风铃",
    "text": "Aim at the Wind Chime"
+  },
+  {
+   "key": "S|34|13|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起花盆</color>为泥土<color=red>浇水</color>，让光秃的泥土被植物<color=red>覆盖</color>。\n\n<u><color=red>整片泥土布满植物时</color></u>，宝箱便会出现。",
+   "text": "<color=red>Pick up the flowerpot</color> and <color=red>water</color> the soil to let plants <color=red>grow over</color> the barren ground.\n\nThere will be a chest for you <u><color=red>once the entire soil is covered with plants</color></u>."
   },
   {
    "key": "S|34|13|1",
@@ -286,6 +364,12 @@
    "text": "Lawn Cultivation"
   },
   {
+   "key": "S|34|14|0",
+   "bundle": "table 34",
+   "cn": "<color=red>接触圆盘</color>使其<color=red>旋转</color>，让外圈的花纹与<color=red>中心</color>对齐。\n\n<u><color=red>所有圆盘全部对齐后</color></u>，宝箱便会出现。",
+   "text": "<color=red>Touch the disc</color> to <color=red>rotate</color> it and align the outer patterns with the <color=red>center</color>.\n\nThere will be a chest for you <u><color=red>once all patterns on the disc are aligned</color></u>."
+  },
+  {
    "key": "S|34|14|1",
    "bundle": "table 34",
    "cn": "旋转圆盘拼出图案",
@@ -302,6 +386,12 @@
    "bundle": "table 34",
    "cn": "旋转圆盘",
    "text": "Rotate the Disc"
+  },
+  {
+   "key": "S|34|15|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起礼物</color>，将它们全部放进<color=red>圆圈</color>显示的范围中，小心不让礼物<color=red>跌出范围</color>。\n\n<u><color=red>将所有礼物叠放完成后</color></u>，宝箱便会出现。",
+   "text": "<color=red>Pick up the gifts</color> and place them all within the <color=red>circle</color>. Be careful <color=red>not to drop any outside</color>.\n\nThere will be a chest for you <u><color=red>once all the gifts are stacked properly</color></u>."
   },
   {
    "key": "S|34|15|1",
@@ -328,6 +418,12 @@
    "text": "Stack Gifts"
   },
   {
+   "key": "S|34|16|0",
+   "bundle": "table 34",
+   "cn": "遥控<color=red>巨大的烤串</color>，将它移动到<color=red>火焰</color>上旋转，让上面的所有食材<color=red>全部被烤熟</color>。\n\n<u><color=red>将烤串完全烤熟后</color></u>，宝箱便会出现。",
+   "text": "Use the controls to move the <color=red>giant skewer</color> over the <color=red>flame</color>, rotating it until <color=red>all ingredients are grilled</color>.\n\nThere will be a chest for you <u><color=red>once all skewers are perfectly grilled</color></u>."
+  },
+  {
    "key": "S|34|16|1",
    "bundle": "table 34",
    "cn": "将烤串上的食材全部烤熟",
@@ -350,6 +446,12 @@
    "bundle": "table 34",
    "cn": "烧烤肉串",
    "text": "Grill Skewers"
+  },
+  {
+   "key": "S|34|17|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起大小各异的食材</color>，将它们全部放进<color=red>天平</color>的两端，注意确保天平两端<color=red>重量一致</color>。\n\n<u><color=red>所有食材进入天平，同时两边重量平均时</color></u>，宝箱便会出现。",
+   "text": "<color=red>Pick up ingredients of different sizes</color> and place them on both ends of the <color=red>scale</color>. Make sure both sides are <color=red>balanced</color>.\n\nThere will be a chest for you once <u><color=red>all ingredients are placed on the scale and both sides are balanced</color></u>."
   },
   {
    "key": "S|34|17|1",
@@ -376,6 +478,12 @@
    "text": "Balance the Ingredients"
   },
   {
+   "key": "S|34|18|0",
+   "bundle": "table 34",
+   "cn": "将周围的<color=red>食材</color>拿起，按照特定的顺序串到<color=red>签子上</color>，将它们<color=red>以规整的方式</color>串在一起。\n\n当<u><color=red>所有食材都被以整齐的方式串满竹签</color></u>时，宝箱便会出现。",
+   "text": "Pick up the <color=red>ingredients</color> nearby and <color=red>skewer</color> them in a specific order, <color=red>arranging them neatly</color>.\n\nThere will be a chest for you once <u><color=red>all ingredients are neatly skewered onto the bamboo sticks</color></u>."
+  },
+  {
    "key": "S|34|18|1",
    "bundle": "table 34",
    "cn": "用竹签整齐地串起食材",
@@ -398,6 +506,12 @@
    "bundle": "table 34",
    "cn": "串起食材",
    "text": "Skewer Ingredients"
+  },
+  {
+   "key": "S|34|19|0",
+   "bundle": "table 34",
+   "cn": "踩上空中的<color=red>弹力蘑菇</color>并<color=red>高高跃起</color>。弹力蘑菇被踩后会在深色和浅色间<color=red>切换</color>。\n\n当<u><color=red>所有蘑菇都变成深色</color></u>时，宝箱便会出现。",
+   "text": "Step on the <color=red>bouncy mushrooms</color> in the air to <color=red>jump high</color>. They <color=red>switch</color> between dark and light colors when stepped on.\n\nThere will be a chest for you once <u><color=red>all mushrooms turn dark</color></u>."
   },
   {
    "key": "S|34|19|1",
@@ -448,6 +562,12 @@
    "text": "Cream Brushstroke"
   },
   {
+   "key": "S|34|21|0",
+   "bundle": "table 34",
+   "cn": "按照顺序<color=red>跳上饼干平台</color>。\n踩上错误的平台会被送回起点。\n\n按顺序跳跃<color=red>抵达终点</color>，宝箱就会出现。",
+   "text": "Jump on the <color=red>Biscuit Platforms</color> in the correct order.\nStepping on the wrong platform will send you back to the <color=red>Starting Point</color>.\n\nReach the <color=red>End</color> by jumping in order, and the <color=red>Chest</color> will appear."
+  },
+  {
    "key": "S|34|21|1",
    "bundle": "table 34",
    "cn": "按顺序踩踏跳台",
@@ -470,6 +590,12 @@
    "bundle": "table 34",
    "cn": "饼干跳台",
    "text": "Biscuit Platform"
+  },
+  {
+   "key": "S|34|22|0",
+   "bundle": "table 34",
+   "cn": "规划路线<color=red>点亮脚下的砖块</color>。 像一笔画般不要经过重复的格子。 \n\n连贯地<color=red>踩遍每一个格子</color>，宝箱就会出现。",
+   "text": "Plan your route to <color=red>light up the tiles beneath your feet</color>. Like a single stroke, do not cross any tile twice.\\n\\nStep across <color=red>every tile</color> in one continuous path, and the treasure chest will appear."
   },
   {
    "key": "S|34|22|1",

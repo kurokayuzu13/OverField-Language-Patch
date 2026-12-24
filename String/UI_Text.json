@@ -1,7 +1,7 @@
 {
- "tab": "UI_Text",
+ "tab": "UI Text",
  "language": "English",
- "count": 3332,
+ "count": 3361,
  "rows": [
   {
    "key": "Text|Text|1|0",
@@ -12,7 +12,7 @@
   {
    "key": "Text|Text|2|0",
    "bundle": "table Text",
-   "cn": "开  放  空  间",
+   "cn": "开\t\t放\t\t空\t\t间",
    "text": "open space"
   },
   {
@@ -274,6 +274,12 @@
    "text": "Area Exploration Lv.{0}"
   },
   {
+   "key": "Text|Text|46|0",
+   "bundle": "table Text",
+   "cn": "内部开发版本 严禁外传 {0}\n游戏画面经过唯一版本隐形水印处理\n如发现外传将承担法律责任和所造成的一切损失",
+   "text": "Internal Development Version. Strictly Prohibited from Distribution {0}\n\n\n\nGame footage has been processed with a unique version invisible watermark.\n\n\n\nIf unauthorized distribution is discovered, legal liability and all losses incurred will be borne."
+  },
+  {
    "key": "Text|Text|47|0",
    "bundle": "table Text",
    "cn": "挑战失败，是否返回起始点",
@@ -344,6 +350,12 @@
    "bundle": "table Text",
    "cn": "道具丢弃后将销毁,是否确认丢弃？",
    "text": "This item will be destroyed once discarded. Confirm to proceed?"
+  },
+  {
+   "key": "Text|Text|59|0",
+   "bundle": "table Text",
+   "cn": "当前探索员不擅长该武器，攻击力效果将大幅降低\n是否仍要强制装备？",
+   "text": "The current Salvager is not proficient with this Weapon. \nThe Attack Power effect will be greatly reduced.\nDo you still want to force equip it?"
   },
   {
    "key": "Text|Text|60|0",
@@ -2020,6 +2032,12 @@
    "text": "Enhancement Level"
   },
   {
+   "key": "Text|Text|341|0",
+   "bundle": "table Text",
+   "cn": "小助手\\r\n距离获得SSR探索员还差{0}次扭蛋",
+   "text": "Assistant\n\n\n\n\n\n{0} more Gacha attempts until obtaining an SSR Salvager."
+  },
+  {
    "key": "Text|Text|342|0",
    "bundle": "table Text",
    "cn": "穿戴装备",
@@ -3160,6 +3178,12 @@
    "text": "There's a <color=red>paper pinwheel</color> nearby ready for photography."
   },
   {
+   "key": "Text|Text|549|0",
+   "bundle": "table Text",
+   "cn": "恢复默认设置后需要重启游戏才能生效！\n是否恢复设置？",
+   "text": "After restoring default settings, the game must be restarted for the changes to take effect!\n\n\n\nDo you want to restore the settings?"
+  },
+  {
    "key": "Text|Text|550|0",
    "bundle": "table Text",
    "cn": "这家伙很懒什么东西都没有写下....",
@@ -3698,6 +3722,12 @@
    "bundle": "table Text",
    "cn": "剩余：{0}天",
    "text": "Time left: {0}d"
+  },
+  {
+   "key": "Text|Text|641|0",
+   "bundle": "table Text",
+   "cn": "由于技术调整，您的设备性能暂不支持本次测试体验\n建议使用设备：运行内存6GB及以上机型",
+   "text": "Due to technical adjustments, your device's performance does not currently support this Test experience.\n\n\n\nRecommended device: Models with 6GB RAM or above."
   },
   {
    "key": "Text|Text|642|0",
@@ -7774,6 +7804,12 @@
    "text": "Intimacy reaches Stage 2, unlocking the intimate tag feature."
   },
   {
+   "key": "Text|Text|2523|0",
+   "bundle": "table Text",
+   "cn": "阶段2解锁标签编辑功能，请提高亲密度!\n",
+   "text": "Phase 2 Unlock the label editing function. Please increase intimacy!"
+  },
+  {
    "key": "Text|Text|2524|0",
    "bundle": "table Text",
    "cn": "放置距离太远",
@@ -8132,6 +8168,12 @@
    "bundle": "table Text",
    "cn": "无法与未被放下的乐器交互",
    "text": "Cannot interact with an instrument that hasn't been put down."
+  },
+  {
+   "key": "Text|Text|2584|0",
+   "bundle": "table Text",
+   "cn": "【深渊普通】，【深渊困难】，【深渊极限】，都以各自难度下畸变区1~3的总成绩进行全服排名。\n【挑战排名】以挑战深渊的成绩进行全服排名。\n在深渊(极限)难度下进入排名前50可获得头衔，当排名改变时头衔也会进行改变(有1~2分钟延迟)",
+   "text": "【Abyss Normal】, 【Abyss Hard】, and 【Abyss Extreme】 all feature server-wide rankings based on your total score across Aberration Areas 1~3 in their respective difficulty.\n\n\n\n【Challenge Rankings】 use your score from 【Challenge the Abyss】 for server-wide ranking.\n\n\n\nEntering the top 50 in rankings for 【Abyss Extreme】 difficulty grants a 【Title】, which updates (with a 1-2 minute delay) whenever your ranking changes."
   },
   {
    "key": "Text|Text|2585|0",
@@ -9194,6 +9236,12 @@
    "bundle": "table UIStaticText",
    "cn": "评价奖励",
    "text": "Rating Rewards"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|466013|0",
+   "bundle": "table UIStaticText",
+   "cn": "简单\n",
+   "text": "Normal"
   },
   {
    "key": "UIStaticText|UIStaticText|466014|0",
@@ -10930,6 +10978,12 @@
    "text": "Max Level Reached"
   },
   {
+   "key": "UIStaticText|UIStaticText|742000|0",
+   "bundle": "table UIStaticText",
+   "cn": "强化消耗\n",
+   "text": "Enhancement Cost"
+  },
+  {
    "key": "UIStaticText|UIStaticText|742001|0",
    "bundle": "table UIStaticText",
    "cn": "升星",
@@ -11648,6 +11702,18 @@
    "bundle": "table UIStaticText",
    "cn": "完成",
    "text": "Complete"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|947022|0",
+   "bundle": "table UIStaticText",
+   "cn": "普\n通\n版",
+   "text": "Standard\nEdition"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|947023|0",
+   "bundle": "table UIStaticText",
+   "cn": "典\n藏\n版",
+   "text": "Deluxe\nEdition"
   },
   {
    "key": "UIStaticText|UIStaticText|947024|0",
@@ -13390,6 +13456,12 @@
    "text": "Perfect Investigation"
   },
   {
+   "key": "UIStaticText|UIStaticText|2212021|0",
+   "bundle": "table UIStaticText",
+   "cn": "选择指定区域开始活动\n调查结束后能获得各种各样的奖励",
+   "text": "Select a region to start.\nComplete the investigation for various rewards."
+  },
+  {
    "key": "UIStaticText|UIStaticText|2212022|0",
    "bundle": "table UIStaticText",
    "cn": "调查结束后能获得各种奖励，并有几率发现间隙可分享给已是好友的玩家",
@@ -13436,6 +13508,12 @@
    "bundle": "table UIStaticText",
    "cn": "完美探索",
    "text": "Perfect Exploration"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|2212030|0",
+   "bundle": "table UIStaticText",
+   "cn": "选择指定区域开始活动\n探索结束后能获得各种各样的奖励",
+   "text": "Select a region to start.\nComplete the exploration for various rewards."
   },
   {
    "key": "UIStaticText|UIStaticText|2212031|0",
@@ -14120,6 +14198,12 @@
    "bundle": "table UIStaticText",
    "cn": "探索员介绍",
    "text": "Salvager Intro"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|2557012|0",
+   "bundle": "table UIStaticText",
+   "cn": "演示\n",
+   "text": "Preview"
   },
   {
    "key": "UIStaticText|UIStaticText|2557013|0",
@@ -15206,6 +15290,12 @@
    "bundle": "table UIStaticText",
    "cn": "当前击杀掉率",
    "text": "Current Kill Drop Rate"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|3404030|0",
+   "bundle": "table UIStaticText",
+   "cn": "·空间信号：在空间探索时，过度地开启探索物资会使稳定器的性能会下降，通过信号传输到队长这边的空间信息就会遗漏，导致观测结果里资源减少（最低至10%）。信号越弱，资源越少，次日恢复。\n\n·氤转化率：在空间探索时，击倒灰物获得资源时会使得稳定器的氤元素转化率会下降，在达到一定阈值后，将导致部分空间物质无法被完全获取。转化率越低，能获取的资源越少（最低至10%），次日恢复。",
+   "text": "- Field Signal: Excessive use of exploration items during Field exploration reduces the stabilizer's performance, causing loss of data sent to the Leader, resulting in reduced resource yield (down to 10%). The weaker the signal, the fewer the gains. Signal strength recovers the next day.\n\n- Elementium Conversion Rate: Defeating Ashen Creatures for resources reduces the stabilizer's Elementium conversion rate. Some spatial matter will be inaccessible if it drops too low, leading to reduced resource yield (down to 10%). The conversion rate will not be reset until the next day."
   },
   {
    "key": "UIStaticText|UIStaticText|3404031|0",
@@ -19000,6 +19090,12 @@
    "text": "Recommended by Rota Future Tech Co."
   },
   {
+   "key": "UIStaticText|UIStaticText|7751021|0",
+   "bundle": "table UIStaticText",
+   "cn": "累积可获得<color=#f8d244><size=36>300</size></color>菱石和<color=#f8d244><size=36>2700</size></color>星石\n有效期30天!\n",
+   "text": "Up to <color=#f8d244><size=36>300</size></color> Rhombite and <color=#f8d244><size=36>2700</size></color> Starstones obtainable!\nValid for 30 days!"
+  },
+  {
    "key": "UIStaticText|UIStaticText|7751022|0",
    "bundle": "table UIStaticText",
    "cn": "购买",
@@ -19022,6 +19118,12 @@
    "bundle": "table UIStaticText",
    "cn": "月卡说明",
    "text": "About Monthly Pass"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|7751030|0",
+   "bundle": "table UIStaticText",
+   "cn": "月卡规则\n1、月卡为付费解锁特权卡，每张月卡解锁后有效期30日(加上充值当日共计30日，购买后立即获得当日奖励。\n2、月卡可叠加购买次数,月卡多次购买时，按照一张月卡有效期30日计算累加。\n3、每次购买月卡奖励分为充值【购买直接获得】和【每日登录领取】2种。\n4、月卡每日刷新领取时间跟随系统刷新时间。\n5、月卡购买后，在月卡有效期内需要登录游戏才能领取，若玩家在有效期内未登录领取奖励，天数会正常累计，但相关奖励不会返还。\n",
+   "text": "Monthly Pass Rules\n1. The Monthly Pass is a paid privilege card, valid for 30 days from activation (including the purchase day). You will receive the daily reward immediately upon purchase.\n2. You can buy multiple Monthly Passes; each purchase adds 30 days to your pass duration.\n3. Monthly Pass rewards include an instant purchase reward and daily login rewards.\n4. The daily reward of your Monthly Pass refreshes at the same time as the system.\n5. You must log in during the valid period to claim rewards. Missed days still count toward duration, but missed rewards will not be compensated."
   },
   {
    "key": "UIStaticText|UIStaticText|7751031|0",
@@ -19070,6 +19172,12 @@
    "bundle": "table UIStaticText",
    "cn": "以下是您当前持有的周边数量",
    "text": "Merchandise Currently Owned"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|7751039|0",
+   "bundle": "table UIStaticText",
+   "cn": "当期期间限定周期内仅支持统一发货，不可分批发货，\n请于<color=#FF6347>2025.06.27</color>日前填写收获地址",
+   "text": "During the current period, only combined shipping is available; split shipments are not supported.\nPlease fill in your delivery address before <color=#FF6347>2025.06.27</color>."
   },
   {
    "key": "UIStaticText|UIStaticText|7751040|0",
@@ -19130,6 +19238,12 @@
    "bundle": "table UIStaticText",
    "cn": "请输入...",
    "text": "Please enter..."
+  },
+  {
+   "key": "UIStaticText|UIStaticText|7751050|0",
+   "bundle": "table UIStaticText",
+   "cn": "请填写省/地区、城市、区/县、街道/镇\n等详细收货地址与门牌号，以免无法接收快递",
+   "text": "Please enter your full delivery address (including state/province, city, street, and apartment/house number) to ensure successful delivery."
   },
   {
    "key": "UIStaticText|UIStaticText|7751051|0",
@@ -19396,6 +19510,12 @@
    "text": "Limited-Time Challenge"
   },
   {
+   "key": "UIStaticText|UIStaticText|8129007|0",
+   "bundle": "table UIStaticText",
+   "cn": "放弃\n",
+   "text": "Give Up"
+  },
+  {
    "key": "UIStaticText|UIStaticText|8129008|0",
    "bundle": "table UIStaticText",
    "cn": "返回",
@@ -19408,6 +19528,12 @@
    "text": "World Challenge"
   },
   {
+   "key": "UIStaticText|UIStaticText|8129010|0",
+   "bundle": "table UIStaticText",
+   "cn": "放弃\n",
+   "text": "Give Up"
+  },
+  {
    "key": "UIStaticText|UIStaticText|8129011|0",
    "bundle": "table UIStaticText",
    "cn": "重置",
@@ -19418,6 +19544,12 @@
    "bundle": "table UIStaticText",
    "cn": "世界挑战",
    "text": "World Challenge"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|8129013|0",
+   "bundle": "table UIStaticText",
+   "cn": "放弃\n",
+   "text": "Give Up"
   },
   {
    "key": "UIStaticText|UIStaticText|8257000|0",
@@ -19496,6 +19628,12 @@
    "bundle": "table UIStaticText",
    "cn": "攻击力",
    "text": "ATK"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|8647001|0",
+   "bundle": "table UIStaticText",
+   "cn": "平衡值\n",
+   "text": "Balance"
   },
   {
    "key": "UIStaticText|UIStaticText|8647002|0",
@@ -19864,10 +20002,22 @@
    "text": "Rest Stop"
   },
   {
+   "key": "UIStaticText|UIStaticText|9317001|0",
+   "bundle": "table UIStaticText",
+   "cn": "使用休息站可以\n进行回复并更换角色",
+   "text": "Using Rest Stops allows\nrecovery and Salvager switching."
+  },
+  {
    "key": "UIStaticText|UIStaticText|9454000|0",
    "bundle": "table UIStaticText",
    "cn": "解除封印",
    "text": "Break the Seal"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|9454001|0",
+   "bundle": "table UIStaticText",
+   "cn": "净化所有污染水晶\n解除出口封印",
+   "text": "Cleanse all contaminated crystals\nLift the seal on the exit"
   },
   {
    "key": "UIStaticText|UIStaticText|9592000|0",
@@ -19912,6 +20062,12 @@
    "text": "Ashen Creatures"
   },
   {
+   "key": "UIStaticText|UIStaticText|10012001|0",
+   "bundle": "table UIStaticText",
+   "cn": "探索过程中会遇到各种灰物\n碰到后请积极打倒吧",
+   "text": "You will encounter various Ashen Creatures during exploration.\nDefeat them whenever you can!"
+  },
+  {
    "key": "UIStaticText|UIStaticText|10154000|0",
    "bundle": "table UIStaticText",
    "cn": "收集",
@@ -19954,10 +20110,22 @@
    "text": "Elite Monster"
   },
   {
+   "key": "UIStaticText|UIStaticText|10586001|0",
+   "bundle": "table UIStaticText",
+   "cn": "精英级别的怪物会更加难以对付\n击败后会掉落更好的素材",
+   "text": "Elite monsters are tougher to deal with,\nbut drop better materials when defeated."
+  },
+  {
    "key": "UIStaticText|UIStaticText|10732000|0",
    "bundle": "table UIStaticText",
    "cn": "翻越",
    "text": "Climb Over"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|10732001|0",
+   "bundle": "table UIStaticText",
+   "cn": "在空中靠近物体边缘时按住方向键\n可进行翻越",
+   "text": "Hold down the direction key when you are close to the edge of an object in the air to climb over it."
   },
   {
    "key": "UIStaticText|UIStaticText|10879000|0",
@@ -19988,6 +20156,12 @@
    "bundle": "table UIStaticText",
    "cn": "隐藏道路",
    "text": "Hidden Road"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|11176001|0",
+   "bundle": "table UIStaticText",
+   "cn": "有些道路平时难以被发现\n请多加留意",
+   "text": "Some paths are well hidden.\nKeep a close eye out for them!"
   },
   {
    "key": "UIStaticText|UIStaticText|11326000|0",

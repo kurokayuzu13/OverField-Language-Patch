@@ -1,7 +1,7 @@
 {
  "tab": "Global",
  "language": "English",
- "count": 566,
+ "count": 567,
  "rows": [
   {
    "key": "S|31|10000|0",
@@ -3326,6 +3326,12 @@
    "bundle": "table 31",
    "cn": "祈晴之使",
    "text": "Envoy of Clear Skies"
+  },
+  {
+   "key": "S|31|80509104|0",
+   "bundle": "table 31",
+   "cn": "身穿红衣裳，头戴黑顶帽，开口笑哈哈，夜里当向导",
+   "text": "Wears red clothes, a black hat on head,\nLaughs when open, a guide in the night."
   },
   {
    "key": "S|31|80509105|0",

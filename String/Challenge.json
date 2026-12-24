@@ -1,8 +1,14 @@
 {
  "tab": "Challenge",
  "language": "English",
- "count": 70,
+ "count": 84,
  "rows": [
+  {
+   "key": "S|35|1|0",
+   "bundle": "table 35",
+   "cn": "穿过<color=red>起点旗帜</color>，在时限内<color=red>抵达终点</color>。\n消耗的时间越短，你的评价就会越高。\n\n如果你不确定该如何抵达终点，\n跟随<color=red>金色的箭头</color>能帮你找到正确的道路。\n不过，要知道箭头指出的道路 <i><u><color=red>永远不是最佳选择</color></u></i>。",
+   "text": "Pass through the <color=red>banner at the starting point</color> and <color=red>reach the finish line</color> within the time limit.\n\nThe less time you take, the higher your rating.\n\n\n\nIf you're unsure how to reach the goal—\n\nJust follow the <color=red>golden arrows</color> to find the correct path.\n\nBut remember—<i><u><color=red>the arrows never show the fastest route</color></u></i>."
+  },
   {
    "key": "S|35|1|1",
    "bundle": "table 35",
@@ -32,6 +38,12 @@
    "bundle": "table 35",
    "cn": "限时赛跑",
    "text": "Race Against Time"
+  },
+  {
+   "key": "S|35|2|0",
+   "bundle": "table 35",
+   "cn": "<color=red>金色星星</color>散布在你的周围，在时限内<color=red>收集它们</color>。\n消耗的时间越短，你的评价就会越高。\n\n仔细寻找、<color=red>不要错过星星</color>，否则你会<u><i><color=red>无法完成挑战</color></i></u>。",
+   "text": "<color=red>Golden stars</color> are scattered around you—<color=red>collect them</color> within the time limit.\n\nThe less time you take, the higher your rating.\n\n\n\nSearch carefully and <color=red>don't miss any stars</color>, or you <u><i><color=red>won't be able to complete the challenge</color></i></u>."
   },
   {
    "key": "S|35|2|1",
@@ -64,6 +76,12 @@
    "text": "Collect Stars"
   },
   {
+   "key": "S|35|3|0",
+   "bundle": "table 35",
+   "cn": "经过所有<color=red>加速环</color>，并在时限内<color=red>抵达终点</color>。\n消耗的时间越短，你的评价就会越高。\n\n利用加速环的<color=red>加速效果</color>，也许可以跨越一些<u><i><color=red>平时无法跳过的缝隙</color></i></u>。\n如果你找不到它们，可以跟随屏幕的箭头来定位下一个加速环。",
+   "text": "Go through every <color=red>speed boost ring</color> and <color=red>reach the finish line</color> within the time limit.\n\nThe less time you take, the higher your rating.\n\n\n\nUse those rings' <color=red>speed boost</color> to <u><i><color=red>cross gaps that you usually can't</color></i></u>.\n\nIf you lose your way, just follow the arrows on the screen to locate the next speed boost ring."
+  },
+  {
    "key": "S|35|3|1",
    "bundle": "table 35",
    "cn": "无",
@@ -92,6 +110,12 @@
    "bundle": "table 35",
    "cn": "加速跑酷",
    "text": "Speedrun Challenge"
+  },
+  {
+   "key": "S|35|4|0",
+   "bundle": "table 35",
+   "cn": "用<color=red>任何方式</color>攻击气球，将它们<color=red>打破</color>。\n消耗的时间越短，你的评价就会越高。\n\n有些<i><u><color=red>大范围技能可以打破多个气球</color></u></i>，多多利用来提高效率吧。",
+   "text": "Attack the balloons <color=red>however you like</color>—just <color=red>pop</color> them.\n\nThe less time you take, the higher your rating.\n\n\n\nCertain <i><u><color=red>AoE skills can burst many balloons at once</color></u></i>—use them well for better efficiency!"
   },
   {
    "key": "S|35|4|1",
@@ -124,6 +148,12 @@
    "text": "Pop Balloons"
   },
   {
+   "key": "S|35|5|0",
+   "bundle": "table 35",
+   "cn": "在<color=red>时限内收集</color>所有<color=red>音符</color>吧！每收集一组8个音符，会让下一组音符出现。\n\n<i><u><color=red>按照顺序收集一组音符</color></u></i>，会获得额外的时间奖励。",
+   "text": "Collect all the <color=red>musical notes</color> <color=red>within the time limit</color>! Each time you gather a set of 8 notes, the next set will appear.\n\n\n\n<i><u><color=red>Follow the order when collecting notes</color></u></i> to get extra time!"
+  },
+  {
    "key": "S|35|5|1",
    "bundle": "table 35",
    "cn": "无",
@@ -152,6 +182,12 @@
    "bundle": "table 35",
    "cn": "收集音符",
    "text": "Collect Musical Notes"
+  },
+  {
+   "key": "S|35|6|0",
+   "bundle": "table 35",
+   "cn": "触发平台上的<color=red>法阵</color>，会召唤<color=red>下一个浮空平台</color>。\n在时限内<color=red>抵达最终的大法阵</color>。\n消耗的时间越短，你的评价就会越高。\n\n无法从一个平台直接跳到下一个时，\n也可以<i><u><color=red>使用场景中的物体作为落脚点</color></u></i>。",
+   "text": "Trigger the <color=red>magic array</color> on the platform to summon <color=red>the next floating platform</color>.\n\n<color=red>Race to the last array</color> before time runs out.\n\nThe less time you take, the higher your rating.\n\n\n\nWhen you can't jump directly from one platform to the next—\n\n<i><u><color=red>Try using objects in the scene as stepping stones</color></u></i>."
   },
   {
    "key": "S|35|6|1",
@@ -184,6 +220,12 @@
    "text": "Floating Platform"
   },
   {
+   "key": "S|35|7|0",
+   "bundle": "table 35",
+   "cn": "收集第一个<color=red>光球</color>后，<color=red>石灯会开始发射光环来阻止你</color>。\n在时限内<color=red>收集所有光球</color>，同时尽可能不要碰到<color=red>光环</color>吧。\n被光环击中会减少挑战的剩余时间，完成时，剩余的时间越多，你的评价就会越高。\n\n使用闪避来<i><u><color=red>完美闪避光环可以增加剩余时间</color></u></i>，活用这一点来提高成绩吧。",
+   "text": "After collecting the first <color=red>light orb</color>, <color=red>the stone lanterns will start firing light rings to stop you</color>.\n\n<color=red>Collect all light orbs</color> within the time limit while avoiding the <color=red>light rings</color>.\n\nGetting hit by a ring reduces your remaining time. The more time you have left at the end, the higher your rating.\n\n\n\nUse your dodge skill to <i><u><color=red>slip past the rings perfectly—it'll even reward you with bonus time</color></u></i>, boosting your final rating!"
+  },
+  {
    "key": "S|35|7|1",
    "bundle": "table 35",
    "cn": "无",
@@ -212,6 +254,12 @@
    "bundle": "table 35",
    "cn": "闪避光环",
    "text": "Dodge Light Rings"
+  },
+  {
+   "key": "S|35|8|0",
+   "bundle": "table 35",
+   "cn": "靠近追逐、<color=red>抓住逃跑的闪光</color>吧。\n虽然闪光也许比你更快，但它的<color=red>逃跑路径是固定</color>的。\n<u><color=red>通过预判闪光的前进方向</color></u>，在路径上拦截它吧。\n\n闪光被抓住后，就会变成宝箱。",
+   "text": "Approach and <color=red>chase down the fleeing Glimmer</color>.\n\nThe Glimmer may be faster than you, but <color=red>its escape path is fixed</color>.\n\n<u><color=red>Predict the Glimmer's movement</color></u> and intercept it along its path.\n\n\n\nOnce caught, the Glimmer turns into a chest."
   },
   {
    "key": "S|35|8|1",
@@ -244,6 +292,12 @@
    "text": "Chase the Glimmer"
   },
   {
+   "key": "S|35|9|0",
+   "bundle": "table 35",
+   "cn": "拿起葫芦、<color=red>将地上的食材清扫</color>得一干二净吧。\n\n<i><u><color=red>将食材全部吸入葫芦</color></u></i>后，葫芦就会变成宝箱。",
+   "text": "Pick up the gourd and <color=red>clean up all the ingredients on the ground</color>.\n\n\n\n<i><u><color=red>Once all the ingredients are sucked into the gourd</color></u></i>, it will turn into a chest."
+  },
+  {
    "key": "S|35|9|1",
    "bundle": "table 35",
    "cn": "无",
@@ -272,6 +326,12 @@
    "bundle": "table 35",
    "cn": "吸收食材",
    "text": "Suck up Ingredients"
+  },
+  {
+   "key": "S|35|10|0",
+   "bundle": "table 35",
+   "cn": "跳上白色的瓷盘会让其逐渐缩小、直到消失<color=red>当所有白色磁盘消失时</color>宝箱就会出现。\n\n如果<i><u><color=red>站上黑色铁盘，倒计时会急速减少</color></u></i>，为了更好的成绩，避免站上<i><u><color=red>黑色铁盘</color></u></i>吧。",
+   "text": "Leap atop a white plate to make it shrink and eventually disappear. There will be a chest for you <color=red>once all white plates are gone</color>.\n\n\n\n<i><u><color=red>Standing on a black plate will rapidly drain the timer</color></u></i>—avoid <i><u><color=red>black plates</color></u></i> if you want a high score!"
   },
   {
    "key": "S|35|10|1",
@@ -304,6 +364,12 @@
    "text": "Time on the Plates"
   },
   {
+   "key": "S|35|11|0",
+   "bundle": "table 35",
+   "cn": "将出现的气球<color=red>全数打破</color>吧。所有气球都被破坏后，宝箱就会出现。\n\n金色的气球含有爆炸物，因此如果能将其击破，<i><u><color=red>就会连带所有周围的气球一起被破坏</color></u></i>。",
+   "text": "<color=red>Pop all the balloons</color> that appear. There will be a chest for you once they're all popped.\n\n\n\nGolden balloons explode when popped, <i><u><color=red>taking out all nearby balloons</color></u></i>."
+  },
+  {
    "key": "S|35|11|1",
    "bundle": "table 35",
    "cn": "无",
@@ -332,6 +398,12 @@
    "bundle": "table 35",
    "cn": "爆炸气球",
    "text": "Explosive Balloons"
+  },
+  {
+   "key": "S|35|12|0",
+   "bundle": "table 35",
+   "cn": "将所有松饼<color=red>搬运至终点</color>的盘子吧。\n\n你可以一次搬起多个松饼来提高效率，但高处的松饼<i><u><color=red>会更容易掉下来</color></u></i>。",
+   "text": "Carry all the pancakes to the plate at the <color=red>destination</color>!\n\n\n\nYou can carry multiple pancakes at once to improve efficiency, but the ones higher up <i><u><color=red>are more likely to fall</color></u></i>."
   },
   {
    "key": "S|35|12|1",
@@ -364,6 +436,12 @@
    "text": "Carry Pancakes"
   },
   {
+   "key": "S|35|13|0",
+   "bundle": "table 35",
+   "cn": "连续捶打雪人，<color=red>将它从大打小</color>吧。\n\n如果使用<i><u><color=red>多段伤害的技能</color></u></i>或武器，能够显著提升效率。",
+   "text": "Keep hitting the Snowman repeatedly to <color=red>shrink it from big to small</color>.\\n\\nUsing <i><u><color=red>multi-hit skills</color></u></i> or weapons will greatly improve efficiency."
+  },
+  {
    "key": "S|35|13|1",
    "bundle": "table 35",
    "cn": "无",
@@ -392,6 +470,12 @@
    "bundle": "table 35",
    "cn": "连击雪熊",
    "text": "Combo Snowman"
+  },
+  {
+   "key": "S|35|99991|0",
+   "bundle": "table 35",
+   "cn": "<color=red>因结晶</color>散布在你的周围，在时限内<color=red>收集它们</color>。\n\n仔细寻找、<color=red>不要错过水晶</color>，否则你会<u><i><color=red>无法完成挑战</color></i></u>。",
+   "text": "<color=red>Stein Crystals</color> are scattered around you—<color=red>collect them</color> within the time limit.\n\nSearch carefully and <color=red>don't miss any crystals</color>, or you <u><i><color=red>won't be able to complete the challenge</color></i></u>."
   },
   {
    "key": "S|35|99991|1",

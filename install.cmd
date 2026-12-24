@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableExtensions
-title OverField English Patch v0.4.1
+title OverField English Patch v0.5
 set "ROOT=%~dp0"
 set "GAME=%~1"
 
@@ -15,6 +15,7 @@ if not defined GAME exit /b 1
 :havegame
 set "GAME=%GAME:"=%"
 if not exist "%GAME%\launcher.exe" goto badgame
+if not exist "%~dp0bundles\" goto nobundles
 if not exist "%GAME%\launcher_Data\yoo\DefaultPackage\ManifestFiles\PackageManifest_DefaultPackage.version" goto badgame
 
 where py >nul 2>nul
@@ -32,6 +33,16 @@ echo or the Microsoft Store, then run this file again.
 pause
 exit /b 1
 
+:nobundles
+echo.
+echo ERROR: this patch folder has no bundles directory.
+echo        It looks like the small installer-only zip was extracted.
+echo        Extract the full zip ^(or the .7z package^) instead - it
+echo        contains both install.cmd and the bundles directory.
+echo Nothing was changed.
+pause
+exit /b 1
+
 :badgame
 echo ERROR: %GAME% is not an OverField game folder
 echo        ^(launcher.exe / launcher_Data\yoo\DefaultPackage\ManifestFiles not found^).
@@ -40,7 +51,18 @@ exit /b 1
 
 :runcheck
 cd /d "%ROOT%"
-%PY% install.py --game "%GAME%" --check --human
+rem Probe-only mode. Exit 0 = game closed, 1 = game running, 2 = probe failed.
+rem The probe is scoped to this game folder, so another launcher.exe elsewhere
+rem on the machine cannot cancel the install.
+%PY% install.py --process-state --game "%GAME%" >nul 2>nul
+if %errorlevel%==1 goto gamerunning
+if %errorlevel%==2 goto processunknown
+
+echo WARNING: CLOSE OVERFIELD BEFORE CONTINUING.
+echo          The patch overwrites bundle files the game keeps open. If the
+echo          game is running, install and restore are cancelled.
+echo.
+%PY% install.py --game "%GAME%" --check --human --progress
 if not %errorlevel%==0 goto checkfail
 
 echo.
@@ -60,8 +82,25 @@ pause
 exit /b 1
 
 :checkfail
+
+:checkfail
 echo.
 echo Check FAILED. The patch was NOT applied. Nothing was changed.
+pause
+exit /b 1
+
+:gamerunning
+echo.
+echo CANCELED: OverField is still running.
+echo Close launcher.exe / OverField.exe completely, then run this file again.
+echo Nothing was changed.
+pause
+exit /b 1
+
+:processunknown
+echo.
+echo CANCELED: could not verify whether OverField is running.
+echo Close the game, then run this file again. Nothing was changed.
 pause
 exit /b 1
 
@@ -73,10 +112,11 @@ exit /b 0
 :doinstall
 echo.
 echo Installing (overwriting) the English patch ...
-%PY% install.py --game "%GAME%" --apply --human
+echo Progress bar below: [ 50%%]############### means half done.
+%PY% install.py --game "%GAME%" --apply --human --progress
 echo.
 if %errorlevel%==0 (
-    echo PATCHING SUCCESS : OverField-En-Patch-v0.4.1
+    echo PATCHING SUCCESS : English Patch v0.5
     echo.
     echo APPLIED. Start OverField to verify.
 ) else (
@@ -94,7 +134,7 @@ echo   %BACKUP%
 echo.
 choice /c YN /m "Restore this backup and remove the patch"
 if errorlevel 2 goto quit
-%PY% install.py --game "%GAME%" --restore "%BACKUP%" --human
+%PY% install.py --game "%GAME%" --restore "%BACKUP%" --human --progress
 echo.
 if %errorlevel%==0 (
     echo RESTORED. The original bundle files active now.

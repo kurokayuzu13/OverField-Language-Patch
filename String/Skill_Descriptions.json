@@ -1,7 +1,7 @@
 {
- "tab": "Skill_Descriptions",
+ "tab": "Skill Descriptions",
  "language": "English",
- "count": 3082,
+ "count": 3092,
  "rows": [
   {
    "key": "S|17|1000|0",
@@ -9676,10 +9676,22 @@
    "text": "Skill Name"
   },
   {
+   "key": "S|17|40420000|1",
+   "bundle": "table 17",
+   "cn": "魔女休息中：射击系、力场系伤害提升6.1%。每当角色普通技能命中时，会叠加1层伤害加成，在3秒内，每有一层伤害提升2.385%，若使该技能以外方法对敌方造成伤害时，该效果立刻清除，伤害加成最多可以叠加20层。",
+   "text": "Gotcha!: Increases Ranged and Forcefield DMG by 11%.\nGrow Tall!: When [Millia] equips this Imprint, the effect of [Gotcha!] is multiplied by 1.5× for 10s after receiving healing."
+  },
+  {
    "key": "S|17|40420001|0",
    "bundle": "table 17",
    "cn": "技能名",
    "text": "Skill Name"
+  },
+  {
+   "key": "S|17|40420001|1",
+   "bundle": "table 17",
+   "cn": "魔女休息中：射击系、力场系伤害提升7.1%。每当角色普通技能命中时，会叠加1层伤害加成，在3秒内，每有一层伤害提升2.785%，若使该技能以外方法对敌方造成伤害时，该效果立刻清除，伤害加成最多可以叠加20层。",
+   "text": "Gotcha!: Increases Ranged and Forcefield DMG by 12%.\nGrow Tall!: When [Millia] equips this Imprint, the effect of [Gotcha!] is multiplied by 1.5× for 10s after receiving healing."
   },
   {
    "key": "S|17|40420002|0",
@@ -9688,16 +9700,34 @@
    "text": "Skill Name"
   },
   {
+   "key": "S|17|40420002|1",
+   "bundle": "table 17",
+   "cn": "魔女休息中：射击系、力场系伤害提升8.2%。每当角色普通技能命中时，会叠加1层伤害加成，在3秒内，每有一层伤害提升3.18%，若使该技能以外方法对敌方造成伤害时，该效果立刻清除，伤害加成最多可以叠加20层。",
+   "text": "Gotcha!: Increases Ranged and Forcefield DMG by 13%.\nGrow Tall!: When [Millia] equips this Imprint, the effect of [Gotcha!] is multiplied by 1.5× for 10s after receiving healing."
+  },
+  {
    "key": "S|17|40420003|0",
    "bundle": "table 17",
    "cn": "技能名",
    "text": "Skill Name"
   },
   {
+   "key": "S|17|40420003|1",
+   "bundle": "table 17",
+   "cn": "魔女休息中：射击系、力场系伤害提升9.2%。每当角色普通技能命中时，会叠加1层伤害加成，在3秒内，每有一层伤害提升3.58%，若使该技能以外方法对敌方造成伤害时，该效果立刻清除，伤害加成最多可以叠加20层。",
+   "text": "Gotcha!: Increases Ranged and Forcefield DMG by 14%.\nGrow Tall!: When [Millia] equips this Imprint, the effect of [Gotcha!] is multiplied by 1.5× for 10s after receiving healing."
+  },
+  {
    "key": "S|17|40420004|0",
    "bundle": "table 17",
    "cn": "技能名",
    "text": "Skill Name"
+  },
+  {
+   "key": "S|17|40420004|1",
+   "bundle": "table 17",
+   "cn": "魔女休息中：射击系、力场系伤害提升10.2%。每当角色普通技能命中时，会叠加1层伤害加成，在3秒内，每有一层伤害提升3.975%，若使该技能以外方法对敌方造成伤害时，该效果立刻清除，伤害加成最多可以叠加20层。",
+   "text": "Gotcha!: Increases Ranged and Forcefield DMG by 15%.\nGrow Tall!: When [Millia] equips this Imprint, the effect of [Gotcha!] is multiplied by 1.5× for 10s after receiving healing."
   },
   {
    "key": "S|17|40430000|0",
@@ -12496,10 +12526,22 @@
    "text": "Skill Name"
   },
   {
+   "key": "S|17|40990000|1",
+   "bundle": "table 17",
+   "cn": "印象：周围每存在一个敌人提升5%攻击力，该效果最多可叠加5层。\n风暴：当角色对敌人造成击飞时，额外对该敌人发起一次相当于角色攻击力150%的伤害，且在10秒内使[印象]效果翻倍。",
+   "text": "Imprint: Grants a 5% ATK boost for each nearby enemy, up to 5 stacks.\nStorm: When breaking a target, the character deals extra DMG equal to 150% ATK and doubles the [Imprint]'s effect for 10s."
+  },
+  {
    "key": "S|17|40990001|0",
    "bundle": "table 17",
    "cn": "技能名",
    "text": "Skill Name"
+  },
+  {
+   "key": "S|17|40990001|1",
+   "bundle": "table 17",
+   "cn": "印象：周围每存在一个敌人提升6%攻击力，该效果最多可叠加5层。\n风暴：当角色对敌人造成击飞时，额外对该敌人发起一次相当于角色攻击力160%的伤害，且在10秒内使[印象]效果翻倍。",
+   "text": "Imprint: Grants a 6% ATK boost for each nearby enemy, up to 5 stacks.\nStorm: When breaking a target, the character deals extra DMG equal to 160% ATK and doubles the [Imprint]'s effect for 10s."
   },
   {
    "key": "S|17|40990002|0",
@@ -12508,16 +12550,34 @@
    "text": "Skill Name"
   },
   {
+   "key": "S|17|40990002|1",
+   "bundle": "table 17",
+   "cn": "印象：周围每存在一个敌人提升7%攻击力，该效果最多可叠加5层。\n风暴：当角色对敌人造成击飞时，额外对该敌人发起一次相当于角色攻击力170%的伤害，且在10秒内使[印象]效果翻倍。",
+   "text": "Imprint: Grants a 7% ATK boost for each nearby enemy, up to 5 stacks.\nStorm: When breaking a target, the character deals extra DMG equal to 170% ATK and doubles the [Imprint]'s effect for 10s."
+  },
+  {
    "key": "S|17|40990003|0",
    "bundle": "table 17",
    "cn": "技能名",
    "text": "Skill Name"
   },
   {
+   "key": "S|17|40990003|1",
+   "bundle": "table 17",
+   "cn": "印象：周围每存在一个敌人提升8.5%攻击力，该效果最多可叠加5层。\n风暴：当角色对敌人造成击飞时，额外对该敌人发起一次相当于角色攻击力185%的伤害，且在10秒内使[印象]效果翻倍。",
+   "text": "Imprint: Grants an 8.5% ATK boost for each nearby enemy, up to 5 stacks.\nStorm: When breaking a target, the character deals extra DMG equal to 185% ATK and doubles the [Imprint]'s effect for 10s."
+  },
+  {
    "key": "S|17|40990004|0",
    "bundle": "table 17",
    "cn": "技能名",
    "text": "Skill Name"
+  },
+  {
+   "key": "S|17|40990004|1",
+   "bundle": "table 17",
+   "cn": "印象：周围每存在一个敌人提升10%攻击力，该效果最多可叠加5层。\n风暴：当角色对敌人造成击飞时，额外对该敌人发起一次相当于角色攻击力200%的伤害，且在10秒内使[印象]效果翻倍。",
+   "text": "Imprint: Grants a 10% ATK boost for each nearby enemy, up to 5 stacks.\nStorm: When breaking a target, the character deals extra DMG equal to 200% ATK and doubles the [Imprint]'s effect for 10s."
   },
   {
    "key": "S|17|41000000|0",

@@ -1,7 +1,7 @@
 {
  "tab": "Help",
  "language": "English",
- "count": 9,
+ "count": 18,
  "rows": [
   {
    "key": "S|61|1001|0",
@@ -10,10 +10,22 @@
    "text": "Event Guide"
   },
   {
+   "key": "S|61|1001|1",
+   "bundle": "table 61",
+   "cn": " <b>活动概述：</b> \n 火锅季节来啦！本次活动的主题是<b><color=#FF6347>火锅</color></b>！大家需要收集素材制作<b>火锅素材包</b>，倒入罗塔花园的大火锅中，获取<b><color=#FF6347>迷你小火锅</color></b>，在活动商店兑换各种超值奖励。 \n\n <b>活动内容：</b> \n\n <b>1. 材料收集：</b> \n 你需要收集以下三种火锅素材： \n   <b><color=#FF6347>火锅底料</color></b> \n   <b><color=#FF6347>蔬菜拼盘</color></b> \n   <b><color=#FF6347>鲜切肉片</color></b> \n \n 材料的获取途径有三种： \n   \n   <b>场景副本与遭遇战宝箱</b> \n   <b>完成日常任务</b> \n   <b>参与活动副本</b> \n\n 每种途径都会掉落一定的材料，不过每种途径的掉落比例会有所不同，大家可以根据自己的需求来选择获取方式。 \n\n <b>2. 迷你小火锅获取：</b> \n将收集到的三种材料合成为<b>火锅素材包</b>，然后来到<b><color=#FF6347>罗塔花园</color></b>的火锅舞台中央，将材料倒入两侧的大汤锅中，就能获得<b><color=#FF6347>迷你小火锅</color></b>！它将作为你兑换活动奖励的道具！ \n\n <b>3. 活动副本「蒸香笼屉」：</b> \n 在活动期间的每日任务中，你每天都可以领取3张<b>活动副本挑战券</b>。副本机制如下： \n \n     挑战副本中的强力BOSS<b><color=#FF6347>【巨型红袍狮头】</color></b>！ \n     击败它后，开启宝箱获取丰厚奖励！ \n     BOSS拥有强大的减伤效果，并且会进行远程冲锋攻击！ \n     副本中随机分布有<b><color=#FF6347>陷阱机关</color></b>，不仅对你有伤害，BOSS也会受到影响！ \n \n <b>战斗技巧：</b>当BOSS冲锋时，触发机关能让BOSS答复掉血并进入<b><color=#FF6347>Break状态</color></b>，期间BOSS会短暂失去减伤效果，这时候千万不要错过攻击机会！ \n\n <b>注意</b>：每次击败BOSS并开启宝箱后，副本挑战券将会被消耗。 \n\n <b>4. 活动商店：</b> \n 活动期间，<b><color=#FF6347>火锅舞台旁的寅</color></b>会为你提供商品兑换和副本入口。 \n\n 希望大家在这次火锅盛宴中玩得开心，收获满满，别忘了多多参与副本和材料收集活动！ \n\n <b>祝你们好运，火锅吃起来！</b> ",
+   "text": "<b>Event Overview:</b> \nThe season of <b><color=#FF6347>Hot Pot</color></b> is here! In this sizzling event, you'll collect ingredients to craft <b>Hot Pot Ingredient Packs</b>, pour them into the giant Hot Pot in the Rota Garden to claim <b><color=#FF6347>Mini Hot Pots</color></b>, which can be exchanged for great rewards in the Event Shop. \n\n <b>Event Content:</b> \n\n <b>1. Ingredient Collection:</b> \n You'll need to collect the following three hot pot ingredients: \n   <b><color=#FF6347>Hot Pot Soup Base</color></b> \n   <b><color=#FF6347>Vegetable Platter</color></b> \n   <b><color=#FF6347>Fresh Meat Slices </color></b> \n \n There are three ways to obtain ingredients: \n   \n   <b>Scene dungeons and Encounter Battle chests</b> \n   <b>Complete daily quests</b> \n   <b>Participate in event dungeons</b> \n\nEach way yields a different amount of ingredients. Adjust your strategy based on your needs to maximize the efficiency. \n\n <b>2. How to Get Mini Hot Pots:</b> \nCombine the three ingredients collected into a <b>Hot Pot Ingredient Pack</b>. Head to the hotpot stage at the center of the <b><color=#FF6347>Rota Garden</color></b> and pour the ingredients into the giant soup pots on either side to get a <b><color=#FF6347>Mini Hot Pot</color></b>, which can be exchanged for event rewards! \n\n <b>3. Event Dungeon [Fragrant Steamer]:</b> \n During the event, you can claim 3 <b>event dungeon challenge tickets</b> per day through daily quests. Dungeon Gameplay: \n \n     Face off against the powerful dungeon Boss: <b><color=#FF6347>[Giant Crimson Lionhead]</color></b>! \n     Defeat it to open a treasure chest and claim rich rewards! \n     This Boss boasts high damage resistance and is able to launch long-range charge attacks! \n     <b><color=#FF6347>Traps</color></b> are randomly scattered in the dungeon—they can deal damage to both you and the Boss! \n \n <b>Battle Tip:</b> When the Boss charges toward you, trigger traps to make it lose a huge amount of HP and fall into the <b><color=#FF6347>Break state</color></b>, temporarily losing its DMG reduction—that's your moment to strike! \n\n<b>Note</b>: A challenge ticket is consumed each time you defeat the Boss and open the chest. \n\n <b>4. Event Shop:</b> \nDuring the event, <b><color=#FF6347>Jean by the Hot Pot Stage</color></b> will handle both reward exchanges and dungeon entry. \n\n Have fun in the hot pot carnival and stock up on goodies! Don't forget to join the dungeons and ingredient collection events! \n\n<b>Good luck and enjoy your hot pot!</b>"
+  },
+  {
    "key": "S|61|1002|0",
    "bundle": "table 61",
    "cn": "扫荡指南",
    "text": "Raid Guide"
+  },
+  {
+   "key": "S|61|1002|1",
+   "bundle": "table 61",
+   "cn": "升级道具不足的时候，可以通过消耗星石或者体力直接快速获取材料。\n\n星石获取：直接委托特级资源部以<b><color=#FF6347>最优效率代</color></b>为工作，不会随着玩家等级产生变化。\n\n体力获取：委托初级资源部获取材料。<b><color=#FF6347>随玩家等级</color></b> 达到以下等级时，资源部效率会有所提升（<b><color=#FF6347>所需体力减少</color></b>）。\n   金币、经验：1、10、15、20、25、30、35\n   突破手册：1、20、30、35\n   新月石、暗月石：1、20、30",
+   "text": "When you lack upgrade items, you can quickly obtain materials by consuming Starstones or Stamina.\n\nStarstones: Directly commission the Premium Resources Department to work in the <b><color=#FF6347>Optimal Efficiency Proxy</color></b> mode. The efficiency does not change with the player's level.\n\nStamina: Commission the Basic Resources Department to obtain materials. When the <b><color=#FF6347>player's level</color></b> reaches the following levels, the Resources Department's efficiency will improve (<b><color=#FF6347>Stamina cost is reduced</color></b>).\n   gold, EXP: 1, 10, 15, 20, 25, 30, 35\n   Breakthrough Handbook: 1, 20, 30, 35\n   New Moonstone, Dark Moonstone: 1, 20, 30"
   },
   {
    "key": "S|61|1003|0",
@@ -22,10 +34,22 @@
    "text": "Gifting Guide"
   },
   {
+   "key": "S|61|1003|1",
+   "bundle": "table 61",
+   "cn": "直购商品赠送限制：①列表只显示<b><color=#FF6347>已经将该商品添加进心愿单</color></b>的好友 ②好友<b><color=#FF6347>亲密度需≥100</color></b> ③互为好友<b><color=#FF6347>≥1天</color></b>\n菱石商品赠送限制：①列表只显示<b><color=#FF6347>已经将该商品添加进心愿单</color></b>的好友 ②好友<b><color=#FF6347>亲密度需≥1000</color></b> ③互为好友<b><color=#FF6347>≥1天</color></b> ④每周最多可赠送3个菱石商品，上限每周一凌晨5:00重置\n\n赠送成功：当赠送成功后，<b><color=#FF6347>系统将以附件形式发送邮件给被赠送方</color></b>，并会有赠送成功的邮件发送给赠送方。\n\n重复赠送：当赠送支付过程中，<b><color=#FF6347>对方已购买或收到其他玩家赠送该商品</color></b>的情况下，直购商品会<b><color=#FF6347>转化为等价菱石</color></b>，菱石商品会<b><color=#FF6347>转化为等额星石</color></b>，以邮件形式发送给被赠方。\n\n商品过期：当赠送商品为限时商品，被赠方上线时该商品已下架，直购商品会<b><color=#FF6347>转化为等价菱石</color></b>，菱石商品会<b><color=#FF6347>转化为等额星石</color></b>，以邮件形式发送给被赠方。",
+   "text": "Direct-Purchase Item Gift Restrictions: ① The list only shows <b><color=#FF6347>Friends who have already added this item to their Wish List</color></b> ② The Friend's <b><color=#FF6347>Intimacy must be ≥100</color></b> ③ You must have been Friends with each other for <b><color=#FF6347>≥1 day</color></b>\\nRhombus Stone Item Gift Restrictions: ① The list only shows <b><color=#FF6347>Friends who have already added this item to their Wish List</color></b> ② The Friend's <b><color=#FF6347>Intimacy must be ≥1000</color></b> ③ You must have been Friends with each other for <b><color=#FF6347>≥1 day</color></b> ④ Up to 3 Rhombus Stone items can be gifted per week; the limit resets every Monday at 5:00 AM\\n\\nGift Successful: Once a gift is sent successfully, <b><color=#FF6347>the System will send a Mail with the item attached to the recipient</color></b>, and a gift-success Mail will be sent to the sender.\\n\\nDuplicate Gift: If, during the gifting payment process, <b><color=#FF6347>the recipient has already purchased or received the same item as a gift from another player</color></b>, direct-purchase items will be <b><color=#FF6347>converted to an equal value of Rhombus Stones</color></b>, and Rhombus Stone items will be <b><color=#FF6347>converted to an equal amount of Starstones</color></b>, and sent to the recipient by Mail.\\n\\nItem Expired: If the gifted item is a limited-time item and has been removed from sale by the time the recipient logs in, direct-purchase items will be <b><color=#FF6347>converted to an equal value of Rhombus Stones</color></b>, and Rhombus Stone items will be <b><color=#FF6347>converted to an equal amount of Starstones</color></b>, and sent to the recipient by Mail."
+  },
+  {
    "key": "S|61|1004|0",
    "bundle": "table 61",
    "cn": "深渊排名指南",
    "text": "Abyss Ranking Guide"
+  },
+  {
+   "key": "S|61|1004|1",
+   "bundle": "table 61",
+   "cn": "【深渊普通】，【深渊困难】，【深渊极限】，都以各自难度下畸变区1~3的总成绩进行全服排名。\n【挑战排名】以挑战深渊的成绩进行全服排名。\n在深渊【极限】难度下进入排名前50可获得头衔，当排名改变时头衔也会进行改变(有1~2分钟延迟)",
+   "text": "【Abyss Normal】, 【Abyss Hard】, and 【Abyss Extreme】 are ranked server-wide based on the total scores of Aberration Areas 1~3 at their respective difficulty levels.\n【Challenge Rankings】are determined by server-wide rankings based on performance in 【Challenge the Abyss】.\nPlayers who rank in the top 50 in 【Abyss Extreme】 difficulty will receive a 【Title】, which will update with rank changes (with a 1~2 minute delay)."
   },
   {
    "key": "S|61|1005|0",
@@ -34,10 +58,22 @@
    "text": "United Calculation Guide"
   },
   {
+   "key": "S|61|1005|1",
+   "bundle": "table 61",
+   "cn": "每日获得3张【演算凭证】，进行挑战时消耗1张，每日5点重置【演算凭证】。\n开启挑战后需在【1小时内】完成挑战。\n挑战期间可以用任意数量的队伍进行攻略，但每位探索员仅能上场1次。\n已上场探索员的装备将进入锁定状态，无法修改；挑战结束后，锁定自动解除。\n挑战结束后获得对应难度评价，【总评价】为各难度评价之和，若达成更优成绩将更新记录。\n系统将依据【总评价】进行全服段位排名，演算截止日期后将按最终排名发放对应奖励。\n总评价达到目标后也可以通过【奖励详情】获取对应奖励",
+   "text": "[Acquire 3 [Boss Challenge Tickets] daily, consuming 1 ticket per challenge attempt. [Boss Challenge Tickets] reset daily at 5:00.\nOnce a challenge is initiated, it must be completed [Within 1 hour].\nAny number of parties can be used to tackle the challenge during the event, but each Salvager can only be deployed once.\nThe equipment of deployed Salvagers will become locked and cannot be modified; the lock is automatically removed after the challenge concludes.\nUpon challenge completion, you will receive a rating corresponding to the difficulty. The [Overall Rating] is the sum of ratings from all difficulties, and will be updated if a better score is achieved.\nThe system will rank all players server-wide based on their [Overall Rating]. Corresponding rewards will be distributed based on the final rankings after the calculation period ends.\nOnce the target Overall Rating is achieved, corresponding rewards can also be claimed via [Reward Details]."
+  },
+  {
    "key": "S|61|1006|0",
    "bundle": "table 61",
    "cn": "小游戏指南",
    "text": "Mini-Game Guide"
+  },
+  {
+   "key": "S|61|1006|1",
+   "bundle": "table 61",
+   "cn": "活动简介：\n1.可通过<b><color=#FF6347>消耗金币</color></b>购买素材包从3个基础素材中随机获取1个基础级素材，共有两种素材包供选择购买\n2.拖拽<b><color=#FF6347>相同物品</color></b>使其重叠可以合成更高级物品，最高级物品无法继续合成，具体合成顺序请参考<b><color=#FF6347>合成列表</color></b>\n3.合成物品过程中有概率生成<b><color=#FF6347>特殊产物</color></b>，特殊产物也可以进行合成\n4.将物品拖拽至<b><color=#FF6347>回收处</color></b>可进行回收操作，回收后会返还<b><color=#FF6347>部分金币</color></b>，物品等级越高返还比例越高\n5.特殊产物回收后可获得随机金币，特殊产物越高级回收时获得的金币上限越高\n5.关卡分为<b><color=#FF6347>普通关卡</color></b>与<b><color=#FF6347>随机关卡</color></b>，普通关卡一共有30关，每关会有9个随机订单，提交当前关所有订单后自动进入下一关\n6.完成所有普通关卡，会生成随机关卡，随机关卡会有9个随机订单，每天05:00刷新订单",
+   "text": "Event Introduction:\n1. You can <b><color=#FF6347>spend gold</color></b> to purchase material packs, randomly obtaining 1 basic-level material from 3 basic materials. There are two types of material packs available for purchase.\n2. Drag and overlap <b><color=#FF6347>identical items</color></b> to Merge them into higher-level items. The highest-level items cannot be Merged further. Please refer to the <b><color=#FF6347>Merge list</color></b> for specific Merge sequences.\n3. There's a chance to generate <b><color=#FF6347>Special Products</color></b> during the Merge process. Special Products can also be Merged.\n4. Drag items to the <b><color=#FF6347>Salvage area</color></b> to perform Salvage operations. Salvaging will return <b><color=#FF6347>partial gold</color></b>, with higher-level items yielding higher return rates.\n5. Salvaging Special Products grants random amounts of gold. Higher-level Special Products have higher maximum gold returns.\n5. Levels are divided into <b><color=#FF6347>Normal Levels</color></b> and <b><color=#FF6347>Random Levels</color></b>. There are 30 Normal Levels in total, each with 9 random Orders. Completing all Orders in a level automatically progresses you to the next.\n6. After completing all Normal Levels, Random Levels will be generated. Random Levels contain 9 random Orders that refresh daily at 05:00."
   },
   {
    "key": "S|61|1007|0",
@@ -46,16 +82,34 @@
    "text": "Event Guide"
   },
   {
+   "key": "S|61|1007|1",
+   "bundle": "table 61",
+   "cn": "<b>活动内容：</b>\n\n<b>1. 捣蛋糖果大搜集：</b>\n庭院深处藏着三种散发着奇妙光芒的糖果，据说它们是幽灵们最珍爱的宝贝：\n  <b><color=#008000>绿色糖果</color></b>\n  <b><color=#8A2BE2>紫色糖果</color></b>\n  <b><color=#FFA500>橙色糖果</color></b>\n\n所有这些糖果，都藏在活动副本的BOSS身后，等待着勇敢的探索员去发现！\n\n<b>2. 神秘的幽灵徽章：</b>\n集齐三种糖果，就能合成一个满载惊喜的<b>缤纷糖果袋</b>！打开它，就能获得神奇的<b><color=#8A2BE2>幽灵徽章</color></b>，它可是换取奖励的唯一凭证！\n\n<b>3. 挑战！「幽冥庭院」：</b>\n每天醒来，活动界面都能产生2张来自幽灵的<b>活动副本挑战券</b>，这是它们发出的游戏邀请！\n\n    庭院里的幽灵正躲在暗处，散发的光波和声音能协助你找到它。\n    找到幽灵，然后打开左上角的头像，找到相机，迅速举起它们，“咔嚓”一声，定格它们惊慌失措的瞬间！\n    被拍到的幽灵会害羞地丢下自己的<b><color=#FFA500>强力道具</color></b>然后溜之大吉。这些道具效果各异，威力无穷，能帮你轻松战胜强大的敌人！\n\n<b>探险提示：</b>每个道具都有意想不到的奇效，大胆尝试，找到最适合你的“捉鬼”方式！\n\n<b>注意</b>：每次击败BOSS获得奖励后，挑战券就会化作一缕青烟消失哦。\n\n<b>4. 祈愿树下的赠礼：</b>\n带着你的<b><color=#8A2BE2>幽灵徽章</color></b>，去左上角菜单的<b><color=#FFA500>祈愿树</color></b>换取奖励吧。据说，只要献上徽章，古老的树灵就会回应你的愿望，赠予你独一无二的万圣节限定好礼！\n\n那么，准备好你的胆量和照相机了吗？\n\n<b>这个万圣节，让我们一起去“鬼”混吧！</b>",
+   "text": "<b>Event Details:</b>\\n\\n<b>1. Trick-or-Treat Candy Hunt:</b>\\nDeep in the courtyard lie three kinds of candy glowing with an eerie light. They are said to be the ghosts' most treasured possessions:\\n  <b><color=#008000>Green Candy</color></b>\\n  <b><color=#8A2BE2>Purple Candy</color></b>\\n  <b><color=#FFA500>Orange Candy</color></b>\\n\\nAll of these candies are hidden behind the Boss of the Event Dungeon, waiting for brave explorers to find them!\\n\\n<b>2. The Mysterious Ghost Badge:</b>\\nCollect all three kinds of candy to craft a <b>Colorful Candy Bag</b> packed with surprises! Open it to obtain a wondrous <b><color=#8A2BE2>Ghost Badge</color></b>—the only proof you need to claim rewards!\\n\\n<b>3. Challenge! \"Nether Courtyard\":</b>\\nEvery day when you wake up, the event screen will produce 2 ghost-sent <b>Event Dungeon Challenge Tickets</b>—their invitation to play!\\n\\n    The ghosts in the courtyard are hiding in the dark; the light waves and sounds they give off will help you find them.\\n    Find a ghost, then open your Avatar in the top-left corner, find the camera, and raise it quickly—\"click!\"—to capture their panicked moment!\\n    A ghost caught in the shot will shyly drop its <b><color=#FFA500>Power Item</color></b> and flee. These items have all sorts of effects and immense power, helping you defeat formidable enemies with ease!\\n\\n<b>Expedition Tip:</b> Every item has an unexpected effect. Be bold and find the \"ghost-hunting\" style that suits you best!\\n\\n<b>Note</b>: Each time you defeat a Boss and claim the reward, the challenge ticket will vanish into a wisp of smoke.\\n\\n<b>4. Gifts Beneath the Wishing Tree:</b>\\nBring your <b><color=#8A2BE2>Ghost Badge</color></b> to the <b><color=#FFA500>Wishing Tree</color></b> in the top-left menu to trade for rewards. It is said that if you offer a badge, the ancient tree spirit will answer your wish and grant you a one-of-a-kind Halloween limited gift!\\n\\nSo, is your courage ready—and your camera?\\n\\n<b>This Halloween, let's go hang out with the ghosts!</b>"
+  },
+  {
    "key": "S|61|1008|0",
    "bundle": "table 61",
    "cn": "活动指南",
    "text": "Event Guide"
   },
   {
+   "key": "S|61|1008|1",
+   "bundle": "table 61",
+   "cn": "<b>「万家灯火」副本活动内容：</b>\n\n通过签到活动可获得<b><color=#FF3333>「活动副本挑战券」</color></b>，拥有挑战卷时可以进入活动副本。\n\n<b>小游戏：投壶：</b>\n副本中有两处投壶点：\n-一处投中可获得随机强力增益\n-另一处投中可获得活动货币<b><color=#FF9900>「交子」</color></b>。\n与<b>箭盘</b>交互后可开始投掷，投掷期间无法移动。\n投壶所获道具只有开启通关宝箱后才能带走哦！\n\n<b>挑战！首领青铜鼎：</b>\n击败首领<b>「青铜鼎」</b>后可消耗<b><color=#FF3333>「活动副本挑战券」</color></b>开启通关宝箱，获得大量<b><color=#FF9900>「交子」</color></b>。\n\n<b>奖励兑换：</b>\n\n使用<b><color=#FF9900>交子</color></b>，可在右上角菜单的<b><color=#FFA500>「祈愿树」</color></b>中兑换各种奖励。银货两讫，童叟无欺！\n\n<b><color=#FF3300>享万家灯火！祝岁岁长安！</color></b>",
+   "text": "<b>\"Ten Thousand Lights\" Event Dungeon details:</b>\\n\\nComplete the check-in Event to obtain <b><color=#FF3333>Event Dungeon Challenge Ticket</color></b>. With a ticket in hand, you can enter the Event Dungeon.\\n\\n<b>Minigame: Pitch-Pot:</b>\\nThere are two pitch-pot stations in the Dungeon:\\n- A hit at one grants a random powerful buff.\\n- A hit at the other grants the Event currency <b><color=#FF9900>Jiaozi</color></b>.\\nInteract with the <b>Arrow Board</b> to begin throwing; you cannot move while throwing.\\nItems won in pitch-pot only stay with you after you open the clear chest!\\n\\n<b>Challenge! Boss Bronze Cauldron:</b>\\nAfter defeating Boss <b>\"Bronze Cauldron\"</b>, you can spend <b><color=#FF3333>Event Dungeon Challenge Ticket</color></b> to open the clear chest and obtain a large amount of <b><color=#FF9900>Jiaozi</color></b>.\\n\\n<b>Reward exchanges:</b>\\n\\nUse <b><color=#FF9900>Jiaozi</color></b> to exchange for various rewards in the <b><color=#FFA500>Wishing Tree</color></b> in the top-right menu. Fair and square, no tricks!\\n\\n<b><color=#FF3300>Enjoy Ten Thousand Lights! Wishing you peace year after year!</color></b>"
+  },
+  {
    "key": "S|61|1009|0",
    "bundle": "table 61",
    "cn": "活动指南",
    "text": "Event Guide"
+  },
+  {
+   "key": "S|61|1009|1",
+   "bundle": "table 61",
+   "cn": "<b>活动内容：</b>\n\n<b>1. 捣蛋糖果大搜集：</b>\n庭院深处藏着三种散发着奇妙光芒的糖果，据说它们是幽灵们最珍爱的宝贝：\n  <b><color=#008000>绿色糖果</color></b>\n  <b><color=#8A2BE2>紫色糖果</color></b>\n  <b><color=#FFA500>橙色糖果</color></b>\n\n所有这些糖果，都藏在活动副本的BOSS身后，等待着勇敢的探索员去发现！\n\n<b>2. 神秘的幽灵徽章：</b>\n集齐三种糖果，就能合成一个满载惊喜的<b>缤纷糖果袋</b>！打开它，就能获得神奇的<b><color=#8A2BE2>幽灵徽章</color></b>，它可是换取奖励的唯一凭证！\n\n<b>3. 挑战！「幽冥庭院」：</b>\n每天醒来，活动界面都能产生2张来自幽灵的<b>活动副本挑战券</b>，这是它们发出的游戏邀请！\n\n    庭院里的幽灵正躲在暗处，散发的光波和声音能协助你找到它。\n    找到幽灵，然后打开左上角的头像，找到相机，迅速举起它们，“咔嚓”一声，定格它们惊慌失措的瞬间！\n    被拍到的幽灵会害羞地丢下自己的<b><color=#FFA500>强力道具</color></b>然后溜之大吉。这些道具效果各异，威力无穷，能帮你轻松战胜强大的敌人！\n\n<b>探险提示：</b>每个道具都有意想不到的奇效，大胆尝试，找到最适合你的“捉鬼”方式！\n\n<b>注意</b>：每次击败BOSS获得奖励后，挑战券就会化作一缕青烟消失哦。\n\n<b>4. 坩埚里的万圣好礼：</b>\n带着你的<b><color=#8A2BE2>幽灵徽章</color></b>，前往<b><color=#FFA500>坩埚</color></b>，打开<b>万圣节活动商店</b>，兑换心仪的万圣节好礼吧！\n\n也可以点击活动页面下方的<b>奖励兑换</b>按钮，直接打开商店。\n\n那么，准备好你的胆量和照相机了吗？\n\n<b>这个万圣节，让我们一起去“鬼”混吧！</b>",
+   "text": "<b>Event Details:</b>\\n\\n<b>1. Trick-or-Treat Candy Hunt:</b>\\nDeep in the courtyard hide three kinds of candy that glow with an eerie light. They are said to be the ghosts' most treasured possessions:\\n  <b><color=#008000>Green Candy</color></b>\\n  <b><color=#8A2BE2>Purple Candy</color></b>\\n  <b><color=#FFA500>Orange Candy</color></b>\\n\\nAll of this candy is hidden behind the Event Dungeon bosses, waiting for brave explorers to find it!\\n\\n<b>2. The Mysterious Ghost Badge:</b>\\nCollect all three kinds of candy to craft a <b>Colorful Candy Bag</b> packed with surprises! Open it to obtain a magical <b><color=#8A2BE2>Ghost Badge</color></b> — the only thing you need to exchange for rewards!\\n\\n<b>3. Challenge! Nether Courtyard:</b>\\nEvery day when you wake up, the event screen will generate 2 <b>Event Dungeon Challenge Tickets</b> from the ghosts — their invitation to play!\\n\\n    The ghosts in the courtyard are hiding in the dark; the light waves and sounds they give off will help you find them.\\n    Find a ghost, then tap your avatar in the top-left corner, find the camera, and raise it quickly — click! — to capture the moment they panic!\\n    A ghost that gets photographed will shyly drop its <b><color=#FFA500>Powerful Item</color></b> and then slip away. These items have all sorts of effects and immense power, helping you easily defeat powerful enemies!\\n\\n<b>Exploration Tip:</b> Every item has a surprising effect — be bold and find the \"ghost hunting\" style that suits you best!\\n\\n<b>Note</b>: After you defeat a boss and claim its reward, the challenge ticket will vanish in a wisp of smoke.\\n\\n<b>4. Halloween Gifts in the Cauldron:</b>\\nBring your <b><color=#8A2BE2>Ghost Badge</color></b>, go to the <b><color=#FFA500>Cauldron</color></b>, open the <b>Halloween Event Store</b>, and exchange for Halloween gifts you'll love!\\n\\nYou can also tap the <b>Reward Exchange</b> button at the bottom of the event screen to open the store directly.\\n\\nSo, are you ready with your courage and your camera?\\n\\n<b>This Halloween, let's go fool around with the ghosts!</b>"
   }
  ]
 }
