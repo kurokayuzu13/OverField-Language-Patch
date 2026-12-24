@@ -495,7 +495,7 @@ class InstallerTests(unittest.TestCase):
         calls = 0
         changed_raw = None
 
-        def process_query():
+        def process_query(*_args, **_kwargs):
             nonlocal calls, changed_raw
             calls += 1
             if calls == 2:
@@ -585,19 +585,76 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(json.loads(result.stdout)['status'], 'ready')
         self.assertEqual(self.tree(), before)
-    def test_windows_tasklist_fallback_closed_and_running(self):
-        # Load a fresh module to exercise the unmocked process checker.
+    def test_windows_tasklist_fallback_scopes_or_fails_closed(self):
+        """The path-less fallback trusts the shipping binary and refuses the rest.
+
+        tasklist reports process names but not executable paths, so a generic
+        `launcher.exe` cannot be attributed to this install. Guessing "running"
+        cancelled installs for a closed game; guessing "closed" risks writing into
+        a live client. Neither is acceptable, so the probe fails closed instead.
+        """
         spec = importlib.util.spec_from_file_location('process_installer', ROOT / 'install.py')
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         import subprocess
-        for name, expected in [('explorer.exe', False), ('launcher.exe', True), ('OverField.exe', True)]:
+
+        def probe(name):
             output = ('"%s","1234","Console","1","42 K"\r\n' % name).encode()
             completed = subprocess.CompletedProcess([], 0, stdout=output, stderr=b'')
-            with self.subTest(name=name), mock.patch.object(module.os, 'name', 'nt'), mock.patch.object(module.sys, 'platform', 'win32'), \
-                    mock.patch.object(module.shutil, 'which', side_effect=[None, 'tasklist.exe']), \
+            with mock.patch.object(module.os, 'name', 'nt'), \
+                    mock.patch.object(module.sys, 'platform', 'win32'), \
+                    mock.patch.object(module.shutil, 'which',
+                                      side_effect=lambda exe: {'powershell.exe': None,
+                                                               'tasklist.exe': 'tasklist.exe'}.get(exe)), \
                     mock.patch.object(module.subprocess, 'run', return_value=completed):
-                self.assertEqual(module.game_running(), expected)
+                return module.game_running()
+
+        self.assertTrue(probe('OverField-Win64-Shipping.exe'))
+        for ambiguous in ('launcher.exe', 'OverField.exe', 'explorer.exe'):
+            with self.subTest(name=ambiguous):
+                with self.assertRaises(module.InstallError):
+                    probe(ambiguous)
+
+    def test_game_running_is_scoped_to_the_game_folder(self):
+        """An unrelated launcher.exe elsewhere must not read as this game running.
+
+        The probe matches the bare process name and then checks the executable
+        path, so a second launcher.exe on the machine cannot cancel the install.
+        """
+        spec = importlib.util.spec_from_file_location('scoped_installer', ROOT / 'install.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        game_root = self.game.resolve()
+        unrelated = (self.root / 'other-game').resolve()
+        unrelated.mkdir()
+        own_exe = str(game_root / 'launcher.exe')
+        other_exe = str(unrelated / 'launcher.exe')
+
+        def run_with(executable):
+            payload = ('1234\tlauncher.exe\t%s\r\nSCAN-END\r\n' % executable).encode('utf-8')
+            completed = __import__('subprocess').CompletedProcess(
+                [], 0, stdout=payload, stderr=b'')
+            with mock.patch.object(module.os, 'name', 'nt'), \
+                    mock.patch.object(module.sys, 'platform', 'win32'), \
+                    mock.patch.object(module.shutil, 'which', return_value='powershell.exe'), \
+                    mock.patch.object(module.subprocess, 'run', return_value=completed):
+                return module.game_running(game_root)
+
+        self.assertTrue(run_with(own_exe))
+        self.assertFalse(run_with(other_exe))
+
+    def test_process_state_probe_exit_codes(self):
+        """--process-state is a probe: 0 closed, 1 running, 2 probe failure."""
+        spec = importlib.util.spec_from_file_location('probe_installer', ROOT / 'install.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with mock.patch.object(module, 'game_running', return_value=False):
+            self.assertEqual(module.main(['--process-state']), 0)
+        with mock.patch.object(module, 'game_running', return_value=True):
+            self.assertEqual(module.main(['--process-state']), 1)
+        with mock.patch.object(module, 'game_running',
+                               side_effect=module.InstallError('no access')):
+            self.assertEqual(module.main(['--process-state']), 2)
 
     def test_windows_process_query_failure_is_fail_closed(self):
         spec = importlib.util.spec_from_file_location('process_installer', ROOT / 'install.py')
@@ -622,16 +679,18 @@ class InstallerTests(unittest.TestCase):
         with self.assertRaisesRegex(module.InstallError, 'Not an OverField game root'):
             module.Installer(fake, self.package)
 
-    def test_check_never_moves_pointer_even_when_server_differs(self):
-        """--check is a pure read: server state is reported separately, pointer untouched."""
+    def test_check_never_moves_pointer_and_never_contacts_a_server(self):
+        """--check is a pure read: no network, pointer untouched, no server code left."""
         installer = self.installer()
         before = self.tree()
-        with mock.patch.object(installer, 'query_server_revision', return_value='2026-11-25-19-54-41') as query:
+        # the installer must not carry any server path at all
+        self.assertFalse(hasattr(installer, 'query_server_revision'))
+        self.assertFalse(hasattr(installer, 'ensure_server_revision'))
+        self.assertFalse(hasattr(installer, 'download_manifest'))
+        with mock.patch('urllib.request.urlopen', side_effect=AssertionError('network used')):
             result = installer.check()
-            self.assertEqual(result['revision'], REVISION)
-            self.assertEqual(result['server_revision'], None)
-            query.assert_not_called()
-            self.assertEqual(installer.query_server_revision(), '2026-11-25-19-54-41')
+        self.assertEqual(result['revision'], REVISION)
+        self.assertIsNone(result['server_revision'])
         self.assertEqual(self.version_path.read_bytes(), (REVISION + '\n').encode())
         self.assertEqual(self.tree(), before)
 

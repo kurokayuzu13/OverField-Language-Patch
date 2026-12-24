@@ -1,8 +1,14 @@
 {
  "tab": "Riddles",
  "language": "Korean",
- "count": 82,
+ "count": 103,
  "rows": [
+  {
+   "key": "S|34|1|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n当石头命中<color=red>鼓面</color>时，会翻转它，同时带动其<u><color=red>上下左右的全部鼓面</color></u>一并翻转。\n当<color=red>所有鼓面不再打×</color>时，宝箱便会出现。",
+   "text": "<color=red>돌멩이를 집어 들고</color> 화면을 드래그하여 <color=red>조준</color>하다가, 화면을 다시 한 번 탭하여 돌멩이를 <color=red>투척</color>할 수 있습니다.\n\n돌멩이가 <color=red>북</color>을 명중하면, 명중된 북과 해당 북의 <u><color=red>위, 아래, 왼쪽, 오른쪽의 북이</color></u> 함께 뒤집힙니다.\n<color=red>'×'가 표기된 면이 모두 반대편을 향할 시</color>, 상자가 드롭됩니다."
+  },
   {
    "key": "S|34|1|1",
    "bundle": "table 34",
@@ -22,6 +28,12 @@
    "text": "북 뒤집기"
   },
   {
+   "key": "S|34|2|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n木板上<color=red>正确的乐谱</color>与铃铛的排列有些许不同。\n找到位置<color=red>错误的铃铛</color>，用<u><color=red>石头敲击来纠正它</color></u>的位置。\n<color=red>所有铃铛位置正确</color>后，便能按照乐谱演奏。",
+   "text": "<color=red>돌멩이를 집어 들고</color> 화면을 드래그하여 <color=red>조준</color>하다가, 화면을 다시 한 번 탭하여 돌멩이를 <color=red>투척</color>할 수 있습니다.\n\n방울의 배열 방식은 나무판에 제시된 <color=red>정확한 악보</color>와 약간 다릅니다.\n위치가 <color=red>잘못된 방울</color>에 <u><color=red>돌멩이를 던져서 제자리에 맞출 수 있습니다</color></u>.\n<color=red>모든 방울이 제자리에 놓일 시</color>, 악보를 따라 음악을 연주하게 됩니다."
+  },
+  {
    "key": "S|34|2|1",
    "bundle": "table 34",
    "cn": "修正铃铛乐谱",
@@ -38,6 +50,12 @@
    "bundle": "table 34",
    "cn": "音乐铃铛",
    "text": "음악 방울"
+  },
+  {
+   "key": "S|34|3|0",
+   "bundle": "table 34",
+   "cn": "附近的某处存在一个<color=red>球网符文</color>，屏幕上的<color=red>箭头</color>能够帮你找到它。\n将面前的绣球<color=red>踢入远处符文范围</color>中，宝箱自会出现。\n\n<u><color=red>攻击绣球，就能将它打飞得更远。</color></u>",
+   "text": "근처 어딘가에 <color=red>골대</color>가 하나 있으며, 화면에 표시되는 <color=red>화살표</color>가 이를 찾는 데 도움을 줄 것입니다.\n눈앞의 털공을 <color=red>차서 골대 범위</color> 내에 넣으면, 상자가 드롭됩니다.\n\n<u><color=red>털공을 공격하여 더 멀리 날려보낼 수 있습니다</color></u>."
   },
   {
    "key": "S|34|3|1",
@@ -64,6 +82,12 @@
    "text": "털공 차기"
   },
   {
+   "key": "S|34|4|0",
+   "bundle": "table 34",
+   "cn": "<color=red>石像灵</color>很害羞，初次碰到时它会<color=red>逃走</color>。\n<u><color=red>跟随追踪器的指示</color></u>，再次<color=red>抓住</color>它。\n\n再次抓住石像灵时，它会给你一个宝箱。",
+   "text": "<color=red>고양이 조각상</color>은 부끄럼을 많이 타서, 한 번 닿으면 <color=red>달아납니다</color>.\n<u><color=red>추적기의 안내를 따라</color></u> 조각상을 다시 <color=red>붙잡으세요</color>. \n\n고양이 조각상을 다시 붙잡을 시, 하나의 상자가 드롭됩니다."
+  },
+  {
    "key": "S|34|4|1",
    "bundle": "table 34",
    "cn": "寻找猫猫雕像",
@@ -86,6 +110,12 @@
    "bundle": "table 34",
    "cn": "寻找玩偶",
    "text": "인형 찾기"
+  },
+  {
+   "key": "S|34|5|0",
+   "bundle": "table 34",
+   "cn": "为<color=red>空花盆</color>浇花，使其长出<color=red>花朵</color>。\n花盆形状的<color=red>边数</color>由小到大决定了浇花的顺序。\n<u><color=red>从小到大按顺序浇花</color></u>，可以让它们长出越来越鲜艳的花朵。\n若是选错了浇花顺序，花朵就会<color=red>逃回土中</color>。\n\n为<color=red>最后的大花盆</color>浇花后，宝箱会作为奖励出现。",
+   "text": "<color=red>빈 화분</color>에 물을 주어, <color=red>꽃</color>이 자라나게 하세요.\n각 화분의 형태를 잘 관찰하시고, <color=red>변의 개수</color>에 따라 차례로 물을 주세요.\n<u><color=red>변이 적은 화분부터 많은 화분 순으로 물을 주면</color></u>, 꽃이 점점 피어납니다.\n만약 틀린 순서로 물을 줄 경우, 꽃은 <color=red>흙 속으로 숨어버립니다</color>.\n\n정확한 순서에 따라 <color=red>마지막 큰 화분</color>까지 물을 주면, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|5|1",
@@ -112,6 +142,12 @@
    "text": "차례로 물 주기"
   },
   {
+   "key": "S|34|6|0",
+   "bundle": "table 34",
+   "cn": "控制旋转<color=red>射线发射台</color>，用射线命中<color=red>被封印的宝箱</color>。\n<u><color=red>你可以用射线激活其他发射台</color></u>，从而绕过障碍物，或调整射线的高度。\n\n用射线<color=red>破坏封印</color>后，里面的宝箱就是你的奖励。",
+   "text": "<color=red>레이저 발사대</color>를 회전하여, 레이저로 <color=red>봉인된 상자</color>를 명중하세요.\n<u><color=red>레이저로 기타 발사대</color></u>를 가동시켜, 장애물을 우회하거나, 레이저의 높이를 조정할 수 있습니다.\n\n레이저로 <color=red>봉인을 헤제</color>한 후, 그 안에 들어있는 보상을 획득할 수 있습니다."
+  },
+  {
    "key": "S|34|6|1",
    "bundle": "table 34",
    "cn": "用射线解锁封印",
@@ -128,6 +164,12 @@
    "bundle": "table 34",
    "cn": "射线连接",
    "text": "레이저 연결"
+  },
+  {
+   "key": "S|34|7|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n当石头一次穿过<u><color=red>所有圆环</color></u>，宝箱便会出现。",
+   "text": "<color=red>돌멩이를 집어 들고</color> 화면을 드래그하여 <color=red>조준</color>하다가, 화면을 다시 한 번 탭하여 돌멩이를 <color=red>투척</color>할 수 있습니다.\n\n돌멩이가 한 번에 <u><color=red>모든 고리</color></u>를 통과하면, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|7|1",
@@ -148,6 +190,12 @@
    "text": "일석N조"
   },
   {
+   "key": "S|34|8|0",
+   "bundle": "table 34",
+   "cn": "虽然宝箱就在眼前，但<color=red>魔法锁</color>会阻挡你靠近它。幸运的是，用来解开魔法锁的<color=red>钥匙</color>就在附近。\n\n找到并<u><color=red>拾取钥匙</color></u>，就可以拿到宝箱内的奖励了。",
+   "text": "상자가 바로 눈앞에 있지만, <color=red>마법의 자물쇠</color>가 걸려 있어, 접근하지 못합니다. 주변에서 이 자물쇠를 열 수 있는 <color=red>열쇠</color>를 찾아보세요.\n\n<u><color=red>열쇠를 주우면</color></u>, 상자 속의 보상을 꺼낼 수 있습니다."
+  },
+  {
    "key": "S|34|8|1",
    "bundle": "table 34",
    "cn": "找到钥匙来开锁",
@@ -164,6 +212,12 @@
    "bundle": "table 34",
    "cn": "寻找钥匙",
    "text": "열쇠 찾기"
+  },
+  {
+   "key": "S|34|9|0",
+   "bundle": "table 34",
+   "cn": "眼前的星图需要被<color=red>点亮</color>，与上面代表星星的圆点交互即可点亮相应的星星。<color=red>点亮较大的星星</color>，可以带动其附近较小的星星一并被点亮。\n\n当整张星图的<u><color=red>星星全部被点亮</color></u>时，宝箱便会出现。",
+   "text": "눈앞의 천문도에 있는 별들을 <color=red>밝히세요</color>. 별을 상징하는 점과 상호작용을 하면, 상응하는 별을 밝힐 수 있습니다. <color=red>비교적 큰 별을 밝히면</color>, 그 주변의 작은 별들도 함께 밝혀집니다.\n\n천문도의 <u><color=red>모든 별을 밝힐 시</color></u>, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|9|1",
@@ -190,6 +244,12 @@
    "text": "별 밝히기"
   },
   {
+   "key": "S|34|10|0",
+   "bundle": "table 34",
+   "cn": "将面前的光球<color=red>抓住</color>吧。不过光球可不会乖乖被你抓住，靠近它就会<color=red>逃跑</color>。持续追踪它，直到它疲惫为止吧。\n\n将疲惫的光球<u><color=red>抓住</color></u>时，宝箱便会出现。",
+   "text": "눈앞의 빛구슬을 <color=red>붙잡으세요</color>. 다만, 접근하기만 하면 빛구슬은 <color=red>달아나는데</color>, 녀석이 지칠 때까지 추적해 보세요.\n\n지친 빛구슬을 <u><color=red>붙잡으면</color></u>, 상자가 드롭됩니다."
+  },
+  {
    "key": "S|34|10|1",
    "bundle": "table 34",
    "cn": "追踪逃走的光球",
@@ -212,6 +272,12 @@
    "bundle": "table 34",
    "cn": "追踪光球",
    "text": "빛구슬 추적"
+  },
+  {
+   "key": "S|34|11|0",
+   "bundle": "table 34",
+   "cn": "踩上灯台，将全部平台<color=red>点亮</color>吧。灯台会随着你的靠近，逐渐变得<color=red>透明</color>。\n不用担心，<u><color=red>踩上透明的灯台，就能将它们彻底点亮了</color></u>。\n\n点亮全部的灯台后，宝箱便会出现。",
+   "text": "모든 등대에 불을 <color=red>밝히세요</color>. 접근할수록 등대는 점점 <color=red>투명</color>해집니다.\n<u><color=red>투명한 등대에 올라서면, 해당 등대를 밝힐 수 있습니다</color></u>.\n\n모든 등대를 밝힌 후, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|11|1",
@@ -238,6 +304,12 @@
    "text": "등대 밝히기"
   },
   {
+   "key": "S|34|12|0",
+   "bundle": "table 34",
+   "cn": "<color=red>捡起石头</color>后，拖拽屏幕来<color=red>瞄准</color>，再次点击屏幕将它<color=red>丢出</color>。\n\n投掷石头<u><color=red>命中空中的风铃</color></u>，宝箱便会出现。",
+   "text": "<color=red>돌멩이를 집어 들고</color> 화면을 드래그하여 <color=red>조준</color>하다가, 화면을 다시 한 번 탭하여 돌멩이를 <color=red>투척</color>할 수 있습니다.\n\n돌멩이로 <u><color=red>풍령</color></u>을 명중하면, 상자가 드롭됩니다."
+  },
+  {
    "key": "S|34|12|1",
    "bundle": "table 34",
    "cn": "丢出石头命中风铃",
@@ -260,6 +332,12 @@
    "bundle": "table 34",
    "cn": "瞄准风铃",
    "text": "풍령 조준"
+  },
+  {
+   "key": "S|34|13|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起花盆</color>为泥土<color=red>浇水</color>，让光秃的泥土被植物<color=red>覆盖</color>。\n\n<u><color=red>整片泥土布满植物时</color></u>，宝箱便会出现。",
+   "text": "<color=red>화분을 들어</color> 진흙에 <color=red>물을 부어</color>, 흙바닥에 식물이 <color=red>뒤덮이도록</color> 하세요.\n\n<u><color=red>전체 흙바닥에 식물이 뒤덮이면</color></u>, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|13|1",
@@ -286,6 +364,12 @@
    "text": "잔디밭 만들기"
   },
   {
+   "key": "S|34|14|0",
+   "bundle": "table 34",
+   "cn": "<color=red>接触圆盘</color>使其<color=red>旋转</color>，让外圈的花纹与<color=red>中心</color>对齐。\n\n<u><color=red>所有圆盘全部对齐后</color></u>，宝箱便会出现。",
+   "text": "<color=red>원반을 다쳐서</color> 이를 <color=red>회전</color>시켜, 바깥쪽 무늬와 <color=red>중심부</color>의 무늬를 맞추세요.\n\n<u><color=red>모든 원반이 맞춰지면</color></u>, 상자가 드롭됩니다."
+  },
+  {
    "key": "S|34|14|1",
    "bundle": "table 34",
    "cn": "旋转圆盘拼出图案",
@@ -302,6 +386,12 @@
    "bundle": "table 34",
    "cn": "旋转圆盘",
    "text": "회전 원반"
+  },
+  {
+   "key": "S|34|15|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起礼物</color>，将它们全部放进<color=red>圆圈</color>显示的范围中，小心不让礼物<color=red>跌出范围</color>。\n\n<u><color=red>将所有礼物叠放完成后</color></u>，宝箱便会出现。",
+   "text": "<color=red>선물함을 들어서</color> 모두 <color=red>원형</color> 범위 내에 쌓으면서, 선물함이 <color=red>범위 밖으로 나가지 않도록</color> 하세요.\n\n<u><color=red>모든 선물함을 쌓아 올릴 시</color></u>, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|15|1",
@@ -328,6 +418,12 @@
    "text": "선물 쌓기"
   },
   {
+   "key": "S|34|16|0",
+   "bundle": "table 34",
+   "cn": "遥控<color=red>巨大的烤串</color>，将它移动到<color=red>火焰</color>上旋转，让上面的所有食材<color=red>全部被烤熟</color>。\n\n<u><color=red>将烤串完全烤熟后</color></u>，宝箱便会出现。",
+   "text": "<color=red>거대한 꼬치구이</color>를 <color=red>숯불</color> 위에서 돌리며, <color=red>모든 식재료가 익을 때까지 구우세요</color>.\n\n<u><color=red>모든 식재료가 완전히 익으면</color></u>, 상자가 드롭됩니다."
+  },
+  {
    "key": "S|34|16|1",
    "bundle": "table 34",
    "cn": "将烤串上的食材全部烤熟",
@@ -350,6 +446,12 @@
    "bundle": "table 34",
    "cn": "烧烤肉串",
    "text": "꼬치구이"
+  },
+  {
+   "key": "S|34|17|0",
+   "bundle": "table 34",
+   "cn": "<color=red>拿起大小各异的食材</color>，将它们全部放进<color=red>天平</color>的两端，注意确保天平两端<color=red>重量一致</color>。\n\n<u><color=red>所有食材进入天平，同时两边重量平均时</color></u>，宝箱便会出现。",
+   "text": "<color=red>서로 다른 크기의 식재료</color>를 전부 <color=red>천칭</color>의 양쪽에 배치하여, <color=red>균형을 이루게</color> 하세요.\n\n<u><color=red>모든 식재료를 배치하고, 천칭이 균형을 이룰 시</color></u>, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|17|1",
@@ -376,6 +478,12 @@
    "text": "균형 잡기"
   },
   {
+   "key": "S|34|18|0",
+   "bundle": "table 34",
+   "cn": "将周围的<color=red>食材</color>拿起，按照特定的顺序串到<color=red>签子上</color>，将它们<color=red>以规整的方式</color>串在一起。\n\n当<u><color=red>所有食材都被以整齐的方式串满竹签</color></u>时，宝箱便会出现。",
+   "text": "주변의 <color=red>식재료</color>를 집어 들어, 지정된 순서에 따라 <color=red>꼬치</color>에 <color=red>정연하게</color> 꿰세요.\n\n<u><color=red>모든 식재료를 꼬치에 정연하게 꿰면</color></u>, 상자가 드롭됩니다."
+  },
+  {
    "key": "S|34|18|1",
    "bundle": "table 34",
    "cn": "用竹签整齐地串起食材",
@@ -398,6 +506,12 @@
    "bundle": "table 34",
    "cn": "串起食材",
    "text": "식재료 꿰기"
+  },
+  {
+   "key": "S|34|19|0",
+   "bundle": "table 34",
+   "cn": "踩上空中的<color=red>弹力蘑菇</color>并<color=red>高高跃起</color>。弹力蘑菇被踩后会在深色和浅色间<color=red>切换</color>。\n\n当<u><color=red>所有蘑菇都变成深色</color></u>时，宝箱便会出现。",
+   "text": "공중의 <color=red>트램펄린 버섯</color>을 밟고 <color=red>높이 뛰어오르세요</color>. 트램펄린 버섯을 밟을 때마다 버섯의 색상은 진한 색과 연한 색 사이에서 <color=red>전환</color>됩니다.\n\n<u><color=red>모든 버섯의 색상이 진한 색으로 될 시</color></u>, 상자가 드롭됩니다."
   },
   {
    "key": "S|34|19|1",
@@ -448,6 +562,12 @@
    "text": "크림&그림"
   },
   {
+   "key": "S|34|21|0",
+   "bundle": "table 34",
+   "cn": "按照顺序<color=red>跳上饼干平台</color>。\n踩上错误的平台会被送回起点。\n\n按顺序跳跃<color=red>抵达终点</color>，宝箱就会出现。",
+   "text": "<color=red>비스킷 플랫폼</color>을 순서대로 점프하세요.\n잘못된 플랫폼을 밟으면 시작점으로 돌아갑니다.\n\n순서대로 점프하여 <color=red>도착 지점</color>에 도달하면 보물상자가 나타납니다."
+  },
+  {
    "key": "S|34|21|1",
    "bundle": "table 34",
    "cn": "按顺序踩踏跳台",
@@ -470,6 +590,12 @@
    "bundle": "table 34",
    "cn": "饼干跳台",
    "text": "비스킷 플랫폼"
+  },
+  {
+   "key": "S|34|22|0",
+   "bundle": "table 34",
+   "cn": "规划路线<color=red>点亮脚下的砖块</color>。 像一笔画般不要经过重复的格子。 \n\n连贯地<color=red>踩遍每一个格子</color>，宝箱就会出现。",
+   "text": "계획 경로 <color=red>발밑의 타일을 점등</color>. 한 붓 그리기처럼 같은 칸을 두 번 지나지 마세요.\\n\\n이어서 <color=red>모든 칸을 밟아</color> 보물 상자가 나타납니다."
   },
   {
    "key": "S|34|22|1",

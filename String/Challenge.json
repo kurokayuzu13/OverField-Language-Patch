@@ -1,8 +1,14 @@
 {
  "tab": "Challenge",
  "language": "Korean",
- "count": 70,
+ "count": 84,
  "rows": [
+  {
+   "key": "S|35|1|0",
+   "bundle": "table 35",
+   "cn": "穿过<color=red>起点旗帜</color>，在时限内<color=red>抵达终点</color>。\n消耗的时间越短，你的评价就会越高。\n\n如果你不确定该如何抵达终点，\n跟随<color=red>金色的箭头</color>能帮你找到正确的道路。\n不过，要知道箭头指出的道路 <i><u><color=red>永远不是最佳选择</color></u></i>。",
+   "text": "<color=red>시작점 깃발</color>을 지나서, 제한 시간 이내에 <color=red>종점에 도착</color>하세요.\n소요된 시간이 적을수록, 더 높은 평가가 내려집니다.\n\n종점으로 가는 길을 모르는 경우,\n<color=red>황금빛 화살표</color>를 따라가시면 올바른 길을 찾을 수 있습니다.\n단, 화살표가 가리키는 길이 <i><u><color=red>최적의 경로</color></u></i>는 아니기에, 도전 중 지름길도 찾아보세요."
+  },
   {
    "key": "S|35|1|1",
    "bundle": "table 35",
@@ -32,6 +38,12 @@
    "bundle": "table 35",
    "cn": "限时赛跑",
    "text": "타임 어택"
+  },
+  {
+   "key": "S|35|2|0",
+   "bundle": "table 35",
+   "cn": "<color=red>金色星星</color>散布在你的周围，在时限内<color=red>收集它们</color>。\n消耗的时间越短，你的评价就会越高。\n\n仔细寻找、<color=red>不要错过星星</color>，否则你会<u><i><color=red>无法完成挑战</color></i></u>。",
+   "text": "제한 시간 이내에 리더님 주변에 흩어져 있는 <color=red>노란색 별</color>을 <color=red>수집</color>하세요.\n소요된 시간이 적을수록, 더 높은 평가가 내려집니다.\n\n<color=red>별을 하나라도 놓치면</color> <u><i><color=red>클리어할 수 없기에</color></i></u>, 꼼꼼히 찾아보세요."
   },
   {
    "key": "S|35|2|1",
@@ -64,6 +76,12 @@
    "text": "별 수집"
   },
   {
+   "key": "S|35|3|0",
+   "bundle": "table 35",
+   "cn": "经过所有<color=red>加速环</color>，并在时限内<color=red>抵达终点</color>。\n消耗的时间越短，你的评价就会越高。\n\n利用加速环的<color=red>加速效果</color>，也许可以跨越一些<u><i><color=red>平时无法跳过的缝隙</color></i></u>。\n如果你找不到它们，可以跟随屏幕的箭头来定位下一个加速环。",
+   "text": "제한 시간 이내에 모든 <color=red>코스 루프</color>를 통과하면서 <color=red>종점에 도착</color>하세요.\n소요된 시간이 적을수록, 더 높은 평가가 내려집니다.\n\n코스 루프의 <color=red>가속 효과</color>를 활용하면, <u><i><color=red>평소에 뛰어넘지 못하던 장애물을 넘을 수 있을지도 모릅니다</color></i></u>.\n코스 루프를 찾지 못하겠다면, 화면에 표시되는 화살표를 따라가 보세요."
+  },
+  {
    "key": "S|35|3|1",
    "bundle": "table 35",
    "cn": "无",
@@ -92,6 +110,12 @@
    "bundle": "table 35",
    "cn": "加速跑酷",
    "text": "가속 파쿠르"
+  },
+  {
+   "key": "S|35|4|0",
+   "bundle": "table 35",
+   "cn": "用<color=red>任何方式</color>攻击气球，将它们<color=red>打破</color>。\n消耗的时间越短，你的评价就会越高。\n\n有些<i><u><color=red>大范围技能可以打破多个气球</color></u></i>，多多利用来提高效率吧。",
+   "text": "<color=red>임의 방식</color>으로 풍선을 공격하여, 이를 <color=red>터뜨리세요</color>.\n소요된 시간이 적을수록, 더 높은 평가가 내려집니다.\n\n일부 <i><u><color=red>광역 스킬은 한꺼번에 여러 개의 풍선을 터뜨릴 수 있으니</color></u></i>, 잘 활용해서 효율을 높여보세요."
   },
   {
    "key": "S|35|4|1",
@@ -124,6 +148,12 @@
    "text": "풍선 터뜨리기"
   },
   {
+   "key": "S|35|5|0",
+   "bundle": "table 35",
+   "cn": "在<color=red>时限内收集</color>所有<color=red>音符</color>吧！每收集一组8个音符，会让下一组音符出现。\n\n<i><u><color=red>按照顺序收集一组音符</color></u></i>，会获得额外的时间奖励。",
+   "text": "<color=red>제한 시간 이내</color>에 모든 <color=red>음표</color>를 수집하세요. 음표를 8개 수집할 때마다 다음 세트의 음표가 나타납니다.\n\n<i><u><color=red>순서에 따라 한 세트의 음표를 수집</color></u></i>한 경우, 추가 시간이 주어집니다."
+  },
+  {
    "key": "S|35|5|1",
    "bundle": "table 35",
    "cn": "无",
@@ -152,6 +182,12 @@
    "bundle": "table 35",
    "cn": "收集音符",
    "text": "음표 수집"
+  },
+  {
+   "key": "S|35|6|0",
+   "bundle": "table 35",
+   "cn": "触发平台上的<color=red>法阵</color>，会召唤<color=red>下一个浮空平台</color>。\n在时限内<color=red>抵达最终的大法阵</color>。\n消耗的时间越短，你的评价就会越高。\n\n无法从一个平台直接跳到下一个时，\n也可以<i><u><color=red>使用场景中的物体作为落脚点</color></u></i>。",
+   "text": "발판 위의 <color=red>마법진</color>을 가동시키면, <color=red>다음 공중 발판</color>이 소환됩니다.\n제한 시간 이내에 종점에 있는 <color=red>대형 마법진에 도착</color>하세요.\n소요된 시간이 적을수록, 더 높은 평가가 내려집니다.\n\n한 발판에서 바로 다음 발판에 닿지 못하는 경우,\n<i><u><color=red>주변 환경에 있는 물체를 발판으로 활용</color></u></i>해 보세요."
   },
   {
    "key": "S|35|6|1",
@@ -184,6 +220,12 @@
    "text": "공중 발판"
   },
   {
+   "key": "S|35|7|0",
+   "bundle": "table 35",
+   "cn": "收集第一个<color=red>光球</color>后，<color=red>石灯会开始发射光环来阻止你</color>。\n在时限内<color=red>收集所有光球</color>，同时尽可能不要碰到<color=red>光环</color>吧。\n被光环击中会减少挑战的剩余时间，完成时，剩余的时间越多，你的评价就会越高。\n\n使用闪避来<i><u><color=red>完美闪避光环可以增加剩余时间</color></u></i>，活用这一点来提高成绩吧。",
+   "text": "첫 <color=red>빛구슬</color>을 수집 후, <color=red>석등이 빛고리를 발사하면서 리더님을 방해</color>합니다.\n제한 시간 이내에 될수록 <color=red>빛고리</color>에 명중되지 않으면서 <color=red>모든 빛구슬을 수집</color>하세요.\n빛고리에 명중될 시, 남은 도전 시간이 줄어들며, 클리어 시 남은 시간이 많을수록, 더 높은 평가가 내려집니다.\n\n타이밍에 맞춰 회피 버튼을 탭하면, <i><u><color=red>완벽 회피가 발동되면서 남은 시간이 증가하는데</color></u></i>, 이를 잘 활용하여 성적을 높여보세요."
+  },
+  {
    "key": "S|35|7|1",
    "bundle": "table 35",
    "cn": "无",
@@ -212,6 +254,12 @@
    "bundle": "table 35",
    "cn": "闪避光环",
    "text": "빛고리 피하기"
+  },
+  {
+   "key": "S|35|8|0",
+   "bundle": "table 35",
+   "cn": "靠近追逐、<color=red>抓住逃跑的闪光</color>吧。\n虽然闪光也许比你更快，但它的<color=red>逃跑路径是固定</color>的。\n<u><color=red>通过预判闪光的前进方向</color></u>，在路径上拦截它吧。\n\n闪光被抓住后，就会变成宝箱。",
+   "text": "<color=red>달아나는 섬광을 따라잡으세요</color>.\n섬광의 속도는 리더님보다 훨씬 빠르지만, <color=red>도주 경로가 고정</color>되어 있습니다.\n<u><color=red>섬광의 도주 방향을 예측</color></u>해 길목을 막으세요.\n\n섬광은 붙잡힌 후 상자로 전환됩니다."
   },
   {
    "key": "S|35|8|1",
@@ -244,6 +292,12 @@
    "text": "섬광 추적"
   },
   {
+   "key": "S|35|9|0",
+   "bundle": "table 35",
+   "cn": "拿起葫芦、<color=red>将地上的食材清扫</color>得一干二净吧。\n\n<i><u><color=red>将食材全部吸入葫芦</color></u></i>后，葫芦就会变成宝箱。",
+   "text": "호리병으로 <color=red>바닥에 있는 모든 식재료를 치워주세요</color>.\n\n<i><u><color=red>모든 식재료를 호리병에 빨아들일 시</color></u></i>, 호리병이 상자로 전환됩니다."
+  },
+  {
    "key": "S|35|9|1",
    "bundle": "table 35",
    "cn": "无",
@@ -272,6 +326,12 @@
    "bundle": "table 35",
    "cn": "吸收食材",
    "text": "식재료 청소"
+  },
+  {
+   "key": "S|35|10|0",
+   "bundle": "table 35",
+   "cn": "跳上白色的瓷盘会让其逐渐缩小、直到消失<color=red>当所有白色磁盘消失时</color>宝箱就会出现。\n\n如果<i><u><color=red>站上黑色铁盘，倒计时会急速减少</color></u></i>，为了更好的成绩，避免站上<i><u><color=red>黑色铁盘</color></u></i>吧。",
+   "text": "백자 접시에 뛰어오르면, 해당 접시는 점점 작아지다가 사라집니다. <color=red>모든 백자 그릇</color>이 사라질 시, 상자가 드롭됩니다.\n\n<i><u><color=red>검은색 철쟁반에 올라설 시, 남은 시간이 급격히 줄어들기에</color></u></i>, 될수록 <i><u><color=red>검은색 철쟁반</color></u></i>을 피해주세요."
   },
   {
    "key": "S|35|10|1",
@@ -304,6 +364,12 @@
    "text": "접시 제거"
   },
   {
+   "key": "S|35|11|0",
+   "bundle": "table 35",
+   "cn": "将出现的气球<color=red>全数打破</color>吧。所有气球都被破坏后，宝箱就会出现。\n\n金色的气球含有爆炸物，因此如果能将其击破，<i><u><color=red>就会连带所有周围的气球一起被破坏</color></u></i>。",
+   "text": "나타난 풍선을 <color=red>모두 터뜨리세요</color>. 모든 풍선을 터뜨릴 시, 상자가 드롭됩니다.\n\n황금빛 풍선 안에는 화약이 들어있어, 이를 터뜨리면, <i><u><color=red>주변의 모든 풍선이 함께 터집니다</color></u></i>."
+  },
+  {
    "key": "S|35|11|1",
    "bundle": "table 35",
    "cn": "无",
@@ -332,6 +398,12 @@
    "bundle": "table 35",
    "cn": "爆炸气球",
    "text": "풍선 폭탄"
+  },
+  {
+   "key": "S|35|12|0",
+   "bundle": "table 35",
+   "cn": "将所有松饼<color=red>搬运至终点</color>的盘子吧。\n\n你可以一次搬起多个松饼来提高效率，但高处的松饼<i><u><color=red>会更容易掉下来</color></u></i>。",
+   "text": "모든 팬케이크를 <color=red>결승점</color>에 놓인 접시로 옮기세요。\n\n한 번에 여러 개의 팬케이크를 들어 올려 효율을 높일 수 있지만， 높이 쌓인 팬케이크는 <i><u><color=red>더 쉽게 떨어질 수 있습니다</color></u></i>。"
   },
   {
    "key": "S|35|12|1",
@@ -364,6 +436,12 @@
    "text": "머핀 옮기기"
   },
   {
+   "key": "S|35|13|0",
+   "bundle": "table 35",
+   "cn": "连续捶打雪人，<color=red>将它从大打小</color>吧。\n\n如果使用<i><u><color=red>多段伤害的技能</color></u></i>或武器，能够显著提升效率。",
+   "text": "눈사람을 연속으로 두드려서 <color=red>크게 만들어진 것을 작게 만들</color>어 보세요.\n\n<i><u><color=red>다단계 피해 스킬</color></u></i>이나 무기를 사용하면 효율이 크게 향상됩니다."
+  },
+  {
    "key": "S|35|13|1",
    "bundle": "table 35",
    "cn": "无",
@@ -392,6 +470,12 @@
    "bundle": "table 35",
    "cn": "连击雪熊",
    "text": "콤보 베어"
+  },
+  {
+   "key": "S|35|99991|0",
+   "bundle": "table 35",
+   "cn": "<color=red>因结晶</color>散布在你的周围，在时限内<color=red>收集它们</color>。\n\n仔细寻找、<color=red>不要错过水晶</color>，否则你会<u><i><color=red>无法完成挑战</color></i></u>。",
+   "text": "<color=red>인 결정</color>이 당신 주위에 흩어져 있습니다. 제한 시간 내에 <color=red>그것들을 모아</color>야 합니다.\n\n주의 깊게 찾아 <color=red>크리스탈을 놓치지 마십시오</color>, 그렇지 않으면 <u><i><color=red>도전 불가</color></i></u> 상태가 됩니다."
   },
   {
    "key": "S|35|99991|1",

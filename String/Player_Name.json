@@ -1,5 +1,5 @@
 {
- "tab": "Player_Name",
+ "tab": "Player Name",
  "language": "Korean",
  "count": 473,
  "rows": [
@@ -2581,7 +2581,7 @@
    "key": "S|5|403001|0",
    "bundle": "table 5",
    "cn": "桃",
-   "text": "복숭아"
+   "text": "모모코"
   },
   {
    "key": "S|5|403001|1",

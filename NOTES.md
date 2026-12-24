@@ -1,1 +1,1 @@
-- `d3a0da555a9b5864955ed680c6dcd051.bundle` (127363498 B) -> dipecah 3 bagian
+- `d3a0da555a9b5864955ed680c6dcd051.bundle` (127363479 B) -> dipecah 3 bagian; gabung: `cat split/d3a0da555a9b5864955ed680c6dcd051.bundle.bundle.part* > d3a0da555a9b5864955ed680c6dcd051.bundle`

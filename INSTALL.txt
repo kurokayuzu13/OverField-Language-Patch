@@ -1,31 +1,26 @@
-OverField English Patch v0.2 - install notes (plain ASCII)
-===========================================================
+OverField Korean Patch v0.5 - install notes (plain ASCII)
+==========================================================
 
 1. Close OverField completely.
 2. Extract this zip anywhere OUTSIDE the game folder.
 3. Run install.cmd and drag the game folder onto it (the folder that
    contains launcher.exe), or type the full path when asked.
-4. It runs a read-only check first. The manifest of your game is never
-   modified by this release: the patch overwrites bundle file contents
-   in place, so the launcher can never report a manifest update failure.
+4. It runs a read-only check first. The manifest of the game is never
+   modified: the patch overwrites bundle file contents in place, so the
+   launcher can never report a manifest update failure.
 5. Choose menu 1 to apply. The original bundle files are copied to
    PatchBackups\unmodified before they are overwritten, so menu 2 can
-   put them back later. The manifest is not touched either way.
+   put them back later.
 
 Command line equivalent:
 
-    python install.py --game "C:\path	o\OverField" --check
-    python install.py --game "C:\path	o\OverField" --apply
+    python install.py --game "C:\path\to\OverField" --check
+    python install.py --game "C:\path\to\OverField" --apply
+    python install.py --game "C:\path\to\OverField" --restore "PatchBackups\unmodified"
 
-What --check reports:
+Resource revision
 
-    Bundles: N of 14 files need overwriting (manifest untouched)
-
-Resource versions
-
-    Accepted active revisions: 2026-11-25-19-54-41 and 2026-12-04-03-00-00.
-    The version pointer of your game is read but never rewritten by
-    --check or --apply in this release.
+    Active YooAsset revision: 2026-12-04-03-00-00.
 
 Requires Python 3.10 or newer. No third-party packages.
 Full details: README.md

@@ -1,8 +1,14 @@
 {
  "tab": "Minigames",
  "language": "Korean",
- "count": 18,
+ "count": 21,
  "rows": [
+  {
+   "key": "S|63|1001|0",
+   "bundle": "table 63",
+   "cn": "用<color=red>任何方式</color>攻击气球，将它们<color=red>打破</color>。\n打破的气球越多，最终的评价就会越高。\n\n有些<i><u><color=red>大范围技能可以打破多个气球</color></u></i>，多多利用，群策群力来提高效率吧。",
+   "text": "<color=red>어떤 방법으로든</color> 풍선을 공격해 <color=red>터뜨리세요</color>.\\n터뜨린 풍선이 많을수록 최종 평가가 높아집니다.\\n\\n<i><u><color=red>광범위 스킬로 여러 풍선을 터뜨릴 수 있습니다</color></u></i>. 적극 활용해 여럿이 힘을 모아 효율을 높이세요."
+  },
   {
    "key": "S|63|1001|1",
    "bundle": "table 63",
@@ -40,6 +46,12 @@
    "text": "남은 풍선 {0}개"
   },
   {
+   "key": "S|63|1002|0",
+   "bundle": "table 63",
+   "cn": "触发平台上的<color=red>法阵</color>，会召唤<color=red>前后的浮空平台</color>。离开法阵后，前后的法阵就会逐渐缩小消失。\n在时限内<color=red>抵达最终的大法阵</color>。\n越多人到达终点，最终的评价就会越高。\n\n如果感到困难，可以<i><u><color=red>邀请其他玩家来帮你踩住法阵</color></u></i>。",
+   "text": "발판 위의 <color=red>마법진</color>을 발동시키면 <color=red>앞뒤의 공중 발판</color>이 소환됩니다. 마법진에서 벗어나면 앞뒤의 마법진이 점점 작아지며 사라집니다.\\n제한 시간 내에 <color=red>최종 대법진에 도달</color>하세요.\\n더 많은 사람이 도착할수록 최종 평가가 높아집니다.\\n\\n어렵다면 <i><u><color=red>다른 플레이어를 초대해 마법진을 밟아 달라고 요청</color></u></i>할 수 있습니다."
+  },
+  {
    "key": "S|63|1002|1",
    "bundle": "table 63",
    "cn": "无",
@@ -74,6 +86,12 @@
    "bundle": "table 63",
    "cn": "抵达终点已有{0}/{1}人",
    "text": "결승점 도착 {0}/{1}명"
+  },
+  {
+   "key": "S|63|1003|0",
+   "bundle": "table 63",
+   "cn": "在<color=red>限时</color>内，使用<color=red>鱼枪</color>不断攻击<color=red>对方的高塔</color>，让它缓缓下沉！\n一方的高塔<color=red>完全沉入海中</color>，或<color=red>时间归零</color>后游戏结束。\n\n命中越多，对方塔下沉得越快，胜利就离你越近！\n<i><u><color=red>与队友协力作战，集中火力击溃对手的高塔吧！</color></u></i>",
+   "text": "<color=red>제한 시간</color> 내에 <color=red>작살</color>로 <color=red>상대의 타워</color>를 계속 공격해 천천히 가라앉히세요!\\n한쪽 타워가 <color=red>완전히 바다에 잠기거나</color> <color=red>시간이 0이 되면</color> 게임이 종료됩니다.\\n\\n많이 명중할수록 상대 타워가 더 빠르게 가라앉아 승리에 가까워집니다!\\n<i><u><color=red>팀원과 협력해 화력을 집중하여 상대 타워를 무너뜨리세요!</color></u></i>"
   },
   {
    "key": "S|63|1003|1",

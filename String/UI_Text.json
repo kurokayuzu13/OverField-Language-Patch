@@ -1,7 +1,7 @@
 {
- "tab": "UI_Text",
+ "tab": "UI Text",
  "language": "Korean",
- "count": 3332,
+ "count": 3361,
  "rows": [
   {
    "key": "Text|Text|1|0",
@@ -12,7 +12,7 @@
   {
    "key": "Text|Text|2|0",
    "bundle": "table Text",
-   "cn": "开  放  空  间",
+   "cn": "开\t\t放\t\t空\t\t间",
    "text": "개방 공간"
   },
   {
@@ -274,6 +274,12 @@
    "text": "지역 완료도 Lv.{0}"
   },
   {
+   "key": "Text|Text|46|0",
+   "bundle": "table Text",
+   "cn": "内部开发版本 严禁外传 {0}\n游戏画面经过唯一版本隐形水印处理\n如发现外传将承担法律责任和所造成的一切损失",
+   "text": "내부 개발 버전, 외부 유출 엄금 {0} 게임 화면에는 고유 버전의 보이지 않는 워터마크가 적용되어 있습니다 외부 유출이 발견될 경우 법적 책임과 이로 인해 발생한 모든 손실을 부담하게 됩니다"
+  },
+  {
    "key": "Text|Text|47|0",
    "bundle": "table Text",
    "cn": "挑战失败，是否返回起始点",
@@ -344,6 +350,12 @@
    "bundle": "table Text",
    "cn": "道具丢弃后将销毁,是否确认丢弃？",
    "text": "아이템을 버리면 삭제됩니다. 정말 버리시겠습니까?"
+  },
+  {
+   "key": "Text|Text|59|0",
+   "bundle": "table Text",
+   "cn": "当前探索员不擅长该武器，攻击力效果将大幅降低\n是否仍要强制装备？",
+   "text": "현재 탐색원은 이 무기에 능숙하지 않아 공격력 효과가 크게 감소합니다. 그래도 강제 장착하시겠습니까?"
   },
   {
    "key": "Text|Text|60|0",
@@ -2020,6 +2032,12 @@
    "text": "강화 레벨"
   },
   {
+   "key": "Text|Text|341|0",
+   "bundle": "table Text",
+   "cn": "小助手\\r\n距离获得SSR探索员还差{0}次扭蛋",
+   "text": "도우미\\rSSR 탐험가 획득까지 {0}회 남았습니다"
+  },
+  {
    "key": "Text|Text|342|0",
    "bundle": "table Text",
    "cn": "穿戴装备",
@@ -3160,6 +3178,12 @@
    "text": "근처에 촬영할 수 있는 <color=red>바람개비</color>가 있습니다"
   },
   {
+   "key": "Text|Text|549|0",
+   "bundle": "table Text",
+   "cn": "恢复默认设置后需要重启游戏才能生效！\n是否恢复设置？",
+   "text": "기본 설정으로 복원한 후 게임을 재시작해야 적용됩니다!\\n설정을 복원하시겠습니까?"
+  },
+  {
    "key": "Text|Text|550|0",
    "bundle": "table Text",
    "cn": "这家伙很懒什么东西都没有写下....",
@@ -3698,6 +3722,12 @@
    "bundle": "table Text",
    "cn": "剩余：{0}天",
    "text": "남은 기간: {0}일"
+  },
+  {
+   "key": "Text|Text|641|0",
+   "bundle": "table Text",
+   "cn": "由于技术调整，您的设备性能暂不支持本次测试体验\n建议使用设备：运行内存6GB及以上机型",
+   "text": "기술적 조정으로 인해 현재 기기의 성능은 이번 테스트 체험을 지원하지 않습니다. 권장 기기: RAM 6GB 이상 모델"
   },
   {
    "key": "Text|Text|642|0",
@@ -7774,6 +7804,12 @@
    "text": "친밀도 2단계에 도달하면 친밀 태그 기능이 잠금 해제됩니다"
   },
   {
+   "key": "Text|Text|2523|0",
+   "bundle": "table Text",
+   "cn": "阶段2解锁标签编辑功能，请提高亲密度!\n",
+   "text": "2단계에서 태그 편집 기능이 잠금 해제됩니다. 친밀도를 높여 주세요!"
+  },
+  {
    "key": "Text|Text|2524|0",
    "bundle": "table Text",
    "cn": "放置距离太远",
@@ -8132,6 +8168,12 @@
    "bundle": "table Text",
    "cn": "无法与未被放下的乐器交互",
    "text": "내려놓지 않은 악기와는 상호작용할 수 없습니다"
+  },
+  {
+   "key": "Text|Text|2584|0",
+   "bundle": "table Text",
+   "cn": "【深渊普通】，【深渊困难】，【深渊极限】，都以各自难度下畸变区1~3的总成绩进行全服排名。\n【挑战排名】以挑战深渊的成绩进行全服排名。\n在深渊(极限)难度下进入排名前50可获得头衔，当排名改变时头衔也会进行改变(有1~2分钟延迟)",
+   "text": "【심연 일반】, 【심연 어려움】, 【심연 극한】은 모두 각 난이도의 왜곡 구역 1~3 총 성적으로 전 서버 순위를 산정합니다. 【도전 순위】는 도전 심연 성적으로 전 서버 순위를 산정합니다. 심연(극한) 난이도에서 순위 50위 안에 들면 칭호를 획득할 수 있으며, 순위가 변동되면 칭호도 변경됩니다(1~2분 지연)."
   },
   {
    "key": "Text|Text|2585|0",
@@ -9194,6 +9236,12 @@
    "bundle": "table UIStaticText",
    "cn": "评价奖励",
    "text": "평가 보상"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|466013|0",
+   "bundle": "table UIStaticText",
+   "cn": "简单\n",
+   "text": "쉬움"
   },
   {
    "key": "UIStaticText|UIStaticText|466014|0",
@@ -10930,6 +10978,12 @@
    "text": "이미 최대 레벨에 도달했습니다"
   },
   {
+   "key": "UIStaticText|UIStaticText|742000|0",
+   "bundle": "table UIStaticText",
+   "cn": "强化消耗\n",
+   "text": "강화 소모"
+  },
+  {
    "key": "UIStaticText|UIStaticText|742001|0",
    "bundle": "table UIStaticText",
    "cn": "升星",
@@ -11648,6 +11702,18 @@
    "bundle": "table UIStaticText",
    "cn": "完成",
    "text": "완료"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|947022|0",
+   "bundle": "table UIStaticText",
+   "cn": "普\n通\n版",
+   "text": "일반판"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|947023|0",
+   "bundle": "table UIStaticText",
+   "cn": "典\n藏\n版",
+   "text": "컬렉터스 에디션"
   },
   {
    "key": "UIStaticText|UIStaticText|947024|0",
@@ -13390,6 +13456,12 @@
    "text": "완벽한 조사"
   },
   {
+   "key": "UIStaticText|UIStaticText|2212021|0",
+   "bundle": "table UIStaticText",
+   "cn": "选择指定区域开始活动\n调查结束后能获得各种各样的奖励",
+   "text": "지정 구역을 선택해 활동을 시작하세요\\n조사가 끝나면 다양한 보상을 획득할 수 있습니다"
+  },
+  {
    "key": "UIStaticText|UIStaticText|2212022|0",
    "bundle": "table UIStaticText",
    "cn": "调查结束后能获得各种奖励，并有几率发现间隙可分享给已是好友的玩家",
@@ -13436,6 +13508,12 @@
    "bundle": "table UIStaticText",
    "cn": "完美探索",
    "text": "완벽 탐험"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|2212030|0",
+   "bundle": "table UIStaticText",
+   "cn": "选择指定区域开始活动\n探索结束后能获得各种各样的奖励",
+   "text": "지정된 구역을 선택해 활동을 시작하세요. 탐색을 완료하면 다양한 보상을 획득할 수 있습니다."
   },
   {
    "key": "UIStaticText|UIStaticText|2212031|0",
@@ -14120,6 +14198,12 @@
    "bundle": "table UIStaticText",
    "cn": "探索员介绍",
    "text": "탐험가 소개"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|2557012|0",
+   "bundle": "table UIStaticText",
+   "cn": "演示\n",
+   "text": "데모"
   },
   {
    "key": "UIStaticText|UIStaticText|2557013|0",
@@ -15206,6 +15290,12 @@
    "bundle": "table UIStaticText",
    "cn": "当前击杀掉率",
    "text": "현재 처치 드롭률"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|3404030|0",
+   "bundle": "table UIStaticText",
+   "cn": "·空间信号：在空间探索时，过度地开启探索物资会使稳定器的性能会下降，通过信号传输到队长这边的空间信息就会遗漏，导致观测结果里资源减少（最低至10%）。信号越弱，资源越少，次日恢复。\n\n·氤转化率：在空间探索时，击倒灰物获得资源时会使得稳定器的氤元素转化率会下降，在达到一定阈值后，将导致部分空间物质无法被完全获取。转化率越低，能获取的资源越少（最低至10%），次日恢复。",
+   "text": "·공간 신호: 공간 탐사 시 탐사 물자를 과도하게 활성화하면 안정기의 성능이 저하되어, 신호로 대장에게 전송되는 공간 정보가 누락되고 관측 결과의 자원이 감소합니다(최저 10%). 신호가 약할수록 자원이 적어지며, 다음 날 회복됩니다.\\n\\n·인 변환율: 공간 탐사 시 회물을 처치하고 자원을 획득하면 안정기의 인 원소 변환율이 저하되며, 일정 임계값에 도달하면 일부 공간 물질을 완전히 획득할 수 없게 됩니다. 변환율이 낮을수록 획득 가능한 자원이 적어지며(최저 10%), 다음 날 회복됩니다."
   },
   {
    "key": "UIStaticText|UIStaticText|3404031|0",
@@ -19000,6 +19090,12 @@
    "text": "로타 탐색 미래 기술 회사 추천"
   },
   {
+   "key": "UIStaticText|UIStaticText|7751021|0",
+   "bundle": "table UIStaticText",
+   "cn": "累积可获得<color=#f8d244><size=36>300</size></color>菱石和<color=#f8d244><size=36>2700</size></color>星石\n有效期30天!\n",
+   "text": "누적 획득 가능 <color=#f8d244><size=36>300</size></color> 능석 및 <color=#f8d244><size=36>2700</size></color> 성석\\n유효기간 30일!"
+  },
+  {
    "key": "UIStaticText|UIStaticText|7751022|0",
    "bundle": "table UIStaticText",
    "cn": "购买",
@@ -19022,6 +19118,12 @@
    "bundle": "table UIStaticText",
    "cn": "月卡说明",
    "text": "월정액 설명"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|7751030|0",
+   "bundle": "table UIStaticText",
+   "cn": "月卡规则\n1、月卡为付费解锁特权卡，每张月卡解锁后有效期30日(加上充值当日共计30日，购买后立即获得当日奖励。\n2、月卡可叠加购买次数,月卡多次购买时，按照一张月卡有效期30日计算累加。\n3、每次购买月卡奖励分为充值【购买直接获得】和【每日登录领取】2种。\n4、月卡每日刷新领取时间跟随系统刷新时间。\n5、月卡购买后，在月卡有效期内需要登录游戏才能领取，若玩家在有效期内未登录领取奖励，天数会正常累计，但相关奖励不会返还。\n",
+   "text": "월정액 카드 규칙\\n1、월정액 카드는 유료로 개방되는 특권 카드로, 각 월정액 카드는 개방 후 30일간 유효합니다(충전 당일을 포함해 총 30일이며, 구매 즉시 당일 보상을 획득합니다.\\n2、월정액 카드는 구매 횟수가 중첩되며, 여러 번 구매할 경우 1장당 유효기간 30일로 계산하여 누적됩니다.\\n3、월정액 카드 구매 보상은 충전【구매 즉시 획득】과【매일 로그인 수령】2가지로 나뉩니다.\\n4、월정액 카드의 일일 갱신 수령 시간은 시스템 갱신 시간을 따릅니다.\\n5、월정액 카드 구매 후 유효기간 내에 게임에 로그인해야 보상을 수령할 수 있으며, 유효기간 내에 로그인하여 보상을 수령하지 않은 경우 일수는 정상적으로 누적되지만 해당 보상은 반환되지 않습니다.\\n"
   },
   {
    "key": "UIStaticText|UIStaticText|7751031|0",
@@ -19070,6 +19172,12 @@
    "bundle": "table UIStaticText",
    "cn": "以下是您当前持有的周边数量",
    "text": "현재 보유 중이신 굿즈 수량은 다음과 같습니다"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|7751039|0",
+   "bundle": "table UIStaticText",
+   "cn": "当期期间限定周期内仅支持统一发货，不可分批发货，\n请于<color=#FF6347>2025.06.27</color>日前填写收获地址",
+   "text": "해당 기간 한정 기간 동안에는 일괄 발송만 지원되며 분할 발송은 불가능합니다,\\n<color=#FF6347>2025.06.27</color>일 전까지 수령 주소를 작성해 주세요"
   },
   {
    "key": "UIStaticText|UIStaticText|7751040|0",
@@ -19130,6 +19238,12 @@
    "bundle": "table UIStaticText",
    "cn": "请输入...",
    "text": "입력하세요..."
+  },
+  {
+   "key": "UIStaticText|UIStaticText|7751050|0",
+   "bundle": "table UIStaticText",
+   "cn": "请填写省/地区、城市、区/县、街道/镇\n等详细收货地址与门牌号，以免无法接收快递",
+   "text": "도/지역, 시, 구/군, 거리/읍·면 등 상세 배송 주소와 호수를 입력해 주세요. 그렇지 않으면 택배를 받지 못할 수 있습니다."
   },
   {
    "key": "UIStaticText|UIStaticText|7751051|0",
@@ -19396,6 +19510,12 @@
    "text": "기간 한정 도전"
   },
   {
+   "key": "UIStaticText|UIStaticText|8129007|0",
+   "bundle": "table UIStaticText",
+   "cn": "放弃\n",
+   "text": "포기"
+  },
+  {
    "key": "UIStaticText|UIStaticText|8129008|0",
    "bundle": "table UIStaticText",
    "cn": "返回",
@@ -19408,6 +19528,12 @@
    "text": "월드 챌린지"
   },
   {
+   "key": "UIStaticText|UIStaticText|8129010|0",
+   "bundle": "table UIStaticText",
+   "cn": "放弃\n",
+   "text": "포기"
+  },
+  {
    "key": "UIStaticText|UIStaticText|8129011|0",
    "bundle": "table UIStaticText",
    "cn": "重置",
@@ -19418,6 +19544,12 @@
    "bundle": "table UIStaticText",
    "cn": "世界挑战",
    "text": "월드 챌린지"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|8129013|0",
+   "bundle": "table UIStaticText",
+   "cn": "放弃\n",
+   "text": "포기"
   },
   {
    "key": "UIStaticText|UIStaticText|8257000|0",
@@ -19496,6 +19628,12 @@
    "bundle": "table UIStaticText",
    "cn": "攻击力",
    "text": "공격력"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|8647001|0",
+   "bundle": "table UIStaticText",
+   "cn": "平衡值\n",
+   "text": "균형 값"
   },
   {
    "key": "UIStaticText|UIStaticText|8647002|0",
@@ -19864,10 +20002,22 @@
    "text": "휴게소"
   },
   {
+   "key": "UIStaticText|UIStaticText|9317001|0",
+   "bundle": "table UIStaticText",
+   "cn": "使用休息站可以\n进行回复并更换角色",
+   "text": "휴식처를 이용하면 회복하고 캐릭터를 교체할 수 있습니다"
+  },
+  {
    "key": "UIStaticText|UIStaticText|9454000|0",
    "bundle": "table UIStaticText",
    "cn": "解除封印",
    "text": "봉인 해제"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|9454001|0",
+   "bundle": "table UIStaticText",
+   "cn": "净化所有污染水晶\n解除出口封印",
+   "text": "오염된 모든 수정 정화\\n출구 봉인 해제"
   },
   {
    "key": "UIStaticText|UIStaticText|9592000|0",
@@ -19912,6 +20062,12 @@
    "text": "회색 물품"
   },
   {
+   "key": "UIStaticText|UIStaticText|10012001|0",
+   "bundle": "table UIStaticText",
+   "cn": "探索过程中会遇到各种灰物\n碰到后请积极打倒吧",
+   "text": "탐색 중에는 다양한 회색 물체를 만나게 됩니다\\n마주치면 적극적으로 처치해 주세요"
+  },
+  {
    "key": "UIStaticText|UIStaticText|10154000|0",
    "bundle": "table UIStaticText",
    "cn": "收集",
@@ -19954,10 +20110,22 @@
    "text": "엘리트 몬스터"
   },
   {
+   "key": "UIStaticText|UIStaticText|10586001|0",
+   "bundle": "table UIStaticText",
+   "cn": "精英级别的怪物会更加难以对付\n击败后会掉落更好的素材",
+   "text": "정예 등급 몬스터는 상대하기 더 어렵습니다\\n처치하면 더 좋은 재료를 획득합니다"
+  },
+  {
    "key": "UIStaticText|UIStaticText|10732000|0",
    "bundle": "table UIStaticText",
    "cn": "翻越",
    "text": "넘어서기"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|10732001|0",
+   "bundle": "table UIStaticText",
+   "cn": "在空中靠近物体边缘时按住方向键\n可进行翻越",
+   "text": "공중에서 물체 가장자리에 가까이 다가가 방향키를 누르고 있으면\\n넘어오기를 할 수 있습니다"
   },
   {
    "key": "UIStaticText|UIStaticText|10879000|0",
@@ -19988,6 +20156,12 @@
    "bundle": "table UIStaticText",
    "cn": "隐藏道路",
    "text": "숨겨진 길"
+  },
+  {
+   "key": "UIStaticText|UIStaticText|11176001|0",
+   "bundle": "table UIStaticText",
+   "cn": "有些道路平时难以被发现\n请多加留意",
+   "text": "어떤 길은 평소에 발견하기 어렵습니다\\n잘 살펴보세요"
   },
   {
    "key": "UIStaticText|UIStaticText|11326000|0",
