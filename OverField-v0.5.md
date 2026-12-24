@@ -15,7 +15,7 @@ Versi: **v0.5** (stabil, sudah diverifikasi di game)
 - `sheet/` master `OverField-Translation-Master.xlsx`.
 
 ## Catatan font (v0.5)
-- KO: `思源宋体-Heavy SDF` + `LiberationSans SDF` menutask dapat fallback
-  `2_SourceHanSansSC-Medium SDF 1` (dynamic, sumber TTF punya 11172 suku kata Hangul).
-- JP: menutask `LiberationSans SDF` dapat fallback yang sama.
-- Audit seluruh bundle: 0 label yang rantai font-nya tidak bisa render bahasanya.
+- No font-chain change was needed: every English label already draws from a TTF with
+  Latin coverage.
+
+Audit seluruh bundle: 0 label yang rantai font-nya tidak bisa render bahasanya.

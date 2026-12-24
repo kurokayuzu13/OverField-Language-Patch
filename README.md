@@ -6,16 +6,14 @@ points to; it does not need XUnity, BepInEx or a translation overlay.
 
 ## What changed in v0.5
 
-- Version bump of all three packages to v0.5 with the 429 bundle payload.
-- Korean package: the serif display font (`思源宋体-Heavy SDF`, 419 static chars, no
-  Hangul) and the per-bundle `LiberationSans SDF` in the menutask UI now carry a
-  Hangul-capable fallback, so 562 Korean labels stop rendering as empty boxes.
-- Japanese package: the same fallback for the menutask `LiberationSans SDF` (7 kana
-  labels).
-- `String/` carries the per-category translation JSON regenerated from the master
-  sheet (48 tabs, 155637 rows per language); `sheet/` carries the master workbook.
-- Stale orphan bundle files dropped from the package folders; `payload.json`
-  `patch_version` is `v0.5`.
+- `payload.json` `patch_version` = `v0.5` with the 429 bundle payload, revision
+  `2026-12-04-03-00-00`.
+- No font-chain change was needed: every English label already draws from a TTF with
+  Latin coverage.
+- `String/` holds the per-category translation JSON regenerated from the master sheet
+  (48 tabs, 155637 rows); `sheet/OverField-Translation-Master.xlsx` is the master.
+- Orphan bundle files that were no longer listed in `payload.json` removed from
+  `bundles/`.
 
 ## Install in place
 
